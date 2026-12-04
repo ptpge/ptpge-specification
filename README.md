@@ -24,12 +24,16 @@ v1/
   terms.jsonld, terms.ttl full bundle of every published term
   printing/  ordering/    the two sides of the vocabulary — one file per term (.jsonld + .ttl)
   variables/              the configurable axes (format, colour mode, fold, …) that bridge the two
-  schemas/                document schemas: request/1, quote/1, vendor-declaration/1, supplier-catalogue/1, ucp-manifest/1
-  suppliers/  vendors/    the thin registers (see schemas/vendor-declaration and supplier-catalogue)
+  schemas/                document schemas: product-description/1 (the product object), request/1, quote/1, order/1,
+                          order-status/1, vendor-declaration/1, supplier-catalogue/1, organization/1, ucp-manifest/1
+  suppliers/  vendors/  organizations/   the thin registers (see the schemas of the same names)
   mappings/               crosswalks to other vocabularies
   openapi.json            the read-only API, OpenAPI 3
   deprecation-policy.json how terms are retired (URIs never break)
   version.json            data version, counts, languages
+ucp/
+  schemas/identity.json   org.ptpge.print.identity — the UCP extension that carries the product object and its
+                          fingerprint on a checkout line item (specification: https://ptpge.org/ucp/identity)
 ```
 
 Every term file is JSON-LD 1.1 with SKOS relationships (`broader`, `narrower`, `exactMatch` …), a definition,
