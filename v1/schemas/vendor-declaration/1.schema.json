@@ -520,7 +520,15 @@
           "items": {
             "$ref": "#/$defs/completionUri"
           },
-          "description": "Completions the line offers in-house, as vocabulary terms (folding, saddle stitching, die-cutting …)."
+          "description": "Completions the line offers in-house, as vocabulary terms (folding, saddle stitching, die-cutting …). What a partner performs goes in `finishingOutsourced`, or on a finishing machine with `operated: partner`."
+        },
+        "finishingOutsourced": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/completionUri"
+          },
+          "description": "Completions the shop offers on this line's products but sends to a partner — die cutting at a finisher, binding at a bookbinder — when no machine is named for them. Not repeated in `finishing`, which is in-house. A product that needs one of them is made partly by a partner (the derived production status says so). Added 2026-12-04 (SD-0119)."
         },
         "embellishment": {
           "type": "array",
@@ -542,7 +550,7 @@
             "own",
             "partner"
           ],
-          "description": "Default for every press and finishing machine on the line that does not state its own `operated`. Absent = own. A pure broker sets the line to partner; a printer that laminates elsewhere marks only that machine."
+          "description": "Default for every press and finishing machine on the line that does not state its own `operated`. Absent = the `operated` of the line's `site`, else own. A pure broker sets the line to partner; a printer that laminates elsewhere marks only that machine."
         },
         "site": {
           "type": "string",
@@ -706,7 +714,7 @@
             "own",
             "partner"
           ],
-          "description": "own — the vendor's own plant; partner — a partner's plant the vendor produces through."
+          "description": "own — the vendor's own plant; partner — a partner's plant the vendor produces through. A line on the site that does not state its own `operated` is read as the site's."
         },
         "certifications": {
           "type": "array",

@@ -2,7 +2,7 @@
   "@context": "https://ptpge.org/v1/context.jsonld",
   "id": "https://ptpge.org/v1/ordering/products/brochures",
   "type": "skos:Concept",
-  "version": "2026-11-22",
+  "version": "2026-12-04",
   "status": "proposed",
   "level": "element",
   "notation": "O:PR§BROCHURE",
@@ -218,6 +218,9 @@
     "https://ptpge.org/v1/printing/standards/certifications/environmental/eu-ecolabel",
     "https://ptpge.org/v1/printing/standards/certifications/environmental/nordic-swan-ecolabel"
   ],
+  "requiresFinishing": [
+    "https://ptpge.org/v1/printing/completions/folding"
+  ],
   "perSurfaceSupportsColorMode": [
     "https://ptpge.org/v1/printing/features/colors/cmyk",
     "https://ptpge.org/v1/printing/features/colors/spot-color",
@@ -254,7 +257,7 @@
   ],
   "fulfilmentClass": "folded",
   "created": "2026-06-04T00:00:00Z",
-  "modified": "2026-11-22T09:40:00Z",
+  "modified": "2026-12-04T15:00:00Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "creator": "https://ptpge.org/contributors/ptpge",
   "contributor": [

@@ -2,7 +2,7 @@
   "@context": "https://ptpge.org/v1/context.jsonld",
   "id": "https://ptpge.org/v1/ordering/products/binders",
   "type": "skos:Concept",
-  "version": "2026-11-03",
+  "version": "2026-12-04",
   "status": "proposed",
   "level": "element",
   "notation": "O:PR§BINDERS",
@@ -25,7 +25,7 @@
   "group": "products",
   "broader": "https://ptpge.org/v1/ordering/products",
   "created": "2026-05-18T12:24:24Z",
-  "modified": "2026-11-03T07:58:54Z",
+  "modified": "2026-12-04T15:00:00Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "definition": {
     "en": "A printed ring binder or lever-arch file with a customised cover and spine — for organising documents and presentations.",
@@ -168,6 +168,11 @@
     "https://ptpge.org/v1/printing/standards/certifications/environmental/pefctm",
     "https://ptpge.org/v1/printing/standards/certifications/environmental/eu-ecolabel",
     "https://ptpge.org/v1/printing/standards/certifications/environmental/nordic-swan-ecolabel"
+  ],
+  "requiresFinishing": [
+    "https://ptpge.org/v1/printing/completions/binding",
+    "https://ptpge.org/v1/printing/completions/structural-finishing/die-cutting",
+    "https://ptpge.org/v1/printing/completions/structural-finishing/scoring"
   ],
   "perSurfaceSupportsColorMode": [
     "https://ptpge.org/v1/printing/features/colors/cmyk",

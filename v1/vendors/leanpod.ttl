@@ -1,0 +1,19 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ptpge: <https://ptpge.org/ns/> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ptpge.org/v1/vendors/leanpod> a ptpge:Vendor ;
+    dcterms:created "2026-12-04T19:01:07+00:00"^^xsd:dateTime ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-04T19:01:07+00:00"^^xsd:dateTime ;
+    skos:broader <https://ptpge.org/v1/vendors> ;
+    skos:inScheme <https://ptpge.org/v1/scheme> ;
+    skos:prefLabel "Leanpod"@en ;
+    ptpge:claimBasis "mailbox-on-domain" ;
+    ptpge:identityClaimed true ;
+    ptpge:version "2026-12-04" ;
+    schema:addressCountry "DK" ;
+    schema:url <https://ptpge.org> .
+

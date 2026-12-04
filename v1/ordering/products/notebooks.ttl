@@ -7,7 +7,7 @@
     dcterms:created "2026-06-22T00:00:00+00:00"^^xsd:dateTime ;
     dcterms:creator "https://ptpge.org/contributors/ptpge" ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-11-03T07:58:54+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-04T15:00:00+00:00"^^xsd:dateTime ;
     skos:altLabel "dagbog"@da,
         "journal"@da,
         "notesbog"@da,
@@ -136,6 +136,7 @@
         <https://ptpge.org/v1/variables/configuration/setup-model>,
         <https://ptpge.org/v1/variables/features/color-mode>,
         <https://ptpge.org/v1/variables/finishing/binding> ;
+    ptpge:requiresFinishing <https://ptpge.org/v1/printing/completions/binding> ;
     ptpge:status "proposed" ;
     ptpge:supportsBackOrientation <https://ptpge.org/v1/printing/configurations/back-orientation/head-to-foot>,
         <https://ptpge.org/v1/printing/configurations/back-orientation/head-to-head> ;
@@ -195,5 +196,5 @@
         <https://ptpge.org/v1/printing/technologies/printing-technologies/digital/inkjet>,
         <https://ptpge.org/v1/printing/technologies/printing-technologies/digital/laser>,
         <https://ptpge.org/v1/printing/technologies/printing-technologies/hybrid/digital-offset> ;
-    ptpge:version "2026-11-03" .
+    ptpge:version "2026-12-04" .
 

@@ -2,7 +2,7 @@
   "@context": "https://ptpge.org/v1/context.jsonld",
   "id": "https://ptpge.org/v1/ordering/products/labels",
   "type": "skos:Concept",
-  "version": "2026-08-27",
+  "version": "2026-12-04",
   "status": "proposed",
   "level": "element",
   "notation": "O:PR§LABELS",
@@ -107,7 +107,7 @@
   "group": "products",
   "broader": "https://ptpge.org/v1/ordering/products",
   "created": "2026-05-18T12:24:24Z",
-  "modified": "2026-09-23T10:00:00Z",
+  "modified": "2026-12-04T15:00:00Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "definition": {
     "en": "A self-adhesive printed label supplied on a roll or sheet — product, packaging, address and branding labels.",
@@ -168,6 +168,11 @@
     "https://ptpge.org/v1/printing/standards/certifications/environmental/pefctm",
     "https://ptpge.org/v1/printing/standards/certifications/environmental/eu-ecolabel",
     "https://ptpge.org/v1/printing/standards/certifications/environmental/nordic-swan-ecolabel"
+  ],
+  "requiresFinishing": [
+    "https://ptpge.org/v1/printing/completions/structural-finishing/kiss-cutting",
+    "https://ptpge.org/v1/printing/completions/structural-finishing/die-cutting",
+    "https://ptpge.org/v1/printing/completions/structural-finishing/laser-cutting"
   ],
   "langStatus": {
     "en": "production",

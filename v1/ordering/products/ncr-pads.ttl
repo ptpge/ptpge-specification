@@ -7,7 +7,7 @@
     dcterms:created "2026-06-22T00:00:00+00:00"^^xsd:dateTime ;
     dcterms:creator "https://ptpge.org/contributors/ptpge" ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-11-03T07:58:54+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-04T15:00:00+00:00"^^xsd:dateTime ;
     skos:altLabel "NCR-blok"@da,
         "dublet-blok"@da,
         "gennemslagspapir"@da,
@@ -119,6 +119,8 @@
         <https://ptpge.org/v1/variables/configuration/page-count>,
         <https://ptpge.org/v1/variables/configuration/setup-model>,
         <https://ptpge.org/v1/variables/features/color-mode> ;
+    ptpge:requiresFinishing <https://ptpge.org/v1/printing/completions/binding>,
+        <https://ptpge.org/v1/printing/completions/structural-finishing/perforation> ;
     ptpge:status "proposed" ;
     ptpge:supportsCertification <https://ptpge.org/v1/printing/standards/certifications/environmental/eu-ecolabel>,
         <https://ptpge.org/v1/printing/standards/certifications/environmental/fsc>,
@@ -171,5 +173,5 @@
     ptpge:supportsTechnology <https://ptpge.org/v1/printing/technologies/printing-technologies/analog/offset>,
         <https://ptpge.org/v1/printing/technologies/printing-technologies/digital/laser>,
         <https://ptpge.org/v1/printing/technologies/printing-technologies/hybrid/digital-offset> ;
-    ptpge:version "2026-11-03" .
+    ptpge:version "2026-12-04" .
 

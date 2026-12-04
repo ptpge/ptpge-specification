@@ -2,7 +2,7 @@
   "@context": "https://ptpge.org/v1/context.jsonld",
   "id": "https://ptpge.org/v1/ordering/products/booklets",
   "type": "skos:Concept",
-  "version": "2026-11-22",
+  "version": "2026-12-04",
   "status": "proposed",
   "level": "element",
   "notation": "O:PR§BOOKLETS",
@@ -153,7 +153,7 @@
   "group": "products",
   "broader": "https://ptpge.org/v1/ordering/products",
   "created": "2026-05-18T12:24:24Z",
-  "modified": "2026-11-22T09:40:00Z",
+  "modified": "2026-12-04T15:00:00Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "definition": {
     "en": "A multi-page printed product made from several sheets bound along one edge — used for programmes, catalogues, manuals, reports, and magazines. The interior page count is driven by the Page Count variable; the binding method (saddle-stitching, perfect binding, or wire-O) is chosen on the Binding axis. Built on the Multi-page Setup Model.",
@@ -240,6 +240,9 @@
     "https://ptpge.org/v1/printing/standards/certifications/environmental/nordic-swan-ecolabel",
     "https://ptpge.org/v1/printing/standards/certifications/environmental/fsc",
     "https://ptpge.org/v1/printing/standards/certifications/environmental/pefctm"
+  ],
+  "requiresFinishing": [
+    "https://ptpge.org/v1/printing/completions/binding"
   ],
   "supportsSetupModel": [
     "https://ptpge.org/v1/printing/configurations/setup-models/multi-page"

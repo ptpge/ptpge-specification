@@ -7,7 +7,7 @@
     dcterms:created "2026-06-22T00:00:00+00:00"^^xsd:dateTime ;
     dcterms:creator "https://ptpge.org/contributors/ptpge" ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-09-23T16:40:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-04T15:00:00+00:00"^^xsd:dateTime ;
     skos:altLabel "bærepose"@da,
         "gavepose"@da,
         "kraftpose"@da,
@@ -107,6 +107,8 @@
     ptpge:requiredVariables <https://ptpge.org/v1/variables/configuration/format>,
         <https://ptpge.org/v1/variables/configuration/setup-model>,
         <https://ptpge.org/v1/variables/features/color-mode> ;
+    ptpge:requiresFinishing <https://ptpge.org/v1/printing/completions/folding>,
+        <https://ptpge.org/v1/printing/completions/structural-finishing/die-cutting> ;
     ptpge:status "proposed" ;
     ptpge:supportsCertification <https://ptpge.org/v1/printing/standards/certifications/environmental/eu-ecolabel>,
         <https://ptpge.org/v1/printing/standards/certifications/environmental/fsc>,
@@ -125,5 +127,5 @@
     ptpge:supportsTechnology <https://ptpge.org/v1/printing/technologies/printing-technologies/analog/flexo>,
         <https://ptpge.org/v1/printing/technologies/printing-technologies/analog/offset>,
         <https://ptpge.org/v1/printing/technologies/printing-technologies/analog/screen> ;
-    ptpge:version "2026-09-23" .
+    ptpge:version "2026-12-04" .
 

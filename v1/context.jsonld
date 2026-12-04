@@ -215,6 +215,12 @@
       "@type": "@id",
       "@container": "@set"
     },
+    "// requiresFinishing — what a product template cannot be made without (SD-0119, 4.12.2026): at least ONE of the listed operations; a branch stands for every operation under it": "",
+    "requiresFinishing": {
+      "@id": "ptpge:requiresFinishing",
+      "@type": "@id",
+      "@container": "@set"
+    },
     "supportsDieCutting": {
       "@id": "ptpge:supportsDieCutting",
       "@type": "@id",
@@ -411,6 +417,7 @@
       "@container": "@set"
     },
     "identityClaimed": "ptpge:identityClaimed",
+    "claimBasis": "ptpge:claimBasis",
     "catalogue": "ptpge:catalogue",
     "website": {
       "@id": "schema:url",

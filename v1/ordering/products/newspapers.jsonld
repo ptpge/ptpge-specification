@@ -2,7 +2,7 @@
   "@context": "https://ptpge.org/v1/context.jsonld",
   "id": "https://ptpge.org/v1/ordering/products/newspapers",
   "type": "skos:Concept",
-  "version": "2026-09-28",
+  "version": "2026-12-04",
   "status": "proposed",
   "notation": "O:PR§NEWSPAPERS",
   "level": "element",
@@ -122,7 +122,7 @@
   "group": "products",
   "broader": "https://ptpge.org/v1/ordering/products",
   "created": "2026-08-12T00:00:00Z",
-  "modified": "2026-09-28T12:25:00Z",
+  "modified": "2026-12-04T15:00:00Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "supportsSetupModel": [
     "https://ptpge.org/v1/printing/configurations/setup-models/multi-page"
@@ -162,6 +162,9 @@
     "https://ptpge.org/v1/printing/standards/certifications/environmental/pefctm",
     "https://ptpge.org/v1/printing/standards/certifications/environmental/eu-ecolabel",
     "https://ptpge.org/v1/printing/standards/certifications/environmental/nordic-swan-ecolabel"
+  ],
+  "requiresFinishing": [
+    "https://ptpge.org/v1/printing/completions/folding"
   ],
   "supportsSubstrateWeight": [
     "https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights/extra-light-paper",

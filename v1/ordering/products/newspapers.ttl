@@ -6,7 +6,7 @@
 <https://ptpge.org/v1/ordering/products/newspapers> a skos:Concept ;
     dcterms:created "2026-08-12T00:00:00+00:00"^^xsd:dateTime ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-09-28T12:25:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-04T15:00:00+00:00"^^xsd:dateTime ;
     skos:altLabel "avis"@da,
         "avistryk"@da,
         "bryllupsavis"@da,
@@ -113,6 +113,7 @@
         <https://ptpge.org/v1/variables/configuration/page-count>,
         <https://ptpge.org/v1/variables/configuration/setup-model>,
         <https://ptpge.org/v1/variables/features/color-mode> ;
+    ptpge:requiresFinishing <https://ptpge.org/v1/printing/completions/folding> ;
     ptpge:status "proposed" ;
     ptpge:supportsCertification <https://ptpge.org/v1/printing/standards/certifications/environmental/eu-ecolabel>,
         <https://ptpge.org/v1/printing/standards/certifications/environmental/fsc>,
@@ -157,5 +158,5 @@
         <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights/light-paper> ;
     ptpge:supportsTechnology <https://ptpge.org/v1/printing/technologies/printing-technologies/analog/offset/coldset-web-offset>,
         <https://ptpge.org/v1/printing/technologies/printing-technologies/digital/inkjet> ;
-    ptpge:version "2026-09-28" .
+    ptpge:version "2026-12-04" .
 

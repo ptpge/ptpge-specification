@@ -7,7 +7,7 @@
     dcterms:created "2026-06-22T00:00:00+00:00"^^xsd:dateTime ;
     dcterms:creator "https://ptpge.org/contributors/ptpge" ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-09-23T10:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-04T15:00:00+00:00"^^xsd:dateTime ;
     skos:altLabel "abonnementsæske"@da,
         "e-handelsæske"@da,
         "forsendelsesæske"@da,
@@ -112,6 +112,7 @@
     ptpge:requiredVariables <https://ptpge.org/v1/variables/configuration/format>,
         <https://ptpge.org/v1/variables/configuration/setup-model>,
         <https://ptpge.org/v1/variables/features/color-mode> ;
+    ptpge:requiresFinishing <https://ptpge.org/v1/printing/completions/structural-finishing/die-cutting> ;
     ptpge:status "proposed" ;
     ptpge:supportsCertification <https://ptpge.org/v1/printing/standards/certifications/environmental/eu-ecolabel>,
         <https://ptpge.org/v1/printing/standards/certifications/environmental/fsc>,
@@ -130,5 +131,5 @@
         <https://ptpge.org/v1/printing/technologies/printing-technologies/analog/offset>,
         <https://ptpge.org/v1/printing/technologies/printing-technologies/analog/screen>,
         <https://ptpge.org/v1/printing/technologies/printing-technologies/digital/inkjet> ;
-    ptpge:version "2026-08-12" .
+    ptpge:version "2026-12-04" .
 
