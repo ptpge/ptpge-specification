@@ -1,0 +1,39 @@
+{
+  "@context": "https://ptpge.org/v1/context.jsonld",
+  "id": "https://ptpge.org/v1/schemas/organization/1",
+  "type": "ptpge:Schema",
+  "version": "2026-11-23",
+  "status": "proposed",
+  "notation": "SCH:ORGANIZATION",
+  "level": "element",
+  "label": {
+    "en": "Organization",
+    "nb": "Organisasjon"
+  },
+  "inScheme": "https://ptpge.org/v1/scheme",
+  "broader": "https://ptpge.org/v1/schemas",
+  "schemaVersion": 1,
+  "stage": "published",
+  "writtenBy": "a network, association or group",
+  "holds": "identity · kind · members",
+  "jsonSchema": "https://ptpge.org/v1/schemas/organization/1.schema.json",
+  "definition": {
+    "en": "What a network, association or group of print businesses is, and who its members are. Written by the organization; carries its identity (/v1/organizations/…) and lists its members as vendor identities.",
+    "nb": "Hva et nettverk, en forening eller en gruppe av trykkerier er, og hvem medlemmene er. Skrives av organisasjonen; bærer dens identitet (/v1/organizations/…) og lister medlemmene som vendor-identiteter."
+  },
+  "created": "2026-11-23T08:30:00Z",
+  "modified": "2026-11-23T08:30:00Z",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "location": "https://<domain>/.well-known/ptpge/organization.json",
+  "carries": [
+    "identity — the organization's register URI (/v1/organizations/<slug>)",
+    "organizationType — network, trade-association, purchasing-group, standards-body or other",
+    "members — the vendor identities the organization lists as members; may be empty",
+    "logo — optional, URL or data URI; shown on the register entry",
+    "schemaVersion — the version of this schema the document follows"
+  ],
+  "note": {
+    "en": "Published by the organization on its own domain at the known path (SD-0101). The register at ptpge.org points at the domain and validates the document; it never stores a copy, so the organization owns its own member list. A membership has two halves: the organization lists the vendor here, and the vendor states memberOf in its own vendor declaration. It counts as confirmed only when both say so. An organization that has not published this document can still have a register entry; it is then unclaimed, and any members shown are listed by the register, not by the organization. Reference validator: tools/validate_declaration.py.",
+    "nb": "Publiseres av organisasjonen på eget domene på den kjente stien (SD-0101). Registeret på ptpge.org peker på domenet og validerer dokumentet; det lagrer aldri en kopi, så organisasjonen eier sin egen medlemsliste. Et medlemskap har to halvdeler: organisasjonen lister trykkeriet her, og trykkeriet oppgir memberOf i sin egen leverandørdeklarasjon. Det regnes som bekreftet først når begge sier det. En organisasjon som ikke har publisert dokumentet kan likevel ha en registeroppføring; den er da ikke tatt i eie, og medlemmer som vises er listet av registeret, ikke av organisasjonen."
+  }
+}

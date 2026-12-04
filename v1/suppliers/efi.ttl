@@ -1,0 +1,19 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ptpge: <https://ptpge.org/ns/> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ptpge.org/v1/suppliers/efi> a ptpge:Supplier ;
+    dcterms:created "2026-11-03T13:29:21+00:00"^^xsd:dateTime ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-11-03T13:29:21+00:00"^^xsd:dateTime ;
+    skos:broader <https://ptpge.org/v1/suppliers> ;
+    skos:definition "EFI (Electronics For Imaging, Fremont, USA) — maker of wide- and superwide-format UV LED inkjet printers: the VUTEk hybrid, flatbed and roll-to-roll series, the Pro series hybrids and flatbeds, and the Fiery digital front ends. Machine models belong in a vendor's declaration, not in the vocabulary."@en ;
+    skos:inScheme <https://ptpge.org/v1/scheme> ;
+    skos:prefLabel "EFI"@en ;
+    ptpge:identityClaimed false ;
+    ptpge:makes <https://ptpge.org/v1/printing/technologies/printing-finishing-equipment/wide-format-printers> ;
+    ptpge:version "2026-11-03" ;
+    schema:url <https://www.efi.com> .
+

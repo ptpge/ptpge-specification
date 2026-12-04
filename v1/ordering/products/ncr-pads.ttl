@@ -7,7 +7,7 @@
     dcterms:created "2026-06-22T00:00:00+00:00"^^xsd:dateTime ;
     dcterms:creator "https://ptpge.org/contributors/ptpge" ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-10-16T10:40:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-11-03T07:58:54+00:00"^^xsd:dateTime ;
     skos:altLabel "NCR-blok"@da,
         "dublet-blok"@da,
         "gennemslagspapir"@da,
@@ -163,11 +163,13 @@
         <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-classes/ps3-standard-glossy-coated>,
         <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-classes/ps4-standard-matte-coated>,
         <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-classes/ps5-wood-free-uncoated> ;
+    ptpge:supportsSubstrateFibre <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-fibre/fresh-fibre>,
+        <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-fibre/recycled-fibre> ;
     ptpge:supportsSubstrateFinish <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-surfaces/matte-paper> ;
     ptpge:supportsSubstrateWeight <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights/light-medium-paper>,
         <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights/light-paper> ;
     ptpge:supportsTechnology <https://ptpge.org/v1/printing/technologies/printing-technologies/analog/offset>,
         <https://ptpge.org/v1/printing/technologies/printing-technologies/digital/laser>,
         <https://ptpge.org/v1/printing/technologies/printing-technologies/hybrid/digital-offset> ;
-    ptpge:version "2026-09-28" .
+    ptpge:version "2026-11-03" .
 

@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://ptpge.org/v1/schemas/vendor-declaration/1.schema.json",
   "title": "PTPGE vendor-declaration/1",
-  "description": "What a printer is and can make, in the vocabulary: identity, production capability, the products it offers. Written by the printer or its MIS and published on the printer's own domain at /.well-known/ptpge/declaration.json (SD-0101). Every vocabulary value is a term URI under https://ptpge.org/v1/ — never a label (SD-0097). Production sites and own/partner per machine (2026-10-27, SD-0114) let an agent derive where a product is made and whether it is made in-house, partly or fully outsourced (TN-2). Prices and price rules are not part of this document. Licence of the schema: CC BY 4.0.",
+  "description": "What a printer is and can make, in the vocabulary: identity, production capability, the products it offers. Written by the printer or its MIS and published on the printer's own domain at /.well-known/ptpge/declaration.json (SD-0101). Every vocabulary value is a term URI under https://ptpge.org/v1/ — never a label (SD-0097). Production sites and own/partner per machine (2026-10-27, SD-0114) let an agent derive where a product is made and whether it is made in-house, partly or fully outsourced (TN-2). Since 2026-11-22 a partner may be named (`partner` on a site, a press or a finishing machine), a vendor may state the organizations it belongs to (`memberOf`) and the vendors it produces for (`producesFor`); each is a statement by the declaring vendor and counts as confirmed only when the other party's own document points back. Prices and price rules are not part of this document. Licence of the schema: CC BY 4.0.",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -73,6 +73,30 @@
         ]
       },
       "description": "What kind of vendor; pick all that apply."
+    },
+    "memberOf": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "$ref": "#/$defs/organizationUri"
+      },
+      "description": "Optional (2026-11-22): the networks, associations and groups this vendor belongs to, each as its entry in the Organizations register (/v1/organizations/<slug>). A statement by the vendor; it counts as confirmed only when the organization's register entry lists this vendor among its members."
+    },
+    "producesFor": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "$ref": "#/$defs/vendorUri"
+      },
+      "description": "Optional (2026-11-22): the vendors this vendor produces for as a partner, each as its entry in the Vendors register. This is the pointer back that confirms another vendor's `partner` statement. Leaving it out is valid; the other vendor's statement then stands as stated, not confirmed."
+    },
+    "acceptsRequestsFor": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "$ref": "#/$defs/productUri"
+      },
+      "description": "Optional (2026-12-04): the product templates this printer accepts a request (request/1) for, each a term under ordering/products/. A statement about the printer — no price, no lead time and no channel is implied. A product may be here and in `offerings`: an offering is one narrowed configuration with its terms, this list says the whole template is open to a request. A reader that asks «who can make X» reads both. Leaving it out is valid and means not stated; an empty list means none beyond the offerings."
     },
     "languages": {
       "type": "array",
@@ -168,6 +192,10 @@
       "type": "string",
       "pattern": "^https://ptpge\\.org/v1/vendors/[a-z0-9-]+$"
     },
+    "organizationUri": {
+      "type": "string",
+      "pattern": "^https://ptpge\\.org/v1/organizations/[a-z0-9-]+$"
+    },
     "hostname": {
       "type": "string",
       "pattern": "^([a-z0-9]([a-z0-9-]{0,61}[a-z0-9])?\\.)+[a-z]{2,63}$"
@@ -249,7 +277,20 @@
             "own",
             "partner"
           ],
-          "description": "Who operates this equipment: own — the declaring vendor's; partner — another business produces on it for the vendor (not named). Absent = the line's operated, else own. Production status per offering is derived from this (TN-2): all own → in-house; mixed → partly outsourced; all partner → outsourced."
+          "description": "Who operates this equipment: own — the declaring vendor's; partner — another business produces on it for the vendor (named with `partner`, or not named). Absent = the line's operated, else own. Production status per offering is derived from this (TN-2): all own → in-house; mixed → partly outsourced; all partner → outsourced."
+        },
+        "partner": {
+          "$ref": "#/$defs/vendorUri",
+          "description": "Optional (2026-11-22): the partner that operates this machine, as its entry in the Vendors register. Only where the machine is partner-operated (its own `operated`, else the line's). When absent, the partner of the line's site applies, if one is named. Confirmed only when the partner's own declaration lists this vendor in `producesFor`."
+        }
+      },
+      "dependentSchemas": {
+        "partner": {
+          "properties": {
+            "operated": {
+              "const": "partner"
+            }
+          }
         }
       }
     },
@@ -373,7 +414,20 @@
             "own",
             "partner"
           ],
-          "description": "Who operates this equipment: own — the declaring vendor's; partner — another business produces on it for the vendor (not named). Absent = the line's operated, else own. Production status per offering is derived from this (TN-2): all own → in-house; mixed → partly outsourced; all partner → outsourced."
+          "description": "Who operates this equipment: own — the declaring vendor's; partner — another business produces on it for the vendor (named with `partner`, or not named). Absent = the line's operated, else own. Production status per offering is derived from this (TN-2): all own → in-house; mixed → partly outsourced; all partner → outsourced."
+        },
+        "partner": {
+          "$ref": "#/$defs/vendorUri",
+          "description": "Optional (2026-11-22): the partner that operates this machine, as its entry in the Vendors register. Only where the machine is partner-operated (its own `operated`, else the line's). When absent, the partner of the line's site applies, if one is named. Confirmed only when the partner's own declaration lists this vendor in `producesFor`."
+        }
+      },
+      "dependentSchemas": {
+        "partner": {
+          "properties": {
+            "operated": {
+              "const": "partner"
+            }
+          }
         }
       }
     },
@@ -418,6 +472,14 @@
         "maxFormatMm": {
           "$ref": "#/$defs/dimensionsMm",
           "description": "Largest sheet the line takes, width × height in mm."
+        },
+        "certifications": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/termUri"
+          },
+          "description": "2.12 (3.11.2026): the site's certifications this line's process is within. A licence covers processes, not a building — a Nordic Swan licence for offset and dry toner does not cover a UV flatbed standing in the same hall. Absent = the line inherits every certification of its site (TN-2); present = only these cover offerings made on this line. Never adds to the site: a term here that the site does not hold is ignored."
         },
         "sides": {
           "enum": [
@@ -622,7 +684,7 @@
         "country",
         "operated"
       ],
-      "description": "A production site, coarse: country and optionally city. No street address, no partner names — a broker declares «NO, partner» without saying who. Where a product is made, for an agent choosing suppliers before any order exists; where it is delivered is not stated here (that is the commerce protocol's, per order).",
+      "description": "A production site, coarse: country and optionally city. No street address. A partner may be named with `partner` (optional, 2026-11-22) — a broker may still declare «NO, partner» without saying who. Where a product is made, for an agent choosing suppliers before any order exists; where it is delivered is not stated here (that is the commerce protocol's, per order).",
       "properties": {
         "id": {
           "type": "string",
@@ -653,6 +715,51 @@
             "$ref": "#/$defs/termUri"
           },
           "description": "Standards and certifications that hold at this site (terms under printing/standards): FSC, PEFC, ISO 14001 … A certification covers an offering only through the site its equipment stands on (TN-2)."
+        },
+        "certificationDetails": {
+          "type": "array",
+          "uniqueItems": true,
+          "description": "2.11: per certification held at this site, the licence it is held under and the mark the holder is entitled to print. The term itself stays in `certifications`; this adds what the eco-label rules require on the product — a licence number (Nordic Swan: «3041 xxxx») and the licensee's own mark file. Marks are never fetched by third parties: the holder uploads the file they are licensed to use.",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "certification"
+            ],
+            "properties": {
+              "certification": {
+                "$ref": "#/$defs/termUri"
+              },
+              "licenceNumber": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 40,
+                "description": "The licence or membership number printed with the mark (Nordic Swan licence; empty for marks without a number, e.g. Trykt i Norge)."
+              },
+              "markUrl": {
+                "type": "string",
+                "format": "uri",
+                "description": "The holder's own mark file (SVG/PNG), as published on the holder's domain or by the storefront host."
+              },
+              "validUntil": {
+                "type": "string",
+                "format": "date"
+              }
+            }
+          }
+        },
+        "partner": {
+          "$ref": "#/$defs/vendorUri",
+          "description": "Optional (2026-11-22): the partner that operates this site, as its entry in the Vendors register. Only on a site with operated = partner. A statement by the declaring vendor; it counts as confirmed only when the partner's own declaration lists this vendor in `producesFor`. Leaving it out is valid — a partner need not be named."
+        }
+      },
+      "dependentSchemas": {
+        "partner": {
+          "properties": {
+            "operated": {
+              "const": "partner"
+            }
+          }
         }
       }
     }

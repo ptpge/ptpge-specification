@@ -1,0 +1,31 @@
+{
+  "@context": "https://ptpge.org/v1/context.jsonld",
+  "id": "https://ptpge.org/v1/schemas/product-description/1",
+  "type": "ptpge:Schema",
+  "version": "2026-11-22",
+  "status": "proposed",
+  "notation": "SCH:PRODUCT-DESCRIPTION",
+  "level": "element",
+  "label": {
+    "en": "Product description",
+    "nb": "Produktbeskrivelse"
+  },
+  "inScheme": "https://ptpge.org/v1/scheme",
+  "broader": "https://ptpge.org/v1/schemas",
+  "schemaVersion": 1,
+  "stage": "published",
+  "writtenBy": "whoever configures the product: a buyer, an agent, a storefront or a printer",
+  "holds": "one configuration (product template + bindings) and its ptpge-cfs/1 fingerprint",
+  "jsonSchema": "https://ptpge.org/v1/schemas/product-description/1.schema.json",
+  "definition": {
+    "en": "The product object: what a printed product is, and the identity that follows from it — one configuration (a product template plus bindings on vocabulary URIs) and the ptpge-cfs/1 fingerprint computed from it. Not a document of its own, but the block that a request, a quote and a checkout line item all carry in the same form, so a product is written one way wherever it travels.",
+    "nb": "Produktobjektet: hva en trykksak er, og identiteten som følger av det — én konfigurasjon (en produktmal pluss bindinger på vokabular-URI-er) og ptpge-cfs/1-fingeravtrykket som regnes ut av den. Ikke et eget dokument, men blokken som en forespørsel, et tilbud og en kasselinje alle bærer i samme form, slik at et produkt skrives på én måte uansett hvor det reiser."
+  },
+  "created": "2026-11-22T10:30:00Z",
+  "modified": "2026-11-22T10:30:00Z",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "note": {
+    "en": "JSON Schema published 2026-11-22 (draft 2020-12). The definitions of configuration and binding are the ones request/1 and quote/1 have used since 2026-10-10, now with an address of their own; the documents are unchanged. A receiver rebuilds the canonical string from the configuration, hashes it, and refuses the object if the result is not fingerprint.spec. Describes the product only (profile spec): quantity, delivery, vendor and price, and the request and offer fingerprints, belong to the carrying document.",
+    "nb": "JSON Schema publisert 2026-11-22 (draft 2020-12). Definisjonene av configuration og binding er de request/1 og quote/1 har brukt siden 2026-10-10, nå med egen adresse; dokumentene er uendret. Mottakeren bygger den kanoniske strengen fra konfigurasjonen, hasher den og avviser objektet hvis resultatet ikke er fingerprint.spec. Beskriver bare produktet (profilen spec): antall, levering, trykkeri og pris, og fingeravtrykkene for forespørsel og tilbud, hører til dokumentet som bærer den."
+  }
+}

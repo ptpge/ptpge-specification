@@ -397,6 +397,13 @@
     },
     "Supplier": "ptpge:Supplier",
     "Vendor": "ptpge:Vendor",
+    "Organization": "ptpge:Organization",
+    "organizationType": "ptpge:organizationType",
+    "members": {
+      "@id": "ptpge:members",
+      "@type": "@id",
+      "@container": "@set"
+    },
     "Schema": "ptpge:Schema",
     "makes": {
       "@id": "ptpge:makes",

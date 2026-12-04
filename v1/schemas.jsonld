@@ -2,7 +2,7 @@
   "@context": "https://ptpge.org/v1/context.jsonld",
   "id": "https://ptpge.org/v1/schemas",
   "type": "skos:Concept",
-  "version": "2026-10-09",
+  "version": "2026-12-03",
   "status": "proposed",
   "notation": "SCH",
   "level": "top-concept",
@@ -15,19 +15,23 @@
     "nl": "Schema's"
   },
   "definition": {
-    "en": "The five document forms the vocabulary is used in: vendor declaration and supplier catalogue (what a company is and offers, published on its own domain), request and quote (one deal between a buyer and a printer), UCP manifest (the identity on a checkout line). Each has a schema with a permanent URI and a version; a document carries its owner, the schema carries none. Status: draft. All five have published JSON Schemas (2026-10-10), with a reference validator that checks shape, identity or fingerprint, and every term URI against the vocabulary. The rule every schema sets: what a document says about products and options, it says with term URIs, not labels.",
-    "nb": "De fem dokumentformene vokabularet brukes i: leverandørdeklarasjon og produsentkatalog (hva en virksomhet er og tilbyr, publisert på eget domene), forespørsel og tilbud (én handel mellom kjøper og trykkeri), UCP-manifest (identiteten på en kasselinje). Hvert har et skjema med permanent URI og versjon; et dokument bærer sin eier, skjemaet bærer ingen. Status: utkast. Alle fem har publisert JSON Schema (2026-10-10), med en referansevalidator som sjekker form, identitet eller fingeravtrykk, og hver term-URI mot vokabularet. Regelen hvert skjema setter: det et dokument sier om produkter og valg, sier det med term-URI-er, ikke etiketter."
+    "en": "The six document forms the vocabulary is used in, and the one block they share. The documents: vendor declaration, supplier catalogue and organization (what a company or a network is and offers, published on its own domain), request and quote (one deal between a buyer and a printer), UCP manifest (how a storefront declares the identity capability to checkout agents). The shared block: product description — the configuration and its fingerprint, written the same way in a request, in a quote and on a checkout line. Each has a schema with a permanent URI and a version; a document carries its owner, the schema carries none. Status: draft. All have published JSON Schemas (five documents 2026-10-10, product description 2026-11-22, organization 2026-11-23), with a reference validator that checks shape, identity or fingerprint, and every term URI against the vocabulary. The rule every schema sets: what a document says about products and options, it says with term URIs, not labels. Proposed 2026-12-03 and under review: order and order status, which carry the deal from a quote, or from a published price, to the printer and back.",
+    "nb": "De seks dokumentformene vokabularet brukes i, og den ene blokken de deler. Dokumentene: leverandørdeklarasjon, produsentkatalog og organisasjon (hva en virksomhet eller et nettverk er og tilbyr, publisert på eget domene), forespørsel og tilbud (én handel mellom kjøper og trykkeri), UCP-manifest (hvordan en nettbutikk deklarerer identitetskapabiliteten overfor kasseagenter). Den delte blokken: produktbeskrivelse — konfigurasjonen og fingeravtrykket, skrevet på samme måte i en forespørsel, i et tilbud og på en kasselinje. Hvert har et skjema med permanent URI og versjon; et dokument bærer sin eier, skjemaet bærer ingen. Status: utkast. Alle har publisert JSON Schema (fem dokumenter 2026-10-10, produktbeskrivelse 2026-11-22, organisasjon 2026-11-23), med en referansevalidator som sjekker form, identitet eller fingeravtrykk, og hver term-URI mot vokabularet. Regelen hvert skjema setter: det et dokument sier om produkter og valg, sier det med term-URI-er, ikke etiketter. Foreslått 2026-12-03 og til gjennomgang: ordre og ordrestatus, som bærer handelen fra et tilbud, eller fra en publisert pris, til trykkeriet og tilbake."
   },
   "inScheme": "https://ptpge.org/v1/scheme",
   "topConceptOf": "https://ptpge.org/v1/scheme",
   "created": "2026-10-06T19:16:59Z",
-  "modified": "2026-10-10T19:20:00Z",
+  "modified": "2026-12-03T10:30:00Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "narrower": [
     "https://ptpge.org/v1/schemas/vendor-declaration/1",
     "https://ptpge.org/v1/schemas/supplier-catalogue/1",
+    "https://ptpge.org/v1/schemas/organization/1",
     "https://ptpge.org/v1/schemas/request/1",
     "https://ptpge.org/v1/schemas/quote/1",
-    "https://ptpge.org/v1/schemas/ucp-manifest/1"
+    "https://ptpge.org/v1/schemas/order/1",
+    "https://ptpge.org/v1/schemas/order-status/1",
+    "https://ptpge.org/v1/schemas/ucp-manifest/1",
+    "https://ptpge.org/v1/schemas/product-description/1"
   ]
 }

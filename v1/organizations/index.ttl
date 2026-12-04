@@ -1,0 +1,53 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ptpge: <https://ptpge.org/ns/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ptpge.org/v1/organizations> a skos:Concept ;
+    dcterms:created "2026-11-22T20:00:00+00:00"^^xsd:dateTime ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-11-26T09:00:00+00:00"^^xsd:dateTime ;
+    skos:definition "The register of networks, associations and groups that print businesses belong to — each with one permanent PTPGE identity. An organization does not print and does not sell; one that also takes orders has a vendor identity as well. A vendor states its membership in its own vendor declaration (memberOf); the organization's entry lists its members. A membership counts as confirmed only when both point at each other. A register, not the specification: the vocabulary itself carries no organization names."@en,
+        "Registeret over nettverk, foreninger og grupper som trykkerier tilhører – hver med én permanent PTPGE-identitet. En organisasjon trykker ikke og selger ikke; en som også tar imot bestillinger har i tillegg en vendor-identitet. Et trykkeri oppgir medlemskapet i sin egen leverandørdeklarasjon (memberOf); organisasjonens oppføring lister medlemmene. Et medlemskap regnes som bekreftet først når begge peker på hverandre. Et register, ikke spesifikasjonen: selve vokabularet bærer ingen organisasjonsnavn."@nb ;
+    skos:inScheme <https://ptpge.org/v1/scheme> ;
+    skos:narrower <https://ptpge.org/v1/organizations/aeppi>,
+        <https://ptpge.org/v1/organizations/apigraf>,
+        <https://ptpge.org/v1/organizations/asociatia-tipografilor-transilvania>,
+        <https://ptpge.org/v1/organizations/assografici>,
+        <https://ptpge.org/v1/organizations/bpif>,
+        <https://ptpge.org/v1/organizations/bvdm>,
+        <https://ptpge.org/v1/organizations/dpsuisse>,
+        <https://ptpge.org/v1/organizations/dscoop>,
+        <https://ptpge.org/v1/organizations/febelgra>,
+        <https://ptpge.org/v1/organizations/federation-luxembourgeoise-des-arts-graphiques>,
+        <https://ptpge.org/v1/organizations/fedprint>,
+        <https://ptpge.org/v1/organizations/ghent-workgroup>,
+        <https://ptpge.org/v1/organizations/graafinen-teollisuus>,
+        <https://ptpge.org/v1/organizations/grafisk-bransjeforening>,
+        <https://ptpge.org/v1/organizations/grafiska-foretagen>,
+        <https://ptpge.org/v1/organizations/grakom>,
+        <https://ptpge.org/v1/organizations/initiative-online-print>,
+        <https://ptpge.org/v1/organizations/intergraf>,
+        <https://ptpge.org/v1/organizations/ipn-global>,
+        <https://ptpge.org/v1/organizations/kvgo>,
+        <https://ptpge.org/v1/organizations/latvian-printing-association>,
+        <https://ptpge.org/v1/organizations/lispa>,
+        <https://ptpge.org/v1/organizations/printing-industry-union-of-bulgaria>,
+        <https://ptpge.org/v1/organizations/printing-united-alliance>,
+        <https://ptpge.org/v1/organizations/propak>,
+        <https://ptpge.org/v1/organizations/samtok-idnadarins>,
+        <https://ptpge.org/v1/organizations/uniic>,
+        <https://ptpge.org/v1/organizations/vigc>,
+        <https://ptpge.org/v1/organizations/vsd> ;
+    skos:notation "ORG" ;
+    skos:prefLabel "Organisationer"@da,
+        "Organisationen"@de,
+        "Organizations"@en,
+        "Organisasjoner"@nb,
+        "Organisaties"@nl,
+        "Organisationer"@sv ;
+    skos:topConceptOf <https://ptpge.org/v1/scheme> ;
+    ptpge:level "top-concept" ;
+    ptpge:status "proposed" ;
+    ptpge:version "2026-11-22" .
+

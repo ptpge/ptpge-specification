@@ -2,7 +2,7 @@
   "@context": "https://ptpge.org/v1/context.jsonld",
   "id": "https://ptpge.org/v1/ordering/products/booklets",
   "type": "skos:Concept",
-  "version": "2026-09-28",
+  "version": "2026-11-22",
   "status": "proposed",
   "level": "element",
   "notation": "O:PR§BOOKLETS",
@@ -15,8 +15,8 @@
     "es": "Folletos / Cuadernillos",
     "zh-Hans": "小册子",
     "nl": "Boekjes",
-    "sv": "Häften",
-    "da": "Hæfter",
+    "sv": "Broschyrer",
+    "da": "Brochurer",
     "pl": "Broszury szyte",
     "pt": "Folhetos encadernados",
     "hi": "बुकलेट"
@@ -50,9 +50,14 @@
       "Hefte med stifter",
       "Programhefter",
       "Ziner",
-      "Rapporter"
+      "Rapporter",
+      "Stiftet brosjyre",
+      "Stiftede brosjyrer"
     ],
     "de": [
+      "Broschüre",
+      "Imagebroschüre",
+      "Imagebroschüren",
       "Programmheft",
       "Programmhefte",
       "Zines",
@@ -95,14 +100,21 @@
       "zin"
     ],
     "sv": [
+      "broschyr",
+      "broschyrer",
       "häfte",
+      "häften",
       "häftad broschyr",
+      "klammerhäftad broschyr",
       "stiftat häfte",
       "program",
       "programblad"
     ],
     "da": [
+      "brochure",
+      "brochurer",
       "hæfte",
+      "hæfter",
       "hæftet brochure",
       "klammehæftet",
       "program",
@@ -141,7 +153,7 @@
   "group": "products",
   "broader": "https://ptpge.org/v1/ordering/products",
   "created": "2026-05-18T12:24:24Z",
-  "modified": "2026-10-16T10:40:00Z",
+  "modified": "2026-11-22T09:40:00Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "definition": {
     "en": "A multi-page printed product made from several sheets bound along one edge — used for programmes, catalogues, manuals, reports, and magazines. The interior page count is driven by the Page Count variable; the binding method (saddle-stitching, perfect binding, or wire-O) is chosen on the Binding axis. Built on the Multi-page Setup Model.",
@@ -293,6 +305,10 @@
     "https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-classes/ps3-standard-glossy-coated",
     "https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-classes/ps4-standard-matte-coated",
     "https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-classes/ps5-wood-free-uncoated"
+  ],
+  "supportsSubstrateFibre": [
+    "https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-fibre/recycled-fibre",
+    "https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-fibre/fresh-fibre"
   ],
   "requiredVariables": [
     "https://ptpge.org/v1/variables/configuration/setup-model",

@@ -1,0 +1,153 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ptpge.org/v1/schemas/order-status/1.schema.json",
+  "title": "PTPGE order-status/1",
+  "description": "A printer's word on one order: where it stands, in one of eight states, with the order's id and spec fingerprint so that it cannot be read as being about something else. It is the answer to an order/1 and the only document that travels back after it. A status is a statement, not a command: it changes nothing in the order, and a later status replaces an earlier one. «confirmed» is the printer's acceptance and may state the final price; «declined» and «cancelled» give a reason. Not published at a known path — it has one recipient. Draft: proposed 2026-12-03, for review in the Product ID subcommittee of the Ghent Workgroup. Licence of the schema: CC BY 4.0.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "schemaVersion",
+    "issued",
+    "vendor",
+    "order",
+    "status"
+  ],
+  "properties": {
+    "schema": {
+      "const": "https://ptpge.org/v1/schemas/order-status/1"
+    },
+    "schemaVersion": {
+      "const": 1
+    },
+    "issued": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "vendor": {
+      "$ref": "https://ptpge.org/v1/schemas/quote/1.schema.json#/$defs/vendorUri",
+      "description": "The printer's register identity. Must equal the order's vendor."
+    },
+    "order": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "fingerprint"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120,
+          "description": "The order's id, as the sender gave it."
+        },
+        "fingerprint": {
+          "$ref": "https://ptpge.org/v1/schemas/quote/1.schema.json#/$defs/sha256",
+          "description": "The order's spec fingerprint, unchanged."
+        }
+      }
+    },
+    "status": {
+      "enum": [
+        "received",
+        "confirmed",
+        "declined",
+        "in-production",
+        "produced",
+        "dispatched",
+        "delivered",
+        "cancelled"
+      ],
+      "description": "received: the order has arrived in the printer's system. confirmed: the printer accepts it. declined: the printer does not take it. in-production, produced: where the job stands. dispatched: it has left the printer. delivered: it has arrived. cancelled: it was stopped after confirmation."
+    },
+    "reason": {
+      "enum": [
+        "buyer-withdrew",
+        "cannot-deliver",
+        "duplicate",
+        "other"
+      ],
+      "description": "For declined and cancelled. «other» needs a note."
+    },
+    "vendorReference": {
+      "type": "string",
+      "maxLength": 120,
+      "description": "The printer's own number for the job or order."
+    },
+    "price": {
+      "$ref": "https://ptpge.org/v1/schemas/quote/1.schema.json#/$defs/price",
+      "description": "With confirmed: the final price, when it differs from the order's or settles what the order left open."
+    },
+    "expectedDispatch": {
+      "type": "string",
+      "format": "date"
+    },
+    "tracking": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "carrier": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "number": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://"
+        }
+      }
+    },
+    "note": {
+      "type": "string",
+      "maxLength": 2000,
+      "description": "The printer's words to the buyer."
+    },
+    "generatedBy": {
+      "$ref": "https://ptpge.org/v1/schemas/request/1.schema.json#/$defs/generatedBy"
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "enum": [
+              "declined",
+              "cancelled"
+            ]
+          }
+        },
+        "required": [
+          "status"
+        ]
+      },
+      "then": {
+        "required": [
+          "reason"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "reason": {
+            "const": "other"
+          }
+        },
+        "required": [
+          "reason"
+        ]
+      },
+      "then": {
+        "required": [
+          "note"
+        ]
+      }
+    }
+  ]
+}

@@ -6,7 +6,7 @@
 <https://ptpge.org/v1/ordering/products/tickets> a skos:Concept ;
     dcterms:created "2026-05-18T12:24:24+00:00"^^xsd:dateTime ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-09-28T12:25:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-11-03T07:58:54+00:00"^^xsd:dateTime ;
     skos:altLabel "billet"@da,
         "entrébillet"@da,
         "entrébilletter"@da,
@@ -169,6 +169,8 @@
         <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-classes/ps3-standard-glossy-coated>,
         <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-classes/ps4-standard-matte-coated>,
         <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-classes/ps5-wood-free-uncoated> ;
+    ptpge:supportsSubstrateFibre <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-fibre/fresh-fibre>,
+        <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-fibre/recycled-fibre> ;
     ptpge:supportsSubstrateFinish <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-surfaces/glossy-paper>,
         <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-surfaces/matte-paper> ;
     ptpge:supportsSubstrateWeight <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights/heavy-medium-paper>,
@@ -179,5 +181,5 @@
         <https://ptpge.org/v1/printing/technologies/printing-technologies/digital/inkjet>,
         <https://ptpge.org/v1/printing/technologies/printing-technologies/digital/laser>,
         <https://ptpge.org/v1/printing/technologies/printing-technologies/hybrid/digital-offset> ;
-    ptpge:version "2026-09-28" .
+    ptpge:version "2026-11-03" .
 

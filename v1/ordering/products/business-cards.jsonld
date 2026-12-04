@@ -2,7 +2,7 @@
   "@context": "https://ptpge.org/v1/context.jsonld",
   "id": "https://ptpge.org/v1/ordering/products/business-cards",
   "type": "skos:Concept",
-  "version": "2026-10-11",
+  "version": "2026-11-03",
   "status": "proposed",
   "level": "element",
   "notation": "O:PR§BUSINESS-CARD",
@@ -10,7 +10,7 @@
   "label": {
     "en": "Business Cards",
     "nb": "Visittkort",
-    "de": "Visitenkarte",
+    "de": "Visitenkarten",
     "ja": "名刺",
     "es": "Tarjeta de visita",
     "zh-Hans": "名片",
@@ -74,6 +74,10 @@
     "https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-surfaces/glossy-paper",
     "https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-surfaces/silk-paper"
   ],
+  "supportsSubstrateCoating": [
+    "https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-coatings/coated",
+    "https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-coatings/uncoated"
+  ],
   "supportsCertification": [
     "https://ptpge.org/v1/printing/standards/certifications/environmental/fsc",
     "https://ptpge.org/v1/printing/standards/certifications/environmental/pefctm",
@@ -111,7 +115,7 @@
   ],
   "fulfilmentClass": "flat",
   "created": "2026-05-18T12:24:24Z",
-  "modified": "2026-10-11T10:05:00Z",
+  "modified": "2026-11-03T07:58:54Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "altLabels": {
     "en": [
@@ -255,6 +259,10 @@
     "https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-classes/ps3-standard-glossy-coated",
     "https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-classes/ps4-standard-matte-coated",
     "https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-classes/ps5-wood-free-uncoated"
+  ],
+  "supportsSubstrateFibre": [
+    "https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-fibre/recycled-fibre",
+    "https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-fibre/fresh-fibre"
   ],
   "requiredVariables": [
     "https://ptpge.org/v1/variables/configuration/setup-model",

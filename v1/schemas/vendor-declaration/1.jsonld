@@ -2,7 +2,7 @@
   "@context": "https://ptpge.org/v1/context.jsonld",
   "id": "https://ptpge.org/v1/schemas/vendor-declaration/1",
   "type": "ptpge:Schema",
-  "version": "2026-10-12",
+  "version": "2026-11-22",
   "status": "proposed",
   "notation": "SCH:VENDOR-DECLARATION",
   "level": "element",
@@ -15,23 +15,27 @@
   "schemaVersion": 1,
   "stage": "published",
   "writtenBy": "a printer, or its MIS",
-  "holds": "identity · capability · offerings",
+  "holds": "identity · capability · offerings · partners and memberships",
   "jsonSchema": "https://ptpge.org/v1/schemas/vendor-declaration/1.schema.json",
   "definition": {
     "en": "What a printer is and can make, in the vocabulary: identity, production capability, the products it offers. Written by the printer or its MIS; carries the printer's identity (/v1/vendors/…).",
     "nb": "Hva et trykkeri er og kan lage, i vokabularet: identitet, produksjonskapasitet, produktene det tilbyr. Skrives av trykkeriet eller dets MIS; bærer trykkeriets identitet (/v1/vendors/…)."
   },
   "created": "2026-10-06T19:16:59Z",
-  "modified": "2026-10-12T11:40:00Z",
+  "modified": "2026-12-04T11:00:00Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "location": "https://<domain>/.well-known/ptpge/declaration.json",
   "carries": [
     "identity — the printer's register URI (/v1/vendors/<slug>)",
     "logo — optional, URL or data URI; shown on the register entry",
-    "schemaVersion — the version of this schema the document follows"
+    "schemaVersion — the version of this schema the document follows",
+    "partner — optional, on a site, a press or a finishing machine: the vendor that operates it (/v1/vendors/<slug>)",
+    "memberOf — optional: the organizations the vendor belongs to (/v1/organizations/<slug>)",
+    "producesFor — optional: the vendors this vendor produces for as a partner",
+    "acceptsRequestsFor — optional: the product templates the vendor accepts a request for (ordering/products/<slug>); no price, lead time or channel"
   ],
   "note": {
-    "en": "Published by the printer on its own domain at the known path (SD-0101). The register at ptpge.org points at the domain and validates the document; it never stores a copy. Prices and price rules are not part of this document — they belong to the printer's agreement with whatever implementation quotes for it. JSON Schema published 2026-10-10 (draft 2020-12): every vocabulary value is a term URI, never a label; a press is a supplier URI plus the maker's model designation; an offering is a product template plus, per variable, the values accepted. Reference validator: tools/validate_declaration.py in the PTPGE repository. Since 2026-10-12 (SD-0102) a key in supports may carry a part scope, <variable>@<part>, for the substrate variables — substrate-weight@cover and substrate-weight@inside for a booklet whose cover and inside are different sheets; the part must be one the product's setup model declares.",
-    "nb": "Publiseres av trykkeriet på eget domene på den kjente stien (SD-0101). Registeret på ptpge.org peker på domenet og validerer dokumentet; det lagrer aldri en kopi. Priser og prisregler er ikke del av dokumentet — de hører til trykkeriets avtale med den implementasjonen som gir tilbud. JSON Schema publisert 2026-10-10 (draft 2020-12): alle vokabularverdier er term-URI-er, aldri etiketter; en presse er leverandør-URI pluss produsentens modellbetegnelse; et tilbud er en produktmal pluss, per variabel, de verdiene som aksepteres. Fra 2026-10-12 (SD-0102) kan en nøkkel i supports bære et del-scope, <variabel>@<del>, for substratvariablene — substrate-weight@cover og substrate-weight@inside for et hefte der omslag og innmat er forskjellige ark; delen må være en som produktets setup-modell erklærer."
+    "en": "Published by the printer on its own domain at the known path (SD-0101). The register at ptpge.org points at the domain and validates the document; it never stores a copy. Prices and price rules are not part of this document — they belong to the printer's agreement with whatever implementation quotes for it. JSON Schema published 2026-10-10 (draft 2020-12): every vocabulary value is a term URI, never a label; a press is a supplier URI plus the maker's model designation; an offering is a product template plus, per variable, the values accepted. Reference validator: tools/validate_declaration.py in the PTPGE repository. Since 2026-10-12 (SD-0102) a key in supports may carry a part scope, <variable>@<part>, for the substrate variables — substrate-weight@cover and substrate-weight@inside for a booklet whose cover and inside are different sheets; the part must be one the product's setup model declares. Since 2026-11-22 a partner may be named (partner), and a vendor may state the organizations it belongs to (memberOf) and the vendors it produces for (producesFor). All three are optional and each is a statement by the declaring vendor: it counts as confirmed only when the other party points back — the partner lists the vendor in producesFor, or the organization's register entry lists it among its members. Reference: tools/relations.py.",
+    "nb": "Publiseres av trykkeriet på eget domene på den kjente stien (SD-0101). Registeret på ptpge.org peker på domenet og validerer dokumentet; det lagrer aldri en kopi. Priser og prisregler er ikke del av dokumentet — de hører til trykkeriets avtale med den implementasjonen som gir tilbud. JSON Schema publisert 2026-10-10 (draft 2020-12): alle vokabularverdier er term-URI-er, aldri etiketter; en presse er leverandør-URI pluss produsentens modellbetegnelse; et tilbud er en produktmal pluss, per variabel, de verdiene som aksepteres. Fra 2026-10-12 (SD-0102) kan en nøkkel i supports bære et del-scope, <variabel>@<del>, for substratvariablene — substrate-weight@cover og substrate-weight@inside for et hefte der omslag og innmat er forskjellige ark; delen må være en som produktets setup-modell erklærer. Fra 2026-11-22 kan en partner navngis (partner), og et trykkeri kan oppgi organisasjonene det tilhører (memberOf) og trykkeriene det produserer for (producesFor). Alle tre er valgfrie, og hver er en påstand fra trykkeriet som skriver den: den regnes som bekreftet først når den andre parten peker tilbake — partneren lister trykkeriet i producesFor, eller organisasjonens registeroppføring lister det blant medlemmene."
   }
 }

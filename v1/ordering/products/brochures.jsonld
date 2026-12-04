@@ -2,21 +2,21 @@
   "@context": "https://ptpge.org/v1/context.jsonld",
   "id": "https://ptpge.org/v1/ordering/products/brochures",
   "type": "skos:Concept",
-  "version": "2026-10-11",
+  "version": "2026-11-22",
   "status": "proposed",
   "level": "element",
   "notation": "O:PR§BROCHURE",
   "elementType": "product",
   "label": {
     "en": "Brochures",
-    "nb": "Brosjyre",
-    "de": "Broschüre",
+    "nb": "Brosjyrer",
+    "de": "Faltblätter",
     "ja": "ブローシュア",
-    "es": "Folleto",
+    "es": "Folletos",
     "zh-Hans": "宣传册",
     "nl": "Brochures",
-    "sv": "Broschyr",
-    "da": "Brochurer",
+    "sv": "Foldrar",
+    "da": "Foldere",
     "pl": "Ulotki składane",
     "pt": "Folhetos dobrados",
     "hi": "ब्रोशर"
@@ -33,13 +33,19 @@
     ],
     "nb": [
       "Brosjyrer",
+      "Falset brosjyre",
+      "Falsede brosjyrer",
       "Folder",
       "Foldere"
     ],
     "de": [
+      "Faltblatt",
+      "Falzflyer",
+      "Faltflyer",
+      "Folder",
+      "Faltprospekt",
       "Prospekte",
-      "Werbeprospekte",
-      "Imagebroschüren"
+      "Werbeprospekte"
     ],
     "es": [
       "Dípticos",
@@ -71,16 +77,16 @@
       "profil firmy"
     ],
     "sv": [
-      "broschyrer",
       "folder",
       "foldrar",
       "vikt folder",
+      "vikta foldrar",
       "trifold",
       "trebladig folder",
+      "informationsfolder",
       "informationsblad"
     ],
     "da": [
-      "brochure",
       "folder",
       "foldere",
       "falset folder",
@@ -132,12 +138,12 @@
   "definition": {
     "en": "A printed brochure made from a single folded sheet, used for promotional and informational content — leaflets, programmes, menus, and product presentations. The fold topology is configured via the setup-model variable (single-fold, tri-fold, z-fold, gate-fold, accordion-fold, cross-fold, roll-fold and related — see supportsSetupModel); the panel count via the numeric page-count variable (variables/configuration/page-count — numeric axes carry no envelope list; the nominal panel layout of each fold is published as panelProportions on the setup-model term). Format binds the finished (closed) size; the flat sheet is production geometry derived by the producer. The folded sheet exposes 2 Surfaces (Outside and Inside), each independently configurable with its own Print Layer Stack. Validity rules for topology/panel-count combinations are an implementation's logic (a configurator), not the vocabulary's.",
     "nb": "En trykkbrosjyre laget av ett falset ark, brukt til markedsførings- og informasjonsinnhold — leaflets, programmer, menyer og produktpresentasjoner. Fold-topologien konfigureres via setup-model-variabelen (single-fold, tri-fold, z-fold, gate-fold, accordion-fold, cross-fold, roll-fold m.fl. — se supportsSetupModel); panelantallet via den numeriske page-count-variabelen (variables/configuration/page-count — numeriske akser har ingen envelope-liste; hver fals' nominelle panelinndeling publiseres som panelProportions på setup-model-termen). Format binder ferdig (lukket) format; det flate arket er produksjonsgeometri som produsenten avleder. Det falsede arket har 2 surfaces (Outside og Inside), hver uavhengig konfigurerbar med egen Print Layer Stack. Gyldighetsregler for topologi/panelantall er implementasjonslogikk (konfigurator), ikke vokabularets.",
-    "de": "Eine Druckbroschüre aus einem einzelnen gefalzten Bogen, für Werbe- und Informationsinhalte — Leaflets, Programme, Menüs und Produktpräsentationen. Die Falztopologie wird über die Setup-Model-Variable konfiguriert (Single-Fold, Tri-Fold, Z-Fold, Gate-Fold, Accordion-Fold, Cross-Fold, Roll-Fold u. a. — siehe supportsSetupModel); die Panelanzahl über die Page-Count-Variable. Der gefalzte Bogen hat 2 Surfaces (Außen und Innen), jede unabhängig mit eigenem Print Layer Stack konfigurierbar.",
+    "de": "Ein Faltblatt aus einem einzelnen gefalzten Bogen, für Werbe- und Informationsinhalte — Leaflets, Programme, Menüs und Produktpräsentationen. Die Falztopologie wird über die Setup-Model-Variable konfiguriert (Single-Fold, Tri-Fold, Z-Fold, Gate-Fold, Accordion-Fold, Cross-Fold, Roll-Fold u. a. — siehe supportsSetupModel); die Panelanzahl über die Page-Count-Variable. Der gefalzte Bogen hat 2 Surfaces (Außen und Innen), jede unabhängig mit eigenem Print Layer Stack konfigurierbar.",
     "ja": "1枚の折られた紙から作られる印刷ブローシュア。リーフレット、プログラム、メニュー、製品紹介などの販促・情報コンテンツに使用される。折りトポロジーはsetup-model変数で構成され（single-fold、tri-fold、z-fold、gate-fold、accordion-fold、cross-fold、roll-foldなど — supportsSetupModel参照）、パネル数はpage-count変数で構成される。折られた紙は2つのSurface（OutsideとInside）を持ち、それぞれ独自のPrint Layer Stackで個別に構成できる。",
     "es": "Folleto impreso hecho de una sola hoja plegada, usado para contenido promocional e informativo — leaflets, programas, menús y presentaciones de producto. La topología de plegado se configura mediante la variable setup-model (single-fold, tri-fold, z-fold, gate-fold, accordion-fold, cross-fold, roll-fold y variantes — ver supportsSetupModel); el número de paneles mediante la variable page-count. La hoja plegada expone 2 Superficies (Exterior e Interior), cada una configurable independientemente con su propio Print Layer Stack.",
     "zh-Hans": "由一张折叠纸制成的印刷宣传册，用于宣传和信息内容——传单、节目单、菜单和产品介绍。折叠拓扑通过setup-model变量配置（single-fold、tri-fold、z-fold、gate-fold、accordion-fold、cross-fold、roll-fold等——见supportsSetupModel）；面板数通过page-count变量配置。折叠纸有2个Surface（外面和内面），每个都可用自己的Print Layer Stack独立配置。",
-    "sv": "En tryckt broschyr av ett enda falsat ark, för marknadsförings- och informationsinnehåll — foldrar, program, menyer och produktpresentationer. Falstopologin konfigureras via uppbyggnadsmodell-variabeln (enkelfals, C-fals, Z-fals, portfals, dragspelsfals, korsfals, rullfals med flera — se supportsSetupModel); panelantalet via sidantal-variabeln. Det falsade arket exponerar 2 ytor (utsida och insida), var och en oberoende konfigurerbar med sin egen tryckskiktstack. Giltighetsregler för kombinationer av topologi och panelantal är implementationslogik (konfiguratorn), inte vokabulärens.",
-    "da": "En trykt brochure af ét falset ark, brugt til promoverings- og informationsindhold — foldere, programmer, menukort og produktpræsentationer. Falstopologien konfigureres via setup-model-variablen (enkeltfals, trefløjet, z-fals, portfals, leporellofals, krydsfals, rullefals m.fl. — se supportsSetupModel); panelantallet via sideantal-variablen.",
+    "sv": "En tryckt folder av ett enda falsat ark, för marknadsförings- och informationsinnehåll — informationsfoldrar, program, menyer och produktpresentationer. Falstopologin konfigureras via uppbyggnadsmodell-variabeln (enkelfals, C-fals, Z-fals, portfals, dragspelsfals, korsfals, rullfals med flera — se supportsSetupModel); panelantalet via sidantal-variabeln. Det falsade arket exponerar 2 ytor (utsida och insida), var och en oberoende konfigurerbar med sin egen tryckskiktstack. Giltighetsregler för kombinationer av topologi och panelantal är implementationslogik (konfiguratorn), inte vokabulärens.",
+    "da": "En trykt folder af ét falset ark, brugt til promoverings- og informationsindhold — informationsfoldere, programmer, menukort og produktpræsentationer. Falstopologien konfigureres via setup-model-variablen (enkeltfals, trefløjet, z-fals, portfals, leporellofals, krydsfals, rullefals m.fl. — se supportsSetupModel); panelantallet via sideantal-variablen.",
     "nl": "Een gedrukte brochure van één gevouwen vel, voor promotionele en informatieve inhoud — folders, programma's, menukaarten en productpresentaties. De vouwtopologie wordt geconfigureerd via de opbouwmodel-variabele (enkele vouw, wikkelvouw, zigzagvouw, luikvouw, leporello, kruisvouw, rolvouw e.a. — zie supportsSetupModel); het paneelaantal via de paginatal-variabele.",
     "pl": "Drukowana ulotka z jednego złożonego arkusza, do treści promocyjnych i informacyjnych — ulotki, programy, menu i prezentacje produktów. Topologię złamu konfiguruje zmienna model konfiguracji (jeden złam, na C, w Z, okienkowo, harmonijkowo, na krzyż, zwijane i pokrewne — patrz supportsSetupModel); liczbę skrzydeł numeryczna zmienna liczba stron (variables/configuration/page-count — osie numeryczne nie mają listy wartości; nominalny układ skrzydeł każdego złamu jest publikowany jako panelProportions na terminie modelu konfiguracji). Format wiąże wymiar gotowy (po złożeniu); arkusz rozłożony jest geometrią produkcyjną wyprowadzaną przez producenta. Złożony arkusz ma 2 powierzchnie (Zewnętrzna i Wewnętrzna), każda konfigurowana niezależnie z własnym stosem warstw druku. Reguły poprawności kombinacji topologia/liczba skrzydeł to logika implementacji (konfigurator), nie słownictwa.",
     "pt": "Folheto impresso feito de uma única folha dobrada, para conteúdo promocional e informativo — panfletos, programas, cardápios e apresentações de produto. A topologia da dobra é configurada pela variável de modelo de montagem (dobra simples, tríptico, dobra Z, dobra janela, sanfona, dobra cruzada, dobra envolvente e afins — ver supportsSetupModel); o número de painéis pela variável numérica de número de páginas (variables/configuration/page-count — eixos numéricos não têm lista de envelope; a proporção nominal dos painéis de cada dobra é publicada como panelProportions no termo do modelo de montagem). O formato vincula o tamanho final (fechado); a folha aberta é geometria de produção derivada pelo produtor. A folha dobrada expõe 2 Faces (Exterior e Interior), cada uma configurável de forma independente com sua própria pilha de camadas de impressão. As regras de validade para combinações topologia/número de painéis são lógica da Camada 2 (Configurador).",
@@ -248,7 +254,7 @@
   ],
   "fulfilmentClass": "folded",
   "created": "2026-06-04T00:00:00Z",
-  "modified": "2026-11-02T07:56:18Z",
+  "modified": "2026-11-22T09:40:00Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "creator": "https://ptpge.org/contributors/ptpge",
   "contributor": [
@@ -326,6 +332,10 @@
     "https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-classes/ps5-wood-free-uncoated",
     "https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-classes/ps7-improved-uncoated",
     "https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-classes/ps8-standard-uncoated"
+  ],
+  "supportsSubstrateFibre": [
+    "https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-fibre/recycled-fibre",
+    "https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-fibre/fresh-fibre"
   ],
   "requiredVariables": [
     "https://ptpge.org/v1/variables/configuration/setup-model",

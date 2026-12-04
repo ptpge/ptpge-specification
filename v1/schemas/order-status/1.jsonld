@@ -1,0 +1,31 @@
+{
+  "@context": "https://ptpge.org/v1/context.jsonld",
+  "id": "https://ptpge.org/v1/schemas/order-status/1",
+  "type": "ptpge:Schema",
+  "version": "2026-12-03",
+  "status": "proposed",
+  "notation": "SCH:ORDER-STATUS",
+  "level": "element",
+  "label": {
+    "en": "Order status",
+    "nb": "Ordrestatus"
+  },
+  "inScheme": "https://ptpge.org/v1/scheme",
+  "broader": "https://ptpge.org/v1/schemas",
+  "schemaVersion": 1,
+  "stage": "published",
+  "writtenBy": "a printer, or its MIS, in answer to an order",
+  "holds": "one of eight states, for one order",
+  "jsonSchema": "https://ptpge.org/v1/schemas/order-status/1.schema.json",
+  "definition": {
+    "en": "A printer's word on one order: where it stands, in one of eight states (received, confirmed, declined, in production, produced, dispatched, delivered, cancelled), with the order's id and spec fingerprint so that it cannot be read as being about something else. A status is a statement, not a command: it changes nothing in the order, and a later status replaces an earlier one. Not published at a known path — it has one recipient.",
+    "nb": "Et trykkeris ord om én ordre: hvor den står, i én av åtte tilstander (mottatt, bekreftet, avslått, i produksjon, produsert, sendt, levert, kansellert), med ordrens id og spec-fingeravtrykk slik at det ikke kan leses som å gjelde noe annet. En status er et utsagn, ikke en kommando: den endrer ingenting i ordren, og en senere status erstatter en tidligere. Publiseres ikke på kjent sti – det har én mottaker."
+  },
+  "note": {
+    "en": "Proposed 2026-12-03, for review in the Product ID subcommittee of the Ghent Workgroup. JSON Schema published the same day (draft 2020-12): the printer's register identity, the order (id and spec fingerprint), the status, and optionally the printer's own reference, the final price with «confirmed», the expected dispatch date, tracking and a note. «declined» and «cancelled» carry a reason. The states are a closed list in the schema, not vocabulary terms: they describe where a document exchange stands, not a printed product.",
+    "nb": "Foreslått 2026-12-03, til gjennomgang i Product ID-underkomiteen i Ghent Workgroup. JSON Schema publisert samme dag (draft 2020-12): trykkeriets registeridentitet, ordren (id og spec-fingeravtrykk), statusen, og valgfritt trykkeriets egen referanse, endelig pris ved «confirmed», forventet sendedato, sporing og en merknad. «declined» og «cancelled» bærer en årsak. Tilstandene er en lukket liste i skjemaet, ikke vokabulartermer: de beskriver hvor en dokumentutveksling står, ikke et trykt produkt."
+  },
+  "created": "2026-12-03T10:30:00Z",
+  "modified": "2026-12-03T10:30:00Z",
+  "license": "https://creativecommons.org/licenses/by/4.0/"
+}

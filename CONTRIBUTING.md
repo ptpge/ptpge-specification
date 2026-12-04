@@ -5,7 +5,7 @@ agents' authors — is welcome to propose, refine and challenge terms.
 
 ## How to propose a term or a change
 
-Open a GitHub issue in this repository (or write to post@ptpge.org). Please include:
+Open a GitHub issue in this repository (or write to terms@ptpge.org — see https://ptpge.org/contribute/). Please include:
 
 - **Label** in English (other languages welcome).
 - **Definition** in plain language, written so a non-expert can understand it.
@@ -36,7 +36,7 @@ break: a retired term stays resolvable, marked `deprecated`, with a pointer to i
 The files under `v1/` are generated from the maintainers' build and regenerated on every release, so pull
 requests that edit them directly cannot be merged today. That is a limitation of the beta, not a principle:
 the intention is to publish the source term files so that a correction is a pull request like anywhere else.
-Until then, open an issue per change (or send a batch to post@ptpge.org) and a maintainer applies it and
+Until then, open an issue per change (or send a batch to terms@ptpge.org) and a maintainer applies it and
 credits you in the decision record. Pull requests against `README.md`, `CONTRIBUTING.md` and the documentation are welcome now.
 
 ## Licence of contributions

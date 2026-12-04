@@ -2,7 +2,7 @@
   "@context": "https://ptpge.org/v1/context.jsonld",
   "id": "https://ptpge.org/v1/ordering/products/catalogues",
   "type": "skos:Concept",
-  "version": "2026-09-28",
+  "version": "2026-11-03",
   "status": "proposed",
   "level": "element",
   "notation": "O:PR§CATALOGUES",
@@ -99,7 +99,7 @@
   "group": "products",
   "broader": "https://ptpge.org/v1/ordering/products",
   "created": "2026-05-18T12:24:24Z",
-  "modified": "2026-09-28T12:25:00Z",
+  "modified": "2026-11-03T07:58:54Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "definition": {
     "en": "A multi-page bound publication presenting a range of products or services with images, descriptions and prices.",
@@ -229,6 +229,10 @@
     "https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-classes/ps6-super-calendered",
     "https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-classes/ps7-improved-uncoated",
     "https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-classes/ps8-standard-uncoated"
+  ],
+  "supportsSubstrateFibre": [
+    "https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-fibre/recycled-fibre",
+    "https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-fibre/fresh-fibre"
   ],
   "requiredVariables": [
     "https://ptpge.org/v1/variables/configuration/setup-model",

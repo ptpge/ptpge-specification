@@ -1,0 +1,31 @@
+{
+  "@context": "https://ptpge.org/v1/context.jsonld",
+  "id": "https://ptpge.org/v1/schemas/order/1",
+  "type": "ptpge:Schema",
+  "version": "2026-12-03",
+  "status": "proposed",
+  "notation": "SCH:ORDER",
+  "level": "element",
+  "label": {
+    "en": "Order",
+    "nb": "Ordre"
+  },
+  "inScheme": "https://ptpge.org/v1/scheme",
+  "broader": "https://ptpge.org/v1/schemas",
+  "schemaVersion": 1,
+  "stage": "published",
+  "writtenBy": "a buyer or an agent, to one printer",
+  "holds": "the agreed deal: configuration · quantity · price · delivery · invoice",
+  "jsonSchema": "https://ptpge.org/v1/schemas/order/1.schema.json",
+  "definition": {
+    "en": "A buyer's commitment to one printer: the configuration and its ptpge-cfs/1 fingerprint, a quantity, the agreed price, where it is delivered and who is invoiced. It closes the chain request → quote → order. After a quote it repeats the quote's three fingerprints unchanged; at a published price it stands alone, with no request and no quote before it, and still carries the spec fingerprint. Not published at a known path — it has one recipient.",
+    "nb": "En kjøpers forpliktelse overfor ett trykkeri: konfigurasjonen og dens ptpge-cfs/1-fingeravtrykk, et antall, den avtalte prisen, hvor det leveres og hvem som faktureres. Det lukker kjeden forespørsel → tilbud → ordre. Etter et tilbud gjentar det tilbudets tre fingeravtrykk uendret; til en publisert pris står det alene, uten forespørsel og tilbud foran seg, og bærer likevel spec-fingeravtrykket. Publiseres ikke på kjent sti – det har én mottaker."
+  },
+  "note": {
+    "en": "Proposed 2026-12-03, for review in the Product ID subcommittee of the Ghent Workgroup. JSON Schema published the same day (draft 2020-12): buyer, the printer's register identity, inReplyTo (optional: request id, quote id and the spec fingerprint — must equal the order's own), the configuration and the fingerprints, quantity, price, lead time, delivery terms, deliverTo and invoiceTo (addresses; an addressed document carries them, nothing is published), artwork by hash, conditions. Whatever fingerprint is stated must recompute from the configuration and the vendor. The order says what was ordered and on what terms; it is not a job ticket and carries no production instruction. Reference validator: tools/validate_declaration.py.",
+    "nb": "Foreslått 2026-12-03, til gjennomgang i Product ID-underkomiteen i Ghent Workgroup. JSON Schema publisert samme dag (draft 2020-12): kjøper, trykkeriets registeridentitet, inReplyTo (valgfritt: forespørselens id, tilbudets id og spec-fingeravtrykket — må være lik ordrens eget), konfigurasjon og fingeravtrykk, antall, pris, leveringstid, leveringsvilkår, deliverTo og invoiceTo (adresser; et adressert dokument bærer dem, ingenting publiseres), trykkfiler ved hash, betingelser. Ethvert oppgitt fingeravtrykk må kunne regnes ut på nytt fra konfigurasjonen og trykkeriet. Ordren sier hva som er bestilt og på hvilke vilkår; den er ikke en jobbseddel og bærer ingen produksjonsinstruks."
+  },
+  "created": "2026-12-03T10:30:00Z",
+  "modified": "2026-12-03T10:30:00Z",
+  "license": "https://creativecommons.org/licenses/by/4.0/"
+}

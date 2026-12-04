@@ -2,8 +2,8 @@
   "openapi": "3.1.0",
   "info": {
     "title": "PTPGE API",
-    "version": "2026-11-02",
-    "summary": "The open, semantic vocabulary for print — 899 terms with permanent URIs.",
+    "version": "2026-12-03",
+    "summary": "The open, semantic vocabulary for print — 938 terms with permanent URIs.",
     "description": "REST surface of the PTPGE specification (Periodic Table of Print & Graphic Elements). Every term is a permanent, dereferenceable URI returning JSON-LD/SKOS; the same vocabulary backs the MCP server for AI agents (mcp.ptpge.org) and the ptpge-cfs/1 Configuration Fingerprint.\n\nContent negotiation: extensionless URLs return `application/ld+json` by default, `text/turtle` when the Accept header asks for it, and an HTML page in browsers. Append `?format=json` to receive the identical bytes with `Content-Type: application/json` (for clients that choke on ld+json). All endpoints are read-only (GET).",
     "license": {
       "name": "CC BY 4.0 (term data)",
@@ -150,8 +150,8 @@
     },
     "/schemas": {
       "get": {
-        "summary": "The five document schemas",
-        "description": "request/1, quote/1, vendor-declaration/1, supplier-catalogue/1, ucp-manifest/1 — each a term under /schemas/{name}/{version}; a published JSON Schema sits next to it as /schemas/{name}/{version}.schema.json.",
+        "summary": "The document schemas and the block they share",
+        "description": "request/1, quote/1, vendor-declaration/1, supplier-catalogue/1, organization/1, ucp-manifest/1, the two proposed documents order/1 and order-status/1, and product-description/1 (the product object a request, a quote and a checkout line item carry) — each a term under /schemas/{name}/{version}; a published JSON Schema sits next to it as /schemas/{name}/{version}.schema.json.",
         "operationId": "getSchemas",
         "responses": {
           "200": {
@@ -181,9 +181,13 @@
               "enum": [
                 "request",
                 "quote",
+                "order",
+                "order-status",
                 "vendor-declaration",
                 "supplier-catalogue",
-                "ucp-manifest"
+                "organization",
+                "ucp-manifest",
+                "product-description"
               ]
             }
           },
@@ -238,6 +242,25 @@
         "summary": "Vendors register (print shops)",
         "description": "Identity entries, not terms: URI, name, country, domain, claim status, where the company's own vendor-declaration/1 lives (https://<domain>/.well-known/ptpge/declaration.json). One entry per /vendors/{slug}.",
         "operationId": "getVendors",
+        "responses": {
+          "200": {
+            "description": "register index (JSON-LD)",
+            "content": {
+              "application/ld+json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/organizations": {
+      "get": {
+        "summary": "Organizations register (networks, associations, groups)",
+        "description": "Identity entries, not terms: URI, name, country, domain, kind of organization, claim status and where its own organization/1 document lives (https://<domain>/.well-known/ptpge/organization.json) — the member list is in that document. An unclaimed entry may carry members listed by the register. A vendor states its membership in its own vendor-declaration/1 (memberOf); a membership is confirmed when both point at each other. One entry per /organizations/{slug}.",
+        "operationId": "getOrganizations",
         "responses": {
           "200": {
             "description": "register index (JSON-LD)",

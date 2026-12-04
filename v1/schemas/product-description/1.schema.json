@@ -1,0 +1,204 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ptpge.org/v1/schemas/product-description/1.schema.json",
+  "title": "PTPGE product-description/1",
+  "description": "The product object: what a printed product is, and the identity that follows from it. One configuration — a product template plus bindings on vocabulary URIs — and the ptpge-cfs/1 fingerprint computed from it. It is not a document of its own but the block that request/1, quote/1 and the UCP identity extension (org.ptpge.print.identity, on a checkout line item) all carry in the same form, so that a product is written one way wherever it travels. Every vocabulary value is a term URI under https://ptpge.org/v1/; for ptpge-cfs/1 no other base is valid. The fingerprint is computed, not typed: a receiver rebuilds the canonical string from the configuration, hashes it, and refuses the object if the result is not fingerprint.spec. The configuration describes the product only (profile spec): quantity, delivery, vendor and price belong to the carrying document, and so do its own fingerprints (request, offer). Licence of the schema: CC BY 4.0.",
+  "type": "object",
+  "required": [
+    "configuration"
+  ],
+  "properties": {
+    "configuration": {
+      "$ref": "#/$defs/configuration"
+    },
+    "fingerprint": {
+      "$ref": "#/$defs/fingerprint"
+    }
+  },
+  "$defs": {
+    "termUri": {
+      "type": "string",
+      "pattern": "^https://ptpge\\.org/v1/(printing|ordering|variables)/[a-z0-9][a-z0-9/-]*$"
+    },
+    "productUri": {
+      "type": "string",
+      "pattern": "^https://ptpge\\.org/v1/ordering/products/[a-z0-9][a-z0-9/-]*$"
+    },
+    "variableUri": {
+      "type": "string",
+      "pattern": "^https://ptpge\\.org/v1/variables/[a-z0-9][a-z0-9/-]*$"
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "surfaceSlug": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9-]*$",
+      "description": "A face of the bound setup model: front, back, outside, inside, front-cover, inside-pages …"
+    },
+    "binding": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "variable"
+      ],
+      "description": "One statement: a variable bound to a term URI, a number (pages, gsm, mm …) or a set/stack of term URIs; surface-scoped when the variable's scope is surface.",
+      "properties": {
+        "variable": {
+          "$ref": "#/$defs/variableUri"
+        },
+        "value": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/termUri"
+            },
+            {
+              "type": "number"
+            }
+          ]
+        },
+        "values": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/termUri"
+          }
+        },
+        "ordered": {
+          "type": "boolean",
+          "description": "values is a stack (order significant — lamination under spot varnish), not a set."
+        },
+        "surface": {
+          "$ref": "#/$defs/surfaceSlug"
+        }
+      },
+      "oneOf": [
+        {
+          "required": [
+            "value"
+          ]
+        },
+        {
+          "required": [
+            "values"
+          ]
+        }
+      ]
+    },
+    "configuration": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "product",
+        "bindings"
+      ],
+      "properties": {
+        "product": {
+          "$ref": "#/$defs/productUri"
+        },
+        "bindings": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/binding"
+          }
+        }
+      }
+    },
+    "fingerprint": {
+      "type": "object",
+      "required": [
+        "algorithm",
+        "spec"
+      ],
+      "description": "The identity of the configuration. algorithm names the method (ptpge-cfs/1); spec is the SHA-256 of the canonical string of the configuration, lowercase hex — the product itself, public with content at https://ptpge.org/f/<spec>. A carrying document may add the fingerprints of its own step beside it: request (spec plus the commercial cluster) and offer (request plus the vendor). They identify that step, not the product.",
+      "properties": {
+        "algorithm": {
+          "const": "ptpge-cfs/1",
+          "description": "Names the method as a whole. In ptpge-cfs/1 that is the canonical serialization (cfs = configuration fingerprint serialization) hashed with SHA-256, which the method fixes."
+        },
+        "spec": {
+          "$ref": "#/$defs/sha256"
+        },
+        "request": {
+          "$ref": "#/$defs/sha256"
+        },
+        "offer": {
+          "$ref": "#/$defs/sha256"
+        }
+      }
+    }
+  },
+  "examples": [
+    {
+      "configuration": {
+        "product": "https://ptpge.org/v1/ordering/products/brochures",
+        "bindings": [
+          {
+            "variable": "https://ptpge.org/v1/variables/compliance/certification",
+            "value": "https://ptpge.org/v1/printing/standards/certifications/environmental/nordic-swan-ecolabel"
+          },
+          {
+            "variable": "https://ptpge.org/v1/variables/configuration/format",
+            "value": "https://ptpge.org/v1/printing/configurations/formats/folded-sheet-formats/dl"
+          },
+          {
+            "variable": "https://ptpge.org/v1/variables/configuration/orientation",
+            "value": "https://ptpge.org/v1/printing/configurations/orientation/portrait"
+          },
+          {
+            "variable": "https://ptpge.org/v1/variables/configuration/page-count",
+            "value": 6
+          },
+          {
+            "variable": "https://ptpge.org/v1/variables/configuration/setup-model",
+            "value": "https://ptpge.org/v1/printing/configurations/setup-models/folded-sheet/tri-fold"
+          },
+          {
+            "variable": "https://ptpge.org/v1/variables/features/color-mode",
+            "surface": "inside",
+            "value": "https://ptpge.org/v1/printing/features/colors/cmyk"
+          },
+          {
+            "variable": "https://ptpge.org/v1/variables/features/color-mode",
+            "surface": "outside",
+            "value": "https://ptpge.org/v1/printing/features/colors/cmyk"
+          },
+          {
+            "variable": "https://ptpge.org/v1/variables/substrate/substrate-class",
+            "value": "https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-classes/ps5-wood-free-uncoated"
+          },
+          {
+            "variable": "https://ptpge.org/v1/variables/substrate/substrate-coating",
+            "value": "https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-coatings/uncoated"
+          },
+          {
+            "variable": "https://ptpge.org/v1/variables/substrate/substrate-color",
+            "value": "https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-color-shades/white-paper"
+          },
+          {
+            "variable": "https://ptpge.org/v1/variables/substrate/substrate-fibre",
+            "value": "https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-fibre/fresh-fibre"
+          },
+          {
+            "variable": "https://ptpge.org/v1/variables/substrate/substrate-finish",
+            "value": "https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-surfaces/matte-paper"
+          },
+          {
+            "variable": "https://ptpge.org/v1/variables/substrate/substrate-type",
+            "value": "https://ptpge.org/v1/printing/substrates/sheet-materials/paper"
+          },
+          {
+            "variable": "https://ptpge.org/v1/variables/substrate/substrate-weight",
+            "value": 190
+          }
+        ]
+      },
+      "fingerprint": {
+        "algorithm": "ptpge-cfs/1",
+        "spec": "d9baec4a8bd688857e60daee94d51fd890d99cd0a67de0ce92bffb44e475fe37"
+      }
+    }
+  ]
+}

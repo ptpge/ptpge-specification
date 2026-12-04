@@ -2,7 +2,7 @@
   "@context": "https://ptpge.org/v1/context.jsonld",
   "id": "https://ptpge.org/v1/ordering/products/tear-off-pads",
   "type": "skos:Concept",
-  "version": "2026-09-28",
+  "version": "2026-11-03",
   "status": "proposed",
   "level": "element",
   "notation": "O:PR§TEAR-OFF-PADS",
@@ -95,7 +95,7 @@
   "group": "products",
   "broader": "https://ptpge.org/v1/ordering/products",
   "created": "2026-05-18T12:24:24Z",
-  "modified": "2026-10-16T10:40:00Z",
+  "modified": "2026-11-03T07:58:54Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "definition": {
     "en": "A poster or sheet with detachable tear-off slips along the bottom or as a pad — for contact details and coupons.",
@@ -218,6 +218,10 @@
     "https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-classes/ps3-standard-glossy-coated",
     "https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-classes/ps4-standard-matte-coated",
     "https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-classes/ps5-wood-free-uncoated"
+  ],
+  "supportsSubstrateFibre": [
+    "https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-fibre/recycled-fibre",
+    "https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-fibre/fresh-fibre"
   ],
   "requiredVariables": [
     "https://ptpge.org/v1/variables/configuration/setup-model",

@@ -7,8 +7,9 @@
     dcterms:created "2026-05-18T12:24:03+00:00"^^xsd:dateTime ;
     dcterms:creator "https://ptpge.org/contributors/ptpge" ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-09-23T06:34:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-11-28T11:00:00+00:00"^^xsd:dateTime ;
     skos:altLabel "Højformat"@da,
+        "Portræt"@da,
         "Vertikal"@da,
         "Portrait orientation"@en,
         "Tall"@en,
@@ -18,7 +19,8 @@
         "खड़ा"@hi,
         "पोर्ट्रेट दिशा"@hi,
         "लंबा"@hi,
-        "Stående"@nb,
+        "Høydeformat"@nb,
+        "Portrett"@nb,
         "Vertikal"@nb,
         "Portret"@nl,
         "Verticaal"@nl,
@@ -29,20 +31,22 @@
         "em pé"@pt,
         "orientação retrato"@pt,
         "vertical"@pt,
+        "Höjdformat"@sv,
+        "Porträtt"@sv,
         "Vertikal"@sv ;
     skos:broader <https://ptpge.org/v1/printing/configurations/orientation> ;
-    skos:definition "Rektangulær orientering, hvor det lodrette mål er større end det vandrette — standardorienteringen for dokumenter, breve og de fleste tryksager."@da,
-        "Rechteckige Ausrichtung, bei der die vertikale Abmessung größer ist als die horizontale — die Standardausrichtung für Dokumente, Briefe und die meisten Druckpublikationen."@de,
-        "Rectangular orientation where the vertical dimension is greater than the horizontal — the default orientation for documents, letters, and most printed publications."@en,
-        "Orientación vertical donde la altura es mayor que la anchura. Estándar para documentos, libros e informes."@es,
-        "आयताकार अभिविन्यास जिसमें ऊर्ध्वाधर आयाम क्षैतिज से बड़ा है — दस्तावेज़ों, पत्रों और अधिकांश मुद्रित प्रकाशनों की डिफ़ॉल्ट दिशा।"@hi,
-        "垂直方向の寸法が水平方向より大きい長方形の向き — 書類、手紙、大半の印刷物の既定の向き。"@ja,
-        "Rektangulær orientering der den vertikale dimensjonen er større enn den horisontale — standard orientering for dokumenter, brev og de fleste trykte publikasjoner."@nb,
-        "Rechthoekige oriëntatie waarbij de verticale maat groter is dan de horizontale — de standaardoriëntatie voor documenten, brieven en het meeste drukwerk."@nl,
-        "Orientacja prostokątna, w której wymiar pionowy jest większy od poziomego — domyślna orientacja dokumentów, listów i większości publikacji drukowanych."@pl,
-        "Orientação retangular em que a dimensão vertical é maior que a horizontal — a orientação padrão de documentos, cartas e da maioria das publicações impressas."@pt,
-        "Rektangulär orientering där det vertikala måttet är större än det horisontella — standardorienteringen för dokument, brev och de flesta trycksaker."@sv,
-        "高度大于宽度的纵向方向。文件、书籍和报告的标准。"@zh-Hans ;
+    skos:definition "Det færdige produkt er højere, end det er bredt. Den sædvanlige orientering for foldere, brochurer, bøger, flyers og plakater."@da,
+        "Das fertige Produkt ist höher als breit. Die übliche Ausrichtung für Faltblätter, Broschüren, Bücher, Flyer und Plakate."@de,
+        "The finished product is taller than it is wide. The usual orientation for brochures, booklets, books, flyers and posters."@en,
+        "El producto acabado es más alto que ancho. La orientación habitual de folletos, cuadernillos, libros, flyers y carteles."@es,
+        "तैयार उत्पाद चौड़ाई से अधिक ऊँचा होता है। ब्रोशर, पुस्तिका, पुस्तक, फ़्लायर और पोस्टर के लिए सामान्य दिशा।"@hi,
+        "仕上がりの縦が横より長い向き。パンフレット、冊子、書籍、チラシ、ポスターで一般的。"@ja,
+        "Det ferdige produktet er høyere enn det er bredt. Den vanlige orienteringen for brosjyrer, hefter, bøker, flyere og plakater."@nb,
+        "Het eindproduct is hoger dan breed. De gebruikelijke oriëntatie voor folders, brochures, boeken, flyers en posters."@nl,
+        "Gotowy produkt ma wysokość większą niż szerokość. Typowa orientacja folderów, broszur, książek, ulotek i plakatów."@pl,
+        "O produto acabado é mais alto do que largo. A orientação habitual de folhetos, livretos, livros, flyers e cartazes."@pt,
+        "Den färdiga produkten är högre än den är bred. Den vanliga orienteringen för foldrar, broschyrer, böcker, flygblad och affischer."@sv,
+        "成品的高度大于宽度。宣传册、小册子、书籍、传单和海报的常用方向。"@zh-Hans ;
     skos:inScheme <https://ptpge.org/v1/scheme> ;
     skos:notation "P:CF§PORTRAIT" ;
     skos:prefLabel "Stående"@da,

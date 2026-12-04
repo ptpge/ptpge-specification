@@ -1,0 +1,208 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ptpge.org/v1/schemas/order/1.schema.json",
+  "title": "PTPGE order/1",
+  "description": "A buyer's commitment to one printer: the configuration and its ptpge-cfs/1 fingerprint, a quantity, the agreed price, where it is delivered and who is invoiced. It closes the chain request → quote → order: when it follows a quote it repeats that quote's three fingerprints (spec, request, offer) unchanged, and a receiver recomputes them before it acts. An order can also stand alone — a product bought at a published price has no request and no quote before it; then inReplyTo is absent and the order still carries the spec fingerprint, so the product is the same object wherever it is read. The document says what was ordered and on what terms; it is not a job ticket and carries no production instruction. Not published at a known path — it has one recipient. Draft: proposed 2026-12-03, for review in the Product ID subcommittee of the Ghent Workgroup. Licence of the schema: CC BY 4.0.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "schemaVersion",
+    "id",
+    "issued",
+    "buyer",
+    "vendor",
+    "configuration",
+    "fingerprint",
+    "quantity",
+    "price"
+  ],
+  "properties": {
+    "schema": {
+      "const": "https://ptpge.org/v1/schemas/order/1"
+    },
+    "schemaVersion": {
+      "const": 1
+    },
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 120,
+      "description": "The sender's reference for this order. Status documents repeat it."
+    },
+    "issued": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "language": {
+      "type": "string",
+      "pattern": "^[a-z]{2,3}(-[A-Za-z0-9]{2,8})*$",
+      "description": "BCP 47 — the language the buyer wants to be answered in."
+    },
+    "buyer": {
+      "$ref": "https://ptpge.org/v1/schemas/request/1.schema.json#/$defs/party"
+    },
+    "vendor": {
+      "$ref": "https://ptpge.org/v1/schemas/quote/1.schema.json#/$defs/vendorUri",
+      "description": "The printer's register identity — the party that will deliver."
+    },
+    "inReplyTo": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "fingerprint"
+      ],
+      "description": "Present when the order follows a request and a quote. Absent for an order at a published price.",
+      "properties": {
+        "request": {
+          "type": "string",
+          "maxLength": 120,
+          "description": "The request's id."
+        },
+        "quote": {
+          "type": "string",
+          "maxLength": 120,
+          "description": "The quote's id, as the printer gave it."
+        },
+        "fingerprint": {
+          "$ref": "https://ptpge.org/v1/schemas/quote/1.schema.json#/$defs/sha256",
+          "description": "The spec fingerprint of the request and the quote. Must equal fingerprint.spec below."
+        }
+      }
+    },
+    "configuration": {
+      "$ref": "https://ptpge.org/v1/schemas/request/1.schema.json#/$defs/configuration"
+    },
+    "fingerprint": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "algorithm",
+        "spec"
+      ],
+      "description": "The identities the order carries (ptpge-cfs/1, SD-0108): spec = the product; request = spec plus the commercial cluster; offer = request plus this printer. After a quote, all three repeat the quote's. Standing alone, spec is required and the other two may be stated; whatever is stated must recompute from the configuration and the vendor.",
+      "properties": {
+        "algorithm": {
+          "const": "ptpge-cfs/1"
+        },
+        "spec": {
+          "$ref": "https://ptpge.org/v1/schemas/quote/1.schema.json#/$defs/sha256"
+        },
+        "request": {
+          "$ref": "https://ptpge.org/v1/schemas/quote/1.schema.json#/$defs/sha256"
+        },
+        "offer": {
+          "$ref": "https://ptpge.org/v1/schemas/quote/1.schema.json#/$defs/sha256"
+        }
+      }
+    },
+    "quantity": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "price": {
+      "$ref": "https://ptpge.org/v1/schemas/quote/1.schema.json#/$defs/price",
+      "description": "The price the order is placed at: the quote's, or the published price."
+    },
+    "leadTimeWorkingDays": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "From approved artwork to dispatch, as quoted or published."
+    },
+    "delivery": {
+      "$ref": "https://ptpge.org/v1/schemas/request/1.schema.json#/$defs/delivery"
+    },
+    "deliverTo": {
+      "$ref": "#/$defs/address"
+    },
+    "invoiceTo": {
+      "$ref": "#/$defs/address"
+    },
+    "artwork": {
+      "type": "array",
+      "items": {
+        "$ref": "https://ptpge.org/v1/schemas/request/1.schema.json#/$defs/artwork"
+      },
+      "description": "Hash first: the file's SHA-256 identifies it; a URL is optional and may need the receiver's credentials."
+    },
+    "conditions": {
+      "type": "string",
+      "maxLength": 2000,
+      "description": "The terms the order is placed on, as the quote or the published offer stated them."
+    },
+    "note": {
+      "type": "string",
+      "maxLength": 2000
+    },
+    "generatedBy": {
+      "$ref": "https://ptpge.org/v1/schemas/request/1.schema.json#/$defs/generatedBy"
+    }
+  },
+  "$defs": {
+    "address": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name"
+      ],
+      "description": "A place and a party at it. An addressed document carries it; it is never published.",
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200,
+          "description": "The company or person."
+        },
+        "attention": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "street": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 4,
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 200
+          },
+          "description": "Address lines, in the order they are written."
+        },
+        "postcode": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "city": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "region": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "country": {
+          "type": "string",
+          "pattern": "^[A-Z]{2}$"
+        },
+        "email": {
+          "type": "string",
+          "format": "email"
+        },
+        "phone": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "companyId": {
+          "type": "string",
+          "maxLength": 40,
+          "description": "The party's registration or VAT number, as it wants it on the invoice."
+        },
+        "reference": {
+          "type": "string",
+          "maxLength": 120,
+          "description": "The reference the party wants repeated on delivery note or invoice."
+        }
+      }
+    }
+  }
+}

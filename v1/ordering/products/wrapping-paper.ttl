@@ -6,7 +6,7 @@
 <https://ptpge.org/v1/ordering/products/wrapping-paper> a skos:Concept ;
     dcterms:created "2026-08-12T00:00:00+00:00"^^xsd:dateTime ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-09-23T10:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-11-03T07:58:54+00:00"^^xsd:dateTime ;
     skos:altLabel "gavepapir på rulle"@da,
         "gavepapiret"@da,
         "indpakningspapir"@da,
@@ -131,6 +131,8 @@
         <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-classes/ps3-standard-glossy-coated>,
         <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-classes/ps4-standard-matte-coated>,
         <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-classes/ps5-wood-free-uncoated> ;
+    ptpge:supportsSubstrateFibre <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-fibre/fresh-fibre>,
+        <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-fibre/recycled-fibre> ;
     ptpge:supportsSubstrateFinish <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-surfaces/glossy-paper>,
         <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-surfaces/matte-paper> ;
     ptpge:supportsSubstrateWeight <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights/light-paper> ;
@@ -138,5 +140,5 @@
         <https://ptpge.org/v1/printing/technologies/printing-technologies/analog/gravure>,
         <https://ptpge.org/v1/printing/technologies/printing-technologies/analog/offset>,
         <https://ptpge.org/v1/printing/technologies/printing-technologies/digital/inkjet> ;
-    ptpge:version "2026-08-27" .
+    ptpge:version "2026-11-03" .
 

@@ -30,6 +30,7 @@
     "ptpge.identity — the printer's register URI (/v1/vendors/<slug>)",
     "ptpge.declaration — the vendor declaration at its known path on the same domain",
     "ptpge.vocabulary · ptpge.fingerprint — https://ptpge.org/v1/ and ptpge-cfs/1 with resolver ptpge.org/f/",
+    "ptpge.pricing — optional: how the price is reached for the templates the shop accepts a request for (mode «quote_required», the capability it goes through); the list itself is in the declaration",
     "item.ptpge.fingerprint on every checkout line item — the identity of what is bought"
   ],
   "note": {

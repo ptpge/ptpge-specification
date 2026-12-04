@@ -7,8 +7,9 @@
     dcterms:created "2026-05-18T12:24:03+00:00"^^xsd:dateTime ;
     dcterms:creator "https://ptpge.org/contributors/ptpge" ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-09-23T06:34:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-11-28T11:00:00+00:00"^^xsd:dateTime ;
     skos:altLabel "Horisontal"@da,
+        "Landskab"@da,
         "Tværformat"@da,
         "Horizontal"@en,
         "Landscape orientation"@en,
@@ -17,8 +18,9 @@
         "चौड़ा"@hi,
         "लेटा हुआ"@hi,
         "लैंडस्केप दिशा"@hi,
+        "Breddeformat"@nb,
         "Horisontal"@nb,
-        "Liggende"@nb,
+        "Landskap"@nb,
         "Horizontaal"@nl,
         "landscape"@pl,
         "orientacja pozioma"@pl,
@@ -27,20 +29,22 @@
         "horizontal"@pt,
         "largo"@pt,
         "orientação paisagem"@pt,
-        "Horisontell"@sv ;
+        "Breddformat"@sv,
+        "Horisontell"@sv,
+        "Landskap"@sv ;
     skos:broader <https://ptpge.org/v1/printing/configurations/orientation> ;
-    skos:definition "Rektangulær orientering, hvor det vandrette mål er større end det lodrette — bruges til regneark, præsentationer, certifikater og panoramafotografier."@da,
-        "Rechteckige Ausrichtung, bei der die horizontale Abmessung größer ist als die vertikale — eingesetzt für Tabellenkalkulationen, Präsentationen, Urkunden und Panoramafotografien."@de,
-        "Rectangular orientation where the horizontal dimension is greater than the vertical — used for spreadsheets, presentations, certificates, and panoramic photographs."@en,
-        "Orientación horizontal donde la anchura es mayor que la altura. Habitual para presentaciones, calendarios y planos."@es,
-        "आयताकार अभिविन्यास जिसमें क्षैतिज आयाम ऊर्ध्वाधर से बड़ा है — स्प्रेडशीट, प्रस्तुतियों, प्रमाणपत्रों और पैनोरमिक तस्वीरों में।"@hi,
-        "水平方向の寸法が垂直方向より大きい長方形の向き — 表計算、プレゼンテーション、証書、パノラマ写真に使用される。"@ja,
-        "Rektangulær orientering der den horisontale dimensjonen er større enn den vertikale — brukt for regneark, presentasjoner, diplomer og panoramabilder."@nb,
-        "Rechthoekige oriëntatie waarbij de horizontale maat groter is dan de verticale — gebruikt voor spreadsheets, presentaties, certificaten en panoramafoto's."@nl,
-        "Orientacja prostokątna, w której wymiar poziomy jest większy od pionowego — używana do arkuszy kalkulacyjnych, prezentacji, certyfikatów i zdjęć panoramicznych."@pl,
-        "Orientação retangular em que a dimensão horizontal é maior que a vertical — usada em planilhas, apresentações, certificados e fotografias panorâmicas."@pt,
-        "Rektangulär orientering där det horisontella måttet är större än det vertikala — används för kalkylblad, presentationer, certifikat och panoramafotografier."@sv,
-        "宽度大于高度的横向方向。常用于演示文稿、日历和平面图。"@zh-Hans ;
+    skos:definition "Det færdige produkt er bredere, end det er højt. Almindelig for visitkort, postkort, kalendere, bannere og diplomer."@da,
+        "Das fertige Produkt ist breiter als hoch. Üblich für Visitenkarten, Postkarten, Kalender, Banner und Urkunden."@de,
+        "The finished product is wider than it is tall. Common for business cards, postcards, calendars, banners and certificates."@en,
+        "El producto acabado es más ancho que alto. Habitual en tarjetas de visita, postales, calendarios, lonas y diplomas."@es,
+        "तैयार उत्पाद ऊँचाई से अधिक चौड़ा होता है। विज़िटिंग कार्ड, पोस्टकार्ड, कैलेंडर, बैनर और प्रमाणपत्र में आम।"@hi,
+        "仕上がりの横が縦より長い向き。名刺、ポストカード、カレンダー、横断幕、賞状で一般的。"@ja,
+        "Det ferdige produktet er bredere enn det er høyt. Vanlig for visittkort, postkort, kalendere, bannere og diplomer."@nb,
+        "Het eindproduct is breder dan hoog. Gebruikelijk voor visitekaartjes, ansichtkaarten, kalenders, spandoeken en certificaten."@nl,
+        "Gotowy produkt ma szerokość większą niż wysokość. Częsta w wizytówkach, pocztówkach, kalendarzach, banerach i dyplomach."@pl,
+        "O produto acabado é mais largo do que alto. Comum em cartões de visita, postais, calendários, faixas e certificados."@pt,
+        "Den färdiga produkten är bredare än den är hög. Vanlig för visitkort, vykort, kalendrar, banderoller och diplom."@sv,
+        "成品的宽度大于高度。常用于名片、明信片、日历、横幅和证书。"@zh-Hans ;
     skos:inScheme <https://ptpge.org/v1/scheme> ;
     skos:notation "P:CF§LANDSCAPE" ;
     skos:prefLabel "Liggende"@da,
@@ -49,7 +53,7 @@
         "Horizontal (Apaisado)"@es,
         "लैंडस्केप"@hi,
         "横向き"@ja,
-        "Landskap"@nb,
+        "Liggende"@nb,
         "Liggend"@nl,
         "Pozioma"@pl,
         "Paisagem"@pt,
