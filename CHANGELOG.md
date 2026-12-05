@@ -3,6 +3,14 @@
 What changed in each data release, newest first. Mirrors https://ptpge.org/changelog/.
 Data releases are versioned by date; the API contract is `v1`.
 
+## 2026-12-05
+
+### Policy: The register's own domain cannot be claimed; one entry taken out
+
+The first claim under the new rule was a test, and it put a print shop in the Vendors register on the domain `ptpge.org`, confirmed from a mailbox on ptpge.org. The rule did what it says. The entry was not a print shop on that domain, so the steward took it out: `https://ptpge.org/v1/vendors/leanpod` was in the release of 4 December and is not in this one.What is changed. A claim on `ptpge.org` or one of its subdomains is refused, with the reason `reserved`. An entry that belongs on ptpge.org is published, not claimed. No other domain is treated differently.What is left open. A mailbox on a domain shows that the claimant is at the company, not that the claimant speaks for it. A document on the domain itself is the stronger proof. Whether the mailbox proof stays as it is will be decided with the rule as a whole.
+
+- `https://ptpge.org/adopt/`
+
 ## 2026-12-04
 
 ### Policy: Admission to the registers is by rule and takes effect at once
