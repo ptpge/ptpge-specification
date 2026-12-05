@@ -5,20 +5,14 @@ Data releases are versioned by date; the API contract is `v1`.
 
 ## 2026-12-05
 
-### Policy: The register's own domain cannot be claimed
+### Policy: Admission to the registers: the rule admits, the steward reviews
 
-A claim on `ptpge.org` or one of its subdomains is refused, with the reason `reserved`. An entry that belongs on ptpge.org is published, not claimed. No other domain is treated differently.The first claim under the new rule was a test on that domain. The rule admitted it, and the steward took the entry out again. It is not in this release.
-
-- `https://ptpge.org/adopt/`
-
-## 2026-12-04
-
-### Policy: Admission to the registers is by rule and takes effect at once
-
-A company's identity in the Vendors, Suppliers or Organizations register was entered by the steward: each claim was checked, approved and published by hand. The rule was already mechanical: control of the domain, and a document that validates. From today the server applies it, and nobody approves a claim.Two proofs are accepted, and the entry says which one it rests on (`claimBasis`):`document-on-domain`: the document is at `https://<domain>/.well-known/ptpge/<document>.json` and validates. Whoever writes on the domain controls the domain. The identity is in the register at once.`mailbox-on-domain`: the document is hosted elsewhere and validates, it names the domain as its own, and the claim is confirmed with a link sent to an address on that domain. The identity is in the register when the link is used. An address at a mail provider or at another company says nothing about the domain and is not accepted.Anything else is refused with the reason. There is no queue. A claim without a valid document creates no entry; [ptpge.org/check](/check/) says what is missing.Where the entry is. An admitted identity resolves at its own address on ptpge.org from that moment, and the MCP server reads it there. It becomes part of the API (`api.ptpge.org`) with the next release. Everything admitted since the last release is listed at [ptpge.org/adopt/live/index.json](/adopt/live/index.json), in the same form as the register entries.What the steward still does. One thing: take out an entry that is not the company it says it is. A tool may send the claim for the company; the company's own act is the file on its domain or the link in its mailbox.Two faults found on the way, both corrected. The form refused every claim in the Organizations register since 23 November (a field was cut one character short). And after a claim was sent, the page showed two key names instead of the answer.
+A company's identity in the Vendors, Suppliers or Organizations register was entered by the steward by hand. From 4 December the server applies the rule itself, and from today admission has two steps.Step one: the rule. Two proofs are accepted, and the entry says which one it rests on (`claimBasis`). `document-on-domain`: the document is at `https://<domain>/.well-known/ptpge/<document>.json` and validates. `mailbox-on-domain`: the document is hosted elsewhere, validates and names the domain, and the claim is confirmed from a mailbox on that domain. An admitted identity answers at its address at once, marked `review: pending`. Everything else is refused with the reason. An address at a mail provider is never accepted, and the register's own domain, `ptpge.org`, cannot be claimed (`reserved`).Step two: the review. The steward reviews an admitted entry before it is included in a published release: the data on the API, the specification repository and the lists a search reads. Reviewed, the entry carries `review: approved` and `reviewedOn`. Rejected, it is taken out and the claimant is told why. There are three reasons, and they are the same for every claim, whoever sent it: the name is not the company that has the domain; the entry is a test, not a business; the document does not describe a business of the kind the register is for.Why the second step. For one day, 4 December, an admitted entry went into the next release without anybody having seen it. The first claim was a test, and it reached a release. It has been taken out. Nothing enters a release now without the steward having seen it; nothing waits for the steward before it answers.Two faults found on the way, both corrected. The form refused every claim in the Organizations register since 23 November (a field was cut one character short). And after a claim was sent, the page showed two key names instead of the answer.
 
 - `https://ptpge.org/adopt/`
 - `https://ptpge.org/check/`
+
+## 2026-12-04
 
 ### Schemas: A line that does not say who operates it is read as its site's
 
