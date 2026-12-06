@@ -1024,7 +1024,7 @@
         "hi": "परफेक्ट बाइंडिंग"
       },
       "definition": {
-        "en": "Pages glued at the spine inside a wraparound cover; common for paperback books and thick catalogues.",
+        "en": "Pages glued at the spine inside a wraparound cover; common for paperback books and thick catalogs.",
         "nb": "Sider limt ved ryggen inne i et omslag; vanlig for paperback-bøker og tykke kataloger.",
         "de": "Am Rücken in einen Umschlag geklebte Seiten; üblich für Taschenbücher und dicke Kataloge.",
         "ja": "巻き表紙の中で背を糊で固めたページ。ペーパーバックや厚いカタログで一般的。",
@@ -1041,7 +1041,7 @@
       "group": "completions",
       "broader": "https://ptpge.org/v1/printing/completions/binding",
       "created": "2026-05-30T00:00:00Z",
-      "modified": "2026-09-23T06:12:20Z",
+      "modified": "2026-12-06T16:30:00Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "altLabels": {
         "en": [
@@ -1152,7 +1152,7 @@
         ]
       },
       "definition": {
-        "en": "Perfect binding using reactive polyurethane (PUR) adhesive — stronger, more flexible and more temperature-resistant than conventional EVA hotmelt; the premium choice for lay-flat behaviour, coated stocks and long-life publications.",
+        "en": "Perfect binding using reactive polyurethane (PUR) adhesive — stronger, more flexible and more temperature-resistant than conventional EVA hotmelt; the premium choice for lay-flat behavior, coated stocks and long-life publications.",
         "nb": "Limfrest innbinding med reaktivt polyuretanlim (PUR) — sterkere, mer fleksibelt og mer temperaturbestandig enn konvensjonell EVA-hotmelt; førstevalget for god åpning, bestrøkne papirer og publikasjoner med lang levetid.",
         "de": "Klebebindung mit reaktivem Polyurethan-Klebstoff (PUR) — stärker, flexibler und temperaturbeständiger als konventioneller EVA-Hotmelt; die Premiumwahl für gutes Aufschlagverhalten, gestrichene Papiere und langlebige Publikationen.",
         "es": "Encuadernación encolada con adhesivo reactivo de poliuretano (PUR) — más fuerte, flexible y resistente a la temperatura que el hotmelt EVA convencional; la opción premium para buena apertura, papeles estucados y publicaciones duraderas.",
@@ -1171,7 +1171,7 @@
       "elementType": "value",
       "pageCountMultiple": 2,
       "created": "2026-08-12T11:02:25Z",
-      "modified": "2026-09-23T06:12:20Z",
+      "modified": "2026-12-06T16:30:00Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "creator": "https://ptpge.org/contributors/ptpge",
       "semanticSource": [
@@ -21411,7 +21411,7 @@
         "hi": "मल्टी-पेज सेटअप"
       },
       "definition": {
-        "en": "A multi-page product (booklet, catalogue, magazine, manual) formed by binding multiple sheets. Five addressable Surfaces cover the booklet — Front Cover, Inside Front Cover, Inside Pages (the text block), Inside Back Cover, Back Cover — each independently configurable (Color → Embellishment → Surface Finish). The interior page count is driven by the Page Count variable; the binding method (saddle-stitch, perfect, coil …) and its page-count limits are a separate finishing choice on the Binding axis.",
+        "en": "A multi-page product (booklet, catalog, magazine, manual) formed by binding multiple sheets. Five addressable Surfaces cover the booklet — Front Cover, Inside Front Cover, Inside Pages (the text block), Inside Back Cover, Back Cover — each independently configurable (Color → Embellishment → Surface Finish). The interior page count is driven by the Page Count variable; the binding method (saddle-stitch, perfect, coil …) and its page-count limits are a separate finishing choice on the Binding axis.",
         "nb": "Et flersidig produkt (hefte, katalog, magasin, manual) dannet ved å binde sammen flere ark. Fem adresserbare flater dekker heftet — Forside, Innside forside, Innmat, Innside bakside, Bakside — hver uavhengig konfigurerbar (Farge → Embellishment → Surface Finish). Antall innsider drives av Page Count-variabelen; bindingsmetoden (saddle-stitch, perfekt, spiral …) og dens sidetalls-grenser er et eget finishing-valg på Binding-aksen.",
         "de": "Ein mehrseitiges Produkt (Broschüre, Katalog, Magazin, Handbuch), das durch Binden mehrerer Bogen entsteht. Fünf adressierbare Oberflächen decken das Heft ab — Front Cover, Inside Front Cover, Inside Pages (Innenteil), Inside Back Cover, Back Cover — jede unabhängig konfigurierbar (Farbe → Veredelung → Oberflächenveredelung). Die Innenseitenzahl steuert die Variable Page Count; das Bindeverfahren (Rückstichheftung, Klebebindung, Spirale …) und seine Seitenzahlgrenzen sind eine separate Weiterverarbeitungswahl auf der Binding-Achse.",
         "es": "Un producto multipágina (folleto, catálogo, revista, manual) formado encuadernando varias hojas. Cinco Superficies direccionables cubren el cuadernillo — Front Cover, Inside Front Cover, Inside Pages (interior), Inside Back Cover, Back Cover — cada una configurable de forma independiente (Color → Ornamentación → Acabado superficial). El número de páginas interiores lo determina la variable Page Count; el método de encuadernación (a caballete, encolada, espiral …) y sus límites de páginas son una elección de acabado aparte en el eje Binding.",
@@ -21428,12 +21428,12 @@
       "group": "configurations",
       "broader": "https://ptpge.org/v1/printing/configurations/setup-models",
       "scopeNote": {
-        "en": "v1 pilot ships with saddle-stitched only. Perfect-bound, wire-O, sewn-binding, and case-bound (hardback) follow in subsequent releases. Parts (SD-0102): a multi-page product has two parts, cover and inside; substrate axes (weight, finish, type, coating, class, colour, fibre, thickness) may be bound per part — variable@cover, variable@inside — so a 300 g cover and a 130 g inside are two statements in one identity. A substrate bound without a part applies to the whole product, as before.",
+        "en": "v1 pilot ships with saddle-stitched only. Perfect-bound, wire-O, sewn-binding, and case-bound (hardback) follow in subsequent releases. Parts (SD-0102): a multi-page product has two parts, cover and inside; substrate axes (weight, finish, type, coating, class, color, fibre, thickness) may be bound per part — variable@cover, variable@inside — so a 300 g cover and a 130 g inside are two statements in one identity. A substrate bound without a part applies to the whole product, as before.",
         "pt": "O piloto v1 traz apenas grampo canoa. Lombada colada, wire-o, costura e capa dura seguem em versões posteriores.",
         "hi": "v1 पायलट में केवल सैडल-स्टिच। परफेक्ट-बाउंड, वायर-ओ, सिलाई बाइंडिंग और केस-बाउंड (हार्डबैक) बाद के संस्करणों में।"
       },
       "created": "2026-05-19T22:00:00Z",
-      "modified": "2026-10-12T10:40:00Z",
+      "modified": "2026-12-06T16:30:00Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "elementType": "value",
       "pageCountMultiple": 2,
@@ -23950,7 +23950,7 @@
         ]
       },
       "definition": {
-        "en": "No color applied. Used when a surface has only embellishments (e.g., blind embossing on uncolored substrate) or only surface finish (e.g., spot UV on substrate's natural colour). The substrate's own colour is the entire visual.",
+        "en": "No color applied. Used when a surface has only embellishments (e.g., blind embossing on uncolored substrate) or only surface finish (e.g., spot UV on substrate's natural color). The substrate's own color is the entire visual.",
         "nb": "Ingen farge påført. Brukes når en surface kun har embellishments (eks. blind embossing på ufarget substrate) eller kun surface finish (eks. spot UV på substratets naturlige farge).",
         "de": "Keine Farbe aufgebracht. Wird verwendet, wenn eine Surface nur Embellishments oder nur Surface Finish hat.",
         "ja": "色を刷らない。面に加飾のみ（例：無地の基材への空押し）または表面加工のみ（例：基材の地色へのスポットUV）を施す場合に使う。基材そのものの色がビジュアルのすべてとなる。",
@@ -23967,7 +23967,7 @@
       "group": "features",
       "broader": "https://ptpge.org/v1/printing/features/colors",
       "created": "2026-05-19T23:30:00Z",
-      "modified": "2026-09-23T06:18:57Z",
+      "modified": "2026-12-06T16:30:00Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "notation": "P:FT§NONE",
       "elementType": "value",
@@ -24021,13 +24021,13 @@
       "group": "features",
       "broader": "https://ptpge.org/v1/printing/features/colors",
       "created": "2026-06-18T10:00:07Z",
-      "modified": "2026-09-23T06:18:57Z",
+      "modified": "2026-12-06T16:30:00Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "notation": "P:FT§SPOT-COLOR",
       "creator": "https://ptpge.org/contributors/ptpge",
       "elementType": "value",
       "definition": {
-        "en": "Spot/named-ink colour printing — a specific premixed ink referencing a matching system (Pantone, HKS, RAL, Toyo …) rather than a process build.",
+        "en": "Spot/named-ink color printing — a specific premixed ink referencing a matching system (Pantone, HKS, RAL, Toyo …) rather than a process build.",
         "nb": "Spot-/dekkfarge — en spesifikk forhåndsblandet blekkfarge som refererer et matchingsystem (Pantone, HKS, RAL, Toyo …) i stedet for prosessbygg.",
         "de": "Sonderfarben-Druck (Schmuckfarbe) — eine vorgemischte Spezialfarbe mit Referenz auf ein Farbsystem (Pantone, HKS, RAL, Toyo …) statt eines Prozessaufbaus.",
         "es": "Impresión con tinta plana (color directo) — una tinta premezclada específica que referencia un sistema de igualación (Pantone, HKS, RAL, Toyo …) en lugar de una composición de cuatricromía.",
@@ -24199,7 +24199,7 @@
         ]
       },
       "definition": {
-        "en": "Single-color printing using only white ink. Used on dark, coloured, or transparent substrates where white provides contrast or graphic effect — often combined with the substrate's own colour as the design.",
+        "en": "Single-color printing using only white ink. Used on dark, colored, or transparent substrates where white provides contrast or graphic effect — often combined with the substrate's own color as the design.",
         "nb": "Enfarget trykk med kun hvit blekk. Brukes på mørke, fargede eller transparente substrater hvor hvit gir kontrast eller grafisk effekt — ofte kombinert med substratets egen farge som designet.",
         "de": "Einfarbiger Druck nur mit weißer Druckfarbe. Wird auf dunklen, farbigen oder transparenten Substraten verwendet, wo Weiß für Kontrast oder grafische Wirkung sorgt.",
         "ja": "白インキのみの単色印刷。濃色・色付き・透明の基材で、白がコントラストやグラフィック効果を生む場合に使う — 基材の地色をデザインの一部として組み合わせることが多い。",
@@ -24223,7 +24223,7 @@
         "colorModel": "subtractive"
       },
       "created": "2026-05-19T20:00:00Z",
-      "modified": "2026-09-23T06:18:57Z",
+      "modified": "2026-12-06T16:30:00Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "notation": "P:FT§WHITE",
       "elementType": "value",
@@ -24500,7 +24500,7 @@
         "hi": "ब्लाइंड एम्बॉसिंग"
       },
       "definition": {
-        "en": "Embossing without ink or foil — the raised relief is in the substrate's natural colour. Creates a subtle, sophisticated tactile effect. Common on premium business cards and luxury packaging.",
+        "en": "Embossing without ink or foil — the raised relief is in the substrate's natural color. Creates a subtle, sophisticated tactile effect. Common on premium business cards and luxury packaging.",
         "nb": "Embossing uten blekk eller folie — den hevede relieffen er i substratets naturlige farge. Skaper en subtil, sofistikert taktil effekt. Vanlig på premium visittkort og luksusemballasje.",
         "de": "Prägung ohne Druckfarbe oder Folie — das erhabene Relief ist in der natürlichen Farbe des Substrats.",
         "ja": "インキも箔も使わないエンボス — 盛り上がったレリーフは基材の地色のまま。控えめで上質な触感効果を生む。プレミアム名刺や高級パッケージで一般的。",
@@ -24523,7 +24523,7 @@
         "reliefDirection": "raised"
       },
       "created": "2026-05-19T20:00:00Z",
-      "modified": "2026-09-23T06:18:57Z",
+      "modified": "2026-12-06T16:30:00Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "notation": "P:FT§BLIND",
       "elementType": "value",
@@ -24732,7 +24732,7 @@
         ]
       },
       "definition": {
-        "en": "Hot-foil stamping presses a thin metallic or pigmented foil onto the substrate using a heated die. The foil bonds to the substrate in the shape of the die. Provides reflective metallic finishes, holographic effects, or pigmented colour effects.",
+        "en": "Hot-foil stamping presses a thin metallic or pigmented foil onto the substrate using a heated die. The foil bonds to the substrate in the shape of the die. Provides reflective metallic finishes, holographic effects, or pigmented color effects.",
         "nb": "Varmfolie-preging presser en tynn metallisk eller pigmentert folie på substratet med en oppvarmet die. Folien binder seg til substratet i form av die-en. Gir reflekterende metalliske finisher, holografiske effekter eller pigmenterte fargeeffekter.",
         "de": "Heißfolienprägung presst eine dünne metallische oder pigmentierte Folie mit einem beheizten Stempel auf das Substrat.",
         "ja": "箔押しは、熱と圧力を用いて型で金属または顔料の箔を基材に施す装飾加工。光沢のある、反射する、または着色された層を生み出し、プレミアムパッケージ、表紙、招待状、名刺のアクセントによく使用される。",
@@ -24755,7 +24755,7 @@
         "https://ptpge.org/v1/printing/features/embellishments/foil-stamping/custom-foil"
       ],
       "created": "2026-05-19T20:00:00Z",
-      "modified": "2026-09-23T06:18:57Z",
+      "modified": "2026-12-06T16:30:00Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "notation": "P:FT-EMB-FOIL",
       "semanticSource": [
@@ -24795,7 +24795,7 @@
         "hi": "कस्टम फ़ॉइल"
       },
       "definition": {
-        "en": "Hot-foil stamping with custom-colour pigmented foil. Available in solid colours (red, blue, green, copper, white, black, etc.) and matte or gloss finishes. Use this URI when the specific foil colour is not yet in the controlled vocabulary; vendor-specific colours can be expressed as an implementation's extensions.",
+        "en": "Hot-foil stamping with custom-colour pigmented foil. Available in solid colors (red, blue, green, copper, white, black, etc.) and matte or gloss finishes. Use this URI when the specific foil color is not yet in the controlled vocabulary; vendor-specific colors can be expressed as an implementation's extensions.",
         "nb": "Varmfolie-preging med egendefinert pigmentert folie. Tilgjengelig i solide farger (rød, blå, grønn, kobber, hvit, sort osv.) og matte eller glansede finisher. Bruk denne URI-en når den spesifikke folie-fargen ikke er i kontrollert vokabular ennå.",
         "de": "Heißfolienprägung mit kundenspezifischer pigmentierter Folie. Erhältlich in Vollfarben und matten oder glänzenden Ausführungen.",
         "ja": "カスタムカラーの顔料箔によるホットフォイル。ソリッドカラー（赤、青、緑、銅、白、黒など）とマット／グロス仕上げがある。特定の箔色がまだ管理語彙にない場合はこの URI を使う。ベンダー固有の色は 実装側の拡張として表現できる。",
@@ -24818,7 +24818,7 @@
         "foilColor": "custom"
       },
       "created": "2026-05-19T20:00:00Z",
-      "modified": "2026-09-23T06:18:57Z",
+      "modified": "2026-12-06T16:30:00Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "notation": "P:FT§CUSTOM-FOIL",
       "elementType": "value",
@@ -24997,7 +24997,7 @@
         ]
       },
       "definition": {
-        "en": "Hot-foil stamping with holographic foil — a rainbow-spectrum reflective foil that shifts colour as the viewing angle changes. Used for premium packaging, certificates, and security applications.",
+        "en": "Hot-foil stamping with holographic foil — a rainbow-spectrum reflective foil that shifts color as the viewing angle changes. Used for premium packaging, certificates, and security applications.",
         "nb": "Varmfolie-preging med holografisk folie — en regnbue-spektrum reflekterende folie som skifter farge når betraktningsvinkelen endres. Brukes for premium-emballasje, sertifikater og sikkerhetsapplikasjoner.",
         "de": "Heißfolienprägung mit holographischer Folie — eine im Regenbogen-Spektrum reflektierende Folie, die ihre Farbe je nach Betrachtungswinkel ändert.",
         "ja": "ホログラム箔によるホットフォイル — 見る角度によって色が変わる虹スペクトルの反射箔。プレミアムパッケージ、証明書、セキュリティ用途に使われる。",
@@ -25020,7 +25020,7 @@
         "foilColor": "holographic"
       },
       "created": "2026-05-19T20:00:00Z",
-      "modified": "2026-09-23T06:18:57Z",
+      "modified": "2026-12-06T16:30:00Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "notation": "P:FT§HOLOGRAPHIC",
       "elementType": "value",
@@ -30484,10 +30484,10 @@
       "group": "management",
       "broader": "https://ptpge.org/v1/printing/management/workflow",
       "created": "2026-09-03T00:00:00Z",
-      "modified": "2026-09-23T06:54:01Z",
+      "modified": "2026-12-06T16:30:00Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "definition": {
-        "en": "Combining several independent jobs that share substrate, colour set and finishing on one press sheet or plate, so that make-ready and sheet cost are divided among them. The production model behind most online print pricing; the buyer meets it as gang-run quality, fixed quantity tiers and collective delivery dates.",
+        "en": "Combining several independent jobs that share substrate, color set and finishing on one press sheet or plate, so that make-ready and sheet cost are divided among them. The production model behind most online print pricing; the buyer meets it as gang-run quality, fixed quantity tiers and collective delivery dates.",
         "nb": "Å samle flere uavhengige jobber med samme papir, fargesett og foredling på ett trykkark eller én plate, slik at innstillings- og arkkostnaden deles. Produksjonsmodellen bak det meste av online-trykk-prising; kjøperen møter den som samtrykkskvalitet, faste opplagstrinn og felles leveringsdatoer.",
         "de": "Das Zusammenlegen mehrerer unabhängiger Aufträge mit gleichem Bedruckstoff, Farbsatz und gleicher Veredelung auf einem Druckbogen oder einer Platte, sodass Rüst- und Bogenkosten geteilt werden. Das Produktionsmodell hinter dem größten Teil der Online-Druck-Preise; der Käufer begegnet ihm als Sammeldruck-Qualität, festen Auflagenstufen und gemeinsamen Lieferterminen.",
         "es": "Agrupar varios trabajos independientes que comparten sustrato, juego de colores y acabado en un mismo pliego o plancha, de modo que la puesta a punto y el coste del pliego se repartan. El modelo de producción detrás de la mayoría de los precios de impresión online; el comprador lo percibe como calidad de impresión agrupada, tramos de tirada fijos y fechas de entrega colectivas.",
@@ -32694,7 +32694,7 @@
         ]
       },
       "definition": {
-        "en": "NCS (Natural Colour System) — Swedish perceptual colour standard that describes any surface colour by its likeness to six elementary colours. Widely specified for paint, coatings, interiors and signage rather than for printing inks: a print job meets NCS when it is asked to MATCH a painted or coated surface, and the notation is converted to process or spot colour for reproduction. Not an ink library to order from.",
+        "en": "NCS (Natural Color System) — Swedish perceptual color standard that describes any surface color by its likeness to six elementary colors. Widely specified for paint, coatings, interiors and signage rather than for printing inks: a print job meets NCS when it is asked to MATCH a painted or coated surface, and the notation is converted to process or spot color for reproduction. Not an ink library to order from.",
         "nb": "NCS (Natural Colour System) — svensk perseptuell fargestandard som beskriver enhver overflatefarge ut fra likheten til seks elementærfarger. Spesifiseres mest for maling, belegg, interiør og skilt, ikke for trykkfarger: et trykk møter NCS når det skal TREFFE en malt eller belagt flate, og notasjonen omregnes til prosess- eller spotfarge. Ikke et blekkbibliotek å bestille fra.",
         "pl": "NCS (Natural Colour System) — szwedzki percepcyjny standard barw opisujący każdą barwę powierzchni przez jej podobieństwo do sześciu barw elementarnych. Specyfikowany głównie dla farb malarskich, powłok, wnętrz i oznakowania, a nie dla farb drukarskich: zlecenie drukarskie spotyka NCS, gdy ma DOPASOWAĆ się do malowanej lub powlekanej powierzchni, a notacja jest konwertowana na kolor procesowy lub dodatkowy do reprodukcji. Nie jest biblioteką farb do zamawiania.",
         "pt": "NCS (Natural Colour System) — norma sueca de cor perceptiva que descreve qualquer cor de superfície por sua semelhança com seis cores elementares. Amplamente especificada para tintas de parede, revestimentos, interiores e sinalização, não para tintas de impressão: um trabalho impresso atende ao NCS quando lhe pedem para CORRESPONDER a uma superfície pintada ou revestida, e a notação é convertida em cor de processo ou especial para reprodução. Não é uma biblioteca de tintas para encomendar.",
@@ -32708,7 +32708,7 @@
       ],
       "created": "2026-08-27T00:00:00Z",
       "version": "2026-08-27",
-      "modified": "2026-09-23T06:50:01Z",
+      "modified": "2026-12-06T16:30:00Z",
       "semanticSource": [
         {
           "standard": "XJDF",
@@ -33216,7 +33216,7 @@
         ]
       },
       "definition": {
-        "en": "Pantone's base spot-colour library — the Solid Coated / Solid Uncoated ranges of pre-mixed inks that the numbered PMS colours are drawn from. The sibling libraries (Metallic, Neon, Pastel) sit alongside it. Naming a colour here specifies WHICH ink; printing it as its own separation is the colour layer printing/features/colors/spot-color.",
+        "en": "Pantone's base spot-colour library — the Solid Coated / Solid Uncoated ranges of pre-mixed inks that the numbered PMS colors are drawn from. The sibling libraries (Metallic, Neon, Pastel) sit alongside it. Naming a color here specifies WHICH ink; printing it as its own separation is the color layer printing/features/colors/spot-color.",
         "nb": "Pantones basisbibliotek for spotfarger — Solid Coated / Solid Uncoated, seriene de nummererte PMS-fargene hentes fra. Metallic, Neon og Pastel er søsterbiblioteker. Å navngi en farge her sier HVILKET blekk; å trykke den som egen separasjon er fargelaget printing/features/colors/spot-color.",
         "de": "Druck mit Pantone Matching System (PMS) Sonderfarben. Jede Pantone-Farbe ist eine vorgemischte Druckfarbe, die als eigene Separation aufgetragen wird.",
         "ja": "Pantone Matching System（PMS）の特色インキによる印刷。各 Pantone 色は調合済みインキで、それぞれ独自の分版として刷られる。ブランドカラーの正確な再現、特色2〜4色のジョブ、メタリック／蛍光効果に使われる。",
@@ -33240,7 +33240,7 @@
         "colorModel": "subtractive"
       },
       "created": "2026-05-19T20:00:00Z",
-      "modified": "2026-09-23T06:50:01Z",
+      "modified": "2026-12-06T16:30:00Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "notation": "P:ST§PANTONE-SPOT-COLORS",
       "elementType": "reference",
@@ -33286,13 +33286,13 @@
       "group": "standards",
       "broader": "https://ptpge.org/v1/printing/standards/color-systems/color-matching-systems",
       "created": "2026-06-18T10:00:07Z",
-      "modified": "2026-09-23T06:50:01Z",
+      "modified": "2026-12-06T16:30:00Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "notation": "P:ST§RAL",
       "creator": "https://ptpge.org/contributors/ptpge",
       "elementType": "reference",
       "definition": {
-        "en": "RAL — German colour standard for paint, coatings and industrial finishes, and the common reference for signage and fabricated surfaces. A print job meets RAL when it is asked to MATCH a coated surface (a sign face, a fitted panel), and the code is converted to process or spot colour for reproduction. Not an ink library to order from.",
+        "en": "RAL — German color standard for paint, coatings and industrial finishes, and the common reference for signage and fabricated surfaces. A print job meets RAL when it is asked to MATCH a coated surface (a sign face, a fitted panel), and the code is converted to process or spot color for reproduction. Not an ink library to order from.",
         "nb": "RAL — tysk fargestandard for maling, belegg og industrielle overflater, og den vanlige referansen for skilt og produserte flater. Et trykk møter RAL når det skal TREFFE en belagt flate (en skiltplate, et montert panel), og koden omregnes til prosess- eller spotfarge. Ikke et blekkbibliotek å bestille fra.",
         "de": "RAL-Farbsystem, verbreitet in Beschilderung, Beschichtungen und Industrieanwendungen.",
         "es": "Sistema de colores RAL, común en señalización, recubrimientos y aplicaciones industriales.",
@@ -33370,7 +33370,7 @@
         "hi": "SMS"
       },
       "definition": {
-        "en": "SMS (Spot Matching System) — colour matching system from Spot-Nordic, Reykjavík: 420 ISO-certified colours chosen so a brand colour reproduces consistently on screen, in CMYK on coated and uncoated stock, and in broadcast. Aimed at brand-colour fidelity through process printing rather than at specifying a pre-mixed ink as its own separation.",
+        "en": "SMS (Spot Matching System) — color matching system from Spot-Nordic, Reykjavík: 420 ISO-certified colors chosen so a brand color reproduces consistently on screen, in CMYK on coated and uncoated stock, and in broadcast. Aimed at brand-colour fidelity through process printing rather than at specifying a pre-mixed ink as its own separation.",
         "nb": "SMS (Spot Matching System) — fargematchingsystem fra Spot-Nordic i Reykjavík: 420 ISO-sertifiserte farger valgt slik at en merkevarefarge gjengis likt på skjerm, i CMYK på bestrøket og ubestrøket papir, og i kringkasting. Rettet mot merkevare-presisjon gjennom prosesstrykk, ikke mot å spesifisere et ferdigblandet blekk som egen separasjon.",
         "de": "SMS-Farbsystem — eine Schablonendruck-Farbbibliothek für Siebdruck und Risograph-Kontexte.",
         "ja": "SMS カラーシステム — スクリーン印刷やリソグラフの文脈で使われる孔版印刷向けカラーライブラリ。Pantone PMS とは別物だが、小ロットや工房的な印刷の代替としてよく参照される。",
@@ -33387,7 +33387,7 @@
       "group": "standards",
       "broader": "https://ptpge.org/v1/printing/standards/color-systems/color-matching-systems",
       "created": "2026-05-19T23:30:00Z",
-      "modified": "2026-09-23T06:50:01Z",
+      "modified": "2026-12-06T16:30:00Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "notation": "P:ST§SMS",
       "elementType": "reference",
@@ -33482,13 +33482,13 @@
       "group": "standards",
       "broader": "https://ptpge.org/v1/printing/standards/color-systems/color-matching-systems",
       "created": "2026-06-18T10:00:07Z",
-      "modified": "2026-09-23T06:50:01Z",
+      "modified": "2026-12-06T16:30:00Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "notation": "P:ST§TOYO",
       "creator": "https://ptpge.org/contributors/ptpge",
       "elementType": "reference",
       "definition": {
-        "en": "Toyo Ink colour matching system, used primarily in the Japanese market.",
+        "en": "Toyo Ink color matching system, used primarily in the Japanese market.",
         "nb": "Toyo Ink fargematchingsystem, brukt primært i det japanske markedet.",
         "de": "Toyo-Ink-Farbsystem, primär im japanischen Markt verwendet.",
         "es": "Sistema de igualación de color de Toyo Ink, usado principalmente en el mercado japonés.",
@@ -33568,7 +33568,7 @@
       "group": "standards",
       "broader": "https://ptpge.org/v1/printing/standards/color-systems",
       "created": "2026-06-18T10:00:07Z",
-      "modified": "2026-09-23T06:50:01Z",
+      "modified": "2026-12-06T16:30:00Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "notation": "P:ST-CSY-CPRF",
       "creator": "https://ptpge.org/contributors/ptpge",
@@ -33577,7 +33577,7 @@
         "https://ptpge.org/v1/printing/standards/color-systems/color-profiles/device-profiles"
       ],
       "definition": {
-        "en": "Colour profiles and characterisation data used in colour-managed reproduction.",
+        "en": "Color profiles and characterisation data used in colour-managed reproduction.",
         "nb": "Fargeprofiler og karakteriseringsdata brukt i fargestyrt reproduksjon.",
         "de": "Farbprofile und Charakterisierungsdaten für die farbgemanagte Reproduktion.",
         "es": "Perfiles de color y datos de caracterización usados en la reproducción con gestión de color.",
@@ -33644,13 +33644,13 @@
       "group": "standards",
       "broader": "https://ptpge.org/v1/printing/standards/color-systems/color-profiles",
       "created": "2026-06-18T10:00:07Z",
-      "modified": "2026-09-23T06:50:01Z",
+      "modified": "2026-12-06T16:30:00Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "notation": "P:ST§DEVICE-PROFILES",
       "creator": "https://ptpge.org/contributors/ptpge",
       "elementType": "reference",
       "definition": {
-        "en": "Device-specific colour profiles characterising a particular printer/press/paper combination.",
+        "en": "Device-specific color profiles characterising a particular printer/press/paper combination.",
         "nb": "Enhetsspesifikke fargeprofiler som karakteriserer en bestemt printer/presse/papir-kombinasjon.",
         "de": "Gerätespezifische Farbprofile, die eine bestimmte Drucker-/Maschinen-/Papier-Kombination charakterisieren.",
         "es": "Perfiles de color específicos de dispositivo que caracterizan una combinación concreta de impresora/prensa/papel.",
@@ -33706,13 +33706,13 @@
       "group": "standards",
       "broader": "https://ptpge.org/v1/printing/standards/color-systems/color-profiles",
       "created": "2026-06-18T10:00:07Z",
-      "modified": "2026-09-23T06:50:01Z",
+      "modified": "2026-12-06T16:30:00Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "notation": "P:ST§ICC-PROFILES",
       "creator": "https://ptpge.org/contributors/ptpge",
       "elementType": "reference",
       "definition": {
-        "en": "ICC colour profiles (ICC.1) characterising device/condition colour for managed workflows.",
+        "en": "ICC color profiles (ICC.1) characterising device/condition color for managed workflows.",
         "nb": "ICC-fargeprofiler (ICC.1) som karakteriserer enhets-/betingelsesfarge for fargestyrte arbeidsflyter.",
         "de": "ICC-Farbprofile (ICC.1), die Geräte-/Bedingungsfarbe für farbgemanagte Workflows charakterisieren.",
         "es": "Perfiles de color ICC (ICC.1) que caracterizan el color de dispositivo/condición para flujos con gestión de color.",
@@ -34130,13 +34130,13 @@
       "group": "standards",
       "broader": "https://ptpge.org/v1/printing/standards/color-systems/color-spaces",
       "created": "2026-06-18T10:00:07Z",
-      "modified": "2026-09-23T06:50:01Z",
+      "modified": "2026-12-06T16:30:00Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "notation": "P:ST§CMYKOG",
       "creator": "https://ptpge.org/contributors/ptpge",
       "elementType": "reference",
       "definition": {
-        "en": "Extended-gamut colour space adding Orange and Green inks to CMYK for a wider reproducible gamut.",
+        "en": "Extended-gamut color space adding Orange and Green inks to CMYK for a wider reproducible gamut.",
         "nb": "Utvidet-gamut fargerom som legger oransje og grønt til CMYK for et bredere fargeområde.",
         "de": "Erweiterter Farbraum, der CMYK um Orange und Grün ergänzt und den reproduzierbaren Gamut vergrößert.",
         "es": "Espacio de color de gama extendida que añade tintas Naranja y Verde a CMYK para una gama reproducible más amplia.",
@@ -34188,13 +34188,13 @@
       "group": "standards",
       "broader": "https://ptpge.org/v1/printing/standards/color-systems/color-spaces",
       "created": "2026-06-18T10:00:07Z",
-      "modified": "2026-09-23T06:50:01Z",
+      "modified": "2026-12-06T16:30:00Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "notation": "P:ST§CMYKOGV",
       "creator": "https://ptpge.org/contributors/ptpge",
       "elementType": "reference",
       "definition": {
-        "en": "Seven-colour extended-gamut colour space adding Orange, Green and Violet to CMYK.",
+        "en": "Seven-colour extended-gamut color space adding Orange, Green and Violet to CMYK.",
         "nb": "Sju-farges utvidet-gamut fargerom som legger oransje, grønt og fiolett til CMYK.",
         "de": "Sieben-Farben-Farbraum mit erweitertem Gamut: CMYK plus Orange, Grün und Violett.",
         "es": "Espacio de color de gama extendida de siete colores que añade Naranja, Verde y Violeta a CMYK.",
@@ -34900,7 +34900,7 @@
         "hi": "सात-रंग विस्तारित गैमट"
       },
       "definition": {
-        "en": "Extended-gamut printing using seven inks (typically CMYK + Orange + Green + Violet, or similar variants). Captures up to 97% of Pantone solid colors using process inks only — eliminating the need for spot inks for most brand colors. Standardised in commercial digital and offset production by Esko and Heidelberg systems.",
+        "en": "Extended-gamut printing using seven inks (typically CMYK + Orange + Green + Violet, or similar variants). Captures up to 97% of Pantone solid colors using process inks only — eliminating the need for spot inks for most brand colors. Standardized in commercial digital and offset production by Esko and Heidelberg systems.",
         "nb": "Utvidet gamut-trykk med 7 blekk (typisk CMYK + Oransje + Grønn + Fiolett, eller lignende varianter). Fanger opptil 97% av Pantones solide farger med kun prosess-blekk — eliminerer behov for spot-blekk for de fleste merkevare-farger.",
         "de": "Extended-Gamut-Druck mit sieben Druckfarben (typischerweise CMYK + Orange + Grün + Violett oder ähnliche Varianten). Erfasst bis zu 97 % der Pantone-Vollfarben mit reinen Prozessfarben.",
         "ja": "7つのインキ（通常 CMYK＋オレンジ＋グリーン＋バイオレット、または類似の構成）による拡張ガモット印刷。プロセスインキのみで Pantone ソリッドカラーの最大97%を再現し、大半のブランドカラーで特色を不要にする。Esko と Heidelberg のシステムにより商業デジタル・オフセット生産で標準化されている。",
@@ -34930,7 +34930,7 @@
         "colorModel": "subtractive"
       },
       "created": "2026-05-19T20:00:00Z",
-      "modified": "2026-09-23T06:50:01Z",
+      "modified": "2026-12-06T16:30:00Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "notation": "P:ST§SEVEN-COLOR-EXTENDED-GAMUT",
       "elementType": "reference",
@@ -39159,10 +39159,10 @@
       "group": "standards",
       "broader": "https://ptpge.org/v1/printing/standards/print-standards",
       "created": "2026-06-17T00:00:00Z",
-      "modified": "2026-09-23T06:50:01Z",
+      "modified": "2026-12-06T16:30:00Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "definition": {
-        "en": "Japanese offset printing standard (Japan Color 2011 Coated) defining ink colours and print conditions.",
+        "en": "Japanese offset printing standard (Japan Color 2011 Coated) defining ink colors and print conditions.",
         "nb": "Japansk offset-trykkstandard (Japan Color 2011 Coated) som definerer blekkfarger og trykkbetingelser.",
         "de": "Japanischer Offsetdruck-Standard (Japan Color 2011 Coated), der Druckfarben und Druckbedingungen definiert.",
         "es": "Estándar japonés de impresión ófset (Japan Color 2011 Coated) que define tintas y condiciones de impresión.",
@@ -43627,7 +43627,7 @@
         "hi": "PS6 — सुपर-कैलेंडर्ड (SC)"
       },
       "definition": {
-        "en": "Super-calendered wood-containing paper per ISO 12647-2:2013 (PS6) — SC-A/SC-B grades whose smooth, glossy surface comes from calendering, not coating; the magazine and catalogue stock of heat-set web offset and gravure.",
+        "en": "Super-calendered wood-containing paper per ISO 12647-2:2013 (PS6) — SC-A/SC-B grades whose smooth, glossy surface comes from calendering, not coating; the magazine and catalog stock of heat-set web offset and gravure.",
         "nb": "Superkalandrert treholdig papir etter ISO 12647-2:2013 (PS6) — SC-A/SC-B-kvaliteter der den glatte, blanke overflaten kommer fra kalandrering, ikke bestrykning; magasin- og katalogpapiret i heatset-rulloffset og dyptrykk.",
         "de": "Superkalandriertes holzhaltiges Papier nach ISO 12647-2:2013 (PS6) — SC-A/SC-B-Qualitäten, deren glatte, glänzende Oberfläche durch Kalandrieren statt Strich entsteht; das Magazin- und Katalogpapier des Heatset-Rollenoffsets und Tiefdrucks.",
         "es": "Papel supercalandrado con pasta mecánica según ISO 12647-2:2013 (PS6): calidades SC-A/SC-B cuya superficie lisa y brillante procede del calandrado, no del estucado; el papel de revistas y catálogos en offset de bobina heatset y huecograbado.",
@@ -43644,7 +43644,7 @@
       "group": "substrates",
       "broader": "https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-classes",
       "created": "2026-09-23T16:40:00Z",
-      "modified": "2026-09-23T16:40:00Z",
+      "modified": "2026-12-06T16:30:00Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "creator": "https://ptpge.org/contributors/ptpge",
       "related": [
@@ -43686,7 +43686,7 @@
         "hi": "PS7 — इम्प्रूव्ड अनकोटेड (वुड-कंटेनिंग)"
       },
       "definition": {
-        "en": "Improved uncoated wood-containing paper per ISO 12647-2:2013 (PS7) — brighter and smoother than standard newsprint-type stock; inserts, supplements and low-cost catalogues in web offset.",
+        "en": "Improved uncoated wood-containing paper per ISO 12647-2:2013 (PS7) — brighter and smoother than standard newsprint-type stock; inserts, supplements and low-cost catalogs in web offset.",
         "nb": "Forbedret ubestrøket treholdig papir etter ISO 12647-2:2013 (PS7) — hvitere og glattere enn vanlig avispapir; innstikk, bilag og rimelige kataloger i rulloffset.",
         "de": "Verbessertes ungestrichenes holzhaltiges Papier nach ISO 12647-2:2013 (PS7) — weißer und glatter als Standard-Zeitungsdruckpapier; Beilagen, Supplements und günstige Kataloge im Rollenoffset.",
         "es": "Papel no estucado mejorado con pasta mecánica según ISO 12647-2:2013 (PS7): más blanco y liso que el papel prensa estándar; encartes, suplementos y catálogos económicos en offset de bobina.",
@@ -43703,7 +43703,7 @@
       "group": "substrates",
       "broader": "https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-classes",
       "created": "2026-09-23T16:40:00Z",
-      "modified": "2026-09-23T16:40:00Z",
+      "modified": "2026-12-06T16:30:00Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "creator": "https://ptpge.org/contributors/ptpge",
       "related": [
@@ -49528,10 +49528,10 @@
       "group": "technologies",
       "broader": "https://ptpge.org/v1/printing/technologies/printing-finishing-equipment/printing-presses",
       "created": "2026-09-12T07:45:31Z",
-      "modified": "2026-10-06T19:16:59Z",
+      "modified": "2026-12-06T16:30:00Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "definition": {
-        "en": "RISO — RISO Kagaku Corporation, Japanese manufacturer of Risograph digital duplicators (stencil printing with rice-bran-oil-based inks, one or two colour drums per pass, 20+ standard ink colours) and ComColor inkjet printers.",
+        "en": "RISO — RISO Kagaku Corporation, Japanese manufacturer of Risograph digital duplicators (stencil printing with rice-bran-oil-based inks, one or two color drums per pass, 20+ standard ink colors) and ComColor inkjet printers.",
         "nb": "RISO — RISO Kagaku Corporation, japansk produsent av Risograph-duplikatorer (stensiltrykk med risoljebaserte farger, én eller to fargetromler per gjennomkjøring, 20+ standardfarger) og ComColor-blekkskrivere.",
         "de": "RISO — RISO Kagaku Corporation, japanischer Hersteller von Risograph-Digitaldruckern (Schablonendruck mit Farben auf Reiskleieölbasis, eine oder zwei Farbtrommeln pro Durchlauf, über 20 Standardfarben) und ComColor-Tintenstrahldruckern.",
         "es": "RISO — RISO Kagaku Corporation, fabricante japonés de duplicadoras digitales Risograph (impresión por esténcil con tintas a base de aceite de salvado de arroz, uno o dos tambores de color por pasada, más de 20 colores estándar) e impresoras de inyección ComColor.",
@@ -51684,7 +51684,7 @@
         ]
       },
       "definition": {
-        "en": "Web offset printed from a continuous roll with hot-air drying of the inks. High-speed, high-volume production of magazines, catalogues and brochures on coated papers.",
+        "en": "Web offset printed from a continuous roll with hot-air drying of the inks. High-speed, high-volume production of magazines, catalogs and brochures on coated papers.",
         "nb": "Rulleoffset fra kontinuerlig rull med varmluftstørking av fargene. Høyhastighets storvolumproduksjon av magasiner, kataloger og brosjyrer på bestrøket papir.",
         "de": "Rollenoffset von der Endlosrolle mit Heißlufttrocknung der Farben. Schnelle Großauflagen-Produktion von Magazinen, Katalogen und Broschüren auf gestrichenen Papieren.",
         "es": "Ófset de bobina impreso desde rollo continuo con secado de tintas por aire caliente. Producción de alta velocidad y gran volumen de revistas, catálogos y folletos en papeles estucados.",
@@ -51702,7 +51702,7 @@
       "broader": "https://ptpge.org/v1/printing/technologies/printing-technologies/analog/offset",
       "elementType": "value",
       "created": "2026-08-12T11:02:25Z",
-      "modified": "2026-09-23T06:42:30Z",
+      "modified": "2026-12-06T16:30:00Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "creator": "https://ptpge.org/contributors/ptpge",
       "semanticSource": [
@@ -52629,7 +52629,7 @@
       "group": "technologies",
       "broader": "https://ptpge.org/v1/printing/technologies/printing-technologies/digital/inkjet",
       "definition": {
-        "en": "Fine-art pigment inkjet on archival paper or canvas, giving high colour accuracy and longevity — the printing technique behind fine-art reproductions.",
+        "en": "Fine-art pigment inkjet on archival paper or canvas, giving high color accuracy and longevity — the printing technique behind fine-art reproductions.",
         "nb": "Fine-art pigment-blekkskriver på arkivbestandig papir eller lerret, med høy fargenøyaktighet og holdbarhet — trykketeknikken bak kunstgjengivelser.",
         "de": "Fine-Art-Pigment-Inkjet auf archivfestem Papier oder Leinwand mit hoher Farbgenauigkeit und Langlebigkeit — die Drucktechnik hinter Kunstreproduktionen.",
         "ja": "アーカイバル紙やキャンバスへのファインアート顔料インクジェット。高い色再現性と保存性を持つ — 美術複製の背後にある印刷技法。",
@@ -52643,7 +52643,7 @@
         "hi": "आर्काइवल काग़ज़ या कैनवास पर फ़ाइन-आर्ट पिगमेंट इंकजेट, उच्च रंग सटीकता और दीर्घायु — ललित-कला प्रतिकृतियों के पीछे की मुद्रण तकनीक।"
       },
       "created": "2026-06-22T00:00:00Z",
-      "modified": "2026-09-23T06:42:30Z",
+      "modified": "2026-12-06T16:30:00Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "creator": "https://ptpge.org/contributors/ptpge",
       "contributor": [
@@ -53500,7 +53500,7 @@
         "hi": "लक्षित वर्ग"
       },
       "definition": {
-        "en": "Controlled vocabulary describing typical audiences for printed products. Referenced by Product Templates via `ptpge:typicalAudience`, which is a list of URI references into this category. Provides standardised buyer-facing language for search, filtering, and product matching.",
+        "en": "Controlled vocabulary describing typical audiences for printed products. Referenced by Product Templates via `ptpge:typicalAudience`, which is a list of URI references into this category. Provides standardized buyer-facing language for search, filtering, and product matching.",
         "nb": "Kontrollert vokabular som beskriver typiske målgrupper for trykkprodukter. Refereres av Product Templates via `ptpge:typicalAudience`, som er en liste av URI-referanser inn i denne kategorien. Gir standardisert kjøper-rettet språk for søk, filtrering og produktmatching.",
         "de": "Kontrolliertes Vokabular zur Beschreibung typischer Zielgruppen für Druckprodukte. Wird von Product Templates über `ptpge:typicalAudience` referenziert.",
         "ja": "印刷物の典型的なターゲット層を記述する統制語彙。Product Templates から `ptpge:typicalAudience`（このカテゴリ内のURI参照のリスト）を介して参照される。検索、フィルタリング、製品マッチングのための、購入者向けに標準化された言語を提供する。",
@@ -53541,7 +53541,7 @@
         "https://ptpge.org/v1/ordering/audiences/government"
       ],
       "created": "2026-05-20T10:00:00Z",
-      "modified": "2026-09-22T16:31:34Z",
+      "modified": "2026-12-06T16:30:00Z",
       "license": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
@@ -53568,7 +53568,7 @@
         "hi": "B2B (व्यवसाय-से-व्यवसाय)"
       },
       "definition": {
-        "en": "Products targeted at business buyers — companies, professionals, and organisations purchasing for their own business operations or for resale.",
+        "en": "Products targeted at business buyers — companies, professionals, and organizations purchasing for their own business operations or for resale.",
         "nb": "Produkter rettet mot forretningskjøpere — selskaper, profesjonelle og organisasjoner som kjøper for egen drift eller videresalg.",
         "de": "Produkte für Geschäftskunden — Unternehmen, Fachleute und Organisationen, die für den eigenen Geschäftsbetrieb oder Wiederverkauf kaufen.",
         "ja": "ビジネスの買い手 — 自社の事業運営のため、または再販のために購入する企業・専門職・組織 — に向けた製品。",
@@ -53585,7 +53585,7 @@
       "group": "audiences",
       "broader": "https://ptpge.org/v1/ordering/audiences",
       "created": "2026-05-20T10:00:00Z",
-      "modified": "2026-09-22T16:31:34Z",
+      "modified": "2026-12-06T16:30:00Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "closeMatch": [
         "https://schema.org/BusinessAudience"
@@ -53615,7 +53615,7 @@
         "hi": "B2C (व्यवसाय-से-उपभोक्ता)"
       },
       "definition": {
-        "en": "Products targeted at individual consumers purchasing for personal use — invitations, photo books, greeting cards, personalised products.",
+        "en": "Products targeted at individual consumers purchasing for personal use — invitations, photo books, greeting cards, personalized products.",
         "nb": "Produkter rettet mot enkeltforbrukere som kjøper for personlig bruk — invitasjoner, fotobøker, gratulasjonskort og personaliserte produkter.",
         "de": "Produkte für Endverbraucher zum persönlichen Gebrauch — Einladungen, Fotobücher, Grußkarten und personalisierte Produkte.",
         "ja": "個人利用のために購入する個人消費者向けの製品 — 招待状、フォトブック、グリーティングカード、パーソナライズ製品。",
@@ -53632,7 +53632,7 @@
       "group": "audiences",
       "broader": "https://ptpge.org/v1/ordering/audiences",
       "created": "2026-05-20T10:00:00Z",
-      "modified": "2026-09-22T16:31:34Z",
+      "modified": "2026-12-06T16:30:00Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "closeMatch": [
         "https://schema.org/PeopleAudience"
@@ -53709,7 +53709,7 @@
         "hi": "शैक्षिक"
       },
       "definition": {
-        "en": "Products targeted at educational institutions and learners — schools, universities, training organisations, students, teachers. Includes course materials, textbooks, learning resources, and educational events promotion.",
+        "en": "Products targeted at educational institutions and learners — schools, universities, training organizations, students, teachers. Includes course materials, textbooks, learning resources, and educational events promotion.",
         "nb": "Produkter rettet mot utdanningsinstitusjoner og lærende — skoler, universiteter, opplæringsorganisasjoner, studenter, lærere. Inkluderer kursmateriell, lærebøker, læringsressurser og promotering av utdanningshendelser.",
         "de": "Produkte für Bildungseinrichtungen und Lernende — Schulen, Universitäten, Schulungsorganisationen, Studenten, Lehrer.",
         "ja": "教育機関と学習者 — 学校、大学、研修機関、学生、教員 — に向けた製品。コース教材、教科書、学習リソース、教育イベントの告知物を含む。",
@@ -53726,7 +53726,7 @@
       "group": "audiences",
       "broader": "https://ptpge.org/v1/ordering/audiences",
       "created": "2026-05-20T10:00:00Z",
-      "modified": "2026-09-22T16:31:34Z",
+      "modified": "2026-12-06T16:30:00Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "closeMatch": [
         "https://schema.org/EducationalAudience"
@@ -53756,7 +53756,7 @@
         "hi": "सरकार"
       },
       "definition": {
-        "en": "Products targeted at government entities — municipal, regional, national agencies. Often involves formal procurement, security/compliance requirements, and standardised public-information materials.",
+        "en": "Products targeted at government entities — municipal, regional, national agencies. Often involves formal procurement, security/compliance requirements, and standardized public-information materials.",
         "nb": "Produkter rettet mot offentlige etater — kommunale, regionale, nasjonale myndigheter. Innebærer ofte formelle innkjøpsprosesser, sikkerhets-/compliance-krav og standardiserte offentlige informasjonsmaterialer.",
         "de": "Produkte für staatliche Einrichtungen — kommunale, regionale, nationale Behörden. Beinhaltet oft formelle Beschaffungsverfahren und Sicherheits-/Compliance-Anforderungen.",
         "ja": "政府機関 — 市区町村・地域・国の機関 — に向けた製品。多くの場合、正式な調達、セキュリティ／コンプライアンス要件、標準化された公共情報資料を伴う。",
@@ -53773,7 +53773,7 @@
       "group": "audiences",
       "broader": "https://ptpge.org/v1/ordering/audiences",
       "created": "2026-05-20T10:00:00Z",
-      "modified": "2026-09-22T16:31:34Z",
+      "modified": "2026-12-06T16:30:00Z",
       "license": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
@@ -54380,7 +54380,7 @@
       "group": "distribution",
       "broader": "https://ptpge.org/v1/ordering/distribution",
       "created": "2026-06-26T05:36:54Z",
-      "modified": "2026-09-22T16:33:00Z",
+      "modified": "2026-12-06T16:30:00Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "narrower": [
         "https://ptpge.org/v1/ordering/distribution/incoterms/exw",
@@ -54402,7 +54402,7 @@
         "hi": "Incoterms® अंतरराष्ट्रीय वाणिज्य मंडल (ICC) का पंजीकृत ट्रेडमार्क है। ये पद संदर्भित हैं, पुनर्परिभाषित नहीं; ICC का प्रकाशन प्रामाणिक है।"
       },
       "definition": {
-        "en": "Incoterms 2020 — standardised international trade terms (ICC) defining the division of cost, risk and responsibility between buyer and seller.",
+        "en": "Incoterms 2020 — standardized international trade terms (ICC) defining the division of cost, risk and responsibility between buyer and seller.",
         "nb": "Incoterms 2020 — standardiserte internasjonale handelsvilkår (ICC) som definerer fordelingen av kostnad, risiko og ansvar mellom kjøper og selger.",
         "de": "Incoterms 2020 — standardisierte internationale Handelsklauseln (ICC), die die Verteilung von Kosten, Risiko und Verantwortung zwischen Käufer und Verkäufer festlegen.",
         "es": "Incoterms 2020 — términos de comercio internacional estandarizados (ICC) que definen el reparto de costes, riesgo y responsabilidad entre comprador y vendedor.",
@@ -59453,14 +59453,14 @@
       "group": "knowledge",
       "broader": "https://ptpge.org/v1/ordering/knowledge/guides",
       "created": "2026-05-18T12:24:24Z",
-      "modified": "2026-09-22T16:33:00Z",
+      "modified": "2026-12-06T16:30:00Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "related": [
         "https://ptpge.org/v1/printing/standards/color-systems",
         "https://ptpge.org/v1/printing/features/colors"
       ],
       "definition": {
-        "en": "Colours & ICC Profiles — educational guide for print buyers and designers. Cross-references the vocabulary terms it covers via skos:related.",
+        "en": "Colors & ICC Profiles — educational guide for print buyers and designers. Cross-references the vocabulary terms it covers via skos:related.",
         "nb": "Colours & ICC Profiles — pedagogisk veiledning for trykk-kjøpere og designere. Cross-refererer vokabulartermene den dekker via skos:related.",
         "de": "Colours & ICC Profiles — pädagogische Anleitung für Druck-Käufer und Designer. Verweist über skos:related auf die abgedeckten Layer-1-Vokabularbegriffe.",
         "ja": "Colours & ICC Profiles — 印刷物の購入者およびデザイナー向けの教育ガイド。説明対象の語彙用語をskos:relatedで相互参照する。",
@@ -60203,7 +60203,7 @@
         "hi": "उत्पाद"
       },
       "definition": {
-        "en": "Buyer-facing product organisation, distinguishing how a printed product is acquired rather than how it is produced. Three procurement modes cover the spectrum: Buy-online (standard, instantly-priceable products purchased through a configurator), Pre-designed (template-based products where the buyer customises predefined artwork), and Quote-based (bespoke products where price and specification are negotiated). Each narrower term carries Product Templates that reference Printing Process terms — substrate, technology, configuration, completion — so a single product description is interpretable both as 'what the buyer ordered' and 'what the producer must make'. This is the connective tissue between Ordering Process and Printing Process.",
+        "en": "Buyer-facing product organization, distinguishing how a printed product is acquired rather than how it is produced. Three procurement modes cover the spectrum: Buy-online (standard, instantly-priceable products purchased through a configurator), Pre-designed (template-based products where the buyer customises predefined artwork), and Quote-based (bespoke products where price and specification are negotiated). Each narrower term carries Product Templates that reference Printing Process terms — substrate, technology, configuration, completion — so a single product description is interpretable both as 'what the buyer ordered' and 'what the producer must make'. This is the connective tissue between Ordering Process and Printing Process.",
         "nb": "Kjøper-rettet produktorganisering, som skiller hvordan et trykkprodukt anskaffes snarere enn hvordan det produseres. Tre anskaffelses-modeller dekker spekteret: Buy-online (standardprodukter med umiddelbar prising, kjøpt gjennom en konfigurator), Pre-designed (mal-baserte produkter der kjøperen tilpasser forhåndsdefinert design) og Quote-based (skreddersydde produkter der pris og spesifikasjon forhandles). Hver underordnede term bærer Product Templates som refererer Trykkeprosess-termer — substrat, teknologi, konfigurasjon, completion — slik at én produktbeskrivelse kan tolkes både som 'hva kjøperen bestilte' og 'hva produsenten skal lage'. Dette er bindeleddet mellom Bestillingsprosess og Trykkeprosess.",
         "de": "Käuferorientierte Produktorganisation, die unterscheidet, wie ein Druckprodukt beschafft wird, nicht wie es hergestellt wird. Drei Beschaffungsmodelle decken das Spektrum ab: Buy-online (Standardprodukte mit sofortiger Preisbildung, gekauft über einen Konfigurator), Pre-designed (vorlagenbasierte Produkte, bei denen der Käufer ein vorgefertigtes Design anpasst) und Quote-based (maßgeschneiderte Produkte, bei denen Preis und Spezifikation ausgehandelt werden). Jeder untergeordnete Begriff trägt Product Templates, die auf Begriffe aus dem Druckprozess verweisen — Substrat, Technologie, Konfiguration, Veredelung — sodass eine einzige Produktbeschreibung sowohl als 'was der Käufer bestellt hat' als auch als 'was der Produzent herstellen muss' interpretierbar ist. Dies ist das Bindeglied zwischen Bestellprozess und Druckprozess.",
         "ja": "印刷物が*どのように生産されるか*ではなく、*どのように調達されるか*を区別する、購入者視点の製品分類。3つの調達モードで全体をカバーする：Buy-online（コンフィギュレータを通じて購入される、即時価格決定可能な標準製品）、Pre-designed（事前定義された原稿を購入者がカスタマイズするテンプレート型製品）、Quote-based（価格と仕様が交渉される注文生産品）。各下位語は Product Templates を保持し、印刷プロセス側の用語（基材、技術、構成、後加工）を参照することで、単一の製品記述が『購入者が発注したもの』と『生産者が作るべきもの』の両方として解釈可能となる。発注プロセスと印刷プロセスをつなぐ結合組織である。",
@@ -60288,15 +60288,15 @@
         "https://ptpge.org/v1/ordering/products/wrapping-paper"
       ],
       "created": "2026-05-18T12:24:24Z",
-      "modified": "2026-09-22T16:27:38Z",
+      "modified": "2026-12-06T16:30:00Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "scopeNote": {
-        "en": "A single flat list of buyer-facing product classes (SD-0042) — no nested procurement channels. Scope (SD-0051): the catalogue focuses on traditional print (offset, flexo, digital) plus large-format technology. Pure merchandise (mugs, apparel, tote bags, phone cases, drinkware, pens, home & living) and 3-D products are out of scope. Each product carries a definition, altLabels, a Setup Model and a Configuration Envelope of supported options.",
+        "en": "A single flat list of buyer-facing product classes (SD-0042) — no nested procurement channels. Scope (SD-0051): the catalog focuses on traditional print (offset, flexo, digital) plus large-format technology. Pure merchandise (mugs, apparel, tote bags, phone cases, drinkware, pens, home & living) and 3-D products are out of scope. Each product carries a definition, altLabels, a Setup Model and a Configuration Envelope of supported options.",
         "nb": "Én flat liste med kjøper-rettede produktklasser (SD-0042) — ingen nøstede anskaffelseskanaler. Scope (SD-0051): katalogen fokuserer på tradisjonell trykk (offset, flexo, digital) pluss storformat-teknologi. Ren merch (krus, klær, totebager, mobildeksler, drikkeutstyr, penner, home & living) og 3D-produkter er utenfor scope. Hvert produkt har definisjon, altLabels, en Setup Model og en Configuration Envelope med støttede valg.",
         "de": "Eine einzige flache Liste käuferorientierter Produktklassen (SD-0042) — keine verschachtelten Beschaffungskanäle. Umfang (SD-0051): Fokus auf traditionellen Druck (Offset, Flexo, Digital) plus Großformat. Reine Merchandise- und 3-D-Produkte sind außerhalb des Umfangs.",
-        "ja": "A single flat list of buyer-facing product classes (SD-0042) — no nested procurement channels. Scope (SD-0051): the catalogue focuses on traditional print (offset, flexo, digital) plus large-format technology. Pure merchandise (mugs, apparel, tote bags, phone cases, drinkware, pens, home & living) and 3-D products are out of scope. Each product carries a definition, altLabels, a Setup Model and a Configuration Envelope of supported options.",
-        "es": "A single flat list of buyer-facing product classes (SD-0042) — no nested procurement channels. Scope (SD-0051): the catalogue focuses on traditional print (offset, flexo, digital) plus large-format technology. Pure merchandise (mugs, apparel, tote bags, phone cases, drinkware, pens, home & living) and 3-D products are out of scope. Each product carries a definition, altLabels, a Setup Model and a Configuration Envelope of supported options.",
-        "zh-Hans": "A single flat list of buyer-facing product classes (SD-0042) — no nested procurement channels. Scope (SD-0051): the catalogue focuses on traditional print (offset, flexo, digital) plus large-format technology. Pure merchandise (mugs, apparel, tote bags, phone cases, drinkware, pens, home & living) and 3-D products are out of scope. Each product carries a definition, altLabels, a Setup Model and a Configuration Envelope of supported options.",
+        "ja": "A single flat list of buyer-facing product classes (SD-0042) — no nested procurement channels. Scope (SD-0051): the catalog focuses on traditional print (offset, flexo, digital) plus large-format technology. Pure merchandise (mugs, apparel, tote bags, phone cases, drinkware, pens, home & living) and 3-D products are out of scope. Each product carries a definition, altLabels, a Setup Model and a Configuration Envelope of supported options.",
+        "es": "A single flat list of buyer-facing product classes (SD-0042) — no nested procurement channels. Scope (SD-0051): the catalog focuses on traditional print (offset, flexo, digital) plus large-format technology. Pure merchandise (mugs, apparel, tote bags, phone cases, drinkware, pens, home & living) and 3-D products are out of scope. Each product carries a definition, altLabels, a Setup Model and a Configuration Envelope of supported options.",
+        "zh-Hans": "A single flat list of buyer-facing product classes (SD-0042) — no nested procurement channels. Scope (SD-0051): the catalog focuses on traditional print (offset, flexo, digital) plus large-format technology. Pure merchandise (mugs, apparel, tote bags, phone cases, drinkware, pens, home & living) and 3-D products are out of scope. Each product carries a definition, altLabels, a Setup Model and a Configuration Envelope of supported options.",
         "pt": "Uma única lista plana de classes de produto voltadas ao comprador (SD-0042) — sem canais de compra aninhados. Escopo (SD-0051): o catálogo concentra-se em impressão tradicional (offset, flexo, digital) mais tecnologia de grande formato. Brindes puros (canecas, vestuário, sacolas, capas de celular, canetas, casa e decoração) e produtos 3D estão fora do escopo. Cada produto traz definição, altLabels, um Modelo de Montagem e um Envelope de Configuração com as opções suportadas.",
         "hi": "खरीदार-उन्मुख उत्पाद वर्गों की एक ही सपाट सूची (SD-0042) — कोई नेस्टेड खरीद चैनल नहीं। दायरा (SD-0051): कैटलॉग पारंपरिक मुद्रण (ऑफसेट, फ्लेक्सो, डिजिटल) और लार्ज-फॉर्मेट तकनीक पर केंद्रित है। शुद्ध मर्चेंडाइज़ (मग, कपड़े, टोट बैग, फोन केस, पेन, होम एंड लिविंग) और 3-D उत्पाद दायरे से बाहर हैं। हर उत्पाद में परिभाषा, altLabels, एक सेटअप मॉडल और समर्थित विकल्पों का कॉन्फ़िगरेशन एन्वेलप होता है।"
       }
@@ -61448,10 +61448,10 @@
       "group": "products",
       "broader": "https://ptpge.org/v1/ordering/products",
       "created": "2026-05-18T12:24:24Z",
-      "modified": "2026-12-04T15:00:00Z",
+      "modified": "2026-12-06T16:30:00Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "definition": {
-        "en": "A multi-page printed product made from several sheets bound along one edge — used for programmes, catalogues, manuals, reports, and magazines. The interior page count is driven by the Page Count variable; the binding method (saddle-stitching, perfect binding, or wire-O) is chosen on the Binding axis. Built on the Multi-page Setup Model.",
+        "en": "A multi-page printed product made from several sheets bound along one edge — used for programmes, catalogs, manuals, reports, and magazines. The interior page count is driven by the Page Count variable; the binding method (saddle-stitching, perfect binding, or wire-O) is chosen on the Binding axis. Built on the Multi-page Setup Model.",
         "nb": "Et flersidig trykkprodukt laget av flere ark bundet langs én kant — brukes for programmer, kataloger, manualer, rapporter og magasiner. Antall innsider styres av Page Count-variabelen; bindingsmetoden (stifting, limfresing eller wire-O) velges på Binding-aksen. Bygget på Multi-page Setup Model.",
         "de": "Ein mehrseitiges Druckprodukt aus mehreren an einer Kante gebundenen Bogen — für Programme, Kataloge, Handbücher, Berichte und Magazine. Die Seitenzahl steuert die Variable Page Count; die Bindeart (Rückenstichheftung, Klebebindung oder Wire-O) wird auf der Binding-Achse gewählt. Basiert auf dem Multi-page Setup Model.",
         "ja": "複数の用紙を一辺で綴じた多ページ印刷物——プログラム、カタログ、マニュアル、報告書、雑誌などに使用。中面のページ数は Page Count 変数で決まり、綴じ方（中綴じ、無線綴じ、ワイヤーO）は Binding 軸で選択する。Multi-page Setup Model に基づく。",
@@ -62701,7 +62701,7 @@
         "hi": "विज़िटिंग कार्ड"
       },
       "definition": {
-        "en": "A small printed card carrying contact information for an individual or organisation. Flat Sheet setup with two Surfaces (Front and Back), typically printed on heavy substrate (250–400 gsm). Multiple regional size standards are supported via supportsFormat — EU (85×55 mm), US (89×51 mm), ISO/IEC 7810 ID-1, Scandinavian (90×55 mm), Japan (91×55 mm), China (90×54 mm) — and per-vendor variants are common.",
+        "en": "A small printed card carrying contact information for an individual or organization. Flat Sheet setup with two Surfaces (Front and Back), typically printed on heavy substrate (250–400 gsm). Multiple regional size standards are supported via supportsFormat — EU (85×55 mm), US (89×51 mm), ISO/IEC 7810 ID-1, Scandinavian (90×55 mm), Japan (91×55 mm), China (90×54 mm) — and per-vendor variants are common.",
         "nb": "Et lite trykkort som inneholder kontaktinformasjon for en person eller organisasjon. Flat Sheet-oppsett med to Surfaces (Front og Back), typisk trykt på tungt substrat (250–400 gsm). Flere regionale størrelsesstandarder støttes via supportsFormat — EU (85×55 mm), US (89×51 mm), ISO/IEC 7810 ID-1, skandinavisk (90×55 mm), Japan (91×55 mm), Kina (90×54 mm) — og vendor-spesifikke varianter er vanlig.",
         "de": "Eine kleine Druckkarte mit Kontaktinformationen einer Person oder Organisation. Flachbogen-Setup mit zwei Surfaces (Front und Back), typischerweise auf schwerem Substrat (250–400 gsm) gedruckt. Mehrere regionale Größenstandards werden über supportsFormat unterstützt — EU (85×55 mm), US (89×51 mm), ISO/IEC 7810 ID-1, skandinavisch (90×55 mm), Japan (91×55 mm), China (90×54 mm) — vendor-spezifische Varianten sind üblich.",
         "ja": "名刺は連絡先情報を提示する小型の印刷物。標準フォーマット（西側85x55 mm、北米85x55 mm、日本91x55 mm）、用紙ウェイト、色、後加工（角丸、エンボス、箔押し、UV、ラミネーション）でバリエーションがある。最も古典的なプロフェッショナル印刷物の一つで、Print Layer Stackパターン全体をテストする。",
@@ -62794,7 +62794,7 @@
       ],
       "fulfilmentClass": "flat",
       "created": "2026-05-18T12:24:24Z",
-      "modified": "2026-11-03T07:58:54Z",
+      "modified": "2026-12-06T16:30:00Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "altLabels": {
         "en": [
@@ -74833,7 +74833,7 @@
         "hi": "उपयोग के मामले"
       },
       "definition": {
-        "en": "Controlled vocabulary describing how printed products are typically used. Referenced by Product Templates via `ptpge:typicalUse`, which is a list of URI references into this category. Provides standardised buyer-facing language for search, filtering, and product matching.",
+        "en": "Controlled vocabulary describing how printed products are typically used. Referenced by Product Templates via `ptpge:typicalUse`, which is a list of URI references into this category. Provides standardized buyer-facing language for search, filtering, and product matching.",
         "nb": "Kontrollert vokabular som beskriver hvordan trykkprodukter typisk brukes. Refereres av Product Templates via `ptpge:typicalUse`, som er en liste av URI-referanser inn i denne kategorien. Gir standardisert kjøper-rettet språk for søk, filtrering og produktmatching.",
         "de": "Kontrolliertes Vokabular, das beschreibt, wie Druckprodukte typischerweise verwendet werden. Wird von Product Templates über `ptpge:typicalUse` referenziert, eine Liste von URI-Referenzen in diese Kategorie.",
         "ja": "印刷物が典型的にどのように使用されるかを記述する統制語彙。Product Templates から `ptpge:typicalUse`（このカテゴリ内のURI参照のリスト）を介して参照される。検索、フィルタリング、製品マッチングのための、購入者向けに標準化された言語を提供する。",
@@ -74877,7 +74877,7 @@
         "https://ptpge.org/v1/ordering/use-cases/educational"
       ],
       "created": "2026-05-20T10:00:00Z",
-      "modified": "2026-09-22T16:31:34Z",
+      "modified": "2026-12-06T16:30:00Z",
       "license": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
@@ -76920,7 +76920,7 @@
         ]
       },
       "definition": {
-        "en": "Configurable axis: the named ink behind each spot-color layer, as a code under a colour matching system — Pantone 300 C, HKS 43 K, RAL 5015. The value is the matching-system term followed by the code (…/pantone-matching-system/300-c); the code is checked for form, never against a list, because the libraries are the systems' own. One value per spot-color layer on the same face (SD-0104).",
+        "en": "Configurable axis: the named ink behind each spot-color layer, as a code under a color matching system — Pantone 300 C, HKS 43 K, RAL 5015. The value is the matching-system term followed by the code (…/pantone-matching-system/300-c); the code is checked for form, never against a list, because the libraries are the systems' own. One value per spot-color layer on the same face (SD-0104).",
         "nb": "Konfigurerbar akse: den navngitte blekkfargen bak hvert spotfargelag, som en kode under et fargematchingsystem — Pantone 300 C, HKS 43 K, RAL 5015. Verdien er systemtermen fulgt av koden (…/pantone-matching-system/300-c); koden sjekkes på form, aldri mot en liste, for bibliotekene er systemenes egne. Én verdi per spotfargelag på samme flate (SD-0104).",
         "de": "Konfigurierbare Achse: die benannte Farbe hinter jeder Sonderfarbenebene, als Code unter einem Farbsystem — Pantone 300 C, HKS 43 K, RAL 5015. Der Wert ist der Systembegriff gefolgt vom Code; der Code wird auf Form geprüft, nie gegen eine Liste. Ein Wert je Sonderfarbenebene auf derselben Fläche (SD-0104).",
         "sv": "Konfigurerbar axel: den namngivna färgen bakom varje dekorfärgslager, som en kod under ett färgmatchningssystem — Pantone 300 C, HKS 43 K, RAL 5015. Värdet är systemtermen följd av koden; koden kontrolleras på form, aldrig mot en lista. Ett värde per dekorfärgslager på samma yta (SD-0104).",
@@ -76959,7 +76959,7 @@
       "inScheme": "https://ptpge.org/v1/scheme",
       "broader": "https://ptpge.org/v1/variables/features",
       "created": "2026-10-12T15:00:00Z",
-      "modified": "2026-10-12T15:00:00Z",
+      "modified": "2026-12-06T16:30:00Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "creator": "https://ptpge.org/contributors/ptpge"
     },
@@ -78170,7 +78170,7 @@
         "hi": "सब्सट्रेट वर्ग"
       },
       "definition": {
-        "en": "The ISO 12647-2:2013 printing-substrate class (PS1–PS5) of the paper. Optional refinement of the substrate: binding it makes the class part of the configured product and its identity, because the class — together with the print standard — predicts the colour result. Consistency: PS1–PS4 are coated classes, PS5 is uncoated; a bound coating must agree. Unbound means unspecified.",
+        "en": "The ISO 12647-2:2013 printing-substrate class (PS1–PS5) of the paper. Optional refinement of the substrate: binding it makes the class part of the configured product and its identity, because the class — together with the print standard — predicts the color result. Consistency: PS1–PS4 are coated classes, PS5 is uncoated; a bound coating must agree. Unbound means unspecified.",
         "nb": "Papirets trykksubstrat-klasse etter ISO 12647-2:2013 (PS1–PS5). Valgfri presisering av substratet: bindes den, blir klassen del av det konfigurerte produktet og dets identitet, fordi klassen — sammen med trykkstandarden — forutsier fargeresultatet. Konsistens: PS1–PS4 er bestrøkne klasser, PS5 ubestrøket; en bundet bestrykning må stemme. Ubundet betyr uspesifisert.",
         "de": "Die Bedruckstoffklasse des Papiers nach ISO 12647-2:2013 (PS1–PS5). Optionale Präzisierung des Bedruckstoffs: gebunden wird die Klasse Teil des konfigurierten Produkts und seiner Identität, weil sie — zusammen mit dem Druckstandard — das Farbergebnis vorhersagt. Konsistenz: PS1–PS4 sind gestrichene Klassen, PS5 ungestrichen; ein gebundener Strich muss dazu passen. Ungebunden bedeutet unspezifiziert.",
         "es": "La clase de sustrato de impresión del papel según ISO 12647-2:2013 (PS1–PS5). Refinamiento opcional del sustrato: al vincularla, la clase pasa a formar parte del producto configurado y de su identidad, porque —junto con el estándar de impresión— predice el resultado de color. Coherencia: PS1–PS4 son clases estucadas, PS5 no estucada; un estucado vinculado debe concordar. Sin vincular significa sin especificar.",
@@ -78204,7 +78204,7 @@
       "inScheme": "https://ptpge.org/v1/scheme",
       "broader": "https://ptpge.org/v1/variables/substrate",
       "created": "2026-09-03T00:00:00Z",
-      "modified": "2026-10-06T19:16:59Z",
+      "modified": "2026-12-06T16:30:00Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "related": [
         "https://ptpge.org/v1/variables/compliance/print-standard",
@@ -78348,7 +78348,7 @@
         ]
       },
       "definition": {
-        "en": "Configurable axis: Substrate Colour. A printed product is configured along this variable (enum, single selection). Allowed values are drawn from the referenced valueDomain.",
+        "en": "Configurable axis: Substrate Color. A printed product is configured along this variable (enum, single selection). Allowed values are drawn from the referenced valueDomain.",
         "nb": "Konfigurerbar akse: Substratfarge. Et trykkprodukt konfigureres langs denne variabelen (enum, single valg). Verdier hentes fra value-domain.",
         "de": "Konfigurierbare Achse: Bedruckstofffarbe. Ein Druckprodukt wird entlang dieser Variablen konfiguriert (Enum, Einfachauswahl). Zulässige Werte stammen aus der referenzierten valueDomain.",
         "es": "Eje configurable: Color del sustrato. Un producto impreso se configura a lo largo de esta variable (enum, selección única). Los valores permitidos provienen del valueDomain referenciado.",
@@ -78382,7 +78382,7 @@
       "inScheme": "https://ptpge.org/v1/scheme",
       "broader": "https://ptpge.org/v1/variables/substrate",
       "created": "2026-05-30T00:00:00Z",
-      "modified": "2026-10-06T19:16:59Z",
+      "modified": "2026-12-06T16:30:00Z",
       "license": "https://creativecommons.org/licenses/by/4.0/"
     },
     {

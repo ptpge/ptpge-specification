@@ -3,7 +3,25 @@
 What changed in each data release, newest first. Mirrors https://ptpge.org/changelog/.
 Data releases are versioned by date; the API contract is `v1`.
 
+## 2026-12-06
+
+### Data: US spelling in the English definitions and on the site
+
+US English has been the spelling of the vocabulary's English labels and addresses from the start, because the formats the specification lives among use it (JSON-LD, MCP, UCP, schema.org). The running text had not followed everywhere. 42 English definitions and scope notes now do: «color», «catalog», «organization», «standardized», «personalized». The meaning of no term has changed, and no label, address, notation or fingerprint has changed. British spellings stay as alternative labels, so a search for «colour» still finds «color».The English texts of ptpge.org follow the same rule, and the language picker shows the American flag for English.Names that are not text are unchanged. The file `catalogue.json` and the schema `supplier-catalogue/1`, the fields `colour` and `licenceNumber` in `vendor-declaration/1`, the status `cancelled` in `order-status/1`, and the addresses of two terms keep the spelling they were published with. A document that validates today validates tomorrow. Whether those names get a US spelling beside the present one is a separate decision.
+
+### Policy: An organization changes its own member list
+
+An organization whose document ptpge.org keeps can now change its member list itself. It asks for a link at [ptpge.org/adopt](/adopt/#organization-members); the link goes to an address on the organization's own domain and works for one day. It opens the list of print shops in the register, and the members are ticked. There is no account and no password: the rule is the one the claim rests on.A print shop that is listed shows as a confirmed member when its own declaration states the membership too. Listing alone confirms nothing. Only print shops whose identity has been reviewed can be listed.In the short form, a global or international organization now chooses «Global or international — no country» instead of leaving the country empty.
+
+- `https://ptpge.org/adopt/#organization-members`
+
 ## 2026-12-05
+
+### Policy: An organization can claim its identity without publishing a file
+
+A network or an association has the smallest document of all: who it is and who its members are. Many cannot put a file on their own website. For them there is now a short way on [ptpge.org/adopt](/adopt/#organization-short): choose the organization, confirm from an e-mail address on its domain, and ptpge.org writes the organization document and keeps it. A logo can be given as an address or uploaded.The rule is the same. The claim rests on a mailbox on the organization's domain (`mailbox-on-domain`), the document is checked like every other, and a new entry is reviewed by the steward before it is in a release. An entry the register already had is claimed as it stands. The member list starts empty.This is an exception, and it is for organizations only. The register stores the identity and the pointer to a document on the company's own domain. What a print shop or a maker declares is its own content and is never kept here. An organization that later publishes the document itself claims once more, and the copy on ptpge.org is removed.
+
+- `https://ptpge.org/adopt/#organization-short`
 
 ### Policy: Admission to the registers: the rule admits, the steward reviews
 
