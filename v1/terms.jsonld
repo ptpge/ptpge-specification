@@ -18294,7 +18294,7 @@
         "hi": "सेटअप मॉडल"
       },
       "definition": {
-        "en": "Setup Models describe the structural topology of a printed product — how the substrate sheets are organised, and what addressable Surfaces each side of each sheet maps to. Three families cover the entire product spectrum: Flat Sheet (single sheet, 2 surfaces), Folded Sheet (single sheet with folds creating multiple panels grouped in 2 surfaces — outside/inside), and Multi-page (multiple sheets bound together, with surfaces for cover and interior). Each Setup Model is referenced by Product Templates via `ptpge:setupModel`. Each Surface in a Setup Model has its own Print Layer Stack (Color Layer → Embellishment → Surface Finish) configured independently.",
+        "en": "Setup Models describe the structural topology of a printed product — how the substrate sheets are organized, and what addressable Surfaces each side of each sheet maps to. Three families cover the entire product spectrum: Flat Sheet (single sheet, 2 surfaces), Folded Sheet (single sheet with folds creating multiple panels grouped in 2 surfaces — outside/inside), and Multi-page (multiple sheets bound together, with surfaces for cover and interior). Each Setup Model is referenced by Product Templates via `ptpge:setupModel`. Each Surface in a Setup Model has its own Print Layer Stack (Color Layer → Embellishment → Surface Finish) configured independently.",
         "nb": "Oppsett-modeller beskriver den strukturelle topologien til et trykkprodukt — hvordan substrate-arkene er organisert, og hvilke adresserbare Surfaces hver side av hvert ark mapper til. Tre familier dekker hele produktspekteret: Flat Sheet (ett ark, 2 surfaces), Folded Sheet (ett ark med brett som lager flere paneler gruppert i 2 surfaces — outside/inside), og Multi-page (flere ark bundet sammen, med surfaces for cover og interior). Hver Setup Model refereres av Product Templates via `ptpge:setupModel`. Hver Surface i en Setup Model har sin egen trykklags-stack (Color Layer → Embellishment → Surface Finish) konfigurert uavhengig.",
         "de": "Setup-Modelle beschreiben die strukturelle Topologie eines Druckprodukts — wie die Substratbogen organisiert sind und welche adressierbaren Surfaces jede Seite jedes Bogens zuordnet. Drei Familien decken das gesamte Produktspektrum ab: Flat Sheet (ein Bogen, 2 Surfaces), Folded Sheet (ein Bogen mit Falzungen, die mehrere Paneele in 2 Surfaces gruppieren — außen/innen), und Multi-page (mehrere Bogen zusammengebunden, mit Surfaces für Cover und Inneres).",
         "ja": "セットアップモデルは印刷物の構造的トポロジを定義する——基材シートがどのように構成され、各シートの各面がどの addressable Surface にマッピングされるかを示す。3つのファミリで製品全体をカバーする：Flat Sheet（1枚、2 surfaces）、Folded Sheet（折りにより複数パネルを2つの surfaces——outside / inside——にグループ化した1枚）、Multi-page（複数シートを綴じ合わせ、cover と interior に surfaces を持つ）。各 Setup Model は Product Templates から `ptpge:setupModel` を通じて参照される。各 Surface は独立して構成される Print Layer Stack（Color Layer → Embellishment → Surface Finish）を持つ。",
@@ -18335,7 +18335,7 @@
         "https://ptpge.org/v1/printing/configurations/setup-models/display-system"
       ],
       "created": "2026-05-19T13:00:00Z",
-      "modified": "2026-09-23T06:34:00Z",
+      "modified": "2026-12-06T17:00:00Z",
       "license": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
@@ -18565,7 +18565,7 @@
         ]
       },
       "definition": {
-        "en": "A printed product consisting of a single physical sheet folded one or more times to create multiple visual panels organised into two surfaces — Outside (one side of the unfolded sheet, visible when the leaflet is closed) and Inside (the other side, visible when opened). Each surface is independently configurable with its own Print Layer Stack (Color Layer → Embellishment → Surface Finish). Used for leaflets, single/tri/accordion-fold brochures, and gate-fold marketing materials. Each variant under this family defines its specific panel count and fold geometry.",
+        "en": "A printed product consisting of a single physical sheet folded one or more times to create multiple visual panels organized into two surfaces — Outside (one side of the unfolded sheet, visible when the leaflet is closed) and Inside (the other side, visible when opened). Each surface is independently configurable with its own Print Layer Stack (Color Layer → Embellishment → Surface Finish). Used for leaflets, single/tri/accordion-fold brochures, and gate-fold marketing materials. Each variant under this family defines its specific panel count and fold geometry.",
         "nb": "Et trykkprodukt som består av ett enkelt fysisk ark brettet en eller flere ganger for å lage flere visuelle paneler organisert i to surfaces — Outside (én side av det ubrettede arket, synlig når leaflet er lukket) og Inside (den andre siden, synlig når åpnet). Hver surface konfigureres uavhengig med sin egen trykklags-stack (Color Layer → Embellishment → Surface Finish). Brukes for leaflets, single/tri/accordion-fold brosjyrer, og gate-fold markedsmateriell. Hver variant under denne familien definerer sitt spesifikke panel-antall og brett-geometri.",
         "de": "Ein Druckprodukt aus einem einzelnen physischen Bogen, der einmal oder mehrmals gefalzt wird, um mehrere visuelle Paneele zu erzeugen, organisiert in zwei Surfaces — Außen (eine Seite des ungefalzten Bogens, sichtbar bei geschlossenem Leaflet) und Innen (die andere Seite, sichtbar beim Öffnen). Jede Surface ist unabhängig konfigurierbar mit eigenem Druckschichten-Stack.",
         "ja": "Folded Sheet Setupは、折りによって複数のパネルに分割された単一の基材シートで構成される印刷物のトポロジを記述する。十三の派生があり、折りパターンの全空間（シングルフォールド、トライフォールド、Zフォールド、ゲートフォールドとそのバリエーション、アコーディオン、ロールフォールド、クロスフォールドなど）をカバーする。すべて2つのSurface（outside / inside）にグループ化される。",
@@ -18602,7 +18602,7 @@
         "hi": "तेरह सेटअप मॉडल पूरे फ़ोल्डेड-शीट बनावट-दायरे को कवर करते हैं, printing/completions/finishing/folding/ की संगत फ़ोल्डिंग क्रियाओं से मेल खाते हुए। सतह संरचना भिन्न है: 4 पैनल (सिंगल-फ़ोल्ड), 6 पैनल (ट्राई-फ़ोल्ड, Z-फ़ोल्ड, गेट-फ़ोल्ड वेरिएंट, ट्राई-फ़ोल्ड स्टैंड), 8 पैनल (डबल-क्लोज़्ड-गेट-फ़ोल्ड, डबल-पैरलल-फ़ोल्ड, क्रॉस-फ़ोल्ड, रोल-फ़ोल्ड), 12 पैनल (क्रॉस-ट्राई-फ़ोल्ड) और परिवर्तनशील संख्या (अकॉर्डियन-फ़ोल्ड)।"
       },
       "created": "2026-05-19T13:00:00Z",
-      "modified": "2026-09-23T06:34:00Z",
+      "modified": "2026-12-06T17:00:00Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "semanticSource": [
         {
@@ -18822,7 +18822,7 @@
         "hi": "बंद गेट-फ़ोल्ड सेटअप"
       },
       "definition": {
-        "en": "A gate-fold variant where the two outer panels (gates) fold inward to meet exactly at the center, fully closing the inside content. Produces 6 panels organised into 2 surfaces: Outside (the two gates, left and right) and Inside (the full three-panel spread revealed when the gates open). The 'standard' gate-fold; used for premium brochures, art portfolios, and reveal-style marketing pieces.",
+        "en": "A gate-fold variant where the two outer panels (gates) fold inward to meet exactly at the center, fully closing the inside content. Produces 6 panels organized into 2 surfaces: Outside (the two gates, left and right) and Inside (the full three-panel spread revealed when the gates open). The 'standard' gate-fold; used for premium brochures, art portfolios, and reveal-style marketing pieces.",
         "nb": "En gate-fold variant der de to ytre panelene (gates) brettes innover for å møtes nøyaktig ved midten, og fullstendig lukker innsides-innholdet. Produserer 6 paneler organisert i 2 surfaces: Outside (de to gates, venstre og høyre) og Inside (det fulle tre-panels oppslaget som avsløres når gates åpnes).",
         "de": "Eine Altarfalz-Variante, bei der die beiden äußeren Paneele (Flügel) nach innen gefaltet werden, um sich genau in der Mitte zu treffen.",
         "ja": "2つの外側パネル（扉）が内側に折られ、中央でぴったり合わさって内側のコンテンツを完全に閉じる観音折りのバリエーション。6パネルが2つの面に編成される：Outside（左右2枚の扉）と Inside（扉を開くと現れる3パネルの見開き全面）。「標準的な」観音折りで、プレミアムパンフレット、アートポートフォリオ、開いて見せる型のマーケティング資料に使われる。",
@@ -18904,7 +18904,7 @@
         }
       ],
       "created": "2026-05-20T10:00:00Z",
-      "modified": "2026-09-23T06:34:00Z",
+      "modified": "2026-12-06T17:00:00Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "semanticSource": [
         {
@@ -19026,7 +19026,7 @@
         "hi": "क्रॉस फ़ोल्ड सेटअप"
       },
       "definition": {
-        "en": "A folded sheet setup with one horizontal fold and one vertical fold (perpendicular to each other), producing 8 panels in a 2×2 grid layout organised into 2 surfaces: Outside (4 quadrants) and Inside (4 quadrants). Each quadrant is roughly square. Used for maps, posters that compact into pocket size, and tablet-format brochures.",
+        "en": "A folded sheet setup with one horizontal fold and one vertical fold (perpendicular to each other), producing 8 panels in a 2×2 grid layout organized into 2 surfaces: Outside (4 quadrants) and Inside (4 quadrants). Each quadrant is roughly square. Used for maps, posters that compact into pocket size, and tablet-format brochures.",
         "nb": "Et brettet ark-oppsett med ett horisontalt brett og ett vertikalt brett (vinkelrett på hverandre), som produserer 8 paneler i en 2×2 rutenettlayout organisert i 2 surfaces: Outside (4 kvadranter) og Inside (4 kvadranter). Hver kvadrant er omtrent kvadratisk. Brukes for kart, plakater som komprimerer til lommestørrelse, og nettbrett-format brosjyrer.",
         "de": "Ein Falzbogen-Setup mit einer horizontalen und einer vertikalen Falzung (senkrecht zueinander), das 8 Paneele in einem 2×2-Raster erzeugt.",
         "ja": "水平方向1本と垂直方向1本（互いに直交）の折りを持つセットアップ。2×2グリッドの8パネルが2つの面 — Outside（4区画）と Inside（4区画） — に編成される。各区画はほぼ正方形。地図、ポケットサイズに畳めるポスター、タブレット判のパンフレットに使われる。",
@@ -19132,7 +19132,7 @@
         }
       ],
       "created": "2026-05-20T10:00:00Z",
-      "modified": "2026-09-23T06:34:00Z",
+      "modified": "2026-12-06T17:00:00Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "semanticSource": [
         {
@@ -19236,7 +19236,7 @@
         "hi": "क्रॉस ट्राई-फ़ोल्ड सेटअप"
       },
       "definition": {
-        "en": "A combination setup with a tri-fold (3 parallel folds) plus an additional perpendicular fold, producing 12 panels organised into 2 surfaces: Outside (6 panels — 2 rows × 3 columns) and Inside (6 panels — 2 rows × 3 columns). Used for compact maps, multi-tier marketing materials, and tabletop reveal pieces where dense layered content is required.",
+        "en": "A combination setup with a tri-fold (3 parallel folds) plus an additional perpendicular fold, producing 12 panels organized into 2 surfaces: Outside (6 panels — 2 rows × 3 columns) and Inside (6 panels — 2 rows × 3 columns). Used for compact maps, multi-tier marketing materials, and tabletop reveal pieces where dense layered content is required.",
         "nb": "En kombinasjons-oppsett med en tri-fold (3 parallelle brett) pluss en ekstra vinkelrett brett, som produserer 12 paneler organisert i 2 surfaces: Outside (6 paneler — 2 rader × 3 kolonner) og Inside (6 paneler — 2 rader × 3 kolonner). Brukes for kompakte kart, flertrinns markedsmateriell, og bord-display avsløringsstykker.",
         "de": "Eine Kombination aus Wickelfalz (3 parallele Falzungen) und einer zusätzlichen senkrechten Falzung.",
         "ja": "三つ折り（3本の平行折り）に直交する折りを1本加えた複合セットアップ。12パネルが2面 — Outside（6パネル：2行×3列）と Inside（6パネル：2行×3列） — に編成される。コンパクトな地図、多層のマーケティング資料、密度の高い層状コンテンツが必要な卓上リビール資料に使われる。",
@@ -19374,7 +19374,7 @@
         }
       ],
       "created": "2026-05-20T10:00:00Z",
-      "modified": "2026-09-23T06:34:00Z",
+      "modified": "2026-12-06T17:00:00Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "semanticSource": [
         {
@@ -19696,7 +19696,7 @@
         "hi": "डबल पैरलल फ़ोल्ड सेटअप"
       },
       "definition": {
-        "en": "A folded sheet setup with two parallel folds in the same direction, producing 8 panels (4 panels per side) in a stacked configuration organised into 2 surfaces: Outside and Inside (each with 4 panels). Each panel is half the width of the previous. Used for compact informational brochures, technical reference sheets, and pharmaceutical inserts where dense content needs orderly multi-panel layout.",
+        "en": "A folded sheet setup with two parallel folds in the same direction, producing 8 panels (4 panels per side) in a stacked configuration organized into 2 surfaces: Outside and Inside (each with 4 panels). Each panel is half the width of the previous. Used for compact informational brochures, technical reference sheets, and pharmaceutical inserts where dense content needs orderly multi-panel layout.",
         "nb": "Et brettet ark-oppsett med to parallelle brett i samme retning, som produserer 8 paneler (4 paneler per side) i en stablet konfigurasjon organisert i 2 surfaces: Outside og Inside (hver med 4 paneler). Hvert panel er halvparten av bredden til det forrige.",
         "de": "Ein Falzbogen-Setup mit zwei parallelen Falzungen in dieselbe Richtung, das 8 Paneele (4 pro Seite) in einer gestapelten Konfiguration erzeugt.",
         "ja": "同一方向に2本の平行折りを持つ折り加工セットアップ。積み重なる形で8パネル（片面4パネル）が生じ、Outside と Inside の2面（各4パネル）に編成される。各パネルの幅は前のパネルの半分。コンパクトな情報パンフレット、技術リファレンスシート、医薬品添付文書など、密な内容を整然と多パネルに配置する用途に使われる。",
@@ -19802,7 +19802,7 @@
         }
       ],
       "created": "2026-05-20T10:00:00Z",
-      "modified": "2026-09-23T06:34:00Z",
+      "modified": "2026-12-06T17:00:00Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "semanticSource": [
         {
@@ -19926,7 +19926,7 @@
         "hi": "गेट-फ़ोल्ड सेटअप"
       },
       "definition": {
-        "en": "A folded sheet setup where two outer panels (gates) fold inward to meet in the center, producing 6 panels organised into 2 surfaces: Outside (the two gates, plus the visible back-of-gates strip — left, right) and Inside (the center spread plus the inside-faces of the gates — left, middle, right). When closed, the two gates meet at the center; when opened, a wide three-panel inside spread is revealed. Used for premium brochures, art portfolios, invitations, and reveal-style marketing pieces.",
+        "en": "A folded sheet setup where two outer panels (gates) fold inward to meet in the center, producing 6 panels organized into 2 surfaces: Outside (the two gates, plus the visible back-of-gates strip — left, right) and Inside (the center spread plus the inside-faces of the gates — left, middle, right). When closed, the two gates meet at the center; when opened, a wide three-panel inside spread is revealed. Used for premium brochures, art portfolios, invitations, and reveal-style marketing pieces.",
         "nb": "Et brettet ark-oppsett der to ytre paneler (gates) brettes innover mot midten, som produserer 6 paneler organisert i 2 surfaces: Outside (de to gates — venstre, høyre) og Inside (sentralt oppslag pluss innsiden av gates — venstre, midt, høyre). Når lukket møtes de to gates ved midten; når åpnet, vises et bredt tre-panels innsides-oppslag. Brukes for premium-brosjyrer, kunstporteføljer, invitasjoner, og avsløringsstil-markedsføring.",
         "de": "Ein Falzbogen-Setup, bei dem zwei äußere Paneele (Flügel) nach innen zur Mitte gefaltet werden und 6 Paneele in 2 Surfaces erzeugen: Außen (die beiden Flügel — links, rechts) und Innen (die zentrale Doppelseite plus die Innenseiten der Flügel — links, Mitte, rechts). Verwendet für Premium-Broschüren, Kunstmappen, Einladungen und Reveal-Marketingstücke.",
         "ja": "2つの外側パネル（扉）が内側に折られて中央で合わさるセットアップ。6パネルが2面に編成される：Outside（2枚の扉と、扉の裏の見える帯 — 左・右）と Inside（中央見開きと扉の内側の面 — 左・中・右）。閉じると2枚の扉が中央で合わさり、開くと幅広の3パネル見開きが現れる。プレミアムパンフレット、アートポートフォリオ、招待状、リビール型マーケティング資料に使われる。",
@@ -20008,7 +20008,7 @@
         }
       ],
       "created": "2026-05-20T10:00:00Z",
-      "modified": "2026-09-23T06:34:00Z",
+      "modified": "2026-12-06T17:00:00Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "semanticSource": [
         {
@@ -20130,7 +20130,7 @@
         "hi": "खुला गेट-फ़ोल्ड सेटअप"
       },
       "definition": {
-        "en": "A gate-fold variant where the two outer panels (gates) fold inward but do not meet at the center, leaving a visible strip between them when closed. Produces 6 panels organised into 2 surfaces: Outside (the two gates plus the visible center strip) and Inside (the full three-panel inside spread when opened). Used for partial-reveal brochures, layered marketing pieces, and architectural-style presentations.",
+        "en": "A gate-fold variant where the two outer panels (gates) fold inward but do not meet at the center, leaving a visible strip between them when closed. Produces 6 panels organized into 2 surfaces: Outside (the two gates plus the visible center strip) and Inside (the full three-panel inside spread when opened). Used for partial-reveal brochures, layered marketing pieces, and architectural-style presentations.",
         "nb": "En gate-fold variant der de to ytre panelene (gates) brettes innover, men ikke møtes ved midten — etterlater en synlig stripe imellom når lukket. Produserer 6 paneler organisert i 2 surfaces: Outside (de to gates pluss den synlige sentrale stripen) og Inside (det fulle tre-panels innsides-oppslaget når åpnet).",
         "de": "Eine Altarfalz-Variante, bei der die beiden äußeren Paneele (Flügel) nach innen gefaltet werden, sich aber nicht in der Mitte treffen.",
         "ja": "2つの外側パネル（扉）を内側に折るが中央では合わさらず、閉じた状態で間に帯が見える観音折りのバリエーション。6パネルが2面に編成される：Outside（2枚の扉と見える中央帯）と Inside（開いたときの3パネル見開き全面）。部分リビールのパンフレット、層状のマーケティング資料、建築系のプレゼンテーションに使われる。",
@@ -20220,7 +20220,7 @@
         }
       ],
       "created": "2026-05-20T10:00:00Z",
-      "modified": "2026-09-23T06:34:00Z",
+      "modified": "2026-12-06T17:00:00Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "semanticSource": [
         {
@@ -20596,7 +20596,7 @@
         "hi": "सिंगल-फ़ोल्ड सेटअप"
       },
       "definition": {
-        "en": "A single sheet folded once to create 4 visual panels organised into 2 surfaces: Outside (one side of the substrate, visible when the leaflet is closed — left, right panels) and Inside (the other side, visible when opened — left, right panels). Each surface is independently configurable with its own Print Layer Stack (Color Layer → Embellishment → Surface Finish). The fold may run vertically (portrait leaflet) or horizontally. Used for leaflets, simple brochures, restaurant menus, and event programmes.",
+        "en": "A single sheet folded once to create 4 visual panels organized into 2 surfaces: Outside (one side of the substrate, visible when the leaflet is closed — left, right panels) and Inside (the other side, visible when opened — left, right panels). Each surface is independently configurable with its own Print Layer Stack (Color Layer → Embellishment → Surface Finish). The fold may run vertically (portrait leaflet) or horizontally. Used for leaflets, simple brochures, restaurant menus, and event programs.",
         "nb": "Ett ark brettet én gang for å lage 4 visuelle paneler organisert i 2 surfaces: Outside (én side av substratet, synlig når leaflet er lukket — venstre, høyre paneler) og Inside (den andre siden, synlig når åpnet — venstre, høyre paneler). Hver surface konfigureres uavhengig med sin egen trykklags-stack (Color Layer → Embellishment → Surface Finish). Bretten kan gå vertikalt (portrait-leaflet) eller horisontalt. Brukes for leaflets, enkle brosjyrer, restaurantmenyer og arrangement-programmer.",
         "de": "Ein einzelner Bogen, einmal gefalzt, um 4 visuelle Paneele zu erzeugen, organisiert in 2 Surfaces: Außen (eine Seite des Substrats, sichtbar bei geschlossenem Leaflet — links, rechts) und Innen (die andere Seite, sichtbar beim Öffnen — links, rechts). Jede Surface ist unabhängig konfigurierbar mit eigenem Druckschichten-Stack.",
         "ja": "1枚の用紙を1回折って4つの視覚パネルを作るセットアップ。2面に編成される：Outside（基材の一方の側。閉じた状態で見える — 左・右パネル）と Inside（もう一方の側。開くと見える — 左・右パネル）。各面は独自の Print Layer Stack（カラーレイヤー → 加飾 → 表面加工）で独立に構成できる。折りは縦（縦型リーフレット）でも横でもよい。リーフレット、簡易パンフレット、レストランのメニュー、イベントプログラムに使われる。",
@@ -20675,7 +20675,7 @@
         "hi": "उत्पाद मॉडल v1.0 (2026-05-20) में single-fold-4-panel से नाम बदला गया। नया नाम संगत फ़ोल्डिंग पद (`printing/completions/finishing/folding/single-fold`) और सेटअप मॉडल नामकरण परंपरा से मेल खाता है, जहाँ पैनल संख्या URI का हिस्सा नहीं बल्कि अंतर्निहित मेटाडेटा है।"
       },
       "created": "2026-05-19T13:00:00Z",
-      "modified": "2026-09-23T06:34:00Z",
+      "modified": "2026-12-06T17:00:00Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "altLabels": {
         "nl": [
@@ -20793,7 +20793,7 @@
         "hi": "ट्राई-फ़ोल्ड स्टैंड सेटअप"
       },
       "definition": {
-        "en": "A tri-fold setup with an additional structural fold creating a free-standing tent/display configuration. Produces 6 visual panels organised into 2 surfaces: Outside and Inside (each with 3 panels — left, middle, right). The structural fold (typically at the base) enables the piece to stand upright on a flat surface without external support, making it suitable for table-top displays at trade shows, restaurant table cards, and point-of-sale promotional pieces. Each surface is independently configurable; the structural fold geometry is intrinsic to the Setup Model.",
+        "en": "A tri-fold setup with an additional structural fold creating a free-standing tent/display configuration. Produces 6 visual panels organized into 2 surfaces: Outside and Inside (each with 3 panels — left, middle, right). The structural fold (typically at the base) enables the piece to stand upright on a flat surface without external support, making it suitable for table-top displays at trade shows, restaurant table cards, and point-of-sale promotional pieces. Each surface is independently configurable; the structural fold geometry is intrinsic to the Setup Model.",
         "nb": "Et tri-fold-oppsett med en ekstra strukturell brett som lager en frittstående telt/display-konfigurasjon. Produserer 6 visuelle paneler organisert i 2 surfaces: Outside og Inside (hver med 3 paneler — venstre, midt, høyre). Den strukturelle bretten (typisk i basen) lar produktet stå oppreist på en flat overflate uten ekstern støtte, noe som gjør den egnet for bord-displayer på messer, restaurant-bordskort, og point-of-sale-markedsføringsmateriale.",
         "de": "Ein Wickelfalz-Setup mit einem zusätzlichen Strukturfalz, der eine frei stehende Zelt-/Display-Konfiguration erzeugt. Produziert 6 visuelle Paneele in 2 Surfaces: Außen und Innen (jeweils 3 Paneele — links, Mitte, rechts). Der Strukturfalz (typischerweise an der Basis) ermöglicht es dem Stück, ohne externe Unterstützung aufrecht auf einer flachen Oberfläche zu stehen.",
         "ja": "三つ折りに構造用の折りを加え、自立するテント／ディスプレイ形状にしたセットアップ。6つの視覚パネルが2面 — Outside と Inside（各3パネル：左・中・右） — に編成される。構造折り（通常は底部）により、外部支持なしで平面上に自立でき、展示会の卓上ディスプレイ、レストランのテーブルカード、POP販促物に適する。各面は独立に構成でき、構造折りの形状は Setup Model に内在する。",
@@ -20883,12 +20883,12 @@
         }
       ],
       "scopeNote": {
-        "en": "The structural stand-fold differentiates this Setup Model from tri-fold. While the Surface structure is identical, fulfilment (typically `flat` for shipping, deployed `standing` for use) and supportsFoldDirection (constrained to stand-compatible directions) differ.",
+        "en": "The structural stand-fold differentiates this Setup Model from tri-fold. While the Surface structure is identical, fulfillment (typically `flat` for shipping, deployed `standing` for use) and supportsFoldDirection (constrained to stand-compatible directions) differ.",
         "pt": "A dobra estrutural de apoio diferencia este Modelo de Montagem do tríptico. Embora a estrutura de faces seja idêntica, o atendimento (normalmente `flat` para envio, `standing` em uso) e o supportsFoldDirection (restrito a direções compatíveis com o apoio) diferem.",
         "hi": "संरचनात्मक स्टैंड-फ़ोल्ड इस सेटअप मॉडल को ट्राई-फ़ोल्ड से अलग करता है। सतह संरचना एक जैसी होने पर भी फ़ुलफ़िलमेंट (शिपिंग के लिए आमतौर पर `flat`, उपयोग में `standing`) और supportsFoldDirection (स्टैंड-संगत दिशाओं तक सीमित) भिन्न हैं।"
       },
       "created": "2026-05-20T10:00:00Z",
-      "modified": "2026-09-23T06:34:00Z",
+      "modified": "2026-12-06T17:00:00Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "semanticSource": [
         {
@@ -20977,7 +20977,7 @@
         "hi": "ट्राई-फ़ोल्ड सेटअप"
       },
       "definition": {
-        "en": "A multi-panel folded sheet setup with two parallel folds, producing 6 visual panels organised into 2 surfaces: Outside (one side of the unfolded sheet, visible when the leaflet is closed — left, middle, right panels) and Inside (the other side, visible when fully opened — left, middle, right panels). The right panel folds inward first, then the left panel folds over it. Each surface is independently configurable with its own Print Layer Stack (Color Layer → Embellishment → Surface Finish). Used for tri-fold brochures, restaurant menus, mailers, and event programmes.",
+        "en": "A multi-panel folded sheet setup with two parallel folds, producing 6 visual panels organized into 2 surfaces: Outside (one side of the unfolded sheet, visible when the leaflet is closed — left, middle, right panels) and Inside (the other side, visible when fully opened — left, middle, right panels). The right panel folds inward first, then the left panel folds over it. Each surface is independently configurable with its own Print Layer Stack (Color Layer → Embellishment → Surface Finish). Used for tri-fold brochures, restaurant menus, mailers, and event programs.",
         "nb": "Et flerpanels brettet ark-oppsett med to parallelle brett, som lager 6 visuelle paneler organisert i 2 surfaces: Outside (én side av det ubrettede arket, synlig når leaflet er lukket — venstre, midt, høyre paneler) og Inside (den andre siden, synlig når åpnet — venstre, midt, høyre paneler). Høyre panel brettes inn først, deretter brettes venstre panel over. Hver surface konfigureres uavhengig med sin egen trykklags-stack. Brukes for tri-fold brosjyrer, restaurantmenyer, mailere og arrangement-programmer.",
         "de": "Ein mehrpaneeliges Falzbogen-Setup mit zwei parallelen Falzungen, das 6 visuelle Paneele in 2 Surfaces erzeugt: Außen (eine Seite des ungefalzten Bogens, sichtbar bei geschlossenem Leaflet — links, Mitte, rechts) und Innen (die andere Seite, sichtbar beim Öffnen — links, Mitte, rechts). Das rechte Paneel wird zuerst nach innen gefaltet, dann das linke darüber. Jede Surface ist unabhängig konfigurierbar mit eigenem Druckschichten-Stack.",
         "ja": "2本の平行折りを持つ多パネルの折り加工セットアップ。6つの視覚パネルが2面に編成される：Outside（展開した用紙の一方の側。閉じた状態で見える — 左・中・右パネル）と Inside（もう一方の側。完全に開くと見える — 左・中・右パネル）。まず右パネルを内側に折り、その上に左パネルを折り重ねる。各面は独自の Print Layer Stack（カラーレイヤー → 加飾 → 表面加工）で独立に構成できる。三つ折りパンフレット、レストランのメニュー、DM、イベントプログラムに使われる。",
@@ -21067,7 +21067,7 @@
         }
       ],
       "created": "2026-05-20T10:00:00Z",
-      "modified": "2026-10-11T10:40:00Z",
+      "modified": "2026-12-06T17:00:00Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "altLabels": {
         "nl": [
@@ -21200,7 +21200,7 @@
         "hi": "Z-फ़ोल्ड सेटअप"
       },
       "definition": {
-        "en": "A multi-panel folded sheet setup with two parallel folds in alternating directions, producing 6 visual panels in a Z (zig-zag) shape, organised into 2 surfaces: Outside and Inside (each with 3 panels — left, middle, right). Unlike tri-fold where panels fold inward over each other, z-fold panels alternate fold directions, creating an accordion-like Z shape when partially opened. Each surface is independently configurable. Used for direct mail, technical brochures, instruction leaflets, and step-by-step guides where each panel must be visible without unfolding others.",
+        "en": "A multi-panel folded sheet setup with two parallel folds in alternating directions, producing 6 visual panels in a Z (zig-zag) shape, organized into 2 surfaces: Outside and Inside (each with 3 panels — left, middle, right). Unlike tri-fold where panels fold inward over each other, z-fold panels alternate fold directions, creating an accordion-like Z shape when partially opened. Each surface is independently configurable. Used for direct mail, technical brochures, instruction leaflets, and step-by-step guides where each panel must be visible without unfolding others.",
         "nb": "Et flerpanels brettet ark-oppsett med to parallelle brett i vekslende retninger, som lager 6 visuelle paneler i Z-form, organisert i 2 surfaces: Outside og Inside (hver med 3 paneler — venstre, midt, høyre). I motsetning til tri-fold der paneler brettes innover hverandre, veksler z-fold brett-retning og lager en trekkspill-aktig Z-form. Hver surface konfigureres uavhengig. Brukes for direkte post, tekniske brosjyrer, instruksjons-leaflets og steg-for-steg-guider.",
         "de": "Ein mehrpaneeliges Falzbogen-Setup mit zwei parallelen Falzungen in wechselnden Richtungen, das 6 visuelle Paneele in Z-Form (Zickzack) erzeugt, organisiert in 2 Surfaces: Außen und Innen (jeweils 3 Paneele — links, Mitte, rechts). Im Gegensatz zum Wickelfalz, wo die Paneele übereinander gefaltet werden, wechseln beim Zickzackfalz die Faltrichtungen ab. Jede Surface ist unabhängig konfigurierbar.",
         "ja": "交互方向の2本の平行折りを持つ多パネルセットアップ。Z（ジグザグ）形の6つの視覚パネルが2面 — Outside と Inside（各3パネル：左・中・右） — に編成される。パネルを内側に折り重ねる三つ折りと異なり、Z折りは折り方向が交互で、途中まで開くと蛇腹のような Z 形になる。各面は独立に構成できる。DM、技術パンフレット、取扱説明リーフレット、他のパネルを開かずに各パネルが見える必要のあるステップガイドに使われる。",
@@ -21290,7 +21290,7 @@
         }
       ],
       "created": "2026-05-20T10:00:00Z",
-      "modified": "2026-09-23T06:34:00Z",
+      "modified": "2026-12-06T17:00:00Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "altLabels": {
         "nl": [
@@ -33568,7 +33568,7 @@
       "group": "standards",
       "broader": "https://ptpge.org/v1/printing/standards/color-systems",
       "created": "2026-06-18T10:00:07Z",
-      "modified": "2026-12-06T16:30:00Z",
+      "modified": "2026-12-06T17:00:00Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "notation": "P:ST-CSY-CPRF",
       "creator": "https://ptpge.org/contributors/ptpge",
@@ -33577,7 +33577,7 @@
         "https://ptpge.org/v1/printing/standards/color-systems/color-profiles/device-profiles"
       ],
       "definition": {
-        "en": "Color profiles and characterisation data used in colour-managed reproduction.",
+        "en": "Color profiles and characterization data used in color-managed reproduction.",
         "nb": "Fargeprofiler og karakteriseringsdata brukt i fargestyrt reproduksjon.",
         "de": "Farbprofile und Charakterisierungsdaten für die farbgemanagte Reproduktion.",
         "es": "Perfiles de color y datos de caracterización usados en la reproducción con gestión de color.",
@@ -33644,13 +33644,13 @@
       "group": "standards",
       "broader": "https://ptpge.org/v1/printing/standards/color-systems/color-profiles",
       "created": "2026-06-18T10:00:07Z",
-      "modified": "2026-12-06T16:30:00Z",
+      "modified": "2026-12-06T17:00:00Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "notation": "P:ST§DEVICE-PROFILES",
       "creator": "https://ptpge.org/contributors/ptpge",
       "elementType": "reference",
       "definition": {
-        "en": "Device-specific color profiles characterising a particular printer/press/paper combination.",
+        "en": "Device-specific color profiles characterizing a particular printer/press/paper combination.",
         "nb": "Enhetsspesifikke fargeprofiler som karakteriserer en bestemt printer/presse/papir-kombinasjon.",
         "de": "Gerätespezifische Farbprofile, die eine bestimmte Drucker-/Maschinen-/Papier-Kombination charakterisieren.",
         "es": "Perfiles de color específicos de dispositivo que caracterizan una combinación concreta de impresora/prensa/papel.",
@@ -33706,13 +33706,13 @@
       "group": "standards",
       "broader": "https://ptpge.org/v1/printing/standards/color-systems/color-profiles",
       "created": "2026-06-18T10:00:07Z",
-      "modified": "2026-12-06T16:30:00Z",
+      "modified": "2026-12-06T17:00:00Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "notation": "P:ST§ICC-PROFILES",
       "creator": "https://ptpge.org/contributors/ptpge",
       "elementType": "reference",
       "definition": {
-        "en": "ICC color profiles (ICC.1) characterising device/condition color for managed workflows.",
+        "en": "ICC color profiles (ICC.1) characterizing device/condition color for managed workflows.",
         "nb": "ICC-fargeprofiler (ICC.1) som karakteriserer enhets-/betingelsesfarge for fargestyrte arbeidsflyter.",
         "de": "ICC-Farbprofile (ICC.1), die Geräte-/Bedingungsfarbe für farbgemanagte Workflows charakterisieren.",
         "es": "Perfiles de color ICC (ICC.1) que caracterizan el color de dispositivo/condición para flujos con gestión de color.",
@@ -39444,10 +39444,10 @@
       "notation": "P:ST§PACKAGING-AND-PACKAGING-WASTE-REGULATION",
       "broader": "https://ptpge.org/v1/printing/standards/regulations",
       "created": "2026-10-23T00:00:00Z",
-      "modified": "2026-10-23T00:00:00Z",
+      "modified": "2026-12-06T17:00:00Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "definition": {
-        "en": "EU Regulation (EU) 2025/40 on packaging and packaging waste — in force 11 February 2025, applicable from 12 August 2026, replacing Directive 94/62/EC. One directly applicable regime for all packaging placed on the EU market: design for recycling, recycled-content minimums, reuse formats, harmonised marking of material composition and sorting, and restrictions on substances of concern. Referenced here as the regulatory anchor for printed packaging — the material, recyclability and marking facts a packaging configuration must be able to state. PTPGE terms supply the print-domain semantics; the regulation defines what must be true.",
+        "en": "EU Regulation (EU) 2025/40 on packaging and packaging waste — in force 11 February 2025, applicable from 12 August 2026, replacing Directive 94/62/EC. One directly applicable regime for all packaging placed on the EU market: design for recycling, recycled-content minimums, reuse formats, harmonized marking of material composition and sorting, and restrictions on substances of concern. Referenced here as the regulatory anchor for printed packaging — the material, recyclability and marking facts a packaging configuration must be able to state. PTPGE terms supply the print-domain semantics; the regulation defines what must be true.",
         "nb": "EU-forordning (EU) 2025/40 om emballasje og emballasjeavfall — i kraft 11. februar 2025, gjeldende fra 12. august 2026, erstatter direktiv 94/62/EF. Ett direkte gjeldende regelverk for all emballasje på EU-markedet: design for gjenvinning, minimumsandel resirkulert materiale, ombruksformater, harmonisert merking av materialsammensetning og sortering, og begrensninger på problematiske stoffer. Referert her som det regulatoriske ankeret for trykt emballasje — de material-, gjenvinnings- og merkefakta en emballasjekonfigurasjon må kunne uttrykke. PTPGE-termene leverer trykkfagets semantikk; forordningen bestemmer hva som må være sant.",
         "de": "EU-Verordnung (EU) 2025/40 über Verpackungen und Verpackungsabfälle — in Kraft seit 11. Februar 2025, anwendbar ab 12. August 2026, ersetzt die Richtlinie 94/62/EG. Ein unmittelbar geltendes Regime für alle auf dem EU-Markt bereitgestellten Verpackungen: recyclinggerechtes Design, Mindestrezyklatanteile, Mehrwegformate, harmonisierte Kennzeichnung von Materialzusammensetzung und Sortierung sowie Beschränkungen besorgniserregender Stoffe. Hier referenziert als regulatorischer Anker für bedruckte Verpackungen — die Material-, Recycling- und Kennzeichnungsfakten, die eine Verpackungskonfiguration ausdrücken können muss. PTPGE-Begriffe liefern die Druckfach-Semantik; die Verordnung legt fest, was zutreffen muss.",
         "ja": "包装及び包装廃棄物に関するEU規則（EU）2025/40。2025年2月11日発効、2026年8月12日から適用、指令94/62/ECを置き換える。EU市場に投入されるすべての包装に直接適用される単一の制度：リサイクル設計、再生材の最低含有率、再使用形態、材料組成と分別の統一表示、懸念物質の制限。印刷包装の規制上のアンカーとしてここで参照される——包装の構成が表明できなければならない材料・リサイクル性・表示の事実。PTPGEの用語は印刷分野の意味論を提供し、規則は何が真でなければならないかを定める。",
@@ -53514,7 +53514,7 @@
         "hi": "मुद्रित उत्पादों के सामान्य लक्षित वर्गों का नियंत्रित शब्दकोश। उत्पाद टेम्पलेट `ptpge:typicalAudience` के ज़रिए इसे संदर्भित करते हैं — इस श्रेणी में URI संदर्भों की सूची। खोज, फ़िल्टर और उत्पाद मिलान के लिए खरीदार-उन्मुख मानकीकृत भाषा देता है।"
       },
       "scopeNote": {
-        "en": "v1 ships with 7 initial audiences covering the most common buyer-segment distinctions. The vocabulary expands as new product domains are modelled.",
+        "en": "v1 ships with 7 initial audiences covering the most common buyer-segment distinctions. The vocabulary expands as new product domains are modeled.",
         "pt": "A v1 traz 7 públicos iniciais que cobrem as distinções mais comuns de segmento de comprador. O vocabulário cresce à medida que novos domínios de produto são modelados.",
         "hi": "v1 में 7 प्रारंभिक लक्षित वर्ग हैं जो खरीदार-खंड के सबसे आम भेद कवर करते हैं। नए उत्पाद क्षेत्र मॉडल होने पर शब्दकोश बढ़ता है।"
       },
@@ -53541,7 +53541,7 @@
         "https://ptpge.org/v1/ordering/audiences/government"
       ],
       "created": "2026-05-20T10:00:00Z",
-      "modified": "2026-12-06T16:30:00Z",
+      "modified": "2026-12-06T17:00:00Z",
       "license": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
@@ -55187,7 +55187,7 @@
         "hi": "भूगोल"
       },
       "definition": {
-        "en": "Controlled vocabulary describing regional and international standards relevant to printed products. Organised by continent (Africa, Asia, Oceania, Europe, North America, South America) plus 'International' for globally applicable standards. Referenced by terms across both top concepts where regional variation matters — paper format standards, color conventions, certifications, shipping zones, and address formats. Provides a stable identifier space that marketplaces and buyer-facing platforms can use to filter vendors by geographic reach and surface region-appropriate product variants.",
+        "en": "Controlled vocabulary describing regional and international standards relevant to printed products. Organized by continent (Africa, Asia, Oceania, Europe, North America, South America) plus 'International' for globally applicable standards. Referenced by terms across both top concepts where regional variation matters — paper format standards, color conventions, certifications, shipping zones, and address formats. Provides a stable identifier space that marketplaces and buyer-facing platforms can use to filter vendors by geographic reach and surface region-appropriate product variants.",
         "nb": "Kontrollert vokabular som beskriver regionale og internasjonale standarder relevante for trykkprodukter. Organisert etter kontinent (Afrika, Asia, Oseania, Europa, Nord-Amerika, Sør-Amerika) pluss 'International' for globalt anvendbare standarder. Refereres av termer på tvers av begge toppkonsepter der regional variasjon er viktig — papirformat-standarder, fargekonvensjoner, sertifiseringer, fraktsoner og adresseformater. Gir et stabilt identifikator-rom som markedsplasser og kjøper-rettede plattformer kan bruke til å filtrere leverandører etter geografisk rekkevidde og vise region-tilpassede produktvarianter.",
         "de": "Kontrolliertes Vokabular zur Beschreibung regionaler und internationaler Standards für Druckprodukte. Gegliedert nach Kontinent (Afrika, Asien, Ozeanien, Europa, Nordamerika, Südamerika) plus 'International' für global anwendbare Standards. Wird von Begriffen in beiden Top-Konzepten referenziert, wo regionale Unterschiede relevant sind — Papierformatstandards, Farbkonventionen, Zertifizierungen, Versandzonen und Adressformate. Bietet einen stabilen Identifikatorraum, den Marktplätze und käuferorientierte Plattformen verwenden können, um Anbieter nach geografischer Reichweite zu filtern und regional angepasste Produktvarianten anzuzeigen.",
         "ja": "印刷物に関連する地域および国際的な標準を記述する統制語彙。大陸別（アフリカ、アジア、オセアニア、ヨーロッパ、北アメリカ、南アメリカ）に整理され、グローバルに適用可能な標準には『International』を加える。両方のトップコンセプトで地域差が重要な箇所——用紙サイズ規格、色彩慣行、認証、配送ゾーン、住所形式——から参照される。マーケットプレイスや購入者向けプラットフォームが、地理的到達範囲によって供給者をフィルタリングし、地域に適した製品バリエーションを表示するために使用できる、安定した識別子空間を提供する。",
@@ -55223,7 +55223,7 @@
         "https://ptpge.org/v1/ordering/geography/south-america"
       ],
       "created": "2026-05-18T12:24:24Z",
-      "modified": "2026-09-22T18:09:48Z",
+      "modified": "2026-12-06T17:00:00Z",
       "license": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
@@ -57449,10 +57449,10 @@
         "https://ptpge.org/v1/ordering/geography/europe/nordic/sweden"
       ],
       "created": "2026-05-18T12:24:24Z",
-      "modified": "2026-09-22T18:09:48Z",
+      "modified": "2026-12-06T17:00:00Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "definition": {
-        "en": "Nordic sub-region grouping covering Norway (NO), Sweden (SE), Denmark (DK), Finland (FI), and Iceland (IS). Common market segment in Northern European printing operations due to language proximity, harmonised standards, and shared shipping/logistics conventions.",
+        "en": "Nordic sub-region grouping covering Norway (NO), Sweden (SE), Denmark (DK), Finland (FI), and Iceland (IS). Common market segment in Northern European printing operations due to language proximity, harmonized standards, and shared shipping/logistics conventions.",
         "nb": "Norden-undergruppe som dekker Norge (NO), Sverige (SE), Danmark (DK), Finland (FI) og Island (IS). Vanlig markedssegment i nord-europeisk trykkvirksomhet på grunn av språk-nærhet, harmoniserte standarder og felles frakt-/logistikk-konvensjoner.",
         "de": "Nordeuropäische Untergruppierung, die Norwegen (NO), Schweden (SE), Dänemark (DK), Finnland (FI) und Island (IS) umfasst. Übliches Marktsegment in nordeuropäischen Druckereibetrieben aufgrund sprachlicher Nähe, harmonisierter Standards und gemeinsamer Versand-/Logistikkonventionen.",
         "ja": "ノルウェー（NO）、スウェーデン（SE）、デンマーク（DK）、フィンランド（FI）、アイスランド（IS）を含む北欧サブ地域グループ。言語の近接性、調和された標準、共通の配送・物流慣行により、北欧の印刷業界で一般的な市場セグメント。",
@@ -59243,7 +59243,7 @@
         "hi": "ज्ञान"
       },
       "definition": {
-        "en": "Resources that help buyers and producers understand and apply PTPGE concepts in practice. Organised into three categories: Guides (explanatory documents and best-practice playbooks), Tools (interactive utilities — configurators, validators, converters), and Templates (reusable starting points for common ordering and production scenarios). Knowledge resources reference terms across both top concepts (Printing Process and Ordering Process), providing the contextual layer that turns raw taxonomy into actionable workflows. Distinct from term-level definitions: knowledge resources are how-to material that may evolve independently of the taxonomy itself.",
+        "en": "Resources that help buyers and producers understand and apply PTPGE concepts in practice. Organized into three categories: Guides (explanatory documents and best-practice playbooks), Tools (interactive utilities — configurators, validators, converters), and Templates (reusable starting points for common ordering and production scenarios). Knowledge resources reference terms across both top concepts (Printing Process and Ordering Process), providing the contextual layer that turns raw taxonomy into actionable workflows. Distinct from term-level definitions: knowledge resources are how-to material that may evolve independently of the taxonomy itself.",
         "nb": "Ressurser som hjelper kjøpere og produsenter med å forstå og anvende PTPGE-konsepter i praksis. Organisert i tre kategorier: Guides (forklarende dokumenter og best-practice-playbooks), Tools (interaktive verktøy — konfiguratorer, validatorer, konverterere) og Templates (gjenbrukbare startpunkter for vanlige bestillings- og produksjonsscenarier). Kunnskapsressursene refererer termer på tvers av begge toppkonsepter (Trykkeprosess og Bestillingsprosess), og gir det kontekstuelle laget som gjør rå taksonomi om til handlingsorienterte arbeidsflyter. Skiller seg fra term-definisjoner: kunnskapsressurser er how-to-materiale som kan utvikles uavhengig av selve taksonomien.",
         "de": "Ressourcen, die Käufern und Produzenten helfen, PTPGE-Konzepte in der Praxis zu verstehen und anzuwenden. Gegliedert in drei Kategorien: Guides (erklärende Dokumente und Best-Practice-Playbooks), Tools (interaktive Werkzeuge — Konfiguratoren, Validatoren, Konverter) und Templates (wiederverwendbare Ausgangspunkte für gängige Bestell- und Produktionsszenarien). Knowledge-Ressourcen referenzieren Begriffe aus beiden Top-Konzepten (Druckprozess und Bestellprozess) und bilden die Kontextschicht, die rohe Taxonomie in umsetzbare Arbeitsabläufe überführt. Abgegrenzt von Begriffsdefinitionen: Knowledge-Ressourcen sind How-to-Material, das sich unabhängig von der Taxonomie selbst weiterentwickeln kann.",
         "ja": "PTPGEの概念を実践で理解し適用するための、購入者と生産者向けリソース。3つのカテゴリで構成される：Guides（解説書とベストプラクティス・プレイブック）、Tools（インタラクティブなユーティリティ——コンフィギュレータ、バリデータ、コンバータ）、Templates（一般的な発注・生産シナリオ向けの再利用可能な開始点）。ナレッジ・リソースは両方のトップコンセプト（印刷プロセスと発注プロセス）の用語を参照し、生のタクソノミーを実行可能なワークフローへと変換する文脈レイヤーを提供する。用語レベルの定義とは区別され、ナレッジ・リソースはタクソノミー本体とは独立して進化しうる how-to コンテンツである。",
@@ -59275,7 +59275,7 @@
         "https://ptpge.org/v1/ordering/knowledge/templates"
       ],
       "created": "2026-05-18T12:24:24Z",
-      "modified": "2026-09-22T16:33:00Z",
+      "modified": "2026-12-06T17:00:00Z",
       "license": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
@@ -59929,10 +59929,10 @@
         "https://ptpge.org/v1/ordering/knowledge/templates/adobe-pdf"
       ],
       "created": "2026-05-18T12:24:24Z",
-      "modified": "2026-09-22T16:33:00Z",
+      "modified": "2026-12-06T17:00:00Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "definition": {
-        "en": "Downloadable design file templates pre-configured for common print product specifications. Organised by design application (Adobe InDesign, Adobe Illustrator, Adobe PDF). Each template references the file-format standards it produces via skos:related.",
+        "en": "Downloadable design file templates pre-configured for common print product specifications. Organized by design application (Adobe InDesign, Adobe Illustrator, Adobe PDF). Each template references the file-format standards it produces via skos:related.",
         "nb": "Nedlastbare design-fil-maler forhåndskonfigurert for vanlige trykkprodukt-spesifikasjoner. Organisert etter design-applikasjon (Adobe InDesign, Adobe Illustrator, Adobe PDF). Hver mal refererer filformat-standardene den produserer via skos:related.",
         "de": "Herunterladbare Design-Dateivorlagen, vorkonfiguriert für gängige Druckproduktspezifikationen. Gegliedert nach Designanwendung (Adobe InDesign, Adobe Illustrator, Adobe PDF). Jede Vorlage verweist über skos:related auf die Dateiformatstandards, die sie produziert.",
         "ja": "一般的な印刷物仕様に合わせて事前設定された、ダウンロード可能なデザインファイルテンプレート。デザインアプリケーション（Adobe InDesign、Adobe Illustrator、Adobe PDF）別に整理されている。各テンプレートは生成するファイル形式規格をskos:relatedで参照する。",
@@ -60203,7 +60203,7 @@
         "hi": "उत्पाद"
       },
       "definition": {
-        "en": "Buyer-facing product organization, distinguishing how a printed product is acquired rather than how it is produced. Three procurement modes cover the spectrum: Buy-online (standard, instantly-priceable products purchased through a configurator), Pre-designed (template-based products where the buyer customises predefined artwork), and Quote-based (bespoke products where price and specification are negotiated). Each narrower term carries Product Templates that reference Printing Process terms — substrate, technology, configuration, completion — so a single product description is interpretable both as 'what the buyer ordered' and 'what the producer must make'. This is the connective tissue between Ordering Process and Printing Process.",
+        "en": "Buyer-facing product organization, distinguishing how a printed product is acquired rather than how it is produced. Three procurement modes cover the spectrum: Buy-online (standard, instantly-priceable products purchased through a configurator), Pre-designed (template-based products where the buyer customizes predefined artwork), and Quote-based (bespoke products where price and specification are negotiated). Each narrower term carries Product Templates that reference Printing Process terms — substrate, technology, configuration, completion — so a single product description is interpretable both as 'what the buyer ordered' and 'what the producer must make'. This is the connective tissue between Ordering Process and Printing Process.",
         "nb": "Kjøper-rettet produktorganisering, som skiller hvordan et trykkprodukt anskaffes snarere enn hvordan det produseres. Tre anskaffelses-modeller dekker spekteret: Buy-online (standardprodukter med umiddelbar prising, kjøpt gjennom en konfigurator), Pre-designed (mal-baserte produkter der kjøperen tilpasser forhåndsdefinert design) og Quote-based (skreddersydde produkter der pris og spesifikasjon forhandles). Hver underordnede term bærer Product Templates som refererer Trykkeprosess-termer — substrat, teknologi, konfigurasjon, completion — slik at én produktbeskrivelse kan tolkes både som 'hva kjøperen bestilte' og 'hva produsenten skal lage'. Dette er bindeleddet mellom Bestillingsprosess og Trykkeprosess.",
         "de": "Käuferorientierte Produktorganisation, die unterscheidet, wie ein Druckprodukt beschafft wird, nicht wie es hergestellt wird. Drei Beschaffungsmodelle decken das Spektrum ab: Buy-online (Standardprodukte mit sofortiger Preisbildung, gekauft über einen Konfigurator), Pre-designed (vorlagenbasierte Produkte, bei denen der Käufer ein vorgefertigtes Design anpasst) und Quote-based (maßgeschneiderte Produkte, bei denen Preis und Spezifikation ausgehandelt werden). Jeder untergeordnete Begriff trägt Product Templates, die auf Begriffe aus dem Druckprozess verweisen — Substrat, Technologie, Konfiguration, Veredelung — sodass eine einzige Produktbeschreibung sowohl als 'was der Käufer bestellt hat' als auch als 'was der Produzent herstellen muss' interpretierbar ist. Dies ist das Bindeglied zwischen Bestellprozess und Druckprozess.",
         "ja": "印刷物が*どのように生産されるか*ではなく、*どのように調達されるか*を区別する、購入者視点の製品分類。3つの調達モードで全体をカバーする：Buy-online（コンフィギュレータを通じて購入される、即時価格決定可能な標準製品）、Pre-designed（事前定義された原稿を購入者がカスタマイズするテンプレート型製品）、Quote-based（価格と仕様が交渉される注文生産品）。各下位語は Product Templates を保持し、印刷プロセス側の用語（基材、技術、構成、後加工）を参照することで、単一の製品記述が『購入者が発注したもの』と『生産者が作るべきもの』の両方として解釈可能となる。発注プロセスと印刷プロセスをつなぐ結合組織である。",
@@ -60288,7 +60288,7 @@
         "https://ptpge.org/v1/ordering/products/wrapping-paper"
       ],
       "created": "2026-05-18T12:24:24Z",
-      "modified": "2026-12-06T16:30:00Z",
+      "modified": "2026-12-06T17:00:00Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "scopeNote": {
         "en": "A single flat list of buyer-facing product classes (SD-0042) — no nested procurement channels. Scope (SD-0051): the catalog focuses on traditional print (offset, flexo, digital) plus large-format technology. Pure merchandise (mugs, apparel, tote bags, phone cases, drinkware, pens, home & living) and 3-D products are out of scope. Each product carries a definition, altLabels, a Setup Model and a Configuration Envelope of supported options.",
@@ -61068,10 +61068,10 @@
       "group": "products",
       "broader": "https://ptpge.org/v1/ordering/products",
       "created": "2026-05-18T12:24:24Z",
-      "modified": "2026-12-04T15:00:00Z",
+      "modified": "2026-12-06T17:00:00Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "definition": {
-        "en": "A printed ring binder or lever-arch file with a customised cover and spine — for organising documents and presentations.",
+        "en": "A printed ring binder or lever-arch file with a customized cover and spine — for organizing documents and presentations.",
         "nb": "En trykt ringperm eller brevordner med tilpasset omslag og rygg — for å organisere dokumenter og presentasjoner.",
         "de": "Ein bedruckter Ringordner mit individuellem Umschlag und Rücken — zur Organisation von Dokumenten und Präsentationen.",
         "ja": "表紙と背を自由にデザインできる印刷リングバインダー／レバーアーチファイル。書類やプレゼン資料の整理に。",
@@ -61448,10 +61448,10 @@
       "group": "products",
       "broader": "https://ptpge.org/v1/ordering/products",
       "created": "2026-05-18T12:24:24Z",
-      "modified": "2026-12-06T16:30:00Z",
+      "modified": "2026-12-06T17:00:00Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "definition": {
-        "en": "A multi-page printed product made from several sheets bound along one edge — used for programmes, catalogs, manuals, reports, and magazines. The interior page count is driven by the Page Count variable; the binding method (saddle-stitching, perfect binding, or wire-O) is chosen on the Binding axis. Built on the Multi-page Setup Model.",
+        "en": "A multi-page printed product made from several sheets bound along one edge — used for programs, catalogs, manuals, reports, and magazines. The interior page count is driven by the Page Count variable; the binding method (saddle-stitching, perfect binding, or wire-O) is chosen on the Binding axis. Built on the Multi-page Setup Model.",
         "nb": "Et flersidig trykkprodukt laget av flere ark bundet langs én kant — brukes for programmer, kataloger, manualer, rapporter og magasiner. Antall innsider styres av Page Count-variabelen; bindingsmetoden (stifting, limfresing eller wire-O) velges på Binding-aksen. Bygget på Multi-page Setup Model.",
         "de": "Ein mehrseitiges Druckprodukt aus mehreren an einer Kante gebundenen Bogen — für Programme, Kataloge, Handbücher, Berichte und Magazine. Die Seitenzahl steuert die Variable Page Count; die Bindeart (Rückenstichheftung, Klebebindung oder Wire-O) wird auf der Binding-Achse gewählt. Basiert auf dem Multi-page Setup Model.",
         "ja": "複数の用紙を一辺で綴じた多ページ印刷物——プログラム、カタログ、マニュアル、報告書、雑誌などに使用。中面のページ数は Page Count 変数で決まり、綴じ方（中綴じ、無線綴じ、ワイヤーO）は Binding 軸で選択する。Multi-page Setup Model に基づく。",
@@ -62450,7 +62450,7 @@
         ]
       },
       "definition": {
-        "en": "A printed brochure made from a single folded sheet, used for promotional and informational content — leaflets, programmes, menus, and product presentations. The fold topology is configured via the setup-model variable (single-fold, tri-fold, z-fold, gate-fold, accordion-fold, cross-fold, roll-fold and related — see supportsSetupModel); the panel count via the numeric page-count variable (variables/configuration/page-count — numeric axes carry no envelope list; the nominal panel layout of each fold is published as panelProportions on the setup-model term). Format binds the finished (closed) size; the flat sheet is production geometry derived by the producer. The folded sheet exposes 2 Surfaces (Outside and Inside), each independently configurable with its own Print Layer Stack. Validity rules for topology/panel-count combinations are an implementation's logic (a configurator), not the vocabulary's.",
+        "en": "A printed brochure made from a single folded sheet, used for promotional and informational content — leaflets, programs, menus, and product presentations. The fold topology is configured via the setup-model variable (single-fold, tri-fold, z-fold, gate-fold, accordion-fold, cross-fold, roll-fold and related — see supportsSetupModel); the panel count via the numeric page-count variable (variables/configuration/page-count — numeric axes carry no envelope list; the nominal panel layout of each fold is published as panelProportions on the setup-model term). Format binds the finished (closed) size; the flat sheet is production geometry derived by the producer. The folded sheet exposes 2 Surfaces (Outside and Inside), each independently configurable with its own Print Layer Stack. Validity rules for topology/panel-count combinations are an implementation's logic (a configurator), not the vocabulary's.",
         "nb": "En trykkbrosjyre laget av ett falset ark, brukt til markedsførings- og informasjonsinnhold — leaflets, programmer, menyer og produktpresentasjoner. Fold-topologien konfigureres via setup-model-variabelen (single-fold, tri-fold, z-fold, gate-fold, accordion-fold, cross-fold, roll-fold m.fl. — se supportsSetupModel); panelantallet via den numeriske page-count-variabelen (variables/configuration/page-count — numeriske akser har ingen envelope-liste; hver fals' nominelle panelinndeling publiseres som panelProportions på setup-model-termen). Format binder ferdig (lukket) format; det flate arket er produksjonsgeometri som produsenten avleder. Det falsede arket har 2 surfaces (Outside og Inside), hver uavhengig konfigurerbar med egen Print Layer Stack. Gyldighetsregler for topologi/panelantall er implementasjonslogikk (konfigurator), ikke vokabularets.",
         "de": "Ein Faltblatt aus einem einzelnen gefalzten Bogen, für Werbe- und Informationsinhalte — Leaflets, Programme, Menüs und Produktpräsentationen. Die Falztopologie wird über die Setup-Model-Variable konfiguriert (Single-Fold, Tri-Fold, Z-Fold, Gate-Fold, Accordion-Fold, Cross-Fold, Roll-Fold u. a. — siehe supportsSetupModel); die Panelanzahl über die Page-Count-Variable. Der gefalzte Bogen hat 2 Surfaces (Außen und Innen), jede unabhängig mit eigenem Print Layer Stack konfigurierbar.",
         "ja": "1枚の折られた紙から作られる印刷ブローシュア。リーフレット、プログラム、メニュー、製品紹介などの販促・情報コンテンツに使用される。折りトポロジーはsetup-model変数で構成され（single-fold、tri-fold、z-fold、gate-fold、accordion-fold、cross-fold、roll-foldなど — supportsSetupModel参照）、パネル数はpage-count変数で構成される。折られた紙は2つのSurface（OutsideとInside）を持ち、それぞれ独自のPrint Layer Stackで個別に構成できる。",
@@ -62571,7 +62571,7 @@
       ],
       "fulfilmentClass": "folded",
       "created": "2026-06-04T00:00:00Z",
-      "modified": "2026-12-04T15:00:00Z",
+      "modified": "2026-12-06T17:00:00Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "creator": "https://ptpge.org/contributors/ptpge",
       "contributor": [
@@ -74847,7 +74847,7 @@
         "hi": "मुद्रित उत्पादों के सामान्य उपयोग का वर्णन करने वाला नियंत्रित शब्दकोश। उत्पाद टेम्पलेट `ptpge:typicalUse` के ज़रिए इसे संदर्भित करते हैं — इस श्रेणी में URI संदर्भों की सूची। खोज, फ़िल्टर और उत्पाद मिलान के लिए खरीदार-उन्मुख मानकीकृत भाषा देता है।"
       },
       "scopeNote": {
-        "en": "v1 ships with 10 initial use cases covering the most common buyer intents. The vocabulary expands as new product domains are modelled. New values follow the standard term-addition workflow (see PTPGE-Product-Model.md § 11.3).",
+        "en": "v1 ships with 10 initial use cases covering the most common buyer intents. The vocabulary expands as new product domains are modeled. New values follow the standard term-addition workflow (see PTPGE-Product-Model.md § 11.3).",
         "pt": "A v1 traz 10 casos de uso iniciais que cobrem as intenções de compra mais comuns. O vocabulário cresce à medida que novos domínios de produto são modelados. Novos valores seguem o fluxo padrão de adição de termos (ver PTPGE-Product-Model.md § 11.3).",
         "hi": "v1 में 10 प्रारंभिक उपयोग-मामले हैं जो खरीदार के सबसे आम इरादे कवर करते हैं। नए उत्पाद क्षेत्र मॉडल होने पर शब्दकोश बढ़ता है। नए मान मानक पद-जोड़ने की प्रक्रिया का पालन करते हैं (देखें PTPGE-Product-Model.md § 11.3)।"
       },
@@ -74877,7 +74877,7 @@
         "https://ptpge.org/v1/ordering/use-cases/educational"
       ],
       "created": "2026-05-20T10:00:00Z",
-      "modified": "2026-12-06T16:30:00Z",
+      "modified": "2026-12-06T17:00:00Z",
       "license": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
@@ -74948,7 +74948,7 @@
         "hi": "शैक्षिक"
       },
       "definition": {
-        "en": "Products used in educational contexts — schools, universities, training programmes, museums. Includes textbooks, workbooks, lesson materials, exhibition pamphlets, and learning resources.",
+        "en": "Products used in educational contexts — schools, universities, training programs, museums. Includes textbooks, workbooks, lesson materials, exhibition pamphlets, and learning resources.",
         "nb": "Produkter brukt i pedagogiske sammenhenger — skoler, universiteter, opplæringsprogrammer, museer. Inkluderer lærebøker, arbeidsbøker, undervisningsmateriell, utstillings-pamfletter og læringsressurser.",
         "de": "Produkte für pädagogische Kontexte — Schulen, Universitäten, Schulungsprogramme, Museen.",
         "ja": "教育の場 — 学校、大学、研修プログラム、博物館 — で使われる製品。教科書、ワークブック、授業教材、展示パンフレット、学習リソースを含む。",
@@ -74965,7 +74965,7 @@
       "group": "use-cases",
       "broader": "https://ptpge.org/v1/ordering/use-cases",
       "created": "2026-05-20T10:00:00Z",
-      "modified": "2026-09-22T16:31:34Z",
+      "modified": "2026-12-06T17:00:00Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "closeMatch": [
         "https://schema.org/EducateAction"
@@ -74995,7 +74995,7 @@
         "hi": "आयोजन प्रचार"
       },
       "definition": {
-        "en": "Products used to promote, announce, or document events such as concerts, festivals, conferences, exhibitions, and launches. Includes posters, flyers, programmes, and event brochures.",
+        "en": "Products used to promote, announce, or document events such as concerts, festivals, conferences, exhibitions, and launches. Includes posters, flyers, programs, and event brochures.",
         "nb": "Produkter brukt for å promotere, annonsere eller dokumentere arrangementer som konserter, festivaler, konferanser, utstillinger og lanseringer. Inkluderer plakater, flyere, programmer og arrangementsbrosjyrer.",
         "de": "Produkte zur Bewerbung, Ankündigung oder Dokumentation von Veranstaltungen wie Konzerten, Festivals, Konferenzen und Ausstellungen.",
         "ja": "コンサート、フェスティバル、会議、展示会、ローンチなどのイベントを告知・宣伝・記録するための製品。ポスター、チラシ、プログラム、イベントパンフレットを含む。",
@@ -75012,7 +75012,7 @@
       "group": "use-cases",
       "broader": "https://ptpge.org/v1/ordering/use-cases",
       "created": "2026-05-20T10:00:00Z",
-      "modified": "2026-09-22T16:31:34Z",
+      "modified": "2026-12-06T17:00:00Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "closeMatch": [
         "https://schema.org/PromoteAction"
@@ -77038,7 +77038,7 @@
         "hi": "कौन-सी सतह फ़िनिश?"
       },
       "scopeNote": {
-        "en": "Partial domain (laminations). Varnish and soft-touch are not yet fully modelled.",
+        "en": "Partial domain (laminations). Varnish and soft-touch are not yet fully modeled.",
         "pt": "Domínio parcial (laminações). Verniz e soft-touch ainda não estão totalmente modelados.",
         "hi": "आंशिक डोमेन (लैमिनेशन)। वार्निश और सॉफ़्ट-टच अभी पूरी तरह मॉडल नहीं किए गए हैं।"
       },
@@ -77050,7 +77050,7 @@
       "inScheme": "https://ptpge.org/v1/scheme",
       "broader": "https://ptpge.org/v1/variables/features",
       "created": "2026-05-30T00:00:00Z",
-      "modified": "2026-10-06T19:16:59Z",
+      "modified": "2026-12-06T17:00:00Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "exclusiveGroups": [
         {

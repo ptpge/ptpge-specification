@@ -7,7 +7,7 @@
 <https://ptpge.org/v1/printing/configurations/setup-models/folded-sheet/double-parallel-fold> a skos:Concept ;
     dcterms:created "2026-05-20T10:00:00+00:00"^^xsd:dateTime ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-09-23T06:34:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-06T17:00:00+00:00"^^xsd:dateTime ;
     skos:altLabel "F8-2"@en,
         "FoldCatalog F8-2"@en,
         "F8-2"@hi,
@@ -19,7 +19,7 @@
     skos:broader <https://ptpge.org/v1/printing/configurations/setup-models/folded-sheet> ;
     skos:definition "En falset ark-opbygning med to parallelle false i samme retning, hvor arket først foldes på midten og derefter på midten igen — giver 8 paneler i 2 flader. Almindelig til kort, instruktioner og indstik."@da,
         "Ein Falzbogen-Setup mit zwei parallelen Falzungen in dieselbe Richtung, das 8 Paneele (4 pro Seite) in einer gestapelten Konfiguration erzeugt."@de,
-        "A folded sheet setup with two parallel folds in the same direction, producing 8 panels (4 panels per side) in a stacked configuration organised into 2 surfaces: Outside and Inside (each with 4 panels). Each panel is half the width of the previous. Used for compact informational brochures, technical reference sheets, and pharmaceutical inserts where dense content needs orderly multi-panel layout."@en,
+        "A folded sheet setup with two parallel folds in the same direction, producing 8 panels (4 panels per side) in a stacked configuration organized into 2 surfaces: Outside and Inside (each with 4 panels). Each panel is half the width of the previous. Used for compact informational brochures, technical reference sheets, and pharmaceutical inserts where dense content needs orderly multi-panel layout."@en,
         "Una configuración de hoja plegada con dos pliegues paralelos en la misma dirección, que produce 8 paneles (4 por lado) en configuración apilada, organizados en 2 superficies: Outside e Inside (cada una con 4 paneles). Cada panel tiene la mitad del ancho del anterior. Se usa para folletos informativos compactos, hojas de referencia técnica y prospectos farmacéuticos donde el contenido denso necesita un diseño ordenado de varios paneles."@es,
         "एक ही दिशा में दो समानांतर फ़ोल्ड वाला फ़ोल्डेड शीट सेटअप, जिससे 8 पैनल (प्रति पक्ष 4) एक के ऊपर एक बनते हैं, 2 सतहों में: बाहरी और भीतरी (हर एक में 4 पैनल)। हर पैनल पिछले की आधी चौड़ाई का। कॉम्पैक्ट सूचना ब्रोशर, तकनीकी संदर्भ शीट और दवाओं के पर्चों में, जहाँ सघन सामग्री को सुव्यवस्थित बहु-पैनल लेआउट चाहिए।"@hi,
         "同一方向に2本の平行折りを持つ折り加工セットアップ。積み重なる形で8パネル（片面4パネル）が生じ、Outside と Inside の2面（各4パネル）に編成される。各パネルの幅は前のパネルの半分。コンパクトな情報パンフレット、技術リファレンスシート、医薬品添付文書など、密な内容を整然と多パネルに配置する用途に使われる。"@ja,
@@ -48,7 +48,15 @@
     ptpge:group "configurations" ;
     ptpge:level "element" ;
     ptpge:panelProportions ( "1/4" "1/4" "1/4" "1/4" ) ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.7 · p.75",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
+                "Table 4.28 · p.76–77" ;
+            ptpge:mappingRow "FoldCatalog" ;
+            ptpge:matchDegree "exact" ;
+            ptpge:sourceElement "FoldCatalog F8-2 (Parallel fold)",
+                "FoldingIntent" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "§4.7 · p.75",
                 "§5.6.15 · p.120",
                 "§6.36 · p.202",
                 "§8.21 · p.349" ;
@@ -58,14 +66,6 @@
                 "Folding",
                 "FoldingIntent",
                 "FoldingParams" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
-                "Table 4.28 · p.76–77" ;
-            ptpge:mappingRow "FoldCatalog" ;
-            ptpge:matchDegree "exact" ;
-            ptpge:sourceElement "FoldCatalog F8-2 (Parallel fold)",
-                "FoldingIntent" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;

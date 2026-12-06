@@ -7,7 +7,7 @@
 <https://ptpge.org/v1/printing/configurations/setup-models/folded-sheet/open-gate-fold> a skos:Concept ;
     dcterms:created "2026-05-20T10:00:00+00:00"^^xsd:dateTime ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-09-23T06:34:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-06T17:00:00+00:00"^^xsd:dateTime ;
     skos:altLabel "F6-3"@en,
         "FoldCatalog F6-3"@en,
         "F6-3"@hi,
@@ -19,7 +19,7 @@
     skos:broader <https://ptpge.org/v1/printing/configurations/setup-models/folded-sheet> ;
     skos:definition "En portfalsvariant, hvor de to yderpaneler (portene) foldes ind mod midten uden ekstra midterfals — giver 6 paneler i 2 flader: yderside (portene) og inderside (trepanelsopslaget)."@da,
         "Eine Altarfalz-Variante, bei der die beiden äußeren Paneele (Flügel) nach innen gefaltet werden, sich aber nicht in der Mitte treffen."@de,
-        "A gate-fold variant where the two outer panels (gates) fold inward but do not meet at the center, leaving a visible strip between them when closed. Produces 6 panels organised into 2 surfaces: Outside (the two gates plus the visible center strip) and Inside (the full three-panel inside spread when opened). Used for partial-reveal brochures, layered marketing pieces, and architectural-style presentations."@en,
+        "A gate-fold variant where the two outer panels (gates) fold inward but do not meet at the center, leaving a visible strip between them when closed. Produces 6 panels organized into 2 surfaces: Outside (the two gates plus the visible center strip) and Inside (the full three-panel inside spread when opened). Used for partial-reveal brochures, layered marketing pieces, and architectural-style presentations."@en,
         "Una variante del plegado en ventana donde los dos paneles exteriores (puertas) se pliegan hacia dentro pero no llegan a encontrarse en el centro, dejando una franja visible entre ellos al cerrarse. Produce 6 paneles organizados en 2 superficies: Outside (las dos puertas más la franja central visible) e Inside (el despliegue interior completo de tres paneles al abrirse). Se usa para folletos de revelación parcial, piezas de marketing por capas y presentaciones de estilo arquitectónico."@es,
         "गेट-फ़ोल्ड का वह रूप जिसमें दो बाहरी पैनल (गेट) अंदर मुड़ते हैं पर बीच में नहीं मिलते, बंद होने पर उनके बीच एक पट्टी दिखती रहती है। 6 पैनल, 2 सतहों में: बाहरी (दोनों गेट और दिखने वाली मध्य पट्टी) और भीतरी (खुलने पर पूरा तीन-पैनल भीतरी स्प्रेड)। आंशिक-रिवील ब्रोशर, परतदार मार्केटिंग सामग्री और वास्तु-शैली प्रस्तुतियों में।"@hi,
         "2つの外側パネル（扉）を内側に折るが中央では合わさらず、閉じた状態で間に帯が見える観音折りのバリエーション。6パネルが2面に編成される：Outside（2枚の扉と見える中央帯）と Inside（開いたときの3パネル見開き全面）。部分リビールのパンフレット、層状のマーケティング資料、建築系のプレゼンテーションに使われる。"@ja,
@@ -48,15 +48,7 @@
     ptpge:group "configurations" ;
     ptpge:level "element" ;
     ptpge:panelProportions ( "1/4" "1/2" "1/4" ) ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
-                "Table 4.28 · p.76–77" ;
-            ptpge:mappingRow "FoldCatalog" ;
-            ptpge:matchDegree "partial" ;
-            ptpge:sourceElement "FoldCatalog F6-3 (Altar fold)",
-                "FoldingIntent" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "§4.7 · p.75",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.7 · p.75",
                 "§5.6.15 · p.120",
                 "§6.36 · p.202",
                 "§8.21 · p.349" ;
@@ -66,6 +58,14 @@
                 "Folding",
                 "FoldingIntent",
                 "FoldingParams" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
+                "Table 4.28 · p.76–77" ;
+            ptpge:mappingRow "FoldCatalog" ;
+            ptpge:matchDegree "partial" ;
+            ptpge:sourceElement "FoldCatalog F6-3 (Altar fold)",
+                "FoldingIntent" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;

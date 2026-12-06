@@ -6,7 +6,7 @@
 <https://ptpge.org/v1/ordering/use-cases> a skos:Concept ;
     dcterms:created "2026-05-20T10:00:00+00:00"^^xsd:dateTime ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-06T16:30:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-06T17:00:00+00:00"^^xsd:dateTime ;
     skos:broader <https://ptpge.org/v1/ordering> ;
     skos:definition "Kontrolleret vokabular, der beskriver hvordan trykte produkter typisk bruges. Refereres af produktskabeloner via `ptpge:typicalUse`, som er en liste af URI-referencer ind i denne kategori. Giver standardiseret købersprog til søgning, filtrering og produktmatchning."@da,
         "Kontrolliertes Vokabular, das beschreibt, wie Druckprodukte typischerweise verwendet werden. Wird von Product Templates über `ptpge:typicalUse` referenziert, eine Liste von URI-Referenzen in diese Kategorie."@de,
@@ -44,7 +44,7 @@
         "Casos de uso"@pt,
         "Användningsområden"@sv,
         "使用场景"@zh-Hans ;
-    skos:scopeNote "v1 ships with 10 initial use cases covering the most common buyer intents. The vocabulary expands as new product domains are modelled. New values follow the standard term-addition workflow (see PTPGE-Product-Model.md § 11.3)."@en,
+    skos:scopeNote "v1 ships with 10 initial use cases covering the most common buyer intents. The vocabulary expands as new product domains are modeled. New values follow the standard term-addition workflow (see PTPGE-Product-Model.md § 11.3)."@en,
         "v1 में 10 प्रारंभिक उपयोग-मामले हैं जो खरीदार के सबसे आम इरादे कवर करते हैं। नए उत्पाद क्षेत्र मॉडल होने पर शब्दकोश बढ़ता है। नए मान मानक पद-जोड़ने की प्रक्रिया का पालन करते हैं (देखें PTPGE-Product-Model.md § 11.3)।"@hi,
         "A v1 traz 10 casos de uso iniciais que cobrem as intenções de compra mais comuns. O vocabulário cresce à medida que novos domínios de produto são modelados. Novos valores seguem o fluxo padrão de adição de termos (ver PTPGE-Product-Model.md § 11.3)."@pt ;
     ptpge:group "use-cases" ;

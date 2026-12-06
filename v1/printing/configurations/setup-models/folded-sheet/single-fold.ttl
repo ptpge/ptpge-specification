@@ -7,7 +7,7 @@
 <https://ptpge.org/v1/printing/configurations/setup-models/folded-sheet/single-fold> a skos:Concept ;
     dcterms:created "2026-05-19T13:00:00+00:00"^^xsd:dateTime ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-09-23T06:34:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-06T17:00:00+00:00"^^xsd:dateTime ;
     skos:altLabel "F4-1"@en,
         "FoldCatalog F4-1"@en,
         "F4-1"@hi,
@@ -21,7 +21,7 @@
     skos:broader <https://ptpge.org/v1/printing/configurations/setup-models/folded-sheet> ;
     skos:definition "En falset ark-opbygning med én fals, der giver 4 paneler i 2 flader — det klassiske foldede kort og den enkleste folder. Falsen kan ligge lodret eller vandret."@da,
         "Ein einzelner Bogen, einmal gefalzt, um 4 visuelle Paneele zu erzeugen, organisiert in 2 Surfaces: Außen (eine Seite des Substrats, sichtbar bei geschlossenem Leaflet — links, rechts) und Innen (die andere Seite, sichtbar beim Öffnen — links, rechts). Jede Surface ist unabhängig konfigurierbar mit eigenem Druckschichten-Stack."@de,
-        "A single sheet folded once to create 4 visual panels organised into 2 surfaces: Outside (one side of the substrate, visible when the leaflet is closed — left, right panels) and Inside (the other side, visible when opened — left, right panels). Each surface is independently configurable with its own Print Layer Stack (Color Layer → Embellishment → Surface Finish). The fold may run vertically (portrait leaflet) or horizontally. Used for leaflets, simple brochures, restaurant menus, and event programmes."@en,
+        "A single sheet folded once to create 4 visual panels organized into 2 surfaces: Outside (one side of the substrate, visible when the leaflet is closed — left, right panels) and Inside (the other side, visible when opened — left, right panels). Each surface is independently configurable with its own Print Layer Stack (Color Layer → Embellishment → Surface Finish). The fold may run vertically (portrait leaflet) or horizontally. Used for leaflets, simple brochures, restaurant menus, and event programs."@en,
         "Una sola hoja plegada una vez para crear 4 paneles visuales organizados en 2 superficies: Outside (un lado del sustrato, visible con el folleto cerrado — paneles izquierdo y derecho) e Inside (el otro lado, visible al abrir — paneles izquierdo y derecho). Cada superficie es configurable de forma independiente con su propio Print Layer Stack (Capa de color → Ornamentación → Acabado superficial). El pliegue puede ser vertical (folleto vertical) u horizontal. Se usa para dípticos, folletos sencillos, menús de restaurante y programas de eventos."@es,
         "एक बार मुड़ी एक शीट, जिससे 4 दृश्य पैनल बनते हैं, 2 सतहों में: बाहरी (सब्सट्रेट का एक पक्ष, लीफ़लेट बंद होने पर दिखने वाला — बायाँ, दायाँ पैनल) और भीतरी (दूसरा पक्ष, खोलने पर दिखने वाला — बायाँ, दायाँ पैनल)। हर सतह अपनी प्रिंट लेयर स्टैक (रंग परत → एम्बेलिशमेंट → सतह फ़िनिश) के साथ स्वतंत्र रूप से कॉन्फ़िगर होती है। फ़ोल्ड ऊर्ध्वाधर (पोर्ट्रेट लीफ़लेट) या क्षैतिज हो सकता है। लीफ़लेट, सरल ब्रोशर, रेस्तराँ मेन्यू और इवेंट कार्यक्रमों में।"@hi,
         "1枚の用紙を1回折って4つの視覚パネルを作るセットアップ。2面に編成される：Outside（基材の一方の側。閉じた状態で見える — 左・右パネル）と Inside（もう一方の側。開くと見える — 左・右パネル）。各面は独自の Print Layer Stack（カラーレイヤー → 加飾 → 表面加工）で独立に構成できる。折りは縦（縦型リーフレット）でも横でもよい。リーフレット、簡易パンフレット、レストランのメニュー、イベントプログラムに使われる。"@ja,
@@ -53,7 +53,15 @@
     ptpge:group "configurations" ;
     ptpge:level "element" ;
     ptpge:panelProportions ( "1/2" "1/2" ) ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.7 · p.75",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
+                "Table 4.28 · p.76–77" ;
+            ptpge:mappingRow "FoldCatalog" ;
+            ptpge:matchDegree "exact" ;
+            ptpge:sourceElement "FoldCatalog F4-1 (Single fold)",
+                "FoldingIntent" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "§4.7 · p.75",
                 "§5.6.15 · p.120",
                 "§6.36 · p.202",
                 "§8.21 · p.349" ;
@@ -63,14 +71,6 @@
                 "Folding",
                 "FoldingIntent",
                 "FoldingParams" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
-                "Table 4.28 · p.76–77" ;
-            ptpge:mappingRow "FoldCatalog" ;
-            ptpge:matchDegree "exact" ;
-            ptpge:sourceElement "FoldCatalog F4-1 (Single fold)",
-                "FoldingIntent" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;

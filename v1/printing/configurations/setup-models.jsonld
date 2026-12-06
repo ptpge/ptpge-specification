@@ -21,7 +21,7 @@
     "hi": "सेटअप मॉडल"
   },
   "definition": {
-    "en": "Setup Models describe the structural topology of a printed product — how the substrate sheets are organised, and what addressable Surfaces each side of each sheet maps to. Three families cover the entire product spectrum: Flat Sheet (single sheet, 2 surfaces), Folded Sheet (single sheet with folds creating multiple panels grouped in 2 surfaces — outside/inside), and Multi-page (multiple sheets bound together, with surfaces for cover and interior). Each Setup Model is referenced by Product Templates via `ptpge:setupModel`. Each Surface in a Setup Model has its own Print Layer Stack (Color Layer → Embellishment → Surface Finish) configured independently.",
+    "en": "Setup Models describe the structural topology of a printed product — how the substrate sheets are organized, and what addressable Surfaces each side of each sheet maps to. Three families cover the entire product spectrum: Flat Sheet (single sheet, 2 surfaces), Folded Sheet (single sheet with folds creating multiple panels grouped in 2 surfaces — outside/inside), and Multi-page (multiple sheets bound together, with surfaces for cover and interior). Each Setup Model is referenced by Product Templates via `ptpge:setupModel`. Each Surface in a Setup Model has its own Print Layer Stack (Color Layer → Embellishment → Surface Finish) configured independently.",
     "nb": "Oppsett-modeller beskriver den strukturelle topologien til et trykkprodukt — hvordan substrate-arkene er organisert, og hvilke adresserbare Surfaces hver side av hvert ark mapper til. Tre familier dekker hele produktspekteret: Flat Sheet (ett ark, 2 surfaces), Folded Sheet (ett ark med brett som lager flere paneler gruppert i 2 surfaces — outside/inside), og Multi-page (flere ark bundet sammen, med surfaces for cover og interior). Hver Setup Model refereres av Product Templates via `ptpge:setupModel`. Hver Surface i en Setup Model har sin egen trykklags-stack (Color Layer → Embellishment → Surface Finish) konfigurert uavhengig.",
     "de": "Setup-Modelle beschreiben die strukturelle Topologie eines Druckprodukts — wie die Substratbogen organisiert sind und welche adressierbaren Surfaces jede Seite jedes Bogens zuordnet. Drei Familien decken das gesamte Produktspektrum ab: Flat Sheet (ein Bogen, 2 Surfaces), Folded Sheet (ein Bogen mit Falzungen, die mehrere Paneele in 2 Surfaces gruppieren — außen/innen), und Multi-page (mehrere Bogen zusammengebunden, mit Surfaces für Cover und Inneres).",
     "ja": "セットアップモデルは印刷物の構造的トポロジを定義する——基材シートがどのように構成され、各シートの各面がどの addressable Surface にマッピングされるかを示す。3つのファミリで製品全体をカバーする：Flat Sheet（1枚、2 surfaces）、Folded Sheet（折りにより複数パネルを2つの surfaces——outside / inside——にグループ化した1枚）、Multi-page（複数シートを綴じ合わせ、cover と interior に surfaces を持つ）。各 Setup Model は Product Templates から `ptpge:setupModel` を通じて参照される。各 Surface は独立して構成される Print Layer Stack（Color Layer → Embellishment → Surface Finish）を持つ。",
@@ -62,6 +62,6 @@
     "https://ptpge.org/v1/printing/configurations/setup-models/display-system"
   ],
   "created": "2026-05-19T13:00:00Z",
-  "modified": "2026-09-23T06:34:00Z",
+  "modified": "2026-12-06T17:00:00Z",
   "license": "https://creativecommons.org/licenses/by/4.0/"
 }

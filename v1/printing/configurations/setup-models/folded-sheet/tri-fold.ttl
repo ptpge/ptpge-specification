@@ -7,7 +7,7 @@
 <https://ptpge.org/v1/printing/configurations/setup-models/folded-sheet/tri-fold> a skos:Concept ;
     dcterms:created "2026-05-20T10:00:00+00:00"^^xsd:dateTime ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-10-11T10:40:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-06T17:00:00+00:00"^^xsd:dateTime ;
     skos:altLabel "C-fold"@en,
         "F6-4"@en,
         "FoldCatalog F6-4"@en,
@@ -31,7 +31,7 @@
     skos:broader <https://ptpge.org/v1/printing/configurations/setup-models/folded-sheet> ;
     skos:definition "En flerpanelsopbygning med to parallelle false, der giver 6 visuelle paneler organiseret i 2 flader: yderside (én side af det ufoldede ark, synlig når folderen er lukket — venstre, midter- og højre panel) og inderside (den anden side, synlig når den er helt åbnet)."@da,
         "Ein mehrpaneeliges Falzbogen-Setup mit zwei parallelen Falzungen, das 6 visuelle Paneele in 2 Surfaces erzeugt: Außen (eine Seite des ungefalzten Bogens, sichtbar bei geschlossenem Leaflet — links, Mitte, rechts) und Innen (die andere Seite, sichtbar beim Öffnen — links, Mitte, rechts). Das rechte Paneel wird zuerst nach innen gefaltet, dann das linke darüber. Jede Surface ist unabhängig konfigurierbar mit eigenem Druckschichten-Stack."@de,
-        "A multi-panel folded sheet setup with two parallel folds, producing 6 visual panels organised into 2 surfaces: Outside (one side of the unfolded sheet, visible when the leaflet is closed — left, middle, right panels) and Inside (the other side, visible when fully opened — left, middle, right panels). The right panel folds inward first, then the left panel folds over it. Each surface is independently configurable with its own Print Layer Stack (Color Layer → Embellishment → Surface Finish). Used for tri-fold brochures, restaurant menus, mailers, and event programmes."@en,
+        "A multi-panel folded sheet setup with two parallel folds, producing 6 visual panels organized into 2 surfaces: Outside (one side of the unfolded sheet, visible when the leaflet is closed — left, middle, right panels) and Inside (the other side, visible when fully opened — left, middle, right panels). The right panel folds inward first, then the left panel folds over it. Each surface is independently configurable with its own Print Layer Stack (Color Layer → Embellishment → Surface Finish). Used for tri-fold brochures, restaurant menus, mailers, and event programs."@en,
         "Una configuración de hoja plegada de varios paneles con dos pliegues paralelos, que produce 6 paneles visuales organizados en 2 superficies: Outside (un lado de la hoja desplegada, visible con el folleto cerrado — paneles izquierdo, central, derecho) e Inside (el otro lado, visible al abrir del todo — paneles izquierdo, central, derecho). El panel derecho se pliega primero hacia dentro y el izquierdo se pliega sobre él. Cada superficie es configurable de forma independiente con su propio Print Layer Stack (Capa de color → Ornamentación → Acabado superficial). Se usa para trípticos, menús de restaurante, mailings y programas de eventos."@es,
         "दो समानांतर फ़ोल्ड वाला बहु-पैनल फ़ोल्डेड शीट सेटअप, जिससे 6 दृश्य पैनल बनते हैं, 2 सतहों में: बाहरी (खुली शीट का एक पक्ष, लीफ़लेट बंद होने पर दिखने वाला — बायाँ, बीच, दायाँ पैनल) और भीतरी (दूसरा पक्ष, पूरा खुलने पर दिखने वाला — बायाँ, बीच, दायाँ पैनल)। पहले दायाँ पैनल अंदर मुड़ता है, फिर बायाँ उसके ऊपर। हर सतह अपनी प्रिंट लेयर स्टैक (रंग परत → एम्बेलिशमेंट → सतह फ़िनिश) के साथ स्वतंत्र रूप से कॉन्फ़िगर होती है। ट्राई-फ़ोल्ड ब्रोशर, रेस्तराँ मेन्यू, मेलर और इवेंट कार्यक्रमों में।"@hi,
         "2本の平行折りを持つ多パネルの折り加工セットアップ。6つの視覚パネルが2面に編成される：Outside（展開した用紙の一方の側。閉じた状態で見える — 左・中・右パネル）と Inside（もう一方の側。完全に開くと見える — 左・中・右パネル）。まず右パネルを内側に折り、その上に左パネルを折り重ねる。各面は独自の Print Layer Stack（カラーレイヤー → 加飾 → 表面加工）で独立に構成できる。三つ折りパンフレット、レストランのメニュー、DM、イベントプログラムに使われる。"@ja,
@@ -60,15 +60,7 @@
     ptpge:group "configurations" ;
     ptpge:level "element" ;
     ptpge:panelProportions ( "1/3" "1/3" "1/3" ) ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
-                "Table 4.28 · p.76–77" ;
-            ptpge:mappingRow "FoldCatalog" ;
-            ptpge:matchDegree "exact" ;
-            ptpge:sourceElement "FoldCatalog F6-4 (Tri-fold)",
-                "FoldingIntent" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "§4.7 · p.75",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.7 · p.75",
                 "§5.6.15 · p.120",
                 "§6.36 · p.202",
                 "§8.21 · p.349" ;
@@ -78,6 +70,14 @@
                 "Folding",
                 "FoldingIntent",
                 "FoldingParams" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
+                "Table 4.28 · p.76–77" ;
+            ptpge:mappingRow "FoldCatalog" ;
+            ptpge:matchDegree "exact" ;
+            ptpge:sourceElement "FoldCatalog F6-4 (Tri-fold)",
+                "FoldingIntent" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;

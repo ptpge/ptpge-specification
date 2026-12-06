@@ -6,7 +6,7 @@
 <https://ptpge.org/v1/ordering/audiences> a skos:Concept ;
     dcterms:created "2026-05-20T10:00:00+00:00"^^xsd:dateTime ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-06T16:30:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-06T17:00:00+00:00"^^xsd:dateTime ;
     skos:broader <https://ptpge.org/v1/ordering> ;
     skos:definition "Kontrolleret vokabular, der beskriver typiske målgrupper for trykte produkter. Refereres af produktskabeloner via `ptpge:typicalAudience`, som er en liste af URI-referencer ind i denne kategori. Giver standardiseret købersprog til søgning, filtrering og produktmatchning."@da,
         "Kontrolliertes Vokabular zur Beschreibung typischer Zielgruppen für Druckprodukte. Wird von Product Templates über `ptpge:typicalAudience` referenziert."@de,
@@ -41,7 +41,7 @@
         "Públicos"@pt,
         "Målgrupper"@sv,
         "目标受众"@zh-Hans ;
-    skos:scopeNote "v1 ships with 7 initial audiences covering the most common buyer-segment distinctions. The vocabulary expands as new product domains are modelled."@en,
+    skos:scopeNote "v1 ships with 7 initial audiences covering the most common buyer-segment distinctions. The vocabulary expands as new product domains are modeled."@en,
         "v1 में 7 प्रारंभिक लक्षित वर्ग हैं जो खरीदार-खंड के सबसे आम भेद कवर करते हैं। नए उत्पाद क्षेत्र मॉडल होने पर शब्दकोश बढ़ता है।"@hi,
         "A v1 traz 7 públicos iniciais que cobrem as distinções mais comuns de segmento de comprador. O vocabulário cresce à medida que novos domínios de produto são modelados."@pt ;
     ptpge:group "audiences" ;
