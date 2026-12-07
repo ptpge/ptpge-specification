@@ -6,13 +6,16 @@
 <https://ptpge.org/v1/printing/management> a skos:Concept ;
     dcterms:created "2026-05-18T12:24:03+00:00"^^xsd:dateTime ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-09-23T06:54:01+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
     skos:broader <https://ptpge.org/v1/printing> ;
     skos:definition "Tværgående discipliner, der styrer hvordan et trykkeri drives: oprettelse og klargøring af filer (Kreation), styring af produktionsarbejdsgangen (Workflow) og kvalitetssikring (Quality Assurance). Administration er én af to tværgående grupper (jævnfør Standarder)."@da,
         "Übergreifende Disziplinen, die den Betrieb einer Druckerei steuern: Erstellung und Aufbereitung von Dateien (Creation), Steuerung des Produktionsworkflows (Workflow) und Qualitätssicherung (Quality Assurance). Management ist eine von zwei übergreifenden Gruppen (neben Standards); diese gelten über alle Fertigungsfacetten hinweg und stellen keinen eigenständigen Produktionsschritt dar."@de,
         "Cross-cutting disciplines that govern how a print shop operates: creating and preparing files (Creation), running the production workflow (Workflow), and maintaining quality (Quality Assurance). Management is one of two cross-cutting Groups (alongside Standards); these apply across every manufacturing facet rather than being a distinct step in production."@en,
         "Disciplinas transversales que rigen el funcionamiento de un taller de impresión: la creación y preparación de archivos (Creación), la operación del flujo de producción (Flujo de Trabajo) y el mantenimiento de la calidad (Aseguramiento de Calidad). Gestión es uno de los dos grupos transversales — junto con Normas — que se aplican a toda actividad de fabricación."@es,
+        "Läpileikkaavat osa-alueet, jotka ohjaavat kirjapainon toimintaa: tiedostojen luonti ja valmistelu (Aineiston luonti), tuotannon työnkulun ajaminen (Työnkulku) ja laadun ylläpito (Laadunvarmistus). Hallinta on toinen kahdesta läpileikkaavasta Ryhmästä (Standardien rinnalla); ne koskevat kaikkia valmistuksen fasetteja eivätkä ole erillinen tuotantovaihe."@fi,
+        "Disciplines transversales qui régissent le fonctionnement d'une imprimerie : création et préparation des fichiers (Création), conduite du flux de production (Flux de production) et maintien de la qualité (Assurance qualité). La Gestion est l'un des deux Groupes transversaux (avec les Normes) ; ceux-ci s'appliquent à toutes les facettes de fabrication au lieu de constituer une étape distincte de la production."@fr,
         "वे व्यापक विधाएँ जो तय करती हैं कि प्रिंट शॉप कैसे चलती है: फ़ाइलें बनाना और तैयार करना (निर्माण), उत्पादन वर्कफ़्लो चलाना (वर्कफ़्लो) और गुणवत्ता बनाए रखना (गुणवत्ता आश्वासन)। प्रबंधन दो व्यापक समूहों में से एक है (मानक के साथ); ये उत्पादन के अलग चरण के बजाय हर निर्माण पहलू पर लागू होते हैं।"@hi,
+        "Þverlægar greinar sem stýra því hvernig prentsmiðja starfar: gerð og undirbúningur skráa (Efnisgerð), keyrsla framleiðsluverkflæðis (Verkflæði) og viðhald gæða (Gæðatrygging). Stjórnun er annar tveggja þverlægra Hópa (ásamt Stöðlum); þeir eiga við um alla framleiðsluþætti í stað þess að vera sérstakt skref í framleiðslunni."@is,
         "印刷会社の運営を支配する横断的領域：ファイルの作成と準備（Creation）、生産ワークフローの運用（Workflow）、品質維持（Quality Assurance）。Managementは、Standardsと並ぶ二つの横断グループの一つであり、製造の各側面に共通して適用されるものであり、生産過程における独立した工程ではない。"@ja,
         "Kryssgående disipliner som styrer hvordan et trykkeri opererer: opprettelse og klargjøring av filer (Creation), kjøring av produksjons-workflowen (Workflow), og kvalitetssikring (Quality Assurance). Management er en av to kryssgående grupper (sammen med Standards); disse gjelder på tvers av alle produksjonsfasetter, ikke som et eget steg i produksjonen."@nb,
         "Overkoepelende disciplines die bepalen hoe een drukkerij werkt: bestanden aanmaken en voorbereiden (Creatie), de productieworkflow aansturen (Workflow) en kwaliteit bewaken (Kwaliteitsborging). Beheer is één van twee overkoepelende groepen (naast Standaarden)."@nl,
@@ -29,7 +32,10 @@
         "Steuerung"@de,
         "Management"@en,
         "Gestión"@es,
+        "Hallinta"@fi,
+        "Gestion"@fr,
         "प्रबंधन"@hi,
+        "Stjórnun"@is,
         "管理"@ja,
         "Styring"@nb,
         "Beheer"@nl,
@@ -40,7 +46,10 @@
     skos:scopeNote "Management erfasst die Aktivitäten, Werkzeuge und Software, die eine Druckerei intern einsetzt. Die benannten externen Standards, auf die sich diese Aktivitäten beziehen (ICC-Profile, ISO 12647, FSC usw.), gehören zu Standards."@de,
         "Management captures the activities, tools, and software a print shop uses internally. The named external standards those activities reference (ICC profiles, ISO 12647, FSC, etc.) belong to Standards."@en,
         "Gestión recoge las actividades, herramientas y software que un taller utiliza internamente. Las normas externas a las que esas actividades hacen referencia (perfiles ICC, ISO 12647, FSC, etc.) pertenecen al grupo Normas."@es,
+        "Hallinta kattaa toiminnot, työkalut ja ohjelmistot, joita kirjapaino käyttää sisäisesti. Nimetyt ulkoiset standardit, joihin nämä toiminnot viittaavat (ICC-profiilit, ISO 12647, FSC jne.), kuuluvat Standardeihin."@fi,
+        "La Gestion regroupe les activités, les outils et les logiciels qu'une imprimerie utilise en interne. Les normes externes nommées auxquelles ces activités se réfèrent (profils ICC, ISO 12647, FSC, etc.) relèvent des Normes."@fr,
         "प्रबंधन उन गतिविधियों, औज़ारों और सॉफ़्टवेयर को समेटता है जिन्हें प्रिंट शॉप आंतरिक रूप से उपयोग करती है। इन गतिविधियों द्वारा संदर्भित नामित बाहरी मानक (ICC प्रोफ़ाइल, ISO 12647, FSC आदि) मानक के अंतर्गत।"@hi,
+        "Stjórnun nær yfir þá starfsemi, tól og hugbúnað sem prentsmiðja notar innanhúss. Nafngreindir ytri staðlar sem þessi starfsemi vísar í (ICC-prófílar, ISO 12647, FSC o.s.frv.) heyra undir Staðla."@is,
         "Managementは、印刷会社が社内で使用する活動、ツール、ソフトウェアを扱う。それらの活動が参照する名前付きの外部規格（ICCプロファイル、ISO 12647、FSCなど）はStandardsに属する。"@ja,
         "Management dekker aktivitetene, verktøyene og programvaren et trykkeri bruker internt. De navngitte eksterne standardene som disse aktivitetene refererer til (ICC-profiler, ISO 12647, FSC, osv.) hører til Standards."@nb,
         "Gestão captura as atividades, ferramentas e softwares que uma gráfica usa internamente. As normas externas nomeadas que essas atividades referenciam (perfis ICC, ISO 12647, FSC etc.) pertencem a Normas."@pt,

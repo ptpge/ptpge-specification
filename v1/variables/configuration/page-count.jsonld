@@ -19,7 +19,10 @@
     "nl": "Paginatal",
     "pl": "Liczba stron",
     "pt": "Número de páginas",
-    "hi": "पृष्ठ संख्या"
+    "hi": "पृष्ठ संख्या",
+    "fr": "Nombre de pages",
+    "fi": "Sivumäärä",
+    "is": "Blaðsíðufjöldi"
   },
   "altLabels": {
     "en": [
@@ -49,6 +52,17 @@
       "पेज काउंट",
       "पन्नों की संख्या",
       "पैनल संख्या"
+    ],
+    "fr": [
+      "Pagination",
+      "Nombre de volets"
+    ],
+    "fi": [
+      "Sivuluku",
+      "Sivut"
+    ],
+    "is": [
+      "Síðufjöldi"
     ]
   },
   "definition": {
@@ -63,7 +77,10 @@
     "nl": "Configureerbare as: Paginatal. Een drukproduct wordt langs deze variabele geconfigureerd (numeriek, enkelvoudig, in pagina's). Bij meerpaginaproducten telt de waarde pagina's; bij gevouwen vellen telt zij panelen.",
     "pl": "Oś konfigurowalna: Liczba stron. Produkt drukowany jest konfigurowany wzdłuż tej zmiennej (numeryczna, wybór pojedynczy, w stronach). Dla produktów wielostronicowych wartość liczy strony; dla produktów ze składanego arkusza liczy panele (odpowiedniki stron powstałe przez złożenie). Literał liczbowy — brak dziedziny wyliczeniowej. Ograniczenia poprawności (np. wielokrotność 4 dla oprawy zeszytowej, parzysta liczba paneli dla składania harmonijkowego) to reguły implementacji (konfigurator), nie słownictwo.",
     "pt": "Eixo configurável: Número de Páginas. Um impresso é configurado ao longo desta variável (numérico, seleção única, em páginas). Em produtos multipágina o valor conta páginas; em produtos de folha dobrada conta painéis (as faces equivalentes a páginas produzidas pela dobra). Literal numérico — sem domínio enumerado. Restrições de validade (p. ex. múltiplos de 4 para encadernação canoa/grampo, número par de painéis para dobra sanfona) são regras da Camada 2 (Configurador), não vocabulário.",
-    "hi": "कॉन्फ़िगर करने योग्य अक्ष: पृष्ठ संख्या। मुद्रित उत्पाद इस वेरिएबल के साथ कॉन्फ़िगर होता है (संख्यात्मक, एकल चयन, पृष्ठों में)। बहु-पृष्ठ उत्पादों में मान पृष्ठ गिनता है; मुड़ी-शीट उत्पादों में पैनल (फ़ोल्ड से बनी पृष्ठ-समान सतहें)। संख्यात्मक लिटरल — कोई enum डोमेन नहीं। वैधता की शर्तें (जैसे सैडल-स्टिच बाइंडिंग के लिए 4 के गुणज, अकॉर्डियन फ़ोल्ड के लिए सम पैनल संख्या) लेयर 2 (कॉन्फ़िगरेटर) के नियम हैं, शब्दावली नहीं।"
+    "hi": "कॉन्फ़िगर करने योग्य अक्ष: पृष्ठ संख्या। मुद्रित उत्पाद इस वेरिएबल के साथ कॉन्फ़िगर होता है (संख्यात्मक, एकल चयन, पृष्ठों में)। बहु-पृष्ठ उत्पादों में मान पृष्ठ गिनता है; मुड़ी-शीट उत्पादों में पैनल (फ़ोल्ड से बनी पृष्ठ-समान सतहें)। संख्यात्मक लिटरल — कोई enum डोमेन नहीं। वैधता की शर्तें (जैसे सैडल-स्टिच बाइंडिंग के लिए 4 के गुणज, अकॉर्डियन फ़ोल्ड के लिए सम पैनल संख्या) लेयर 2 (कॉन्फ़िगरेटर) के नियम हैं, शब्दावली नहीं।",
+    "fr": "Axe configurable : Nombre de pages. Un produit imprimé est configuré selon cette variable (numérique, sélection unique, en pages). Pour les produits multipages, la valeur compte les pages ; pour les produits en feuille pliée, elle compte les volets (les faces équivalentes à des pages produites par le pli). Un littéral numérique — pas de domaine énuméré. Les contraintes de validité (p. ex. multiples de 4 pour la piqûre à cheval, nombre pair de volets pour les plis accordéon) sont des règles d'une implémentation (un configurateur), pas du vocabulaire.",
+    "fi": "Konfiguroitava akseli: Sivumäärä. Painotuote konfiguroidaan tämän muuttujan mukaan (numeerinen, yksi valinta, sivuina). Monisivuisissa tuotteissa arvo laskee sivut; taitetuissa arkkituotteissa se laskee paneelit (taitosta syntyvät sivua vastaavat pinnat). Numeerinen literaali — ei lueteltua arvoaluetta. Kelpoisuusrajoitteet (esim. neljällä jaolliset sivumäärät vihkostiftauksessa, parillinen paneelimäärä haitaritaitoissa) ovat toteutuksen (konfiguraattorin) sääntöjä, eivät sanastoa.",
+    "is": "Stillanlegur ás: Blaðsíðufjöldi. Prentgripur er stilltur eftir þessari breytu (tölugildi, eitt val, í blaðsíðum). Fyrir margsíðna vörur telur gildið blaðsíður; fyrir vörur úr brotinni örk telur það fleti (síðuígildin sem brotið myndar). Tölulegt gildi — ekkert upptalið gildissvið. Gildisskilyrði (t.d. margfeldi af 4 fyrir kjölheftun, sléttur fjöldi flata fyrir harmonikkubrot) eru reglur útfærslu (stillingartóls), ekki orðaforði."
   },
   "question": {
     "en": "How many pages?",
@@ -87,6 +104,6 @@
   "inScheme": "https://ptpge.org/v1/scheme",
   "broader": "https://ptpge.org/v1/variables/configuration",
   "created": "2026-06-04T00:00:00Z",
-  "modified": "2026-10-06T19:16:59Z",
+  "modified": "2026-12-07T10:18:59Z",
   "license": "https://creativecommons.org/licenses/by/4.0/"
 }

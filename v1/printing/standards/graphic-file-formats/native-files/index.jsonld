@@ -17,7 +17,10 @@
     "nl": "Programma-eigen bestanden",
     "pl": "Pliki natywne",
     "pt": "Arquivos nativos",
-    "hi": "नेटिव फ़ाइलें"
+    "hi": "नेटिव फ़ाइलें",
+    "fr": "Fichiers natifs",
+    "fi": "Natiivitiedostot",
+    "is": "Upprunaskrár"
   },
   "inScheme": "https://ptpge.org/v1/scheme",
   "group": "standards",
@@ -29,7 +32,7 @@
     "https://ptpge.org/v1/printing/standards/graphic-file-formats/native-files/quark-xpress"
   ],
   "created": "2026-05-18T12:24:03Z",
-  "modified": "2026-09-23T06:50:01Z",
+  "modified": "2026-12-07T10:18:59Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "definition": {
     "en": "Proprietary file formats specific to individual design or productivity applications, used during the creation phase before export to interchange formats.",
@@ -43,7 +46,10 @@
     "nl": "Eigen bestandsformaten van individuele ontwerp- of productiviteitsprogramma's, gebruikt tijdens de creatiefase vóór export naar uitwisselformaten.",
     "pl": "Własnościowe formaty plików specyficzne dla poszczególnych aplikacji projektowych lub biurowych, używane w fazie tworzenia przed eksportem do formatów wymiany.",
     "pt": "Formatos de arquivo proprietários específicos de aplicativos de design ou produtividade, usados na fase de criação antes da exportação para formatos de intercâmbio.",
-    "hi": "अलग-अलग डिज़ाइन या उत्पादकता एप्लिकेशनों के स्वामित्व फ़ाइल फ़ॉर्मेट, विनिमय फ़ॉर्मेट में निर्यात से पहले निर्माण चरण में प्रयुक्त।"
+    "hi": "अलग-अलग डिज़ाइन या उत्पादकता एप्लिकेशनों के स्वामित्व फ़ाइल फ़ॉर्मेट, विनिमय फ़ॉर्मेट में निर्यात से पहले निर्माण चरण में प्रयुक्त।",
+    "fr": "Formats de fichiers propriétaires propres à une application de création graphique ou de bureautique, utilisés pendant la phase de création avant l'export vers des formats d'échange.",
+    "fi": "Yksittäisten suunnittelu- tai toimisto-ohjelmien omat tiedostomuodot, joita käytetään luontivaiheessa ennen vientiä siirtomuotoihin.",
+    "is": "Skráarsnið í einkaeigu sem bundin eru við einstök hönnunar- eða skrifstofuforrit, notuð á sköpunarstigi áður en flutt er út í skiptasnið."
   },
   "scopeNote": {
     "en": "Includes major creative-suite formats from Adobe (.ai, .psd, .indd), Apple iWork (.pages, .key, .numbers), Microsoft Office (.docx, .xlsx, .pptx), and QuarkXPress (.qxp). These formats are typically not delivered to printers directly — PDFs are generated for production.",
@@ -53,7 +59,10 @@
     "es": "Incluye los formatos principales de las suites creativas de Adobe (.ai, .psd, .indd), Apple iWork (.pages, .key, .numbers), Microsoft Office (.docx, .xlsx, .pptx) y QuarkXPress (.qxp). Estos formatos no suelen ser apropiados para entregar a la imprenta; se exportan a PDF para producción.",
     "zh-Hans": "包括Adobe创意套件的主要格式（.ai、.psd、.indd）、Apple iWork（.pages、.key、.numbers）、Microsoft Office（.docx、.xlsx、.pptx）和QuarkXPress（.qxp）。这些格式通常不适合直接交付给印刷厂；导出为PDF以供生产。",
     "pt": "Inclui os principais formatos de suítes criativas da Adobe (.ai, .psd, .indd), Apple iWork (.pages, .key, .numbers), Microsoft Office (.docx, .xlsx, .pptx) e QuarkXPress (.qxp). Esses formatos normalmente não são entregues diretamente aos impressores — PDFs são gerados para a produção.",
-    "hi": "Adobe (.ai, .psd, .indd), Apple iWork (.pages, .key, .numbers), Microsoft Office (.docx, .xlsx, .pptx) और QuarkXPress (.qxp) के प्रमुख क्रिएटिव-सूट फ़ॉर्मेट शामिल। ये फ़ॉर्मेट आमतौर पर सीधे प्रिंटरों को नहीं दिए जाते — उत्पादन के लिए PDF बनाई जाती हैं।"
+    "hi": "Adobe (.ai, .psd, .indd), Apple iWork (.pages, .key, .numbers), Microsoft Office (.docx, .xlsx, .pptx) और QuarkXPress (.qxp) के प्रमुख क्रिएटिव-सूट फ़ॉर्मेट शामिल। ये फ़ॉर्मेट आमतौर पर सीधे प्रिंटरों को नहीं दिए जाते — उत्पादन के लिए PDF बनाई जाती हैं।",
+    "fr": "Comprend les principaux formats des suites créatives d'Adobe (.ai, .psd, .indd), d'Apple iWork (.pages, .key, .numbers), de Microsoft Office (.docx, .xlsx, .pptx) et de QuarkXPress (.qxp). Ces formats ne sont généralement pas remis directement aux imprimeurs — des PDF sont générés pour la production.",
+    "fi": "Sisältää keskeiset luovien ohjelmistojen tiedostomuodot: Adobe (.ai, .psd, .indd), Apple iWork (.pages, .key, .numbers), Microsoft Office (.docx, .xlsx, .pptx) ja QuarkXPress (.qxp). Näitä tiedostomuotoja ei yleensä toimiteta suoraan painoon — tuotantoa varten tehdään PDF-tiedostot.",
+    "is": "Nær yfir helstu snið hönnunarhugbúnaðar frá Adobe (.ai, .psd, .indd), Apple iWork (.pages, .key, .numbers), Microsoft Office (.docx, .xlsx, .pptx) og QuarkXPress (.qxp). Þessi snið eru yfirleitt ekki afhent prentsmiðjum beint — PDF-skrár eru búnar til fyrir framleiðslu."
   },
   "creator": "https://ptpge.org/contributors/ptpge",
   "contributor": [
@@ -73,5 +82,19 @@
       "match": "partial",
       "via": "crosswalk row 3"
     }
-  ]
+  ],
+  "altLabels": {
+    "fr": [
+      "Fichiers sources",
+      "Formats natifs"
+    ],
+    "fi": [
+      "Avoimet tiedostot",
+      "Työtiedostot"
+    ],
+    "is": [
+      "Vinnsluskrár",
+      "Opnar skrár"
+    ]
+  }
 }

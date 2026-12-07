@@ -6,13 +6,24 @@
 <https://ptpge.org/v1/schemas/supplier-catalogue/1> a ptpge:Schema ;
     dcterms:created "2026-10-06T19:16:59+00:00"^^xsd:dateTime ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-10-10T21:40:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
+    skos:altLabel "Supplier catalog"@en,
+        "Toimittajaluettelo"@fi,
+        "Valmistajaluettelo"@fi,
+        "Catalogue fournisseur"@fr,
+        "Framleiðandalisti"@is ;
     skos:broader <https://ptpge.org/v1/schemas> ;
     skos:definition "A maker's own series, grades and models, each mapped to the generic terms it embodies (substrate, weight, technology). Written and kept current by the maker; carries the maker's identity (/v1/suppliers/…). The vocabulary stays free of company names because this document exists."@en,
+        "Valmistajan omat sarjat, laadut ja mallit, kukin liitettynä niihin yleisiin termeihin, joita se edustaa (painoalusta, neliöpaino, tekniikka). Valmistajan kirjoittama ja ajan tasalla pitämä; kantaa valmistajan identiteetin (/v1/suppliers/…). Sanasto pysyy vapaana yritysnimistä, koska tämä asiakirja on olemassa."@fi,
+        "Les séries, qualités et modèles propres à un fabricant, chacun rattaché aux termes génériques qu'il incarne (support, grammage, technologie). Rédigé et tenu à jour par le fabricant ; porte l'identité du fabricant (/v1/suppliers/…). Le vocabulaire reste exempt de noms d'entreprises parce que ce document existe."@fr,
+        "Eigin línur, gæðaflokkar og gerðir framleiðanda, hver um sig tengd þeim almennu hugtökum sem hún felur í sér (undirlag, þyngd, tækni). Ritaður og haldið við af framleiðandanum; ber auðkenni framleiðandans (/v1/suppliers/…). Orðasafnið helst laust við fyrirtækjaheiti vegna þess að þetta skjal er til."@is,
         "Produsentens egne serier, kvaliteter og modeller, hver knyttet til de generiske termene den representerer (substrat, vekt, teknologi). Skrives og holdes à jour av produsenten; bærer produsentens identitet (/v1/suppliers/…). Vokabularet holdes fritt for firmanavn fordi dette dokumentet finnes."@nb ;
     skos:inScheme <https://ptpge.org/v1/scheme> ;
     skos:notation "SCH:SUPPLIER-CATALOGUE" ;
     skos:prefLabel "Supplier catalogue"@en,
+        "Valmistajan tuoteluettelo"@fi,
+        "Catalogue fabricant"@fr,
+        "Vörulisti framleiðanda"@is,
         "Produsentkatalog"@nb ;
     ptpge:holds "the maker's series, grades and models, mapped to generic terms" ;
     ptpge:jsonSchema <https://ptpge.org/v1/schemas/supplier-catalogue/1.schema.json> ;

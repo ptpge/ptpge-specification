@@ -3,6 +3,12 @@
 What changed in each data release, newest first. Mirrors https://ptpge.org/changelog/.
 Data releases are versioned by date; the API contract is `v1`.
 
+## 2026-12-07
+
+### Data: French, Finnish and Icelandic
+
+The specification is now in fifteen languages. 882 terms have a label in French, Finnish and Icelandic, and a definition and scope note wherever the English has one. All three are translated from the US English text, which is the source for every language.They are drafts. The translations are machine-made and have not been read by a printer who has the language as a mother tongue. Where a trade has no settled word — Icelandic above all — the label is a plain description, and the words a shop may use instead are given as alternative labels. On a term page the three languages carry the same asterisk as the other draft languages. Corrections are welcome and are made in the next release.No English label, address, notation or fingerprint has changed. A fingerprint is computed from addresses, never from labels, so a product described in French has the same identity as in any other language.One English. The specification has one English, US English. The other spelling of an English label is an alternative label: ten more were added («Analogue», «Organisation», «Paper Fiber», «Composite Aluminum» …), in both directions, so a search finds the term whichever way it is spelled. Seven English definitions still had a British compound («gold-coloured»); they now read «gold-colored».
+
 ## 2026-12-06
 
 ### Data: US spelling in the English definitions and on the site

@@ -17,7 +17,10 @@
     "nl": "Rastergraphics",
     "pl": "Grafika rastrowa",
     "pt": "Gráficos raster",
-    "hi": "रास्टर ग्राफ़िक्स"
+    "hi": "रास्टर ग्राफ़िक्स",
+    "fr": "Images matricielles",
+    "fi": "Rasterigrafiikka",
+    "is": "Rastagrafík"
   },
   "inScheme": "https://ptpge.org/v1/scheme",
   "group": "standards",
@@ -29,7 +32,7 @@
     "https://ptpge.org/v1/printing/standards/graphic-file-formats/raster-graphics/camera-raw"
   ],
   "created": "2026-05-18T12:24:03Z",
-  "modified": "2026-09-23T06:50:01Z",
+  "modified": "2026-12-07T10:18:59Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "definition": {
     "en": "Image file formats that store visual content as a grid of pixels, each with explicit color values — appropriate for photographs and continuous-tone artwork.",
@@ -43,7 +46,10 @@
     "nl": "Beeldbestandsformaten die visuele inhoud opslaan als een raster van pixels, elk met expliciete kleurwaarden — geschikt voor foto's en fulltone-originelen.",
     "pl": "Formaty plików obrazów przechowujące treść wizualną jako siatkę pikseli, każdy z jawnymi wartościami barw — właściwe dla fotografii i grafiki wielotonalnej.",
     "pt": "Formatos de arquivo de imagem que armazenam o conteúdo visual como uma grade de pixels, cada um com valores de cor explícitos — adequados para fotografias e arte de tom contínuo.",
-    "hi": "छवि फ़ाइल फ़ॉर्मेट जो दृश्य सामग्री को पिक्सेल की ग्रिड के रूप में संग्रहीत करते हैं, हर पिक्सेल के स्पष्ट रंग मान — फ़ोटोग्राफ़ और सतत-टोन आर्टवर्क के लिए उपयुक्त।"
+    "hi": "छवि फ़ाइल फ़ॉर्मेट जो दृश्य सामग्री को पिक्सेल की ग्रिड के रूप में संग्रहीत करते हैं, हर पिक्सेल के स्पष्ट रंग मान — फ़ोटोग्राफ़ और सतत-टोन आर्टवर्क के लिए उपयुक्त।",
+    "fr": "Formats de fichiers image qui stockent le contenu visuel sous forme d'une grille de pixels ayant chacun des valeurs de couleur explicites — adaptés aux photographies et aux illustrations en tons continus.",
+    "fi": "Kuvatiedostomuodot, jotka tallentavat kuvasisällön pikseliruudukkona, jossa jokaisella pikselillä on omat väriarvonsa — soveltuvat valokuviin ja jatkuvasävyisiin kuviin.",
+    "is": "Myndskráarsnið sem geyma myndefni sem net af dílum (pixlum) þar sem hver þeirra hefur tiltekin litagildi — henta fyrir ljósmyndir og myndefni með samfelldum tónum."
   },
   "scopeNote": {
     "en": "Includes lossy compression (JPEG), lossless compression (PNG, TIFF), and uncompressed/minimally-processed sensor data (Camera RAW). Resolution and color depth determine fitness for print at a given size.",
@@ -53,7 +59,10 @@
     "es": "Incluye compresión con pérdida (JPEG), compresión sin pérdida (PNG, TIFF) y datos de sensor sin comprimir o mínimamente procesados (RAW de cámara). La resolución y la profundidad de color determinan la idoneidad para imprimir a un tamaño dado.",
     "zh-Hans": "包括有损压缩（JPEG）、无损压缩（PNG、TIFF）以及未压缩或最低限度处理的传感器数据（相机RAW）。分辨率和色深决定在特定尺寸下印刷的适用性。",
     "pt": "Inclui compressão com perdas (JPEG), sem perdas (PNG, TIFF) e dados de sensor não comprimidos/minimamente processados (Camera RAW). Resolução e profundidade de cor determinam a adequação para impressão num dado tamanho.",
-    "hi": "हानिपूर्ण संपीड़न (JPEG), हानिरहित संपीड़न (PNG, TIFF) और असंपीड़ित/न्यूनतम-प्रसंस्कृत सेंसर डेटा (Camera RAW) शामिल। रिज़ॉल्यूशन और रंग गहराई किसी आकार पर प्रिंट की उपयुक्तता तय करते हैं।"
+    "hi": "हानिपूर्ण संपीड़न (JPEG), हानिरहित संपीड़न (PNG, TIFF) और असंपीड़ित/न्यूनतम-प्रसंस्कृत सेंसर डेटा (Camera RAW) शामिल। रिज़ॉल्यूशन और रंग गहराई किसी आकार पर प्रिंट की उपयुक्तता तय करते हैं।",
+    "fr": "Comprend la compression avec perte (JPEG), la compression sans perte (PNG, TIFF) et les données de capteur non compressées ou très peu traitées (Camera RAW). La résolution et la profondeur de couleur déterminent l'aptitude à l'impression à un format donné.",
+    "fi": "Sisältää häviöllisen pakkauksen (JPEG), häviöttömän pakkauksen (PNG, TIFF) sekä pakkaamattoman tai vain vähän käsitellyn kennodatan (Camera RAW). Resoluutio ja värisyvyys ratkaisevat soveltuvuuden painoon tietyssä koossa.",
+    "is": "Nær yfir þjöppun með tapi (JPEG), taplausa þjöppun (PNG, TIFF) og óþjöppuð eða lítt unnin gögn frá myndflögu (Camera RAW). Upplausn og litadýpt ráða því hvort mynd hentar til prentunar í tiltekinni stærð."
   },
   "creator": "https://ptpge.org/contributors/ptpge",
   "contributor": [
@@ -77,6 +86,21 @@
   "altLabels": {
     "pl": [
       "grafika bitmapowa"
+    ],
+    "fr": [
+      "Images bitmap",
+      "Images raster",
+      "Graphiques matriciels"
+    ],
+    "fi": [
+      "Bittikarttagrafiikka",
+      "Pikseligrafiikka",
+      "Bittikarttakuvat"
+    ],
+    "is": [
+      "Punktamyndir",
+      "Bitamyndir",
+      "Pixlamyndir"
     ]
   }
 }

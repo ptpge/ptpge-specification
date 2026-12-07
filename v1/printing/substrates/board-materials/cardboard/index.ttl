@@ -7,14 +7,21 @@
     dcterms:created "2026-08-23T00:00:00+00:00"^^xsd:dateTime ;
     dcterms:creator "https://ptpge.org/contributors/ptpge" ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-09-23T06:24:41+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
     skos:altLabel "displaypap"@da,
         "display board"@en,
         "paperboard"@en,
         "rigid cardboard"@en,
+        "display-kartonki"@fi,
+        "kartonkilevy"@fi,
+        "pahvilevy"@fi,
+        "carton PLV"@fr,
+        "carton rigide"@fr,
         "कठोर गत्ता"@hi,
         "डिस्प्ले बोर्ड"@hi,
         "पेपरबोर्ड"@hi,
+        "pappaplata"@is,
+        "stífur pappi"@is,
         "displaypapp"@nb,
         "płyta ekspozycyjna"@pl,
         "tektura sztywna"@pl,
@@ -26,7 +33,10 @@
         "Steife papierbasierte Platten für Display- und POS-Druck — Massivkarton und leichte Wabenkernplatten. Vollständig recycelbare Alternative zu Schaum- und Kunststoffplatten."@de,
         "Rigid paper-based boards for display and point-of-sale printing — solid compressed fibre board and lightweight honeycomb-core board. Fully recyclable alternative to foam and plastic panels."@en,
         "Paneles rígidos de base papel para impresión de display y punto de venta — cartón sólido comprimido y paneles ligeros con núcleo de nido de abeja. Alternativa totalmente reciclable a los paneles de espuma y plástico."@es,
+        "Jäykät paperipohjaiset levyt esillepano- ja myymälämainonnan painatukseen — puristettu umpikuitulevy ja kevyt kennoytiminen levy. Täysin kierrätettävä vaihtoehto vaahto- ja muovilevyille."@fi,
+        "Panneaux rigides à base de papier pour l'impression de présentoirs et de PLV — carton compact en fibres compressées et carton léger à âme en nid d'abeille. Alternative entièrement recyclable aux panneaux en mousse et en plastique."@fr,
         "डिस्प्ले और बिक्री-स्थल छपाई के लिए कठोर काग़ज़-आधारित बोर्ड — ठोस दबा हुआ फ़ाइबर बोर्ड और हल्का हनीकॉम्ब-कोर बोर्ड। फ़ोम और प्लास्टिक पैनलों का पूर्णतः पुनर्चक्रण योग्य विकल्प।"@hi,
+        "Stífar pappírsplötur fyrir prentun á framsetningar- og sölustaðaefni — gegnheil pressuð trefjaplata og létt plata með býkúpukjarna. Að fullu endurvinnanlegur valkostur við frauð- og plastplötur."@is,
         "ディスプレイ・POS印刷用の硬質紙製ボード — 圧縮ソリッドボードと軽量ハニカムコアボード。フォームやプラスチックパネルの完全リサイクル可能な代替材。"@ja,
         "Stive papirbaserte plater for display- og POS-trykk — massivpapp og lette plater med honeycomb-kjerne. Fullt resirkulerbart alternativ til skum- og plastplater."@nb,
         "Stijve papiergebaseerde platen voor display- en POS-druk — massief karton en lichte platen met honingraatkern. Volledig recyclebaar alternatief voor schuim- en kunststofplaten."@nl,
@@ -42,7 +52,10 @@
         "Karton"@de,
         "Cardboard"@en,
         "Cartón"@es,
+        "Pahvi"@fi,
+        "Carton"@fr,
         "कार्डबोर्ड (कठोर)"@hi,
+        "Pappi"@is,
         "厚紙ボード"@ja,
         "Papp"@nb,
         "Karton"@nl,
@@ -53,13 +66,13 @@
     ptpge:group "substrates" ;
     ptpge:level "sub-category" ;
     ptpge:semanticSource [ dcterms:bibliographicCitation "§6.57 · p.229" ;
-            ptpge:mappingRow "crosswalk row 32" ;
+            ptpge:mappingRow "crosswalk row 37" ;
             ptpge:matchDegree "partial" ;
             ptpge:sourceElement "Media" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ],
         [ dcterms:bibliographicCitation "§6.57 · p.229" ;
-            ptpge:mappingRow "crosswalk row 37" ;
+            ptpge:mappingRow "crosswalk row 32" ;
             ptpge:matchDegree "partial" ;
             ptpge:sourceElement "Media" ;
             ptpge:sourceStandard "XJDF" ;

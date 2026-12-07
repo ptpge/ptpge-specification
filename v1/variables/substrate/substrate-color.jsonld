@@ -19,7 +19,10 @@
     "nl": "Substraatkleur",
     "pl": "Kolor podłoża",
     "pt": "Cor do substrato",
-    "hi": "सब्सट्रेट का रंग"
+    "hi": "सब्सट्रेट का रंग",
+    "fr": "Couleur du support",
+    "fi": "Painomateriaalin väri",
+    "is": "Litur undirlags"
   },
   "altLabels": {
     "en": [
@@ -40,6 +43,16 @@
     "hi": [
       "काग़ज़ का रंग",
       "पेपर कलर"
+    ],
+    "fr": [
+      "Couleur du papier",
+      "Teinte du papier"
+    ],
+    "fi": [
+      "Paperin väri"
+    ],
+    "is": [
+      "Pappírslitur"
     ]
   },
   "definition": {
@@ -54,7 +67,10 @@
     "nl": "Configureerbare as: Substraatkleur. Een drukproduct wordt langs deze variabele geconfigureerd (enum, enkelvoudig). Toegestane waarden komen uit het gerefereerde waardedomein.",
     "pl": "Oś konfigurowalna: Kolor podłoża. Produkt drukowany jest konfigurowany wzdłuż tej zmiennej (enum, wybór pojedynczy). Dozwolone wartości pochodzą z przywołanej valueDomain.",
     "pt": "Eixo configurável: Cor do Substrato. Um impresso é configurado ao longo desta variável (enumeração, seleção única). Os valores permitidos vêm do valueDomain referenciado.",
-    "hi": "कॉन्फ़िगर करने योग्य अक्ष: सब्सट्रेट का रंग। मुद्रित उत्पाद इस वेरिएबल के साथ कॉन्फ़िगर होता है (enum, एकल चयन)। अनुमत मान संदर्भित valueDomain से लिए जाते हैं।"
+    "hi": "कॉन्फ़िगर करने योग्य अक्ष: सब्सट्रेट का रंग। मुद्रित उत्पाद इस वेरिएबल के साथ कॉन्फ़िगर होता है (enum, एकल चयन)। अनुमत मान संदर्भित valueDomain से लिए जाते हैं।",
+    "fr": "Axe configurable : Couleur du support. Un produit imprimé est configuré selon cette variable (énumération, sélection unique). Les valeurs autorisées proviennent du valueDomain référencé.",
+    "fi": "Konfiguroitava akseli: Painomateriaalin väri. Painotuote konfiguroidaan tämän muuttujan mukaan (luettelo, yksi valinta). Sallitut arvot otetaan viitatusta valueDomainista.",
+    "is": "Stillanlegur ás: Litur undirlags. Prentgripur er stilltur eftir þessari breytu (upptalning, eitt val). Leyfileg gildi eru sótt í tilvísað valueDomain."
   },
   "question": {
     "en": "Which paper colour?",
@@ -77,6 +93,6 @@
   "inScheme": "https://ptpge.org/v1/scheme",
   "broader": "https://ptpge.org/v1/variables/substrate",
   "created": "2026-05-30T00:00:00Z",
-  "modified": "2026-12-06T16:30:00Z",
+  "modified": "2026-12-07T10:18:59Z",
   "license": "https://creativecommons.org/licenses/by/4.0/"
 }

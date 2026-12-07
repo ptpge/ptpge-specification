@@ -17,7 +17,10 @@
     "nl": "Kleurmatchsystemen",
     "pl": "Systemy wzorcowania barw",
     "pt": "Sistemas de correspondência de cor",
-    "hi": "रंग मिलान प्रणालियाँ"
+    "hi": "रंग मिलान प्रणालियाँ",
+    "fr": "Systèmes de correspondance des couleurs",
+    "fi": "Värinmääritysjärjestelmät",
+    "is": "Litasamræmingarkerfi"
   },
   "inScheme": "https://ptpge.org/v1/scheme",
   "group": "standards",
@@ -32,7 +35,7 @@
     "https://ptpge.org/v1/printing/standards/color-systems/color-matching-systems/sms"
   ],
   "created": "2026-05-18T12:24:03Z",
-  "modified": "2026-09-23T06:50:01Z",
+  "modified": "2026-12-07T10:18:59Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "definition": {
     "en": "Proprietary or industry color libraries that assign each color a unique identifier, enabling exact specification and reproduction across vendors and print runs.",
@@ -46,7 +49,10 @@
     "nl": "Eigen of branchebrede kleurbibliotheken die elke kleur een unieke identificatie geven, waardoor exacte specificatie en reproductie over leveranciers en oplagen heen mogelijk is.",
     "pl": "Własnościowe lub branżowe biblioteki barw przypisujące każdej barwie unikatowy identyfikator, umożliwiające dokładną specyfikację i reprodukcję między dostawcami i nakładami.",
     "pt": "Bibliotecas de cor proprietárias ou setoriais que atribuem a cada cor um identificador único, permitindo especificação e reprodução exatas entre fornecedores e tiragens.",
-    "hi": "स्वामित्व या उद्योग रंग पुस्तकालय जो हर रंग को एक अद्वितीय पहचानकर्ता देते हैं, जिससे विक्रेताओं और प्रिंट रन में सटीक विनिर्देश और पुनरुत्पादन संभव होता है।"
+    "hi": "स्वामित्व या उद्योग रंग पुस्तकालय जो हर रंग को एक अद्वितीय पहचानकर्ता देते हैं, जिससे विक्रेताओं और प्रिंट रन में सटीक विनिर्देश और पुनरुत्पादन संभव होता है।",
+    "fr": "Bibliothèques de couleurs propriétaires ou sectorielles qui attribuent à chaque couleur un identifiant unique, permettant une spécification et une reproduction exactes d'un prestataire à l'autre et d'un tirage à l'autre.",
+    "fi": "Valmistajakohtaiset tai alan yhteiset värikirjastot, jotka antavat jokaiselle värille yksilöllisen tunnisteen, jolloin väri voidaan määritellä ja toistaa täsmälleen samana eri toimittajilla ja eri painoksissa.",
+    "is": "Litasöfn í einkaeigu eða á vegum greinarinnar sem gefa hverjum lit einkvæmt auðkenni, þannig að hægt er að tilgreina hann og endurgera nákvæmlega milli birgja og upplaga."
   },
   "scopeNote": {
     "en": "Includes Pantone Matching System (PMS) — the dominant industry standard — and Idealliance G7/G7+ for grayscale and color-printing process calibration. Custom corporate color libraries derived from these systems are not separate entries.",
@@ -56,7 +62,10 @@
     "es": "Incluye Pantone Matching System (PMS) — el estándar dominante de la industria — e Idealliance G7/G7+ para escala de grises y calibración de procesos de impresión a color. Las bibliotecas corporativas personalizadas derivadas de Pantone se rastrean como casos de uso, no como sistemas formales.",
     "zh-Hans": "包括Pantone Matching System（PMS）——行业主导标准——以及用于灰阶和彩色印刷工艺校准的Idealliance G7/G7+。基于Pantone派生的企业自定义色彩库按用例跟踪，而非作为正式系统。",
     "pt": "Inclui o Pantone Matching System (PMS) — a norma dominante do setor — e o G7/G7+ da Idealliance para calibração de processo em escala de cinza e impressão em cores. Bibliotecas corporativas personalizadas derivadas destes sistemas não são entradas separadas.",
-    "hi": "Pantone Matching System (PMS) — प्रमुख उद्योग मानक — और ग्रेस्केल व रंग-मुद्रण प्रक्रिया अंशांकन के लिए Idealliance G7/G7+ शामिल। इन प्रणालियों से व्युत्पन्न कस्टम कॉर्पोरेट रंग पुस्तकालय अलग प्रविष्टियाँ नहीं हैं।"
+    "hi": "Pantone Matching System (PMS) — प्रमुख उद्योग मानक — और ग्रेस्केल व रंग-मुद्रण प्रक्रिया अंशांकन के लिए Idealliance G7/G7+ शामिल। इन प्रणालियों से व्युत्पन्न कस्टम कॉर्पोरेट रंग पुस्तकालय अलग प्रविष्टियाँ नहीं हैं।",
+    "fr": "Comprend le Pantone Matching System (PMS) — le standard dominant du secteur — et Idealliance G7/G7+ pour le calibrage des niveaux de gris et des procédés d'impression couleur. Les bibliothèques de couleurs d'entreprise dérivées de ces systèmes ne constituent pas des entrées distinctes.",
+    "fi": "Sisältää Pantone Matching Systemin (PMS) — alan hallitsevan standardin — sekä Idealliance G7/G7+:n harmaasävyjen ja väripainatusprosessin kalibrointiin. Näistä järjestelmistä johdetut yrityskohtaiset värikirjastot eivät ole erillisiä nimikkeitä.",
+    "is": "Nær yfir Pantone Matching System (PMS) — ríkjandi staðal greinarinnar — og Idealliance G7/G7+ fyrir kvörðun grátóna og litprentunarferla. Sérsniðin litasöfn fyrirtækja sem leidd eru af þessum kerfum eru ekki sérstakar færslur."
   },
   "creator": "https://ptpge.org/contributors/ptpge",
   "contributor": [
@@ -70,6 +79,17 @@
     "pl": [
       "systemy dopasowania kolorów",
       "wzorniki kolorów"
+    ],
+    "fr": [
+      "Nuanciers",
+      "Systèmes d'appariement des couleurs"
+    ],
+    "fi": [
+      "Värikartastot",
+      "Värinsovitusjärjestelmät"
+    ],
+    "is": [
+      "Litakort"
     ]
   },
   "semanticSource": [

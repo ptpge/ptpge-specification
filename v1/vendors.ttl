@@ -6,8 +6,16 @@
 <https://ptpge.org/v1/vendors> a skos:Concept ;
     dcterms:created "2026-10-06T19:16:59+00:00"^^xsd:dateTime ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-05T11:28:24+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
+    skos:altLabel "Kirjapainot"@fi,
+        "Painopalveluntarjoajat"@fi,
+        "Imprimeries"@fr,
+        "Imprimeurs"@fr,
+        "Prentþjónustuaðilar"@is ;
     skos:definition "The register of printers and print service providers — each with one permanent PTPGE identity, declared by the vendor itself in a vendor declaration (schema vendor-declaration/1). What a vendor offers and at what price is the vendor's own business and lives in its declaration and its chosen platform, never in the vocabulary."@en,
+        "Painotalojen ja painopalveluntarjoajien rekisteri — kullakin on yksi pysyvä PTPGE-identiteetti, jonka toimittaja itse ilmoittaa toimittajailmoituksessa (skeema vendor-declaration/1). Se, mitä toimittaja tarjoaa ja mihin hintaan, on toimittajan oma asia ja sijaitsee sen ilmoituksessa ja sen valitsemalla alustalla, ei koskaan sanastossa."@fi,
+        "Le registre des imprimeurs et des prestataires de services d'impression — chacun doté d'une identité PTPGE permanente unique, déclarée par le prestataire lui-même dans une déclaration de prestataire (schéma vendor-declaration/1). Ce qu'un prestataire propose et à quel prix relève de sa seule responsabilité et figure dans sa déclaration et sur la plateforme qu'il a choisie, jamais dans le vocabulaire."@fr,
+        "Skrá yfir prentsmiðjur og prentþjónustuaðila — hver með eitt varanlegt PTPGE-auðkenni, sem söluaðilinn lýsir sjálfur yfir í söluaðilayfirlýsingu (skema vendor-declaration/1). Hvað söluaðili býður og á hvaða verði er hans eigið mál og á heima í yfirlýsingu hans og á þeim vettvangi sem hann velur, aldrei í orðaforðanum."@is,
         "Registeret over trykkerier og trykktjenesteleverandører – hver med én permanent PTPGE-identitet, deklarert av trykkeriet selv i en leverandørdeklarasjon (skjema vendor-declaration/1). Hva et trykkeri tilbyr og til hvilken pris er trykkeriets egen sak og lever i deklarasjonen og plattformen det velger, aldri i vokabularet."@nb ;
     skos:inScheme <https://ptpge.org/v1/scheme> ;
     skos:narrower <https://ptpge.org/v1/vendors/hampden-press>,
@@ -18,6 +26,9 @@
     skos:prefLabel "Trykkerier"@da,
         "Druckereien"@de,
         "Vendors"@en,
+        "Painotalot"@fi,
+        "Prestataires d'impression"@fr,
+        "Prentsmiðjur"@is,
         "Trykkerier"@nb,
         "Drukkerijen"@nl,
         "Tryckerier"@sv ;

@@ -6,12 +6,15 @@
 <https://ptpge.org/v1/variables> a skos:Concept ;
     dcterms:created "2026-05-30T00:00:00+00:00"^^xsd:dateTime ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-10-06T19:16:59+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
     skos:definition "De konfigurerbare akser for et trykt produkt — parametrene (Format, Farvetilstand, Fals, Antal, …) en køber vælger langs. Variabler er det forbindende lag, som både Printing Process og Ordering Process refererer ind i."@da,
         "Die konfigurierbaren Achsen eines Druckprodukts — die Parameter (Format, Farbmodus, Falzung, Auflage, …), entlang derer ein Käufer wählt. Variables ist die verbindende Schicht, auf die Printing Process und Ordering Process beide zeigen: Jede Variable definiert eine Achse und referenziert die Werte, aus denen sie schöpft (valueDomain). Variables enthält Definitionen, keine Werte; die Werte liegen in Printing/Ordering. Gültige Kombinationen und variablenübergreifende Regeln sind Sache der Implementierung (eines Konfigurators), nicht hier."@de,
         "The configurable axes of a printed product — the parameters (Format, Color Mode, Fold, Quantity, …) a buyer selects along. Variables is the connective layer both the Printing Process and Ordering Process point into: each Variable defines an axis and references the values it draws from (valueDomain). Variables hold definitions, not values; the values live in Printing/Ordering. Valid combinations and cross-variable rules are an implementation's rules (a configurator), not the vocabulary's."@en,
         "Los ejes configurables de un producto impreso — los parámetros (Formato, Modo de color, Plegado, Cantidad, …) a lo largo de los cuales elige un comprador. Variables es la capa conectiva a la que apuntan tanto el Printing Process como el Ordering Process: cada Variable define un eje y referencia los valores de los que se nutre (valueDomain). Variables contiene definiciones, no valores; los valores viven en Printing/Ordering. Las combinaciones válidas y las reglas entre variables son reglas de la implementación (un configurador), no aquí."@es,
+        "Painotuotteen konfiguroitavat akselit — parametrit (Formaatti, Väritila, Taitto, Määrä, …), joiden mukaan ostaja tekee valintansa. Muuttujat on yhdistävä kerros, johon sekä Painoprosessi että Tilausprosessi viittaavat: jokainen muuttuja määrittelee akselin ja viittaa arvoihin, joista se ammentaa (valueDomain). Muuttujat sisältävät määritelmiä, eivät arvoja; arvot ovat kohdissa Painaminen/Tilaaminen. Kelvolliset yhdistelmät ja muuttujien väliset säännöt ovat toteutuksen (konfiguraattorin) sääntöjä, eivät sanaston."@fi,
+        "Les axes configurables d'un produit imprimé — les paramètres (Format, Mode couleur, Pli, Quantité, …) selon lesquels un acheteur fait ses choix. Variables est la couche de liaison vers laquelle pointent à la fois le Processus d'impression et le Processus de commande : chaque variable définit un axe et référence les valeurs dans lesquelles elle puise (valueDomain). Les variables contiennent des définitions, non des valeurs ; les valeurs se trouvent dans Impression/Commande. Les combinaisons valides et les règles entre variables sont les règles d'une implémentation (un configurateur), non celles du vocabulaire."@fr,
         "मुद्रित उत्पाद के कॉन्फ़िगर किए जा सकने वाले अक्ष — वे पैरामीटर (फ़ॉर्मेट, कलर मोड, फ़ोल्ड, मात्रा, …) जिनके साथ खरीदार चुनाव करता है। वेरिएबल वह जोड़ने वाली परत है जिसकी ओर मुद्रण प्रक्रिया और ऑर्डरिंग प्रक्रिया दोनों इशारा करती हैं: हर वेरिएबल एक अक्ष परिभाषित करता है और उन मानों को संदर्भित करता है जिनसे वह लेता है (valueDomain)। वेरिएबल में परिभाषाएँ होती हैं, मान नहीं; मान मुद्रण/ऑर्डरिंग में रहते हैं। वैध संयोजन और वेरिएबलों के बीच के नियम लेयर 2 (PTPGE कॉन्फ़िगरेटर) हैं, यहाँ नहीं।"@hi,
+        "Stillanlegir ásar prentaðrar vöru — færibreyturnar (Snið, Litahamur, Brot, Magn, …) sem kaupandi velur eftir. Breytur eru tengilagið sem bæði Prentferlið og Pöntunarferlið vísa inn í: hver breyta skilgreinir ás og vísar í gildin sem hún sækir úr (valueDomain). Breytur geyma skilgreiningar, ekki gildi; gildin eru í Prentun/Pöntun. Gildar samsetningar og reglur þvert á breytur eru reglur útfærslu (stillingarforrits), ekki orðasafnsins."@is,
         "印刷物の構成可能な軸 — 買い手が選択するパラメータ（判型、カラーモード、折り、数量など）。Variables は Printing Process と Ordering Process の双方が指し示す結合層であり、各変数は軸を定義し、参照する値の出所（valueDomain）を示す。Variables が保持するのは定義であって値ではない。値は Printing/Ordering にある。有効な組み合わせや変数間ルールは 実装（コンフィギュレータ）の領分であり、ここでは扱わない。"@ja,
         "De konfigurerbare aksene til et trykkprodukt — parameterne (Format, Fargemodus, Bretting, Antall, …) en kjøper velger langs. Variables er det forbindende laget begge sider peker inn i: hver variabel definerer en akse og refererer verdiene den henter fra (valueDomain). Variables holder definisjoner, ikke verdier; verdiene lever i Printing/Ordering. Gyldige kombinasjoner og kryssregler er implementasjonens regler (en konfigurator), ikke vokabularets."@nb,
         "De configureerbare assen van een drukproduct — de parameters (Formaat, Kleurmodus, Vouw, Aantal, …) waarlangs een koper kiest. Variabelen vormen de verbindende laag waar zowel het Printing Process als het Ordering Process naar verwijzen."@nl,
@@ -32,7 +35,10 @@
         "Variablen"@de,
         "Variables"@en,
         "Variables"@es,
+        "Muuttujat"@fi,
+        "Variables"@fr,
         "वेरिएबल"@hi,
+        "Breytur"@is,
         "変数"@ja,
         "Variabler"@nb,
         "Variabelen"@nl,

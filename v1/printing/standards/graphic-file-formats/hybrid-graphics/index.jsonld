@@ -17,7 +17,10 @@
     "nl": "Hybride graphics",
     "pl": "Grafika hybrydowa",
     "pt": "Gráficos híbridos",
-    "hi": "हाइब्रिड ग्राफ़िक्स"
+    "hi": "हाइब्रिड ग्राफ़िक्स",
+    "fr": "Graphiques hybrides",
+    "fi": "Hybridigrafiikka",
+    "is": "Blönduð grafík"
   },
   "inScheme": "https://ptpge.org/v1/scheme",
   "group": "standards",
@@ -27,7 +30,7 @@
     "https://ptpge.org/v1/printing/standards/graphic-file-formats/hybrid-graphics/encapsulated-postscript"
   ],
   "created": "2026-05-18T12:24:03Z",
-  "modified": "2026-09-23T06:50:01Z",
+  "modified": "2026-12-07T10:18:59Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "definition": {
     "en": "File formats that combine vector and raster content along with embedded text, fonts, and metadata in a single document — designed for layout exchange.",
@@ -41,7 +44,10 @@
     "nl": "Bestandsformaten die vector- en rasterinhoud combineren met ingesloten tekst, lettertypen en metadata in één document — ontworpen voor lay-outuitwisseling.",
     "pl": "Formaty plików łączące treść wektorową i rastrową wraz z osadzonym tekstem, fontami i metadanymi w jednym dokumencie — przeznaczone do wymiany układów.",
     "pt": "Formatos de arquivo que combinam conteúdo vetorial e raster com texto, fontes e metadados incorporados num único documento — projetados para troca de layouts.",
-    "hi": "फ़ाइल फ़ॉर्मेट जो एक ही दस्तावेज़ में वेक्टर और रास्टर सामग्री को एम्बेडेड पाठ, फ़ॉन्ट और मेटाडेटा के साथ जोड़ते हैं — लेआउट विनिमय के लिए डिज़ाइन किए गए।"
+    "hi": "फ़ाइल फ़ॉर्मेट जो एक ही दस्तावेज़ में वेक्टर और रास्टर सामग्री को एम्बेडेड पाठ, फ़ॉन्ट और मेटाडेटा के साथ जोड़ते हैं — लेआउट विनिमय के लिए डिज़ाइन किए गए।",
+    "fr": "Formats de fichiers qui combinent contenus vectoriels et matriciels avec du texte, des polices et des métadonnées incorporés dans un seul document — conçus pour l'échange de mises en page.",
+    "fi": "Tiedostomuodot, jotka yhdistävät vektori- ja rasterisisällön sekä upotetun tekstin, fontit ja metatiedot yhteen dokumenttiin — suunniteltu taittojen siirtoon.",
+    "is": "Skráarsnið sem sameina vigur- og rastaefni ásamt innfelldum texta, letri og lýsigögnum í einu skjali — hönnuð fyrir skipti á umbroti."
   },
   "scopeNote": {
     "en": "Centered on PDF and its print-industry derivatives (PDF/X, PDF/A, PDF/E, PDF/UA, PDF/VT) plus the older Encapsulated PostScript. Pure vector or pure raster formats are categorized separately.",
@@ -51,7 +57,10 @@
     "es": "Centrado en PDF y sus derivados para la industria de impresión (PDF/X, PDF/A, PDF/E, PDF/UA, PDF/VT) más el más antiguo Encapsulated PostScript. Los formatos vectoriales puros o raster puros se categorizan por separado.",
     "zh-Hans": "以PDF及其印刷行业衍生格式（PDF/X、PDF/A、PDF/E、PDF/UA、PDF/VT）为中心，加上较旧的Encapsulated PostScript。纯矢量或纯位图格式单独分类。",
     "pt": "Centrado no PDF e seus derivados da indústria gráfica (PDF/X, PDF/A, PDF/E, PDF/UA, PDF/VT), além do antigo Encapsulated PostScript. Formatos puramente vetoriais ou puramente raster são categorizados separadamente.",
-    "hi": "PDF और इसके प्रिंट-उद्योग व्युत्पन्न (PDF/X, PDF/A, PDF/E, PDF/UA, PDF/VT) तथा पुराने Encapsulated PostScript पर केंद्रित। शुद्ध वेक्टर या शुद्ध रास्टर फ़ॉर्मेट अलग वर्गीकृत।"
+    "hi": "PDF और इसके प्रिंट-उद्योग व्युत्पन्न (PDF/X, PDF/A, PDF/E, PDF/UA, PDF/VT) तथा पुराने Encapsulated PostScript पर केंद्रित। शुद्ध वेक्टर या शुद्ध रास्टर फ़ॉर्मेट अलग वर्गीकृत।",
+    "fr": "Centré sur le PDF et ses dérivés pour l'industrie graphique (PDF/X, PDF/A, PDF/E, PDF/UA, PDF/VT), ainsi que sur l'ancien Encapsulated PostScript. Les formats purement vectoriels ou purement matriciels sont classés séparément.",
+    "fi": "Keskittyy PDF:ään ja sen painoalan johdannaisiin (PDF/X, PDF/A, PDF/E, PDF/UA, PDF/VT) sekä vanhempaan Encapsulated PostScriptiin. Puhtaat vektori- tai rasterimuodot luokitellaan erikseen.",
+    "is": "Snýst um PDF og afleiður þess fyrir prentiðnaðinn (PDF/X, PDF/A, PDF/E, PDF/UA, PDF/VT) auk hins eldra Encapsulated PostScript. Hrein vigursnið og hrein rastasnið eru flokkuð sérstaklega."
   },
   "creator": "https://ptpge.org/contributors/ptpge",
   "contributor": [
@@ -71,5 +80,10 @@
       "match": "partial",
       "via": "crosswalk row 3"
     }
-  ]
+  ],
+  "altLabels": {
+    "fr": [
+      "Formats hybrides"
+    ]
+  }
 }

@@ -17,7 +17,10 @@
     "nl": "Workflow",
     "pl": "Workflow",
     "pt": "Fluxo de trabalho",
-    "hi": "वर्कफ़्लो"
+    "hi": "वर्कफ़्लो",
+    "fr": "Flux de production",
+    "fi": "Työnkulku",
+    "is": "Verkflæði"
   },
   "inScheme": "https://ptpge.org/v1/scheme",
   "group": "management",
@@ -31,7 +34,7 @@
     "https://ptpge.org/v1/printing/management/workflow/ganging"
   ],
   "created": "2026-05-18T12:24:03Z",
-  "modified": "2026-09-23T06:54:01Z",
+  "modified": "2026-12-07T10:18:59Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "definition": {
     "en": "Systems and tools that orchestrate the flow of a print job from order to delivery — managing files, jobs, automation, and collaboration across the production pipeline.",
@@ -45,7 +48,10 @@
     "nl": "Systemen en tools die het verloop van een drukopdracht orkestreren van order tot levering — beheer van bestanden, opdrachten, automatisering en samenwerking door de hele productieketen.",
     "pl": "Systemy i narzędzia orkiestrujące przepływ zlecenia drukarskiego od zamówienia do dostawy — zarządzanie plikami, zleceniami, automatyzacją i współpracą w całym potoku produkcji.",
     "pt": "Sistemas e ferramentas que orquestram o fluxo de um trabalho de impressão do pedido à entrega — gerenciando arquivos, trabalhos, automação e colaboração ao longo do pipeline de produção.",
-    "hi": "सिस्टम और औज़ार जो प्रिंट जॉब के प्रवाह को ऑर्डर से डिलीवरी तक संचालित करते हैं — उत्पादन पाइपलाइन में फ़ाइलों, जॉब, स्वचालन और सहयोग का प्रबंधन।"
+    "hi": "सिस्टम और औज़ार जो प्रिंट जॉब के प्रवाह को ऑर्डर से डिलीवरी तक संचालित करते हैं — उत्पादन पाइपलाइन में फ़ाइलों, जॉब, स्वचालन और सहयोग का प्रबंधन।",
+    "fr": "Systèmes et outils qui orchestrent le parcours d'un travail d'impression de la commande à la livraison — gestion des fichiers, des travaux, de l'automatisation et de la collaboration tout au long de la chaîne de production.",
+    "fi": "Järjestelmät ja työkalut, jotka ohjaavat painotyön kulkua tilauksesta toimitukseen — tiedostojen, töiden, automaation ja yhteistyön hallinta koko tuotantoketjussa.",
+    "is": "Kerfi og verkfæri sem stýra ferli prentverks frá pöntun til afhendingar — umsjón með skrám, verkum, sjálfvirkni og samvinnu í allri framleiðslukeðjunni."
   },
   "scopeNote": {
     "en": "Includes job management (intake, routing, status tracking), file preparation (imposition, RIP processing), data management and versioning, and efficiency tools (automation engines like Heidelberg Prinect, Kodak Prinergy, EFI Fiery; collaboration platforms; integration middleware like Enfocus Switch). Workflow is the operational backbone connecting Creation to the press floor.",
@@ -55,7 +61,10 @@
     "es": "Incluye gestión de trabajos (recepción, enrutamiento, seguimiento de estado), preparación de archivos (imposición, procesamiento RIP), gestión y versionado de datos, y herramientas de eficiencia (motores de automatización como Heidelberg Prinect, Kodak Prinergy, Esko Automation Engine).",
     "zh-Hans": "包括作业管理（接单、路由、状态跟踪）、文件准备（拼版、RIP处理）、数据管理与版本控制以及效率工具（Heidelberg Prinect、Kodak Prinergy、Esko Automation Engine等自动化引擎）。",
     "pt": "Inclui gestão de trabalhos (entrada, roteamento, acompanhamento de status), preparação de arquivos (imposição, processamento RIP), gestão de dados e versionamento, e ferramentas de eficiência (motores de automação como Heidelberg Prinect, Kodak Prinergy, EFI Fiery; plataformas de colaboração; middleware de integração como Enfocus Switch). O fluxo de trabalho é a espinha dorsal operacional que liga a Criação ao chão de fábrica.",
-    "hi": "जॉब प्रबंधन (इनटेक, रूटिंग, स्थिति ट्रैकिंग), फ़ाइल तैयारी (इम्पोज़िशन, RIP प्रोसेसिंग), डेटा प्रबंधन और संस्करण, और दक्षता औज़ार (Heidelberg Prinect, Kodak Prinergy, EFI Fiery जैसे स्वचालन इंजन; सहयोग प्लेटफ़ॉर्म; Enfocus Switch जैसा एकीकरण मिडलवेयर) शामिल। वर्कफ़्लो वह परिचालन रीढ़ है जो निर्माण को प्रेस फ़्लोर से जोड़ती है।"
+    "hi": "जॉब प्रबंधन (इनटेक, रूटिंग, स्थिति ट्रैकिंग), फ़ाइल तैयारी (इम्पोज़िशन, RIP प्रोसेसिंग), डेटा प्रबंधन और संस्करण, और दक्षता औज़ार (Heidelberg Prinect, Kodak Prinergy, EFI Fiery जैसे स्वचालन इंजन; सहयोग प्लेटफ़ॉर्म; Enfocus Switch जैसा एकीकरण मिडलवेयर) शामिल। वर्कफ़्लो वह परिचालन रीढ़ है जो निर्माण को प्रेस फ़्लोर से जोड़ती है।",
+    "fr": "Comprend la gestion des travaux (réception, routage, suivi d'état), la préparation des fichiers (imposition, traitement RIP), la gestion des données et des versions, et les outils d'efficacité (moteurs d'automatisation tels que Heidelberg Prinect, Kodak Prinergy, EFI Fiery ; plateformes de collaboration ; intergiciels d'intégration tels qu'Enfocus Switch). Le flux de production est l'ossature opérationnelle qui relie la Création à l'atelier d'impression.",
+    "fi": "Sisältää töiden hallinnan (vastaanotto, reititys, tilan seuranta), tiedostojen valmistelun (asemointi, RIP-käsittely), tiedonhallinnan ja versioinnin sekä tehokkuustyökalut (automaatiomoottorit kuten Heidelberg Prinect, Kodak Prinergy, EFI Fiery; yhteistyöalustat; integraatioväliohjelmistot kuten Enfocus Switch). Työnkulku on toiminnan selkäranka, joka yhdistää Luonnin painosaliin.",
+    "is": "Nær yfir verkstýringu (móttöku, beiningu, stöðueftirlit), undirbúning skráa (útskot, RIP-vinnslu), gagnastjórnun og útgáfustýringu og skilvirkniverkfæri (sjálfvirknivélar eins og Heidelberg Prinect, Kodak Prinergy, EFI Fiery; samvinnukerfi; samþættingarmillibúnað eins og Enfocus Switch). Verkflæðið er rekstrarleg burðargrind sem tengir Sköpun við prentsalinn."
   },
   "creator": "https://ptpge.org/contributors/ptpge",
   "contributor": [
@@ -65,6 +74,19 @@
   "altLabels": {
     "pt": [
       "Workflow"
+    ],
+    "fr": [
+      "workflow",
+      "flux de travail",
+      "flux"
+    ],
+    "fi": [
+      "workflow",
+      "työnkulkujärjestelmä"
+    ],
+    "is": [
+      "vinnuflæði",
+      "workflow"
     ]
   }
 }

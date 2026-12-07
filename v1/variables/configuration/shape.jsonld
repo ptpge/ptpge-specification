@@ -19,7 +19,10 @@
     "nl": "Vorm",
     "pl": "Kształt",
     "pt": "Forma",
-    "hi": "आकृति"
+    "hi": "आकृति",
+    "fr": "Forme",
+    "fi": "Muoto",
+    "is": "Lögun"
   },
   "altLabels": {
     "en": [
@@ -42,6 +45,16 @@
       "शेप",
       "रूपरेखा",
       "कंटूर"
+    ],
+    "fr": [
+      "Contour",
+      "Forme de découpe"
+    ],
+    "fi": [
+      "Ääriviiva"
+    ],
+    "is": [
+      "Útlína"
     ]
   },
   "definition": {
@@ -56,7 +69,10 @@
     "nl": "Configureerbare as: Vorm. Een drukproduct wordt langs deze variabele geconfigureerd (enum, enkelvoudig). Toegestane waarden komen uit het gerefereerde waardedomein.",
     "pl": "Oś konfigurowalna: Kształt. Produkt drukowany jest konfigurowany wzdłuż tej zmiennej (enum, wybór pojedynczy). Dozwolone wartości pochodzą z przywołanej valueDomain.",
     "pt": "Eixo configurável: Forma. Um impresso é configurado ao longo desta variável (enumeração, seleção única). Os valores permitidos vêm do valueDomain referenciado.",
-    "hi": "कॉन्फ़िगर करने योग्य अक्ष: आकृति। मुद्रित उत्पाद इस वेरिएबल के साथ कॉन्फ़िगर होता है (enum, एकल चयन)। अनुमत मान संदर्भित valueDomain से लिए जाते हैं।"
+    "hi": "कॉन्फ़िगर करने योग्य अक्ष: आकृति। मुद्रित उत्पाद इस वेरिएबल के साथ कॉन्फ़िगर होता है (enum, एकल चयन)। अनुमत मान संदर्भित valueDomain से लिए जाते हैं।",
+    "fr": "Axe configurable : Forme. Un produit imprimé est configuré selon cette variable (énumération, sélection unique). Les valeurs autorisées proviennent du valueDomain référencé.",
+    "fi": "Konfiguroitava akseli: Muoto. Painotuote konfiguroidaan tämän muuttujan mukaan (luettelo, yksi valinta). Sallitut arvot otetaan viitatusta valueDomainista.",
+    "is": "Stillanlegur ás: Lögun. Prentgripur er stilltur eftir þessari breytu (upptalning, eitt val). Leyfileg gildi eru sótt í tilvísað valueDomain."
   },
   "question": {
     "en": "What shape?",
@@ -79,6 +95,6 @@
   "inScheme": "https://ptpge.org/v1/scheme",
   "broader": "https://ptpge.org/v1/variables/configuration",
   "created": "2026-05-30T00:00:00Z",
-  "modified": "2026-10-06T19:16:59Z",
+  "modified": "2026-12-07T10:18:59Z",
   "license": "https://creativecommons.org/licenses/by/4.0/"
 }

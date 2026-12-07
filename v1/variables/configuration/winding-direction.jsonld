@@ -19,7 +19,10 @@
     "nl": "Wikkelrichting",
     "pl": "Kierunek nawoju",
     "pt": "Sentido de enrolamento",
-    "hi": "वाइंडिंग दिशा"
+    "hi": "वाइंडिंग दिशा",
+    "fr": "Sens d'enroulement",
+    "fi": "Kelaussuunta",
+    "is": "Vafningsstefna"
   },
   "definition": {
     "en": "Which of the eight FINAT winding positions the finished labels or stickers take on the roll — printed face out or in, and which edge leads (top, bottom, right, left). Bindable because a label applicator accepts exactly one direction. Adopted from XJDF Component/@WindingResult, which references the FINAT numbering. Applies to roll-supplied products only; unbound means unspecified.",
@@ -33,7 +36,10 @@
     "nl": "Welke van de acht FINAT-wikkelposities de afgewerkte etiketten op de rol innemen — beeld buiten of binnen, en welke rand voorop gaat (boven, onder, rechts, links). Bindbaar omdat een applicator precies één richting accepteert. Overgenomen uit XJDF Component/@WindingResult, dat naar de FINAT-nummering verwijst. Alleen voor rolproducten; ongebonden betekent niet gespecificeerd.",
     "pl": "Która z ośmiu pozycji nawoju FINAT przyjmują gotowe etykiety lub naklejki na roli — stroną zadrukowaną na zewnątrz lub do wewnątrz i którą krawędzią do przodu (górą, dołem, prawą, lewą). Wiązalna, ponieważ aplikator etykiet przyjmuje dokładnie jeden kierunek. Przyjęta z XJDF Component/@WindingResult, która odwołuje się do numeracji FINAT. Dotyczy tylko produktów dostarczanych w roli; brak wartości oznacza nieokreślone.",
     "pt": "Qual das oito posições de enrolamento FINAT as etiquetas ou adesivos acabados assumem no rolo — face impressa para fora ou para dentro, e qual borda lidera (superior, inferior, direita, esquerda). Vinculável porque um aplicador de etiquetas aceita exatamente um sentido. Adotado de XJDF Component/@WindingResult, que referencia a numeração FINAT. Aplica-se apenas a produtos fornecidos em rolo; não vinculado significa não especificado.",
-    "hi": "तैयार लेबल या स्टिकर रोल पर आठ FINAT वाइंडिंग स्थितियों में से कौन-सी लेते हैं — छपा हुआ चेहरा बाहर या अंदर, और कौन-सा किनारा आगे (ऊपर, नीचे, दाएँ, बाएँ)। बाँधने योग्य क्योंकि लेबल एप्लिकेटर ठीक एक ही दिशा स्वीकार करता है। XJDF Component/@WindingResult से लिया गया, जो FINAT क्रमांकन को संदर्भित करता है। केवल रोल में दिए जाने वाले उत्पादों पर लागू; अनबाउंड का अर्थ अनिर्दिष्ट।"
+    "hi": "तैयार लेबल या स्टिकर रोल पर आठ FINAT वाइंडिंग स्थितियों में से कौन-सी लेते हैं — छपा हुआ चेहरा बाहर या अंदर, और कौन-सा किनारा आगे (ऊपर, नीचे, दाएँ, बाएँ)। बाँधने योग्य क्योंकि लेबल एप्लिकेटर ठीक एक ही दिशा स्वीकार करता है। XJDF Component/@WindingResult से लिया गया, जो FINAT क्रमांकन को संदर्भित करता है। केवल रोल में दिए जाने वाले उत्पादों पर लागू; अनबाउंड का अर्थ अनिर्दिष्ट।",
+    "fr": "Laquelle des huit positions d'enroulement FINAT les étiquettes ou autocollants finis occupent sur la bobine — face imprimée à l'extérieur ou à l'intérieur, et quel bord sort en premier (haut, bas, droite, gauche). Peut être lié parce qu'une étiqueteuse n'accepte qu'un seul sens. Repris de XJDF Component/@WindingResult, qui renvoie à la numérotation FINAT. S'applique uniquement aux produits livrés en bobine ; non lié signifie non spécifié.",
+    "fi": "Mikä kahdeksasta FINAT-kelausasennosta valmiilla etiketeillä tai tarroilla on rullalla — painettu puoli ulos- vai sisäänpäin ja mikä reuna tulee ensin (ylä, ala, oikea, vasen). Sidottavissa, koska etiketöintilaite hyväksyy täsmälleen yhden suunnan. Otettu XJDF:n elementistä Component/@WindingResult, joka viittaa FINAT-numerointiin. Koskee vain rullalla toimitettavia tuotteita; sitomaton tarkoittaa määrittelemätöntä.",
+    "is": "Hverja af átta FINAT-vafningsstöðum fullunnir merkimiðar eða límmiðar hafa á rúllunni — prentuð hlið út eða inn og hvaða brún kemur fyrst (efri, neðri, hægri, vinstri). Hægt að binda vegna þess að miðaálímingarvél tekur við nákvæmlega einni stefnu. Tekið upp úr XJDF Component/@WindingResult, sem vísar í FINAT-númerakerfið. Á aðeins við um vörur afhentar á rúllu; óbundið þýðir ótilgreint."
   },
   "question": {
     "en": "Which way is it wound?",
@@ -56,7 +62,7 @@
   "inScheme": "https://ptpge.org/v1/scheme",
   "broader": "https://ptpge.org/v1/variables/configuration",
   "created": "2026-09-05T00:00:00Z",
-  "modified": "2026-10-06T19:16:59Z",
+  "modified": "2026-12-07T10:18:59Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "semanticSource": [
     {
@@ -78,6 +84,17 @@
   "altLabels": {
     "pl": [
       "pozycja nawoju FINAT"
+    ],
+    "fr": [
+      "Sens de sortie",
+      "Sens de bobinage"
+    ],
+    "fi": [
+      "Rullaussuunta",
+      "Aukikelaussuunta"
+    ],
+    "is": [
+      "Rúllustefna"
     ]
   }
 }

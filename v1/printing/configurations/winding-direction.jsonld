@@ -6,7 +6,7 @@
   "inScheme": "https://ptpge.org/v1/scheme",
   "group": "configurations",
   "created": "2026-09-05T00:00:00Z",
-  "modified": "2026-09-23T06:34:00Z",
+  "modified": "2026-12-07T10:18:59Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "creator": "https://ptpge.org/v1/contributors/ptpge",
   "semanticSource": [
@@ -41,7 +41,10 @@
     "nl": "Wikkelrichting",
     "pl": "Kierunek nawijania",
     "pt": "Sentido de enrolamento",
-    "hi": "वाइंडिंग दिशा"
+    "hi": "वाइंडिंग दिशा",
+    "fr": "Sens d'enroulement",
+    "fi": "Rullaussuunta",
+    "is": "Vafningsátt"
   },
   "broader": "https://ptpge.org/v1/printing/configurations",
   "definition": {
@@ -56,7 +59,10 @@
     "nl": "Hoe een afgewerkt etiket of sticker op de rol zit: gewikkeld met de bedrukte zijde buiten of binnen, en welke rand de rol als eerste verlaat (boven, onder, rechts of links). De acht posities volgen de FINAT-nummering die in de zelfklevende-etikettenbranche wordt gebruikt (1–4 beeld buiten, 5–8 beeld binnen), door XJDF overgenomen als Component/@WindingResult. Zichtbaar voor de koper: een applicator accepteert één richting.",
     "pl": "Jak gotowa etykieta lub naklejka leży na roli: nawinięta zadrukowaną stroną na zewnątrz lub do wewnątrz oraz która krawędź etykiety schodzi z roli jako pierwsza (górna, dolna, prawa lub lewa). Osiem pozycji odpowiada numeracji FINAT używanej w całej branży etykiet samoprzylepnych (1–4 stroną na zewnątrz, 5–8 stroną do wewnątrz), którą XJDF przyjmuje jako Component/@WindingResult. Widoczne dla nabywcy: aplikator przyjmuje tylko jeden kierunek.",
     "pt": "Como um rótulo ou adesivo acabado fica no rolo: enrolado com a face impressa para fora ou para dentro, e qual borda do rótulo sai primeiro do rolo (superior, inferior, direita ou esquerda). As oito posições seguem a numeração FINAT usada em todo o setor de etiquetas autoadesivas (1–4 face para fora, 5–8 face para dentro), que o XJDF adota como Component/@WindingResult. Visível ao comprador: um aplicador aceita apenas um sentido.",
-    "hi": "तैयार लेबल या स्टिकर रोल पर कैसे बैठता है: छपा चेहरा बाहर या अंदर लपेटा, और लेबल का कौन-सा किनारा रोल से पहले निकलता है (ऊपर, नीचे, दायाँ या बायाँ)। आठ स्थितियाँ स्वयं-चिपकने वाले लेबल उद्योग में प्रचलित FINAT क्रमांकन का पालन करती हैं (1–4 चेहरा बाहर, 5–8 चेहरा अंदर), जिसे XJDF Component/@WindingResult के रूप में अपनाता है। खरीदार को दिखने वाला: एप्लिकेटर केवल एक दिशा स्वीकार करता है।"
+    "hi": "तैयार लेबल या स्टिकर रोल पर कैसे बैठता है: छपा चेहरा बाहर या अंदर लपेटा, और लेबल का कौन-सा किनारा रोल से पहले निकलता है (ऊपर, नीचे, दायाँ या बायाँ)। आठ स्थितियाँ स्वयं-चिपकने वाले लेबल उद्योग में प्रचलित FINAT क्रमांकन का पालन करती हैं (1–4 चेहरा बाहर, 5–8 चेहरा अंदर), जिसे XJDF Component/@WindingResult के रूप में अपनाता है। खरीदार को दिखने वाला: एप्लिकेटर केवल एक दिशा स्वीकार करता है।",
+    "fr": "Manière dont une étiquette ou un autocollant fini se présente sur sa bobine : enroulé avec la face imprimée à l'extérieur ou à l'intérieur, et quel bord de l'étiquette quitte la bobine en premier (haut, bas, droite ou gauche). Les huit positions suivent la numérotation FINAT utilisée dans toute la profession de l'étiquette adhésive (1–4 face extérieure, 5–8 face intérieure), que XJDF reprend sous Component/@WindingResult. Visible par l'acheteur : une étiqueteuse n'accepte qu'un seul sens.",
+    "fi": "Miten valmis etiketti tai tarra on rullallaan: rullattu painettu puoli ulospäin tai sisäänpäin, ja mikä etiketin reuna lähtee rullalta ensin (yläreuna, alareuna, oikea tai vasen reuna). Kahdeksan asentoa noudattavat tarraetikettialalla yleisesti käytettyä FINAT-numerointia (1–4 painettu puoli ulospäin, 5–8 painettu puoli sisäänpäin), jonka XJDF ottaa käyttöön nimellä Component/@WindingResult. Näkyy ostajalle: etiketöintilaite hyväksyy vain yhden suunnan.",
+    "is": "Hvernig fullunninn merkimiði eða límmiði situr á rúllunni: vafinn með prentuðu hliðina út eða inn, og hvaða brún miðans fer fyrst af rúllunni (efri, neðri, hægri eða vinstri). Stöðurnar átta fylgja FINAT-númerakerfinu sem notað er í allri sjálflímandi merkimiðagreininni (1–4 prenthlið út, 5–8 prenthlið inn), sem XJDF tekur upp sem Component/@WindingResult. Sýnilegt kaupanda: álímingarvél tekur aðeins við einni átt."
   },
   "narrower": [
     "https://ptpge.org/v1/printing/configurations/winding-direction/finat-1",
@@ -67,5 +73,15 @@
     "https://ptpge.org/v1/printing/configurations/winding-direction/finat-6",
     "https://ptpge.org/v1/printing/configurations/winding-direction/finat-7",
     "https://ptpge.org/v1/printing/configurations/winding-direction/finat-8"
-  ]
+  ],
+  "altLabels": {
+    "fr": [
+      "Sens de sortie",
+      "Sens de déroulement"
+    ],
+    "fi": [
+      "Aukirullaussuunta",
+      "Kelaussuunta"
+    ]
+  }
 }

@@ -6,7 +6,7 @@
 <https://ptpge.org/v1/printing/configurations/setup-models/folded-sheet/roll-fold> a skos:Concept ;
     dcterms:created "2026-05-20T10:00:00+00:00"^^xsd:dateTime ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-10-11T10:40:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
     skos:altLabel "Rullefals"@da,
         "Wickelfalz"@de,
         "Wickelfalz-Flyer"@de,
@@ -19,8 +19,17 @@
         "Rolled fold"@en,
         "Plegado en rollo"@es,
         "Plegado envolvente"@es,
+        "F8-5"@fi,
+        "Kääretaitto"@fi,
+        "Rullataitto"@fi,
+        "3 plis roulés"@fr,
+        "F8-5"@fr,
+        "Pli enroulé"@fr,
+        "Pli roulé 4 volets"@fr,
         "F8-5"@hi,
         "FoldCatalog F8-5"@hi,
+        "F8-5"@is,
+        "Rúllubrot"@is,
         "Innrulling"@nb,
         "Rullefals"@nb,
         "Rullefalset"@nb,
@@ -38,7 +47,10 @@
         "Ein Falzbogen-Setup mit mehreren parallelen Falzungen, bei denen sich jedes Paneel in das nächste einrollt."@de,
         "A folded sheet setup with multiple parallel folds where each panel rolls into the next (each subsequent panel folds over the previous), typically producing 8 panels (4 per surface). Distinct from accordion-fold in that all folds run in the same direction rather than alternating. Used for compact multi-panel brochures, layered information pieces, and step-by-step product descriptions where the inside reveal happens in sequence."@en,
         "Una configuración de hoja plegada con múltiples pliegues paralelos donde cada panel se enrolla en el siguiente (cada panel sucesivo se pliega sobre el anterior), produciendo típicamente 8 paneles (4 por superficie). Se distingue del plegado en acordeón en que todos los pliegues van en la misma dirección en lugar de alternarse. Se usa para folletos compactos de varios paneles, piezas de información por capas y descripciones de producto paso a paso donde la revelación interior ocurre en secuencia."@es,
+        "Taitetun arkin rakenne, jossa on useita rinnakkaisia taittoja ja jossa kukin paneeli kiertyy seuraavan sisään (jokainen seuraava paneeli taittuu edellisen päälle); tuloksena on tyypillisesti 8 paneelia (4 pintaa kohti). Eroaa haitaritaitosta siinä, että kaikki taitot kulkevat samaan suuntaan eivätkä vuorottele. Käytetään kompakteihin monipaneelisiin esitteisiin, kerroksellisiin tietotuotteisiin ja vaiheittaisiin tuotekuvauksiin, joissa sisäsisältö paljastuu järjestyksessä."@fi,
+        "Configuration de feuille pliée comportant plusieurs plis parallèles où chaque volet s'enroule dans le suivant (chaque volet se replie sur le précédent), produisant généralement 8 volets (4 par surface). Se distingue du pli accordéon en ce que tous les plis vont dans le même sens au lieu d'alterner. Utilisé pour les brochures compactes à plusieurs volets, les supports d'information à plusieurs niveaux et les descriptions de produit pas à pas où le contenu intérieur se révèle par étapes successives."@fr,
         "कई समानांतर फ़ोल्ड वाला फ़ोल्डेड शीट सेटअप जिसमें हर पैनल अगले में लिपटता है (हर अगला पैनल पिछले पर मुड़ता है), आमतौर पर 8 पैनल (प्रति सतह 4)। अकॉर्डियन-फ़ोल्ड से अलग, क्योंकि सभी फ़ोल्ड बारी-बारी नहीं, एक ही दिशा में जाते हैं। कॉम्पैक्ट बहु-पैनल ब्रोशर, परतदार सूचना सामग्री और चरण-दर-चरण उत्पाद विवरणों में, जहाँ भीतरी हिस्सा क्रम से खुलता है।"@hi,
+        "Uppsetning brotinnar arkar með mörgum samsíða brotum þar sem hver flötur rúllast inn í þann næsta (hver flötur brotnar yfir þann fyrri), sem gefur yfirleitt 8 fleti (4 á yfirborð). Frábrugðið harmonikkubroti að því leyti að öll brotin liggja í sömu átt í stað þess að skiptast á. Notað fyrir fyrirferðarlitla bæklinga með mörgum flötum, lagskipt upplýsingaefni og vörulýsingar skref fyrir skref þar sem innra efnið kemur í ljós í röð."@is,
         "各パネルが次のパネルへ巻き込まれる（後続のパネルが前のパネルに折り重なる）複数平行折りのセットアップ。通常8パネル（各面4パネル）。折りがすべて同一方向に走る点で、交互に折る蛇腹折りと区別される。コンパクトな多パネルパンフレット、層状の情報資料、順を追って内側が現れる段階的な製品説明に使われる。"@ja,
         "Et brettet ark-oppsett med flere parallelle brett der hvert panel rulles inn i det neste (hvert påfølgende panel brettes over det forrige), som typisk produserer 8 paneler (4 per surface). Skiller seg fra accordion-fold ved at alle brett går i samme retning i stedet for å veksle."@nb,
         "Een gevouwen-vel-opbouw met meerdere parallelle vouwen in dezelfde richting, waarbij de panelen in elkaar rollen (elk binnenpaneel net iets smaller). Variabel paneelaantal; 2 vlakken: buiten- en binnenzijde."@nl,
@@ -52,7 +64,10 @@
         "Wickelfalz Endlos-Setup"@de,
         "Roll-Fold Setup"@en,
         "Configuración de plegado enrollado"@es,
+        "Rullataiton rakenne"@fi,
+        "Configuration pli roulé multiple"@fr,
         "रोल-फ़ोल्ड सेटअप"@hi,
+        "Uppsetning rúllubrots"@is,
         "巻き折り構成"@ja,
         "Rull-brett oppsett"@nb,
         "Rolwikkelvouw-opzet"@nl,

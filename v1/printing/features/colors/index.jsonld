@@ -17,7 +17,10 @@
     "nl": "Drukkleuren",
     "pl": "Kolory druku",
     "pt": "Cores de impressão",
-    "hi": "प्रिंट रंग"
+    "hi": "प्रिंट रंग",
+    "fr": "Couleurs d'impression",
+    "fi": "Painovärit",
+    "is": "Prentlitir"
   },
   "definition": {
     "en": "Color Layers are the innermost layer of the Print Layer Stack — ink applied directly to the substrate. Each Color Layer URI describes a combination of inks (a color mode): CMYK, Pantone spot, Black-only, etc. The Color Layer URI carries the ink colorant set, the color model (subtractive / additive), and the channel count.",
@@ -31,7 +34,10 @@
     "nl": "Kleurlagen vormen de binnenste laag van de druklaagstapel — inkt direct op het substraat aangebracht. Elke kleurlaag-URI beschrijft een combinatie van inkten (een kleurmodus): CMYK, Pantone-steunkleur, zwart e.a.",
     "pl": "Warstwy barwne są najgłębszą warstwą stosu warstw druku — farba nanoszona bezpośrednio na podłoże. Każde URI warstwy barwnej opisuje kombinację farb (tryb koloru): CMYK, kolor dodatkowy Pantone, tylko czerń itd. URI warstwy barwnej niesie zestaw kolorantów, model barw (subtraktywny / addytywny) i liczbę kanałów.",
     "pt": "As camadas de cor são a camada mais interna da pilha de camadas de impressão — tinta aplicada diretamente no substrato. Cada URI de camada de cor descreve uma combinação de tintas (um modo de cor): CMYK, cor especial Pantone, só preto etc. A URI da camada de cor carrega o conjunto de corantes, o modelo de cor (subtrativo/aditivo) e o número de canais.",
-    "hi": "रंग परतें प्रिंट लेयर स्टैक की सबसे भीतरी परत हैं — सीधे सब्सट्रेट पर लगी स्याही। हर रंग-परत URI स्याहियों के संयोजन (कलर मोड) का वर्णन करता है: CMYK, पैंटोन स्पॉट, केवल काला आदि। रंग-परत URI में स्याही के रंजक-सेट, रंग मॉडल (घटाव/योग) और चैनल संख्या होती है।"
+    "hi": "रंग परतें प्रिंट लेयर स्टैक की सबसे भीतरी परत हैं — सीधे सब्सट्रेट पर लगी स्याही। हर रंग-परत URI स्याहियों के संयोजन (कलर मोड) का वर्णन करता है: CMYK, पैंटोन स्पॉट, केवल काला आदि। रंग-परत URI में स्याही के रंजक-सेट, रंग मॉडल (घटाव/योग) और चैनल संख्या होती है।",
+    "fr": "Les couches de couleur sont la couche la plus interne de la pile de couches d'impression (Print Layer Stack) — l'encre appliquée directement sur le support. Chaque URI de couche de couleur décrit une combinaison d'encres (un mode couleur) : CMYK, ton direct Pantone, noir seul, etc. L'URI de la couche de couleur porte le jeu de colorants d'encre, le modèle colorimétrique (soustractif / additif) et le nombre de canaux.",
+    "fi": "Värikerrokset ovat painokerrospinon (Print Layer Stack) sisin kerros — suoraan painoalustalle siirretty painoväri. Kukin värikerroksen URI kuvaa painovärien yhdistelmän (väritilan): CMYK, Pantone-spottiväri, pelkkä musta jne. Värikerroksen URI sisältää painovärien väriainejoukon, värimallin (subtraktiivinen / additiivinen) ja kanavien määrän.",
+    "is": "Litalög eru innsta lagið í prentlagastaflanum (Print Layer Stack) — farfi sem borinn er beint á undirlagið. Hvert URI litalags lýsir samsetningu prentlita (litaham): CMYK, Pantone-sérlitur, eingöngu svartur o.s.frv. URI litalagsins ber með sér litarefnasafn prentlitanna, litalíkanið (frádrægt / samlægt) og fjölda rása."
   },
   "inScheme": "https://ptpge.org/v1/scheme",
   "group": "features",
@@ -46,7 +52,7 @@
     "https://ptpge.org/v1/printing/features/colors/none"
   ],
   "created": "2026-05-19T20:00:00Z",
-  "modified": "2026-09-23T06:18:57Z",
+  "modified": "2026-12-07T10:18:59Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "notation": "P:FT-COL",
   "scopeNote": {
@@ -57,7 +63,10 @@
     "es": "Print Colors describe los colores reales aplicados a una pieza impresa — las elecciones de capa de tinta (CMYK, color Pantone directo, solo negro, blanco, metálico, etc.). Relacionado pero distinto de Color Systems bajo Standards, que describe los vocabularios y marcos utilizados para especificar color. Un Print Color puede referenciar un Color System (p. ej., un color Pantone directo referencia el sistema Pantone).",
     "zh-Hans": "Print Colors 描述实际应用于印刷品上的颜色——油墨层的选择（CMYK、Pantone 专色、单黑色、白色、金属色等）。与 Standards 下的 Color Systems 有关但有所区别——Color Systems 描述用于指定颜色的词汇与框架。一个 Print Color 可以引用某个 Color System（例如 Pantone 专色引用 Pantone 系统）。",
     "pt": "Cores de impressão descreve as cores realmente aplicadas ao impresso — as escolhas de camada de tinta (CMYK, cor especial Pantone, só preto, branco, metalizado etc.). Relacionado, mas distinto, de Sistemas de Cor em Normas, que descreve os vocabulários e estruturas usados para especificar cor. Uma cor de impressão pode referenciar um sistema de cor (p. ex., uma cor especial Pantone referencia o sistema Pantone).",
-    "hi": "प्रिंट रंग मुद्रित सामग्री पर वास्तव में लगाए गए रंगों का वर्णन करता है — स्याही परत के विकल्प (CMYK, पैंटोन स्पॉट, केवल काला, सफ़ेद, मेटैलिक आदि)। मानकों के अंतर्गत रंग प्रणालियों से संबंधित पर अलग, जो रंग निर्दिष्ट करने की शब्दावलियों और ढाँचों का वर्णन करती हैं। कोई प्रिंट रंग किसी रंग प्रणाली को संदर्भित कर सकता है (जैसे पैंटोन स्पॉट रंग पैंटोन प्रणाली को)।"
+    "hi": "प्रिंट रंग मुद्रित सामग्री पर वास्तव में लगाए गए रंगों का वर्णन करता है — स्याही परत के विकल्प (CMYK, पैंटोन स्पॉट, केवल काला, सफ़ेद, मेटैलिक आदि)। मानकों के अंतर्गत रंग प्रणालियों से संबंधित पर अलग, जो रंग निर्दिष्ट करने की शब्दावलियों और ढाँचों का वर्णन करती हैं। कोई प्रिंट रंग किसी रंग प्रणाली को संदर्भित कर सकता है (जैसे पैंटोन स्पॉट रंग पैंटोन प्रणाली को)।",
+    "fr": "Les Couleurs d'impression décrivent les couleurs effectivement appliquées à un imprimé — les choix de couche d'encre (CMYK, ton direct Pantone, noir seul, blanc, métallisé, etc.). Notion liée mais distincte des Systèmes de couleurs, sous Normes, qui décrivent les vocabulaires et cadres utilisés pour spécifier la couleur. Une couleur d'impression peut faire référence à un système de couleurs (par exemple, un ton direct Pantone renvoie au système Pantone).",
+    "fi": "Painovärit kuvaavat painotuotteeseen todellisuudessa painetut värit — värikerroksen valinnat (CMYK, Pantone-spottiväri, pelkkä musta, valkoinen, metalliväri jne.). Liittyy Standardien alla oleviin Värijärjestelmiin mutta eroaa niistä: ne kuvaavat värin määrittelyyn käytettävät sanastot ja viitekehykset. Painoväri voi viitata värijärjestelmään (esim. Pantone-spottiväri viittaa Pantone-järjestelmään).",
+    "is": "Prentlitir lýsa þeim litum sem raunverulega eru settir á prentgrip — vali á litalagi (CMYK, Pantone-sérlitur, eingöngu svartur, hvítur, málmlitur o.s.frv.). Tengist Litakerfum undir Stöðlum en er aðgreint frá þeim; þau lýsa orðaforða og umgjörðum sem notuð eru til að tilgreina lit. Prentlitur getur vísað í litakerfi (t.d. vísar Pantone-sérlitur í Pantone-kerfið)."
   },
   "related": [
     "https://ptpge.org/v1/printing/standards/color-systems"
@@ -81,6 +90,9 @@
       "छपाई के रंग",
       "प्रिंट कलर",
       "स्याही"
+    ],
+    "fr": [
+      "Encres d'impression"
     ]
   },
   "semanticSource": [

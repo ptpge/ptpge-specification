@@ -7,15 +7,29 @@
     dcterms:created "2026-05-18T12:24:03+00:00"^^xsd:dateTime ;
     dcterms:creator "https://ptpge.org/contributors/ptpge" ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-09-23T06:54:01+00:00"^^xsd:dateTime ;
-    skos:altLabel "akceptacja proofów"@pl,
+    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
+    skos:altLabel "Koevedos"@fi,
+        "Proof"@fi,
+        "Proofing"@fi,
+        "Vedos"@fi,
+        "BAT"@fr,
+        "Bon à tirer"@fr,
+        "Épreuve contractuelle"@fr,
+        "Épreuves"@fr,
+        "Proof"@is,
+        "Prufa"@is,
+        "Próförk"@is,
+        "akceptacja proofów"@pl,
         "próbne odbitki"@pl ;
     skos:broader <https://ptpge.org/v1/printing/management/quality-assurance> ;
     skos:definition "Verifikationsproces, hvor en prøve af det færdige trykprodukt (eller en simulering) gennemgås og godkendes før fuld produktion — fanger farve-, layout-, indholds- og materialefejl, mens de stadig er billige at rette."@da,
         "Verifizierungsprozess, bei dem ein Muster des fertigen Druckerzeugnisses (oder eine Simulation davon) vor der Vollproduktion überprüft und freigegeben wird — fängt Farb-, Layout-, Inhalts- und Materialfehler an dem Punkt ab, an dem Korrekturen noch wirtschaftlich sind."@de,
         "Verification process where a sample of the final printed product (or simulation thereof) is reviewed and approved before full production — catches color, layout, content, and material errors at the point where correction is still affordable."@en,
         "Proceso de verificación en el que se revisa y aprueba una muestra del producto impreso final (o su simulación) antes de la producción completa — detecta errores de color, maquetación, contenido y material en el momento en que la corrección aún es asequible."@es,
+        "Tarkastusprosessi, jossa lopullisen painotuotteen näyte (tai sen simulaatio) tarkastetaan ja hyväksytään ennen varsinaista tuotantoa — havaitsee väri-, taitto-, sisältö- ja materiaalivirheet vaiheessa, jossa korjaaminen on vielä edullista."@fi,
+        "Processus de vérification dans lequel un échantillon du produit imprimé final (ou une simulation de celui-ci) est examiné et approuvé avant la production complète — il détecte les erreurs de couleur, de mise en page, de contenu et de matière au moment où la correction reste abordable."@fr,
         "सत्यापन प्रक्रिया जिसमें अंतिम मुद्रित उत्पाद का नमूना (या उसका अनुकरण) पूर्ण उत्पादन से पहले समीक्षित और अनुमोदित होता है — रंग, लेआउट, सामग्री और सामग्री की त्रुटियाँ उस बिंदु पर पकड़ता है जहाँ सुधार अब भी किफ़ायती है।"@hi,
+        "Sannprófunarferli þar sem sýnishorn af endanlegum prentgrip (eða eftirlíking af honum) er yfirfarið og samþykkt fyrir fulla framleiðslu — grípur villur í lit, umbroti, efni og efnisvali á þeim tímapunkti þegar leiðrétting er enn viðráðanleg í kostnaði."@is,
         "最終印刷物（またはそのシミュレーション）のサンプルを完全生産前に審査・承認する検証工程 — 修正がまだ手頃な段階で色、レイアウト、内容、材料のエラーを捕捉する。"@ja,
         "Verifikasjonsprosess der en prøve av det ferdige trykte produktet (eller en simulering) gjennomgås og godkjennes før full produksjon — fanger farge-, layout-, innholds- og materialfeil på det punktet der korrigering fortsatt er rimelig."@nb,
         "Verificatieproces waarbij een monster van het eindproduct (of een simulatie daarvan) wordt beoordeeld en goedgekeurd vóór volledige productie — vangt kleur-, opmaak-, inhouds- en materiaalfouten terwijl ze nog goedkoop te herstellen zijn."@nl,
@@ -33,7 +47,10 @@
         "Proofing"@de,
         "Proofing"@en,
         "Pruebas"@es,
+        "Vedostus"@fi,
+        "Épreuvage"@fr,
         "प्रूफ़िंग"@hi,
+        "Prófarkagerð"@is,
         "校正"@ja,
         "Proofing"@nb,
         "Proeven"@nl,
@@ -44,7 +61,10 @@
     skos:scopeNote "Umfasst Proofing in der Druckvorstufe (Soft Proofs auf kalibrierten Monitoren, Hard Proofs, gedruckt auf farbkontrollierten Geräten), Proofing nach dem Druck (Verifizierung nach dem Druckdurchlauf) und Korrekturlesen (abschließende Textprüfung). Soft-Proof-Werkzeuge wie GMG ColorProof und EFI Fiery XF dominieren in Großbetrieben; web-basierte Portale (Esko WebCenter, Kodak InSite) ermöglichen die Remote-Freigabe durch Kunden."@de,
         "Includes prepress proofing (soft proofs on calibrated monitors, hard proofs printed on color-managed devices), post-press proofing (verification after the run), and proofreading (final text review). Soft-proof tools like GMG ColorProof and EFI Fiery XF dominate enterprise environments; web-based portals (Esko WebCenter, Kodak InSite) enable remote client approval."@en,
         "Incluye pruebas pre-prensa (pruebas blandas en monitores calibrados, pruebas duras impresas en dispositivos con gestión de color), pruebas post-prensa (verificación tras la tirada) y corrección de textos (revisión final). Las pruebas son el último punto barato para detectar errores antes de comprometer tinta y sustrato."@es,
+        "Sisältää prepress-vedostuksen (näyttövedokset kalibroiduilla näytöillä, värinhallituilla laitteilla tulostetut paperivedokset), painamisen jälkeisen vedostuksen (tarkastus painoajon jälkeen) ja oikoluvun (tekstin lopputarkastus). Näyttövedostyökalut, kuten GMG ColorProof ja EFI Fiery XF, hallitsevat yritysympäristöjä; verkkopohjaiset portaalit (Esko WebCenter, Kodak InSite) mahdollistavat asiakkaan etähyväksynnän."@fi,
+        "Comprend l'épreuvage prépresse (épreuves écran sur moniteurs calibrés, épreuves papier imprimées sur des périphériques à couleurs gérées), l'épreuvage post-presse (vérification après le tirage) et la relecture (révision finale du texte). Les outils d'épreuvage comme GMG ColorProof et EFI Fiery XF dominent les environnements d'entreprise ; les portails web (Esko WebCenter, Kodak InSite) permettent l'approbation à distance par le client."@fr,
         "प्रीप्रेस प्रूफ़िंग (अंशांकित मॉनिटर पर सॉफ़्ट प्रूफ़, रंग-प्रबंधित उपकरणों पर छपे हार्ड प्रूफ़), पोस्ट-प्रेस प्रूफ़िंग (रन के बाद सत्यापन) और प्रूफ़रीडिंग (अंतिम पाठ समीक्षा) शामिल। GMG ColorProof और EFI Fiery XF जैसे सॉफ़्ट-प्रूफ़ औज़ार उद्यम परिवेशों में प्रमुख; वेब-आधारित पोर्टल (Esko WebCenter, Kodak InSite) दूरस्थ ग्राहक अनुमोदन सक्षम करते हैं।"@hi,
+        "Nær yfir prófarkagerð í forvinnslu (skjáprófarkir á kvörðuðum skjám, prentaðar prófarkir úr litastýrðum tækjum), prófarkagerð eftir prentun (sannprófun að lokinni keyrslu) og prófarkalestur (lokayfirferð texta). Skjáprófarkatól á borð við GMG ColorProof og EFI Fiery XF eru ráðandi í stærri fyrirtækjum; vefgáttir (Esko WebCenter, Kodak InSite) gera viðskiptavinum kleift að samþykkja úr fjarlægð."@is,
         "製版校正（キャリブレーション済みモニター上のソフトプルーフ、カラーマネジメントされた機器で印刷されたハードプルーフ）、刷り上がり校正（印刷後の検証）、文字校正（最終テキスト確認）を含む。GMG ColorProofやEFI Fiery XFなどのソフトプルーフツールがエンタープライズ環境を支配し、ウェブベースのポータル（Esko WebCenter、Kodak InSite）が遠隔顧客承認を可能にする。"@ja,
         "Inkluderer prepress proofing (soft proofs på kalibrerte skjermer, hard proofs trykt på fargestyrte enheter), post-press proofing (verifikasjon etter opplaget) og korrekturlesing (endelig tekstgjennomgang). Soft-proof-verktøy som GMG ColorProof og EFI Fiery XF dominerer i enterprise-miljøer; web-baserte portaler (Esko WebCenter, Kodak InSite) muliggjør fjernklientgodkjenning."@nb,
         "Inclui provas de pré-impressão (provas de tela em monitores calibrados, provas físicas impressas em dispositivos com gerenciamento de cor), provas pós-impressão (verificação após a tiragem) e revisão de texto (revisão final). Ferramentas de prova de tela como GMG ColorProof e EFI Fiery XF dominam ambientes corporativos; portais web (Esko WebCenter, Kodak InSite) permitem aprovação remota do cliente."@pt,

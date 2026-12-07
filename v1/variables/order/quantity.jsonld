@@ -19,7 +19,10 @@
     "nl": "Aantal",
     "pl": "Nakład",
     "pt": "Quantidade",
-    "hi": "मात्रा"
+    "hi": "मात्रा",
+    "fr": "Quantité",
+    "fi": "Määrä",
+    "is": "Magn"
   },
   "altLabels": {
     "en": [
@@ -50,6 +53,20 @@
       "प्रिंट रन",
       "संख्या",
       "क्वांटिटी"
+    ],
+    "fr": [
+      "Tirage",
+      "Nombre d'exemplaires",
+      "Exemplaires"
+    ],
+    "fi": [
+      "Painosmäärä",
+      "Painos",
+      "Kappalemäärä"
+    ],
+    "is": [
+      "Upplag",
+      "Eintakafjöldi"
     ]
   },
   "definition": {
@@ -64,7 +81,10 @@
     "nl": "Configureerbare as: Aantal. Een drukproduct wordt langs deze variabele geconfigureerd (numeriek, enkelvoudig, in exemplaren). Een numerieke literal — geen opgesomd domein.",
     "pl": "Oś konfigurowalna: Nakład. Produkt drukowany jest konfigurowany wzdłuż tej zmiennej (numeryczna, wybór pojedynczy, w egzemplarzach). Literał liczbowy — brak dziedziny wyliczeniowej.",
     "pt": "Eixo configurável: Quantidade. Um impresso é configurado ao longo desta variável (numérico, seleção única, em exemplares). Literal numérico — sem domínio enumerado.",
-    "hi": "कॉन्फ़िगर करने योग्य अक्ष: मात्रा। मुद्रित उत्पाद इस वेरिएबल के साथ कॉन्फ़िगर होता है (संख्यात्मक, एकल चयन, प्रतियों में)। संख्यात्मक लिटरल — कोई enum डोमेन नहीं।"
+    "hi": "कॉन्फ़िगर करने योग्य अक्ष: मात्रा। मुद्रित उत्पाद इस वेरिएबल के साथ कॉन्फ़िगर होता है (संख्यात्मक, एकल चयन, प्रतियों में)। संख्यात्मक लिटरल — कोई enum डोमेन नहीं।",
+    "fr": "Axe configurable : Quantité. Un produit imprimé est configuré selon cette variable (numérique, sélection unique, en exemplaires). Un littéral numérique — pas de domaine énuméré.",
+    "fi": "Konfiguroitava akseli: Määrä. Painotuote konfiguroidaan tämän muuttujan mukaan (numeerinen, yksi valinta, kappaleina). Numeerinen literaali — ei lueteltua arvoaluetta.",
+    "is": "Stillanlegur ás: Magn. Prentgripur er stilltur eftir þessari breytu (tölugildi, eitt val, í eintökum). Tölulegt gildi — ekkert upptalið gildissvið."
   },
   "question": {
     "en": "How many?",
@@ -88,6 +108,6 @@
   "inScheme": "https://ptpge.org/v1/scheme",
   "broader": "https://ptpge.org/v1/variables/order",
   "created": "2026-05-30T00:00:00Z",
-  "modified": "2026-10-06T19:16:59Z",
+  "modified": "2026-12-07T10:18:59Z",
   "license": "https://creativecommons.org/licenses/by/4.0/"
 }

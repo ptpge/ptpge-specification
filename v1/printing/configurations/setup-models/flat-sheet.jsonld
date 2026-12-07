@@ -19,7 +19,10 @@
     "da": "Fladt ark",
     "pl": "Konfiguracja arkusz płaski",
     "pt": "Montagem em folha plana",
-    "hi": "फ़्लैट शीट सेटअप"
+    "hi": "फ़्लैट शीट सेटअप",
+    "fr": "Configuration feuille à plat",
+    "fi": "Tasoarkin rakenne",
+    "is": "Uppsetning flatrar arkar"
   },
   "altLabels": {
     "en": [
@@ -41,6 +44,15 @@
       "बिना मुड़ी शीट",
       "सपाट शीट",
       "सिंगल शीट"
+    ],
+    "fr": [
+      "Feuille non pliée"
+    ],
+    "fi": [
+      "Taittamaton arkki"
+    ],
+    "is": [
+      "Óbrotin örk"
     ]
   },
   "definition": {
@@ -55,7 +67,10 @@
     "nl": "Drukwerk bestaande uit één fysiek vel met twee vlakken — voorzijde en achterzijde — die elk overeenkomen met één zijde van het substraat. De eenvoudigste opbouwtopologie. Elk vlak wordt onafhankelijk geconfigureerd met zijn eigen druklaagstapel (kleurlaag → veredeling → oppervlakteafwerking).",
     "pl": "Produkt drukowany składający się z jednego fizycznego arkusza o dwóch powierzchniach — Awers i Rewers — z których każda odpowiada jednej stronie podłoża. Najprostsza topologia konfiguracji. Każda powierzchnia jest konfigurowana niezależnie z własnym stosem warstw druku (warstwa barwna → uszlachetnienie → wykończenie powierzchni). Używana do wizytówek, pocztówek, ulotek, plakatów jednoarkuszowych i luźnych wkładek.",
     "pt": "Impresso formado por uma única folha física com duas faces — Frente e Verso — cada uma correspondendo a um lado do substrato. A topologia de montagem mais simples. Cada face é configurável de forma independente com sua própria pilha de camadas de impressão (Camada de cor → Enobrecimento → Acabamento de superfície). Usada em cartões de visita, postais, flyers, pôsteres de folha única e encartes avulsos.",
-    "hi": "दो सतहों — आगे और पीछे — वाली एक ही भौतिक शीट का मुद्रित उत्पाद, हर सतह सब्सट्रेट के एक पक्ष से मेल खाती है। सबसे सरल सेटअप बनावट। हर सतह अपनी प्रिंट लेयर स्टैक (रंग परत → एम्बेलिशमेंट → सतह फ़िनिश) के साथ स्वतंत्र रूप से कॉन्फ़िगर होती है। विज़िटिंग कार्ड, पोस्टकार्ड, फ़्लायर, एक-शीट पोस्टरों और खुले इन्सर्ट में।"
+    "hi": "दो सतहों — आगे और पीछे — वाली एक ही भौतिक शीट का मुद्रित उत्पाद, हर सतह सब्सट्रेट के एक पक्ष से मेल खाती है। सबसे सरल सेटअप बनावट। हर सतह अपनी प्रिंट लेयर स्टैक (रंग परत → एम्बेलिशमेंट → सतह फ़िनिश) के साथ स्वतंत्र रूप से कॉन्फ़िगर होती है। विज़िटिंग कार्ड, पोस्टकार्ड, फ़्लायर, एक-शीट पोस्टरों और खुले इन्सर्ट में।",
+    "fr": "Produit imprimé constitué d'une seule feuille physique à deux surfaces — Recto et Verso — correspondant chacune à une face du support. La topologie de configuration la plus simple. Chaque surface est configurable indépendamment avec son propre empilement de couches d'impression (Couche couleur → Ennoblissement → Finition de surface). Utilisé pour les cartes de visite, les cartes postales, les flyers, les affiches d'une seule feuille et les encarts volants.",
+    "fi": "Painotuote, joka koostuu yhdestä fyysisestä arkista, jolla on kaksi pintaa — Etupuoli ja Takapuoli — joista kumpikin vastaa materiaalin yhtä puolta. Yksinkertaisin rakennetopologia. Kumpikin pinta on määritettävissä itsenäisesti omalla painokerrospinollaan (Värikerros → Jalostus → Pintakäsittely). Käytetään käyntikortteihin, postikortteihin, flyereihin, yksiarkkisiin julisteisiin ja irtoliitteisiin.",
+    "is": "Prentvara úr einni efnislegri örk með tveimur yfirborðum — Framhlið og Bakhlið — sem hvort samsvarar annarri hlið undirlagsins. Einfaldasta uppsetningargrannfræðin. Hvort yfirborð er stillanlegt sjálfstætt með sínum eigin prentlagastafla (Litalag → Skreyting → Yfirborðsáferð). Notað fyrir nafnspjöld, póstkort, dreifimiða, veggspjöld úr einni örk og laus innlegg."
   },
   "inScheme": "https://ptpge.org/v1/scheme",
   "group": "configurations",
@@ -79,7 +94,7 @@
     }
   ],
   "created": "2026-05-19T13:00:00Z",
-  "modified": "2026-09-23T06:34:00Z",
+  "modified": "2026-12-07T10:18:59Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "imposition": {
     "panels": 1,

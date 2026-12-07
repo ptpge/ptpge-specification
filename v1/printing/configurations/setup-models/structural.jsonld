@@ -19,7 +19,10 @@
     "da": "Strukturel",
     "pl": "Konfiguracja konstrukcyjna",
     "pt": "Montagem estrutural",
-    "hi": "संरचनात्मक सेटअप"
+    "hi": "संरचनात्मक सेटअप",
+    "fr": "Configuration structurelle",
+    "fi": "Kolmiulotteinen rakenne",
+    "is": "Byggingarleg uppsetning"
   },
   "altLabels": {
     "en": [
@@ -46,6 +49,12 @@
       "डाई-कट 3D सेटअप",
       "कार्टन सेटअप",
       "बॉक्स सेटअप"
+    ],
+    "fi": [
+      "Pakkausrakenne"
+    ],
+    "is": [
+      "Umbúðauppsetning"
     ]
   },
   "definition": {
@@ -60,7 +69,10 @@
     "nl": "Een driedimensionaal gedrukt product, gesneden en gerild uit een vlak blank (een stansvorm) en gevouwen/gelijmd tot vorm — vouwdozen, maatwerk- en verzenddozen, papieren tassen en stevige/luxe verpakkingen. Twee adresseerbare vlakken: buiten- en binnenzijde.",
     "pl": "Trójwymiarowy produkt drukowany wycięty i bigowany z płaskiego wykroju (siatki wykrojnika) oraz złożony/sklejony do kształtu — kartoniki składane, pudełka na zamówienie i wysyłkowe, torby papierowe oraz opakowania sztywne/luksusowe. Adresowalne są dwie powierzchnie: Zewnętrzna i Wewnętrzna, każda obejmująca zmienną liczbę paneli określoną przez wykrojnik. Dokładny układ paneli wynika z projektu konstrukcyjnego (wykrojnika) i jest ustalany przez Konfigurator; odpowiada intencjom XJDF dla wykrawania/konstrukcji.",
     "pt": "Produto impresso tridimensional cortado e vincado a partir de uma planificação (uma faca de corte) e dobrado/colado até tomar forma — cartuchos, caixas personalizadas e de envio, sacolas de papel e embalagens rígidas/de luxo. Duas faces são endereçáveis: Exterior e Interior, cada uma abrangendo o número variável de painéis definido pela faca. O layout exato dos painéis vem do projeto estrutural (faca) e é resolvido pelo Configurador; corresponde às intenções XJDF de corte especial/estrutura.",
-    "hi": "सपाट ब्लैंक (डाई-कट नेट) से काटकर और क्रीज़ करके, मोड़कर/चिपकाकर आकार में लाया गया त्रि-आयामी मुद्रित उत्पाद — फ़ोल्डिंग कार्टन, कस्टम और मेलर बॉक्स, पेपर बैग और कठोर/लक्ज़री पैकेजिंग। दो पता-योग्य सतहें: बाहरी और भीतरी, हर एक डाईलाइन से परिभाषित परिवर्तनशील पैनल संख्या पर फैली। सटीक पैनल लेआउट संरचनात्मक डिज़ाइन (डाईलाइन) से आता है और कॉन्फ़िगरेटर तय करता है; XJDF डाई-कटिंग/संरचनात्मक इंटेंट से मेल खाता है।"
+    "hi": "सपाट ब्लैंक (डाई-कट नेट) से काटकर और क्रीज़ करके, मोड़कर/चिपकाकर आकार में लाया गया त्रि-आयामी मुद्रित उत्पाद — फ़ोल्डिंग कार्टन, कस्टम और मेलर बॉक्स, पेपर बैग और कठोर/लक्ज़री पैकेजिंग। दो पता-योग्य सतहें: बाहरी और भीतरी, हर एक डाईलाइन से परिभाषित परिवर्तनशील पैनल संख्या पर फैली। सटीक पैनल लेआउट संरचनात्मक डिज़ाइन (डाईलाइन) से आता है और कॉन्फ़िगरेटर तय करता है; XJDF डाई-कटिंग/संरचनात्मक इंटेंट से मेल खाता है।",
+    "fr": "Produit imprimé tridimensionnel découpé et rainé à partir d'un flan à plat (un développé découpé à la forme) puis plié/collé pour être mis en volume — étuis pliants, boîtes sur mesure et boîtes d'expédition, sacs en papier et emballages rigides/de luxe. Deux surfaces sont adressables : Extérieur et Intérieur, chacune couvrant le nombre variable de panneaux défini par le tracé de découpe. La disposition exacte des panneaux provient de la conception structurelle (tracé de découpe) et est résolue par le Configurateur ; correspond aux intentions XJDF de découpe à la forme/structure.",
+    "fi": "Kolmiulotteinen painotuote, joka leikataan ja nuutataan tasomaisesta aihiosta (stanssattu levitys) ja taitetaan/liimataan muotoonsa — taivekotelot, mittatilaus- ja postituslaatikot, paperikassit sekä jäykät/luksuspakkaukset. Osoitettavia pintoja on kaksi: Ulkopuoli ja Sisäpuoli, joista kumpikin kattaa stanssipiirroksen määrittelemän vaihtelevan määrän paneeleja. Tarkka paneeliasettelu tulee rakennesuunnittelusta (stanssipiirros), ja Konfiguraattori ratkaisee sen; vastaa XJDF:n stanssaus-/rakenneintenttejä.",
+    "is": "Þrívíð prentvara sem er skorin og rilluð úr flötu efni (stansaðri útflatningu) og brotin/límd í form — brotöskjur, sérsniðnir kassar og sendingarkassar, pappírspokar og stífar umbúðir/lúxusumbúðir. Tvö yfirborð eru aðgengileg: Úthlið og Innhlið, sem hvort nær yfir þann breytilega fjölda flata sem stansateikningin skilgreinir. Nákvæm flataskipan kemur úr byggingarhönnuninni (stansateikningu) og Stillirinn ákvarðar hana; samsvarar XJDF-fyrirætlunum um stönsun/byggingu."
   },
   "langStatus": {
     "en": "production",
@@ -96,9 +108,12 @@
   "scopeNote": {
     "en": "Panel count and geometry are defined by the structural dieline, not by a fixed list; the Configurator instantiates the Surface/panel structure from the chosen box/carton/bag style. Production maps to XJDF CuttingParams / die-cutting and folding-gluing.",
     "pt": "O número e a geometria dos painéis são definidos pela faca estrutural, não por uma lista fixa; o Configurador instancia a estrutura de faces/painéis a partir do estilo de caixa/cartucho/sacola escolhido. A produção corresponde a XJDF CuttingParams / corte especial e dobra-cola.",
-    "hi": "पैनल संख्या और ज्यामिति संरचनात्मक डाईलाइन से परिभाषित हैं, किसी निश्चित सूची से नहीं; कॉन्फ़िगरेटर चुने गए बॉक्स/कार्टन/बैग शैली से सतह/पैनल संरचना बनाता है। उत्पादन XJDF CuttingParams / डाई-कटिंग और फ़ोल्डिंग-ग्लूइंग से मेल खाता है।"
+    "hi": "पैनल संख्या और ज्यामिति संरचनात्मक डाईलाइन से परिभाषित हैं, किसी निश्चित सूची से नहीं; कॉन्फ़िगरेटर चुने गए बॉक्स/कार्टन/बैग शैली से सतह/पैनल संरचना बनाता है। उत्पादन XJDF CuttingParams / डाई-कटिंग और फ़ोल्डिंग-ग्लूइंग से मेल खाता है।",
+    "fr": "Le nombre et la géométrie des panneaux sont définis par le tracé de découpe structurel, et non par une liste fixe ; le Configurateur instancie la structure Surface/panneaux à partir du style de boîte/étui/sac choisi. La production correspond à XJDF CuttingParams / découpe à la forme et pliage-collage.",
+    "fi": "Paneelien määrän ja geometrian määrittelee rakenteen stanssipiirros, ei kiinteä luettelo; Konfiguraattori muodostaa Pinta-/paneelirakenteen valitusta laatikko-/kotelo-/kassimallista. Tuotanto vastaa määritystä XJDF CuttingParams / stanssausta ja taittoliimausta.",
+    "is": "Fjöldi og rúmfræði flata ræðst af byggingarlegri stansateikningu, ekki af föstum lista; Stillirinn býr til yfirborðs-/flatagerðina út frá þeirri kassa-/öskju-/pokagerð sem valin er. Framleiðslan samsvarar XJDF CuttingParams / stönsun og brot-límingu."
   },
   "created": "2026-06-22T00:00:00Z",
-  "modified": "2026-09-23T06:34:00Z",
+  "modified": "2026-12-07T10:18:59Z",
   "license": "https://creativecommons.org/licenses/by/4.0/"
 }

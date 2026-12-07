@@ -19,7 +19,10 @@
     "nl": "Opbouwmodel",
     "pl": "Model konstrukcji",
     "pt": "Modelo de montagem",
-    "hi": "सेटअप मॉडल"
+    "hi": "सेटअप मॉडल",
+    "fr": "Modèle de structure",
+    "fi": "Rakennemalli",
+    "is": "Uppsetningarlíkan"
   },
   "altLabels": {
     "en": [
@@ -43,6 +46,14 @@
       "उत्पाद सेटअप",
       "टोपोलॉजी",
       "बनावट"
+    ],
+    "fr": [
+      "Structure du produit",
+      "Topologie"
+    ],
+    "fi": [
+      "Tuoterakenne",
+      "Topologia"
     ]
   },
   "definition": {
@@ -57,7 +68,10 @@
     "nl": "Configureerbare as: Opbouwmodel. Een drukproduct wordt langs deze variabele geconfigureerd (enum, enkelvoudig). Toegestane waarden komen uit het gerefereerde waardedomein.",
     "pl": "Oś konfigurowalna: Model konstrukcji. Produkt drukowany jest konfigurowany wzdłuż tej zmiennej (enum, wybór pojedynczy). Dozwolone wartości pochodzą z przywołanej valueDomain.",
     "pt": "Eixo configurável: Modelo de Montagem. Um impresso é configurado ao longo desta variável (enumeração, seleção única). Os valores permitidos vêm do valueDomain referenciado.",
-    "hi": "कॉन्फ़िगर करने योग्य अक्ष: सेटअप मॉडल। मुद्रित उत्पाद इस वेरिएबल के साथ कॉन्फ़िगर होता है (enum, एकल चयन)। अनुमत मान संदर्भित valueDomain से लिए जाते हैं।"
+    "hi": "कॉन्फ़िगर करने योग्य अक्ष: सेटअप मॉडल। मुद्रित उत्पाद इस वेरिएबल के साथ कॉन्फ़िगर होता है (enum, एकल चयन)। अनुमत मान संदर्भित valueDomain से लिए जाते हैं।",
+    "fr": "Axe configurable : Modèle de structure. Un produit imprimé est configuré selon cette variable (énumération, sélection unique). Les valeurs autorisées proviennent du valueDomain référencé.",
+    "fi": "Konfiguroitava akseli: Rakennemalli. Painotuote konfiguroidaan tämän muuttujan mukaan (luettelo, yksi valinta). Sallitut arvot otetaan viitatusta valueDomainista.",
+    "is": "Stillanlegur ás: Uppsetningarlíkan. Prentgripur er stilltur eftir þessari breytu (upptalning, eitt val). Leyfileg gildi eru sótt í tilvísað valueDomain."
   },
   "question": {
     "en": "How is it put together?",
@@ -80,6 +94,6 @@
   "inScheme": "https://ptpge.org/v1/scheme",
   "broader": "https://ptpge.org/v1/variables/configuration",
   "created": "2026-05-30T00:00:00Z",
-  "modified": "2026-10-06T19:16:59Z",
+  "modified": "2026-12-07T10:18:59Z",
   "license": "https://creativecommons.org/licenses/by/4.0/"
 }

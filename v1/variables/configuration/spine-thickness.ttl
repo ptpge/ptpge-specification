@@ -6,14 +6,21 @@
 <https://ptpge.org/v1/variables/configuration/spine-thickness> a skos:Concept ;
     dcterms:created "2026-09-03T00:00:00+00:00"^^xsd:dateTime ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-10-06T19:16:59+00:00"^^xsd:dateTime ;
-    skos:altLabel "szerokość grzbietu"@pl ;
+    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
+    skos:altLabel "Selkämän paksuus"@fi,
+        "Selän leveys"@fi,
+        "Largeur du dos"@fr,
+        "Kjalbreidd"@is,
+        "szerokość grzbietu"@pl ;
     skos:broader <https://ptpge.org/v1/variables/configuration> ;
     skos:definition "Den færdige tykkelse af et indbundet produkts ryg (permdybde), i millimeter — den tredje dimension Format ikke bærer. Numerisk akse med interval pr. skabelon; kanonisk enhed mm. Synlig for køberen ved hardcover og tykke paperbacks; producenten afleder den fra sidetal, papirtykkelse og indbinding, men den bestilte værdi er hvad identiteten binder."@da,
         "Die fertige Rückenstärke eines gebundenen Produkts (Deckeltiefe) in Millimetern — die dritte Dimension, die Format nicht trägt. Numerische Achse mit Bereich pro Vorlage; kanonische Einheit mm. Käuferrelevant bei Hardcovern und dicken Taschenbüchern; der Hersteller leitet sie aus Seitenzahl, Papierdicke und Bindung ab, doch der bestellte Wert ist, was die Identität bindet."@de,
         "The finished thickness of a bound product's spine (case depth), in millimetres — the third dimension Format does not carry. Numeric axis with a per-template range; canonical unit mm. Buyer-visible for hardcovers and thick paperbacks; producers derive it from page count, paper caliper and binding, but the ordered value is what the identity binds."@en,
         "El grosor final del lomo de un producto encuadernado (profundidad de la tapa), en milímetros: la tercera dimensión que Formato no recoge. Eje numérico con rango por plantilla; unidad canónica mm. Visible para el comprador en tapa dura y rústica gruesa; el productor lo deriva del número de páginas, calibre del papel y encuadernación, pero el valor pedido es lo que vincula la identidad."@es,
+        "Sidotun tuotteen selän valmis paksuus (kovien kansien syvyys) millimetreinä — kolmas ulottuvuus, jota Formaatti ei kanna. Numeerinen akseli, jolla on mallipohjakohtainen vaihteluväli; kanoninen yksikkö mm. Ostajalle näkyvä kovakantisissa ja paksuissa pehmeäkantisissa kirjoissa; valmistajat johtavat sen sivumäärästä, paperin paksuudesta ja sidonnasta, mutta identiteetti sitoo tilatun arvon."@fi,
+        "Épaisseur finie du dos d'un produit relié (profondeur de la couverture rigide), en millimètres — la troisième dimension que Format ne porte pas. Axe numérique avec une plage par gabarit ; unité canonique mm. Visible pour l'acheteur pour les livres à couverture rigide et les brochés épais ; les producteurs la déduisent du nombre de pages, de l'épaisseur du papier et de la reliure, mais c'est la valeur commandée que l'identité lie."@fr,
         "बँधे उत्पाद की स्पाइन (रीढ़) की तैयार मोटाई (केस की गहराई), मिलीमीटर में — वह तीसरा आयाम जो फ़ॉर्मेट नहीं रखता। हर टेम्पलेट की अपनी सीमा वाला संख्यात्मक अक्ष; मानक इकाई मिमी। हार्डकवर और मोटी पेपरबैक में खरीदार को दिखता है; उत्पादक इसे पृष्ठ संख्या, काग़ज़ की मोटाई और बाइंडिंग से निकालते हैं, पर ऑर्डर किया गया मान ही पहचान में बँधता है।"@hi,
+        "Fullunnin þykkt kjalar á bundinni vöru (dýpt spjaldanna), í millimetrum — þriðja víddin sem Stærð ber ekki. Tölulegur ás með bili fyrir hvert sniðmát; stöðluð eining mm. Sýnilegt kaupanda fyrir harðspjaldabækur og þykkar kiljur; framleiðendur leiða hana af blaðsíðufjölda, pappírsþykkt og bókbandi, en það er pantaða gildið sem auðkennið bindur."@is,
         "製本製品の仕上がり背幅（表紙の奥行き）をミリメートルで表す。Format が持たない第三の寸法。テンプレートごとの範囲を持つ数値軸で、正規単位は mm。ハードカバーや厚い並製本では購入者に見える。製造者はページ数・紙厚・製本方式から導出するが、識別子が束縛するのは注文された値である。"@ja,
         "Ferdig tykkelse på et innbundet produkts rygg (permdybde), i millimeter — den tredje dimensjonen Format ikke bærer. Numerisk akse med område per mal; kanonisk enhet mm. Kjøpersynlig for innbundne bøker og tykke heftede; produsenten avleder den fra sidetall, papirtykkelse og innbinding, men den bestilte verdien er det identiteten binder."@nb,
         "De afgewerkte dikte van de rug van een gebonden product (banddiepte), in millimeter — de derde dimensie die Format niet draagt. Numerieke as met een bereik per sjabloon; canonieke eenheid mm. Zichtbaar voor de koper bij hardcovers en dikke paperbacks; de producent leidt hem af uit paginatal, papierdikte en bindwijze, maar de bestelde waarde is wat de identiteit bindt."@nl,
@@ -27,7 +34,10 @@
         "Rückenstärke"@de,
         "Spine Thickness"@en,
         "Grosor del lomo"@es,
+        "Selän paksuus"@fi,
+        "Épaisseur du dos"@fr,
         "स्पाइन की मोटाई"@hi,
+        "Kjalþykkt"@is,
         "背幅"@ja,
         "Ryggtykkelse"@nb,
         "Rugdikte"@nl,

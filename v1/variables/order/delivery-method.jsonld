@@ -19,7 +19,10 @@
     "nl": "Leveringsmethode",
     "pl": "Metoda dostawy",
     "pt": "Método de entrega",
-    "hi": "डिलीवरी विधि"
+    "hi": "डिलीवरी विधि",
+    "fr": "Mode de livraison",
+    "fi": "Toimitustapa",
+    "is": "Afhendingarmáti"
   },
   "definition": {
     "en": "Configurable axis: Delivery Method (enum, single). Allowed values are drawn from the referenced valueDomain.",
@@ -33,7 +36,10 @@
     "nl": "Configureerbare as: Leveringsmethode. Een drukproduct wordt langs deze variabele geconfigureerd (enum, enkelvoudig). Toegestane waarden komen uit het gerefereerde waardedomein.",
     "pl": "Oś konfigurowalna: Metoda dostawy (enum, pojedynczy). Dozwolone wartości pochodzą z przywołanej valueDomain.",
     "pt": "Eixo configurável: Método de Entrega (enumeração, único). Os valores permitidos vêm do valueDomain referenciado.",
-    "hi": "कॉन्फ़िगर करने योग्य अक्ष: डिलीवरी विधि (enum, एकल)। अनुमत मान संदर्भित valueDomain से लिए जाते हैं।"
+    "hi": "कॉन्फ़िगर करने योग्य अक्ष: डिलीवरी विधि (enum, एकल)। अनुमत मान संदर्भित valueDomain से लिए जाते हैं।",
+    "fr": "Axe configurable : Mode de livraison (énumération, unique). Les valeurs autorisées proviennent du valueDomain référencé.",
+    "fi": "Konfiguroitava akseli: Toimitustapa (luettelo, yksi). Sallitut arvot otetaan viitatusta valueDomainista.",
+    "is": "Stillanlegur ás: Afhendingarmáti (upptalning, eitt). Leyfileg gildi eru sótt í tilvísað valueDomain."
   },
   "question": {
     "en": "How should it be delivered?",
@@ -54,7 +60,7 @@
   "inScheme": "https://ptpge.org/v1/scheme",
   "broader": "https://ptpge.org/v1/variables/order",
   "created": "2026-06-26T05:36:54Z",
-  "modified": "2026-10-06T19:16:59Z",
+  "modified": "2026-12-07T10:18:59Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "altLabels": {
     "en": [
@@ -78,6 +84,16 @@
       "शिपिंग विधि",
       "भेजने का तरीका",
       "फ़ुलफ़िलमेंट विधि"
+    ],
+    "fr": [
+      "Mode d'expédition"
+    ],
+    "fi": [
+      "Lähetystapa",
+      "Toimitusmuoto"
+    ],
+    "is": [
+      "Sendingarmáti"
     ]
   },
   "datatype": "enum",

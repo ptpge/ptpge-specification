@@ -19,7 +19,10 @@
     "ja": "折り・綴じ辺",
     "zh-Hans": "折页/装订边",
     "pt": "Borda de dobra / encadernação",
-    "hi": "फ़ोल्ड / बाइंडिंग किनारा"
+    "hi": "फ़ोल्ड / बाइंडिंग किनारा",
+    "fr": "Bord de pli / de reliure",
+    "fi": "Taitto-/sidontareuna",
+    "is": "Brot-/kjalbrún"
   },
   "altLabels": {
     "en": [
@@ -43,6 +46,17 @@
       "फ़ोल्ड की दिशा",
       "बाइंडिंग किनारा",
       "बाइंडिंग साइड"
+    ],
+    "fr": [
+      "Sens du pli",
+      "Côté de reliure"
+    ],
+    "fi": [
+      "Taittosuunta",
+      "Sidontareuna"
+    ],
+    "is": [
+      "Brotstefna"
     ]
   },
   "definition": {
@@ -57,7 +71,10 @@
     "nl": "Configureerbare as: Vouwrichting. Een drukproduct wordt langs deze variabele geconfigureerd (enum, enkelvoudig). Toegestane waarden komen uit het gerefereerde waardedomein.",
     "pl": "Oś konfigurowalna: Kierunek składania. Produkt drukowany jest konfigurowany wzdłuż tej zmiennej (enum, wybór pojedynczy). Dozwolone wartości pochodzą z przywołanej valueDomain.",
     "pt": "Eixo configurável: Sentido da Dobra. Um impresso é configurado ao longo desta variável (enumeração, seleção única). Os valores permitidos vêm do valueDomain referenciado.",
-    "hi": "कॉन्फ़िगर करने योग्य अक्ष: फ़ोल्ड की दिशा। मुद्रित उत्पाद इस वेरिएबल के साथ कॉन्फ़िगर होता है (enum, एकल चयन)। अनुमत मान संदर्भित valueDomain से लिए जाते हैं।"
+    "hi": "कॉन्फ़िगर करने योग्य अक्ष: फ़ोल्ड की दिशा। मुद्रित उत्पाद इस वेरिएबल के साथ कॉन्फ़िगर होता है (enum, एकल चयन)। अनुमत मान संदर्भित valueDomain से लिए जाते हैं।",
+    "fr": "Axe configurable : Sens du pli. Un produit imprimé est configuré selon cette variable (énumération, sélection unique). Les valeurs autorisées proviennent du valueDomain référencé.",
+    "fi": "Konfiguroitava akseli: Taittosuunta. Painotuote konfiguroidaan tämän muuttujan mukaan (luettelo, yksi valinta). Sallitut arvot otetaan viitatusta valueDomainista.",
+    "is": "Stillanlegur ás: Brotstefna. Prentgripur er stilltur eftir þessari breytu (upptalning, eitt val). Leyfileg gildi eru sótt í tilvísað valueDomain."
   },
   "question": {
     "en": "Which edge finish?",
@@ -80,6 +97,6 @@
   "inScheme": "https://ptpge.org/v1/scheme",
   "broader": "https://ptpge.org/v1/variables/finishing",
   "created": "2026-05-30T00:00:00Z",
-  "modified": "2026-10-06T19:16:59Z",
+  "modified": "2026-12-07T10:18:59Z",
   "license": "https://creativecommons.org/licenses/by/4.0/"
 }

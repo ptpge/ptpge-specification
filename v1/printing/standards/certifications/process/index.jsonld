@@ -17,7 +17,10 @@
     "nl": "Proces",
     "pl": "Procesowe",
     "pt": "Processo",
-    "hi": "प्रक्रिया"
+    "hi": "प्रक्रिया",
+    "fr": "Procédé",
+    "fi": "Prosessi",
+    "is": "Ferli"
   },
   "inScheme": "https://ptpge.org/v1/scheme",
   "group": "standards",
@@ -27,7 +30,7 @@
     "https://ptpge.org/v1/printing/standards/certifications/process/intergraf-15374"
   ],
   "created": "2026-05-18T12:24:03Z",
-  "modified": "2026-09-23T06:50:01Z",
+  "modified": "2026-12-07T10:18:59Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "definition": {
     "en": "Standards that define the technical parameters of printing processes — color reproduction, security printing, prepress data exchange — and certify printers' adherence to them.",
@@ -41,7 +44,10 @@
     "nl": "Standaarden die de technische parameters van drukprocessen definiëren — kleurweergave, beveiligd drukwerk, prepressdata-uitwisseling — en certificeren dat drukkerijen ze naleven.",
     "pl": "Standardy definiujące parametry techniczne procesów drukowania — reprodukcję barw, druk zabezpieczony, wymianę danych prepress — i certyfikujące ich przestrzeganie przez drukarnie.",
     "pt": "Normas que definem os parâmetros técnicos dos processos de impressão — reprodução de cor, impressão de segurança, troca de dados de pré-impressão — e certificam a aderência dos impressores a elas.",
-    "hi": "मुद्रण प्रक्रियाओं के तकनीकी मापदंड — रंग पुनरुत्पादन, सुरक्षा मुद्रण, प्रीप्रेस डेटा विनिमय — परिभाषित करने वाले और प्रिंटरों के पालन को प्रमाणित करने वाले मानक।"
+    "hi": "मुद्रण प्रक्रियाओं के तकनीकी मापदंड — रंग पुनरुत्पादन, सुरक्षा मुद्रण, प्रीप्रेस डेटा विनिमय — परिभाषित करने वाले और प्रिंटरों के पालन को प्रमाणित करने वाले मानक।",
+    "fr": "Normes qui définissent les paramètres techniques des procédés d'impression — reproduction des couleurs, impression de sécurité, échange de données prépresse — et certifient que les imprimeurs s'y conforment.",
+    "fi": "Standardit, jotka määrittelevät painoprosessien tekniset parametrit — värintoisto, turvapainatus, prepress-tiedonsiirto — ja joilla sertifioidaan, että painotalot noudattavat niitä.",
+    "is": "Staðlar sem skilgreina tæknilegar breytur prentferla — litaendurgjöf, öryggisprentun, gagnaskipti í forvinnslu — og votta að prentsmiðjur fylgi þeim."
   },
   "scopeNote": {
     "en": "Covers process-color standards (ISO 12647 family), security-printing requirements (ISO 14298), and prepress data interchange (Intergraf 15374). Quality and environmental management systems live in adjacent sub-categories.",
@@ -51,7 +57,10 @@
     "es": "Cubre las normas de proceso de color (familia ISO 12647), los requisitos para impresión de seguridad (ISO 14298) y el intercambio de datos pre-prensa (Intergraf 15374). Los sistemas de gestión de calidad y ambientales se sitúan en sub-categorías adyacentes.",
     "zh-Hans": "涵盖过程色标准（ISO 12647系列）、安全印刷要求（ISO 14298）和印前数据交换（Intergraf 15374）。质量和环境管理系统位于相邻子分类。",
     "pt": "Cobre normas de cor de processo (família ISO 12647), requisitos de impressão de segurança (ISO 14298) e intercâmbio de dados de pré-impressão (Intergraf 15374). Sistemas de gestão de qualidade e ambiental ficam em subcategorias adjacentes.",
-    "hi": "प्रोसेस-कलर मानक (ISO 12647 परिवार), सुरक्षा-मुद्रण आवश्यकताएँ (ISO 14298) और प्रीप्रेस डेटा विनिमय (Intergraf 15374) शामिल। गुणवत्ता और पर्यावरण प्रबंधन प्रणालियाँ निकटवर्ती उप-श्रेणियों में।"
+    "hi": "प्रोसेस-कलर मानक (ISO 12647 परिवार), सुरक्षा-मुद्रण आवश्यकताएँ (ISO 14298) और प्रीप्रेस डेटा विनिमय (Intergraf 15374) शामिल। गुणवत्ता और पर्यावरण प्रबंधन प्रणालियाँ निकटवर्ती उप-श्रेणियों में।",
+    "fr": "Couvre les normes de quadrichromie (famille ISO 12647), les exigences de l'impression de sécurité (ISO 14298) et l'échange de données prépresse (Intergraf 15374). Les systèmes de management de la qualité et de l'environnement figurent dans les sous-catégories voisines.",
+    "fi": "Kattaa prosessivärien standardit (ISO 12647 -sarja), turvapainatuksen vaatimukset (ISO 14298) ja prepress-tiedonsiirron (Intergraf 15374). Laatu- ja ympäristöjärjestelmät ovat viereisissä alaluokissa.",
+    "is": "Nær yfir staðla um fjórlitaprentun (ISO 12647-fjölskyldan), kröfur um öryggisprentun (ISO 14298) og gagnaskipti í forvinnslu (Intergraf 15374). Gæða- og umhverfisstjórnunarkerfi eru í aðliggjandi undirflokkum."
   },
   "creator": "https://ptpge.org/contributors/ptpge",
   "contributor": [
@@ -71,5 +80,10 @@
       "match": "exact",
       "via": "crosswalk row 5"
     }
-  ]
+  ],
+  "altLabels": {
+    "fr": [
+      "processus"
+    ]
+  }
 }

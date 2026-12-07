@@ -17,13 +17,16 @@
     "nl": "Klimaatdocumentatie",
     "pl": "Dokumentacja klimatyczna",
     "pt": "Documentação climática",
-    "hi": "जलवायु दस्तावेज़ीकरण"
+    "hi": "जलवायु दस्तावेज़ीकरण",
+    "fr": "Documentation climatique",
+    "fi": "Ilmastodokumentaatio",
+    "is": "Loftslagsgögn"
   },
   "inScheme": "https://ptpge.org/v1/scheme",
   "notation": "VAR:CM§CLIMATE-DOCUMENTATION",
   "broader": "https://ptpge.org/v1/variables/compliance",
   "created": "2026-07-18T00:00:00Z",
-  "modified": "2026-10-06T19:16:59Z",
+  "modified": "2026-12-07T10:18:59Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "definition": {
     "en": "Configurable requirement axis: the carbon-accounting documentation the buyer requires the offer to carry. Values reference recognized accounting methods (ISO 14067, GHG Protocol Product Standard, ClimateCalc); the declared footprint figures themselves live in the offer and vendor profile, not in the configuration.",
@@ -37,7 +40,10 @@
     "nl": "Configureerbare eisen-as: de CO₂-boekhoudingsdocumentatie die de koper eist dat de aanbieding draagt. De waarden verwijzen naar erkende rekenmethoden (ISO 14067, GHG Protocol Product Standard, ClimateCalc).",
     "pl": "Konfigurowalna oś wymagań: dokumentacja rachunkowości węglowej, której nabywca wymaga od oferty. Wartości odwołują się do uznanych metod rachunkowości (ISO 14067, GHG Protocol Product Standard, ClimateCalc); same deklarowane wartości śladu żyją w ofercie i profilu dostawcy, nie w konfiguracji.",
     "pt": "Eixo de requisito configurável: a documentação de contabilidade de carbono que o comprador exige que a oferta carregue. Os valores referenciam métodos de contabilização reconhecidos (ISO 14067, GHG Protocol Product Standard, ClimateCalc); os números de pegada declarados vivem na oferta e no perfil do fornecedor, não na configuração.",
-    "hi": "कॉन्फ़िगर करने योग्य आवश्यकता अक्ष: कार्बन-लेखांकन का वह दस्तावेज़ जो खरीदार ऑफ़र में चाहता है। मान मान्यता-प्राप्त लेखांकन विधियों (ISO 14067, GHG Protocol Product Standard, ClimateCalc) को संदर्भित करते हैं; घोषित फ़ुटप्रिंट के आँकड़े ऑफ़र और विक्रेता प्रोफ़ाइल में रहते हैं, कॉन्फ़िगरेशन में नहीं।"
+    "hi": "कॉन्फ़िगर करने योग्य आवश्यकता अक्ष: कार्बन-लेखांकन का वह दस्तावेज़ जो खरीदार ऑफ़र में चाहता है। मान मान्यता-प्राप्त लेखांकन विधियों (ISO 14067, GHG Protocol Product Standard, ClimateCalc) को संदर्भित करते हैं; घोषित फ़ुटप्रिंट के आँकड़े ऑफ़र और विक्रेता प्रोफ़ाइल में रहते हैं, कॉन्फ़िगरेशन में नहीं।",
+    "fr": "Axe d'exigence configurable : la documentation de comptabilité carbone que l'acheteur exige de voir figurer dans l'offre. Les valeurs renvoient à des méthodes de comptabilisation reconnues (ISO 14067, GHG Protocol Product Standard, ClimateCalc) ; les chiffres d'empreinte déclarés eux-mêmes figurent dans l'offre et le profil du vendeur, non dans la configuration.",
+    "fi": "Konfiguroitava vaatimusakseli: hiililaskennan dokumentaatio, jonka ostaja edellyttää tarjouksen sisältävän. Arvot viittaavat tunnustettuihin laskentamenetelmiin (ISO 14067, GHG Protocol Product Standard, ClimateCalc); ilmoitetut jalanjälkiluvut itse ovat tarjouksessa ja toimittajaprofiilissa, eivät konfiguraatiossa.",
+    "is": "Stillanlegur kröfuás: þau gögn um kolefnisbókhald sem kaupandi krefst að fylgi tilboðinu. Gildin vísa í viðurkenndar reikniaðferðir (ISO 14067, GHG Protocol Product Standard, ClimateCalc); uppgefnu sporstölurnar sjálfar eru í tilboðinu og prófíl söluaðilans, ekki í uppsetningunni."
   },
   "question": {
     "en": "Any climate documentation?",
@@ -57,5 +63,18 @@
   "datatype": "enum",
   "cardinality": "single",
   "scope": "product",
-  "valueDomain": "https://ptpge.org/v1/printing/standards/certifications/environmental/carbon"
+  "valueDomain": "https://ptpge.org/v1/printing/standards/certifications/environmental/carbon",
+  "altLabels": {
+    "fr": [
+      "Documentation carbone",
+      "Bilan carbone"
+    ],
+    "fi": [
+      "Hiilijalanjälkidokumentaatio"
+    ],
+    "is": [
+      "Loftslagsskjölun",
+      "Kolefnisspor"
+    ]
+  }
 }

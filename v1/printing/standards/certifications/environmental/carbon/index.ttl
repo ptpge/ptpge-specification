@@ -7,13 +7,22 @@
     dcterms:created "2026-07-18T00:00:00+00:00"^^xsd:dateTime ;
     dcterms:creator "https://ptpge.org/contributors/ptpge" ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-09-23T06:50:01+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
+    skos:altLabel "hiilijalanjälkilaskenta"@fi,
+        "päästölaskenta"@fi,
+        "bilan carbone"@fr,
+        "calcul de l'empreinte carbone"@fr,
+        "loftslagsbókhald"@is,
+        "útreikningur kolefnisspors"@is ;
     skos:broader <https://ptpge.org/v1/printing/standards/certifications/environmental> ;
     skos:definition "Metoder og rammer til at kvantificere drivhusgasudledninger fra tryksager og trykkeridrift. Dette er regnskabsstandarder, ikke miljømærker — de definerer, hvordan et CO₂e-tal beregnes, så deklarerede aftryk bliver sammenlignelige og maskinelt verificerbare."@da,
         "Methoden und Rahmenwerke zur Quantifizierung der Treibhausgasemissionen von Druckprodukten und Druckereibetrieben. Es sind Bilanzierungsstandards, keine Umweltzeichen — sie definieren, wie ein CO₂e-Wert berechnet wird, damit deklarierte Fußabdrücke vergleichbar und maschinell verifizierbar sind."@de,
         "Methods and frameworks for quantifying the greenhouse-gas emissions of printed products and print operations. These are accounting standards, not ecolabels — they define how a CO₂e figure is computed so that declared footprints are comparable and machine-verifiable."@en,
         "Métodos y marcos para cuantificar las emisiones de gases de efecto invernadero de productos impresos y operaciones de impresión. Son estándares de contabilidad, no etiquetas ecológicas: definen cómo se calcula una cifra de CO₂e para que las huellas declaradas sean comparables y verificables por máquina."@es,
+        "Menetelmät ja viitekehykset painotuotteiden ja painotalojen kasvihuonekaasupäästöjen määrittämiseen. Nämä ovat laskentastandardeja, eivät ympäristömerkkejä — ne määrittelevät, miten CO₂e-luku lasketaan, jotta ilmoitetut jalanjäljet ovat vertailukelpoisia ja koneellisesti todennettavissa."@fi,
+        "Méthodes et cadres servant à quantifier les émissions de gaz à effet de serre des produits imprimés et des imprimeries. Ce sont des normes de comptabilisation, non des écolabels — elles définissent comment un chiffre en CO₂e est calculé afin que les empreintes déclarées soient comparables et vérifiables par machine."@fr,
         "मुद्रित उत्पादों और प्रिंट संचालन के ग्रीनहाउस-गैस उत्सर्जन को मापने की विधियाँ और ढाँचे। ये लेखांकन मानक हैं, इकोलेबल नहीं — ये तय करते हैं कि CO₂e आँकड़ा कैसे निकाला जाए ताकि घोषित फ़ुटप्रिंट तुलनीय और मशीन-सत्यापन योग्य हों।"@hi,
+        "Aðferðir og rammar til að magngreina losun gróðurhúsalofttegunda frá prentuðum vörum og prentsmiðjum. Þetta eru bókhaldsstaðlar, ekki umhverfismerki — þeir skilgreina hvernig CO₂e-tala er reiknuð þannig að uppgefin kolefnisspor séu samanburðarhæf og sannreynanleg með vélrænum hætti."@is,
         "印刷製品および印刷事業の温室効果ガス排出量を定量化するための方法と枠組み。エコラベルではなく会計標準であり、CO₂e値の算出方法を定義することで、宣言されたフットプリントを比較可能かつ機械検証可能にする。"@ja,
         "Metoder og rammeverk for å tallfeste klimagassutslippene til trykte produkter og trykkeridrift. Dette er regnskapsstandarder, ikke miljømerker — de definerer hvordan et CO₂e-tall beregnes, slik at deklarerte fotavtrykk blir sammenlignbare og maskinelt verifiserbare."@nb,
         "Methoden en kaders om broeikasgasemissies van drukwerk en drukkerijactiviteiten te kwantificeren. Dit zijn boekhoudstandaarden, geen milieulabels — ze definiëren hoe een CO₂e-cijfer wordt berekend zodat gedeclareerde voetafdrukken vergelijkbaar en machinaal verifieerbaar zijn."@nl,
@@ -30,7 +39,10 @@
         "CO₂-Bilanzierung"@de,
         "Carbon Accounting"@en,
         "Contabilidad de carbono"@es,
+        "Hiililaskenta"@fi,
+        "Comptabilité carbone"@fr,
         "कार्बन लेखांकन"@hi,
+        "Kolefnisbókhald"@is,
         "カーボン会計"@ja,
         "Karbonregnskap"@nb,
         "CO₂-boekhouding"@nl,
@@ -41,7 +53,10 @@
     skos:scopeNote "Wertebereich für die Variable climate-documentation. Die deklarierten Fußabdruckswerte selbst stehen in Angeboten und Vendor-Deklarationen und referenzieren diese Methoden."@de,
         "Value domain for the climate-documentation variable. The declared footprint figures themselves live in offers and vendor declarations, referencing these methods."@en,
         "Dominio de valores para la variable climate-documentation. Las cifras de huella declaradas viven en ofertas y perfiles de proveedor (Capa 2), referenciando estos métodos."@es,
+        "Muuttujan climate-documentation arvoalue. Itse ilmoitetut jalanjälkiluvut ovat tarjouksissa ja toimittajien ilmoituksissa, jotka viittaavat näihin menetelmiin."@fi,
+        "Domaine de valeurs de la variable climate-documentation. Les chiffres d'empreinte déclarés eux-mêmes figurent dans les offres et les déclarations des fournisseurs, qui font référence à ces méthodes."@fr,
         "जलवायु-दस्तावेज़ीकरण वेरिएबल का मान-क्षेत्र। घोषित फ़ुटप्रिंट आँकड़े स्वयं ऑफ़र और विक्रेता प्रोफ़ाइल (लेयर 2) में रहते हैं, इन विधियों का संदर्भ देते हुए।"@hi,
+        "Gildissvið breytunnar climate-documentation. Uppgefnu kolefnissporstölurnar sjálfar eru í tilboðum og yfirlýsingum birgja sem vísa til þessara aðferða."@is,
         "climate-documentation 変数の値域。宣言されたフットプリント数値自体はオファーやベンダープロファイル（レイヤー2）にあり、これらの方法を参照する。"@ja,
         "Verdidomene for variabelen climate-documentation. Selve de deklarerte fotavtrykkstallene bor i tilbud og leverandørdeklarasjoner, med referanse til disse metodene."@nb,
         "Domínio de valores da variável de documentação climática. Os valores de pegada declarados em si ficam em ofertas e perfis de fornecedor (Camada 2), referenciando estes métodos."@pt,

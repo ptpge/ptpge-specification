@@ -6,11 +6,16 @@
 <https://ptpge.org/v1/printing/configurations/setup-models/folded-sheet/accordion-fold> a skos:Concept ;
     dcterms:created "2026-05-20T10:00:00+00:00"^^xsd:dateTime ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-09-23T06:34:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
     skos:altLabel "Accordion Brochure"@en,
         "Concertina Setup"@en,
+        "Haitaritaitto"@fi,
+        "Leporello"@fi,
+        "Leporello"@fr,
+        "Pli paravent"@fr,
         "अकॉर्डियन ब्रोशर"@hi,
         "कॉन्सर्टीना सेटअप"@hi,
+        "Harmonikkubrot"@is,
         "Leporello-oppsett"@nb,
         "Trekkspill"@nb,
         "Trekkspill-brosjyre"@nb,
@@ -23,7 +28,10 @@
         "Ein Falzbogen-Setup mit mehreren parallelen Falzungen in wechselnden Richtungen, das eine fächer-/leporellofalz-artige Form mit variabler Paneelzahl erzeugt (typischerweise 8, 10 oder 12 Paneele — muss gerade sein). Zwei Surfaces: Außen und Innen, jeweils mit N Paneelen, wobei N die Hälfte der Gesamtpaneelzahl ist."@de,
         "A folded sheet setup with multiple parallel folds in alternating directions, producing a fan/accordion-like shape with variable panel count (typically 8, 10, or 12 panels — must be even). Two surfaces: Outside and Inside, each with N panels where N is half the total panel count. Used for fold-out brochures, panoramic timelines, maps, and exhibition leaflets where many panels are needed without binding. The Configurator determines the exact panel count from the supportsPanelCount range declared by the referencing Template."@en,
         "Una configuración de hoja plegada con múltiples pliegues paralelos en direcciones alternas, que produce una forma de abanico/acordeón con número de paneles variable (típicamente 8, 10 o 12 — debe ser par). Dos superficies: Outside e Inside, cada una con N paneles donde N es la mitad del total. Se usa para folletos desplegables, cronologías panorámicas, mapas y folletos de exposición donde se necesitan muchos paneles sin encuadernación. El Configurator determina el número exacto de paneles a partir del rango supportsPanelCount declarado por el Template que la referencia."@es,
+        "Taitetun arkin rakenne, jossa on useita rinnakkaisia, vuorosuuntaisia taittoja; tuloksena on viuhka- tai haitarimainen muoto, jonka paneelimäärä vaihtelee (tyypillisesti 8, 10 tai 12 paneelia — oltava parillinen). Kaksi pintaa: Ulkopuoli ja Sisäpuoli, kummassakin N paneelia, missä N on puolet paneelien kokonaismäärästä. Käytetään auki taittuviin esitteisiin, panoraama-aikajanoihin, karttoihin ja näyttelyesitteisiin, joissa tarvitaan monta paneelia ilman sidontaa. Konfiguraattori määrittää tarkan paneelimäärän viittaavan tuotepohjan ilmoittamasta supportsPanelCount-alueesta."@fi,
+        "Configuration de feuille pliée comportant plusieurs plis parallèles en sens alternés, produisant une forme en éventail/accordéon avec un nombre de volets variable (généralement 8, 10 ou 12 volets — obligatoirement pair). Deux surfaces : Extérieur et Intérieur, chacune de N volets, N étant la moitié du nombre total de volets. Utilisé pour les brochures dépliantes, les frises chronologiques panoramiques, les cartes et les dépliants d'exposition lorsque de nombreux volets sont nécessaires sans reliure. Le Configurateur détermine le nombre exact de volets à partir de la plage supportsPanelCount déclarée par le gabarit qui le référence."@fr,
         "बारी-बारी विपरीत दिशाओं में कई समानांतर फ़ोल्ड वाला फ़ोल्डेड शीट सेटअप, जो पंखे/अकॉर्डियन जैसी आकृति और परिवर्तनशील पैनल संख्या (आमतौर पर 8, 10 या 12 — सम होनी चाहिए) देता है। दो सतहें: बाहरी और भीतरी, हर एक में N पैनल, जहाँ N कुल पैनल संख्या का आधा है। फ़ोल्ड-आउट ब्रोशर, पैनोरमिक टाइमलाइन, नक़्शों और प्रदर्शनी लीफ़लेट में, जहाँ बिना बाइंडिंग के कई पैनल चाहिए। कॉन्फ़िगरेटर संदर्भित टेम्पलेट की supportsPanelCount रेंज से सटीक पैनल संख्या तय करता है।"@hi,
+        "Uppsetning brotinnar arkar með mörgum samsíða brotum í gagnstæðar áttir til skiptis, sem gefur blævængs- eða harmonikkulaga form með breytilegum flatafjölda (yfirleitt 8, 10 eða 12 fletir — verður að vera slétt tala). Tvö yfirborð: Úthlið og Innhlið, hvort með N flötum þar sem N er helmingur heildarfjölda flata. Notað fyrir útbrjótanlega bæklinga, víðmyndatímalínur, kort og sýningarbæklinga þar sem þörf er á mörgum flötum án bindingar. Stillirinn ákvarðar nákvæman flatafjölda út frá supportsPanelCount-bilinu sem sniðmátið sem vísar í líkanið tilgreinir."@is,
         "交互方向の複数の平行折りを持つ折り加工セットアップ。扇／蛇腹状の形になり、パネル数は可変（通常8、10、12 — 偶数であること）。面は Outside と Inside の2つで、それぞれ総パネル数の半分の N パネルを持つ。綴じなしで多くのパネルが必要な折込みパンフレット、パノラマ年表、地図、展示リーフレットに使われる。正確なパネル数は、参照するテンプレートが宣言する supportsPanelCount の範囲から Configurator が決定する。"@ja,
         "Et brettet ark-oppsett med flere parallelle brett i vekslende retninger, som produserer en vifte/trekkspill-form med variabelt antall paneler (typisk 8, 10 eller 12 paneler — må være et partall). To surfaces: Outside og Inside, hver med N paneler hvor N er halvparten av totalt antall paneler. Brukes for utbrettsbrosjyrer, panoramiske tidslinjer, kart, og utstillings-leaflets der mange paneler trengs uten innbinding."@nb,
         "Een gevouwen-vel-opbouw met meerdere parallelle vouwen in afwisselende richtingen, die een waaier-/harmonicavorm geeft met variabel paneelaantal (doorgaans 8, 10 of 12 panelen — moet even zijn). Twee vlakken: buiten- en binnenzijde, elk met N panelen waarbij N de helft van het totale paneelaantal is."@nl,
@@ -37,7 +45,10 @@
         "Leporellofalz-Setup"@de,
         "Accordion-Fold Setup"@en,
         "Configuración de plegado en acordeón"@es,
+        "Haitaritaiton rakenne"@fi,
+        "Configuration pli accordéon"@fr,
         "अकॉर्डियन-फ़ोल्ड सेटअप"@hi,
+        "Uppsetning harmonikkubrots"@is,
         "アコーディオン折り構成"@ja,
         "Trekkspill-fold oppsett"@nb,
         "Harmonicavouw-opzet"@nl,
@@ -47,7 +58,10 @@
         "风琴折结构"@zh-Hans ;
     skos:related <https://ptpge.org/v1/printing/completions/folding/accordion-fold> ;
     skos:scopeNote "Total panel count is variable but must be even. Typical values are 8 (4 panels per surface), 10 (5 per), or 12 (6 per). Templates referencing this Setup Model declare their supported panel counts; the Configurator instantiates the Surface structure accordingly."@en,
+        "Paneelien kokonaismäärä vaihtelee, mutta sen on oltava parillinen. Tyypillisiä arvoja ovat 8 (4 paneelia pintaa kohti), 10 (5 pintaa kohti) tai 12 (6 pintaa kohti). Tähän rakennemalliin viittaavat tuotepohjat ilmoittavat tukemansa paneelimäärät; Konfiguraattori muodostaa pintarakenteen sen mukaisesti."@fi,
+        "Le nombre total de volets est variable mais doit être pair. Les valeurs typiques sont 8 (4 volets par surface), 10 (5 par surface) ou 12 (6 par surface). Les gabarits qui référencent ce modèle de structure déclarent les nombres de volets qu'ils prennent en charge ; le Configurateur instancie la structure des surfaces en conséquence."@fr,
         "कुल पैनल संख्या परिवर्तनशील है पर सम होनी चाहिए। सामान्य मान 8 (प्रति सतह 4), 10 (5) या 12 (6)। इस सेटअप मॉडल को संदर्भित करने वाले टेम्पलेट अपनी समर्थित पैनल संख्याएँ घोषित करते हैं; कॉन्फ़िगरेटर उसी के अनुसार सतह संरचना बनाता है।"@hi,
+        "Heildarfjöldi flata er breytilegur en verður að vera slétt tala. Dæmigerð gildi eru 8 (4 fletir á yfirborð), 10 (5 á yfirborð) eða 12 (6 á yfirborð). Sniðmát sem vísa í þetta uppsetningarlíkan tilgreina þann flatafjölda sem þau styðja; Stillirinn býr til yfirborðsgerðina í samræmi við það."@is,
         "O número total de painéis é variável, mas deve ser par. Valores típicos: 8 (4 por face), 10 (5 por face) ou 12 (6 por face). Os Modelos que referenciam este Modelo de Montagem declaram os números de painéis suportados; o Configurador instancia a estrutura de faces de acordo."@pt ;
     ptpge:elementType "value" ;
     ptpge:group "configurations" ;

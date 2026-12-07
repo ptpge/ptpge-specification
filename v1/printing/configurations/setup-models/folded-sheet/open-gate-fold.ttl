@@ -7,11 +7,14 @@
 <https://ptpge.org/v1/printing/configurations/setup-models/folded-sheet/open-gate-fold> a skos:Concept ;
     dcterms:created "2026-05-20T10:00:00+00:00"^^xsd:dateTime ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-06T17:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
     skos:altLabel "F6-3"@en,
         "FoldCatalog F6-3"@en,
+        "F6-3"@fi,
+        "F6-3"@fr,
         "F6-3"@hi,
         "FoldCatalog F6-3"@hi,
+        "F6-3"@is,
         "F6-3"@pl,
         "FoldCatalog F6-3"@pl,
         "F6-3"@pt,
@@ -21,7 +24,10 @@
         "Eine Altarfalz-Variante, bei der die beiden äußeren Paneele (Flügel) nach innen gefaltet werden, sich aber nicht in der Mitte treffen."@de,
         "A gate-fold variant where the two outer panels (gates) fold inward but do not meet at the center, leaving a visible strip between them when closed. Produces 6 panels organized into 2 surfaces: Outside (the two gates plus the visible center strip) and Inside (the full three-panel inside spread when opened). Used for partial-reveal brochures, layered marketing pieces, and architectural-style presentations."@en,
         "Una variante del plegado en ventana donde los dos paneles exteriores (puertas) se pliegan hacia dentro pero no llegan a encontrarse en el centro, dejando una franja visible entre ellos al cerrarse. Produce 6 paneles organizados en 2 superficies: Outside (las dos puertas más la franja central visible) e Inside (el despliegue interior completo de tres paneles al abrirse). Se usa para folletos de revelación parcial, piezas de marketing por capas y presentaciones de estilo arquitectónico."@es,
+        "Ikkunataiton muunnelma, jossa kaksi ulompaa paneelia (siivekettä) taittuu sisäänpäin mutta ei kohtaa keskellä, jolloin niiden väliin jää suljettuna näkyvä kaista. Tuottaa 6 paneelia järjestettyinä 2 pintaan: Ulkopuoli (kaksi siivekettä sekä näkyvä keskikaista) ja Sisäpuoli (koko kolmen paneelin sisäaukeama avattuna). Käytetään osittain paljastaviin esitteisiin, kerroksellisiin markkinointituotteisiin ja arkkitehtuurityylisiin esityksiin."@fi,
+        "Variante du pli fenêtre dans laquelle les deux volets extérieurs (battants) se replient vers l'intérieur sans se rejoindre au centre, laissant une bande visible entre eux une fois fermés. Produit 6 volets organisés en 2 surfaces : Extérieur (les deux battants plus la bande centrale visible) et Intérieur (la triple page intérieure complète une fois ouverte). Utilisé pour les brochures à révélation partielle, les supports marketing à plusieurs niveaux et les présentations de style architectural."@fr,
         "गेट-फ़ोल्ड का वह रूप जिसमें दो बाहरी पैनल (गेट) अंदर मुड़ते हैं पर बीच में नहीं मिलते, बंद होने पर उनके बीच एक पट्टी दिखती रहती है। 6 पैनल, 2 सतहों में: बाहरी (दोनों गेट और दिखने वाली मध्य पट्टी) और भीतरी (खुलने पर पूरा तीन-पैनल भीतरी स्प्रेड)। आंशिक-रिवील ब्रोशर, परतदार मार्केटिंग सामग्री और वास्तु-शैली प्रस्तुतियों में।"@hi,
+        "Afbrigði gluggabrots þar sem ytri fletirnir tveir (vængirnir) brotna inn á við en mætast ekki í miðju, þannig að sýnileg ræma verður á milli þeirra þegar lokað er. Gefur 6 fleti sem skipast í 2 yfirborð: Úthlið (vængirnir tveir ásamt sýnilegu miðræmunni) og Innhlið (öll þriggja flata innopnan þegar opnað er). Notað fyrir bæklinga með afhjúpun að hluta, lagskipt markaðsefni og kynningar í arkitektúrstíl."@is,
         "2つの外側パネル（扉）を内側に折るが中央では合わさらず、閉じた状態で間に帯が見える観音折りのバリエーション。6パネルが2面に編成される：Outside（2枚の扉と見える中央帯）と Inside（開いたときの3パネル見開き全面）。部分リビールのパンフレット、層状のマーケティング資料、建築系のプレゼンテーションに使われる。"@ja,
         "En gate-fold variant der de to ytre panelene (gates) brettes innover, men ikke møtes ved midten — etterlater en synlig stripe imellom når lukket. Produserer 6 paneler organisert i 2 surfaces: Outside (de to gates pluss den synlige sentrale stripen) og Inside (det fulle tre-panels innsides-oppslaget når åpnet)."@nb,
         "Een luikvouwvariant waarbij de twee buitenpanelen (de luiken) naar het midden vouwen zonder extra middenvouw — geeft 6 panelen in 2 vlakken: buitenzijde (de luiken) en binnenzijde (de driepaneelspread)."@nl,
@@ -35,7 +41,10 @@
         "Offener Altarfalz-Setup"@de,
         "Open Gate-Fold Setup"@en,
         "Configuración de plegado en puerta abierta"@es,
+        "Avoimen ikkunataiton rakenne"@fi,
+        "Configuration pli fenêtre ouvert"@fr,
         "खुला गेट-फ़ोल्ड सेटअप"@hi,
+        "Uppsetning opins gluggabrots"@is,
         "オープンゲートフォールド構成"@ja,
         "Åpen gate-fold oppsett"@nb,
         "Open altaarvouw-opzet"@nl,
@@ -48,7 +57,15 @@
     ptpge:group "configurations" ;
     ptpge:level "element" ;
     ptpge:panelProportions ( "1/4" "1/2" "1/4" ) ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.7 · p.75",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
+                "Table 4.28 · p.76–77" ;
+            ptpge:mappingRow "FoldCatalog" ;
+            ptpge:matchDegree "partial" ;
+            ptpge:sourceElement "FoldCatalog F6-3 (Altar fold)",
+                "FoldingIntent" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "§4.7 · p.75",
                 "§5.6.15 · p.120",
                 "§6.36 · p.202",
                 "§8.21 · p.349" ;
@@ -58,14 +75,6 @@
                 "Folding",
                 "FoldingIntent",
                 "FoldingParams" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
-                "Table 4.28 · p.76–77" ;
-            ptpge:mappingRow "FoldCatalog" ;
-            ptpge:matchDegree "partial" ;
-            ptpge:sourceElement "FoldCatalog F6-3 (Altar fold)",
-                "FoldingIntent" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;

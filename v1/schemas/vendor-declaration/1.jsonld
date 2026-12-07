@@ -8,7 +8,10 @@
   "level": "element",
   "label": {
     "en": "Vendor declaration",
-    "nb": "Leverandørdeklarasjon"
+    "nb": "Leverandørdeklarasjon",
+    "fr": "Déclaration de vendeur",
+    "fi": "Toimittajailmoitus",
+    "is": "Yfirlýsing söluaðila"
   },
   "inScheme": "https://ptpge.org/v1/scheme",
   "broader": "https://ptpge.org/v1/schemas",
@@ -19,10 +22,13 @@
   "jsonSchema": "https://ptpge.org/v1/schemas/vendor-declaration/1.schema.json",
   "definition": {
     "en": "What a printer is and can make, in the vocabulary: identity, production capability, the products it offers. Written by the printer or its MIS; carries the printer's identity (/v1/vendors/…).",
-    "nb": "Hva et trykkeri er og kan lage, i vokabularet: identitet, produksjonskapasitet, produktene det tilbyr. Skrives av trykkeriet eller dets MIS; bærer trykkeriets identitet (/v1/vendors/…)."
+    "nb": "Hva et trykkeri er og kan lage, i vokabularet: identitet, produksjonskapasitet, produktene det tilbyr. Skrives av trykkeriet eller dets MIS; bærer trykkeriets identitet (/v1/vendors/…).",
+    "fr": "Ce qu'un imprimeur est et peut fabriquer, exprimé dans le vocabulaire : identité, capacité de production, produits qu'il propose. Rédigée par l'imprimeur ou son MIS ; porte l'identité de l'imprimeur (/v1/vendors/…).",
+    "fi": "Mikä painotalo on ja mitä se pystyy valmistamaan, sanaston termein: identiteetti, tuotantokyvykkyys, sen tarjoamat tuotteet. Painotalon tai sen MIS-järjestelmän kirjoittama; kantaa painotalon identiteetin (/v1/vendors/…).",
+    "is": "Hvað prentsmiðja er og getur framleitt, á máli orðasafnsins: auðkenni, framleiðslugeta, vörurnar sem hún býður. Rituð af prentsmiðjunni eða MIS-kerfi hennar; ber auðkenni prentsmiðjunnar (/v1/vendors/…)."
   },
   "created": "2026-10-06T19:16:59Z",
-  "modified": "2026-12-04T11:00:00Z",
+  "modified": "2026-12-07T10:18:59Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "location": "https://<domain>/.well-known/ptpge/declaration.json",
   "carries": [

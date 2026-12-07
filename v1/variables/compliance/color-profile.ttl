@@ -6,10 +6,14 @@
 <https://ptpge.org/v1/variables/compliance/color-profile> a skos:Concept ;
     dcterms:created "2026-05-30T00:00:00+00:00"^^xsd:dateTime ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-10-06T19:16:59+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
     skos:altLabel "Colour Profile"@en,
+        "ICC-profiili"@fi,
+        "Profil ICC"@fr,
+        "Profil couleur"@fr,
         "ICC प्रोफ़ाइल"@hi,
         "रंग प्रोफ़ाइल"@hi,
+        "ICC-prófíll"@is,
         "profil ICC"@pl,
         "perfil ICC"@pt,
         "perfil de cores"@pt ;
@@ -18,7 +22,10 @@
         "Konfigurierbare Achse: Farbprofil. Ein Druckprodukt wird entlang dieser Variablen konfiguriert (Enum, Einfachauswahl). Zulässige Werte stammen aus der referenzierten valueDomain."@de,
         "Configurable axis: Color Profile. A printed product is configured along this variable (enum, single selection). Allowed values are drawn from the referenced valueDomain."@en,
         "Eje configurable: Perfil de color. Un producto impreso se configura a lo largo de esta variable (enum, selección única). Los valores permitidos provienen del valueDomain referenciado."@es,
+        "Konfiguroitava akseli: Väriprofiili. Painotuote konfiguroidaan tämän muuttujan mukaan (luettelo, yksi valinta). Sallitut arvot otetaan viitatusta valueDomainista."@fi,
+        "Axe configurable : Profil colorimétrique. Un produit imprimé est configuré selon cette variable (énumération, sélection unique). Les valeurs autorisées proviennent du valueDomain référencé."@fr,
         "कॉन्फ़िगर करने योग्य अक्ष: कलर प्रोफ़ाइल। मुद्रित उत्पाद इस वेरिएबल के साथ कॉन्फ़िगर होता है (enum, एकल चयन)। अनुमत मान संदर्भित valueDomain से लिए जाते हैं।"@hi,
+        "Stillanlegur ás: Litaprófíll. Prentgripur er stilltur eftir þessari breytu (upptalning, eitt val). Leyfileg gildi eru sótt í tilvísað valueDomain."@is,
         "構成可能な軸：カラープロファイル。印刷物はこの変数に沿って構成される（列挙型、単一選択）。許容値は参照先の valueDomain から取得される。"@ja,
         "Konfigurerbar akse: Fargeprofil. Et trykkprodukt konfigureres langs denne variabelen (enum, single valg). Verdier hentes fra value-domain."@nb,
         "Configureerbare as: Kleurprofiel. Een drukproduct wordt langs deze variabele geconfigureerd (enum, enkelvoudig). Toegestane waarden komen uit het gerefereerde waardedomein."@nl,
@@ -32,7 +39,10 @@
         "Farbprofil"@de,
         "Color Profile"@en,
         "Perfil de color"@es,
+        "Väriprofiili"@fi,
+        "Profil colorimétrique"@fr,
         "कलर प्रोफ़ाइल"@hi,
+        "Litaprófíll"@is,
         "カラープロファイル"@ja,
         "Fargeprofil"@nb,
         "Kleurprofiel"@nl,

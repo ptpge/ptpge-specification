@@ -7,13 +7,23 @@
     dcterms:created "2026-07-18T00:00:00+00:00"^^xsd:dateTime ;
     dcterms:creator "https://ptpge.org/contributors/ptpge" ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-09-23T06:54:01+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
+    skos:altLabel "painolupa"@fi,
+        "vedoshyväksyntä"@fi,
+        "BAT"@fr,
+        "approbation de l'épreuve"@fr,
+        "bon à tirer"@fr,
+        "prentleyfi"@is,
+        "prófarkasamþykki"@is ;
     skos:broader <https://ptpge.org/v1/printing/management/quality-assurance/proofing> ;
     skos:definition "Det kundevendte godkendelsestrin i prøvetryk: den formelle frigivelse af en indsendt prøve til produktion, eller anmodning om endnu en rettelsesrunde. Navngivet som begreb, så handelsprotokoller og agenter kan referere til tilstandene."@da,
         "Der kundenseitige Freigabeschritt des Proofings: die formale Freigabe eines eingereichten Proofs zur Produktion oder die Anforderung einer weiteren Korrekturrunde. Als Konzept benannt, damit Commerce-Protokolle und Workflow-Systeme den Schritt und seine Zustände mit stabilen URIs referenzieren können."@de,
         "The customer-facing approval step of proofing: the formal release of a submitted proof to production, or the request for another correction cycle. Named as a concept so commerce protocols and workflow systems can reference the step and its states with stable URIs."@en,
         "El paso de aprobación de cara al cliente en las pruebas: la liberación formal de una prueba presentada a producción, o la solicitud de otro ciclo de corrección. Nombrado como concepto para que protocolos de comercio y sistemas de flujo puedan referenciar el paso y sus estados con URIs estables."@es,
+        "Vedostuksen asiakkaalle näkyvä hyväksyntävaihe: toimitetun vedoksen muodollinen vapautus tuotantoon tai uuden korjauskierroksen pyytäminen. Nimetty käsitteeksi, jotta kaupankäyntiprotokollat ja työnkulkujärjestelmät voivat viitata vaiheeseen ja sen tiloihin pysyvillä URI-tunnisteilla."@fi,
+        "Étape de validation de l'épreuvage côté client : la libération formelle d'une épreuve soumise pour la production, ou la demande d'un nouveau cycle de corrections. Nommée comme concept afin que les protocoles de commerce et les systèmes de flux puissent référencer l'étape et ses états par des URI stables."@fr,
         "प्रूफ़िंग का ग्राहक-सम्मुख अनुमोदन चरण: प्रस्तुत प्रूफ़ को उत्पादन के लिए औपचारिक रूप से जारी करना, या एक और सुधार चक्र का अनुरोध। अवधारणा के रूप में नामित ताकि वाणिज्य प्रोटोकॉल और वर्कफ़्लो सिस्टम इस चरण और इसकी अवस्थाओं को स्थिर URI से संदर्भित कर सकें।"@hi,
+        "Samþykktarskref prófarkagerðar sem snýr að viðskiptavininum: formleg losun innsendrar prófarkar til framleiðslu eða beiðni um aðra leiðréttingarumferð. Nefnt sem hugtak svo að viðskiptasamskiptareglur og verkflæðiskerfi geti vísað í skrefið og stöður þess með stöðugum URI-auðkennum."@is,
         "校正における顧客側の承認ステップ：提出された校正の生産への正式なリリース、または追加の修正サイクルの要求。コマースプロトコルやワークフローシステムが安定したURIでこのステップと状態を参照できるよう、概念として命名。"@ja,
         "Det kundevendte godkjenningssteget i korrektur: den formelle frigivelsen av en innsendt korrektur til produksjon, eller anmodning om en ny korrekturrunde. Navngitt som konsept slik at handelsprotokoller og workflow-systemer kan referere steget og tilstandene med stabile URI-er."@nb,
         "De klantgerichte goedkeuringsstap van het proeven: de formele vrijgave van een ingediende proef naar productie, of het verzoek om nog een correctieronde. Als concept benoemd zodat handelsprotocollen en agenten naar de toestanden kunnen verwijzen."@nl,
@@ -30,7 +40,10 @@
         "Proof-Freigabe"@de,
         "Proof Approval"@en,
         "Aprobación de prueba"@es,
+        "Vedoksen hyväksyntä"@fi,
+        "Validation de l'épreuve"@fr,
         "प्रूफ़ अनुमोदन"@hi,
+        "Samþykkt prófarkar"@is,
         "校正承認"@ja,
         "Korrekturgodkjenning"@nb,
         "Proefgoedkeuring"@nl,

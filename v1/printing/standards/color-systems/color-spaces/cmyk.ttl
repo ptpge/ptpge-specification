@@ -6,13 +6,24 @@
 <https://ptpge.org/v1/printing/standards/color-systems/color-spaces/cmyk> a skos:Concept ;
     dcterms:created "2026-05-18T12:24:03+00:00"^^xsd:dateTime ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-09-23T06:50:01+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
+    skos:altLabel "4-väri"@fi,
+        "Neliväri"@fi,
+        "Prosessivärit"@fi,
+        "CMJN"@fr,
+        "Quadri"@fr,
+        "Quadrichromie"@fr,
+        "Fjórlitaprentun"@is,
+        "Fjórlitur"@is ;
     skos:broader <https://ptpge.org/v1/printing/standards/color-systems/color-spaces> ;
     skos:definition "Den firekanalede subtraktive farvemodel i procestryk: cyan, magenta, gul og sort (Key). Hver kanal svarer til en trykplade eller et farveværk; kombinationer af de fire gengiver størstedelen af det trykbare farverum. Adskilt fra staffagefarver, som er færdigblandede farver frem for blandet ved tryk."@da,
         "Das vierkanalige subtraktive Farbmodell für den Skalendruck: Cyan, Magenta, Gelb und Key (Schwarz). Jeder Kanal entspricht einer Druckplatte oder einer Druckwerk-Einheit; Kombinationen der vier Farben reproduzieren den größten Teil des druckbaren Farbraums. Zu unterscheiden von Sonderfarben, die vorgemischte Druckfarben sind und nicht erst beim Druck gemischt werden."@de,
         "The four-channel subtractive color model used in process printing: Cyan, Magenta, Yellow, and Key (black). Each channel corresponds to a printing plate or ink unit; combinations of the four reproduce most of the printable color space. Distinct from spot colors, which are pre-mixed inks rather than mixed at print time."@en,
         "Modelo de color sustractivo de cuatro canales utilizado en la impresión por proceso: Cian, Magenta, Amarillo y Key (negro). Cada canal corresponde a una plancha o cuerpo de tinta; las combinaciones de los cuatro reproducen la mayor parte del espacio cromático imprimible. A diferencia de las tintas planas, que son tintas pre-mezcladas, las CMYK se mezclan en el momento de la impresión."@es,
+        "Nelikanavainen subtraktiivinen värimalli, jota käytetään prosessiväripainatuksessa: syaani, magenta, keltainen ja musta (Key). Kukin kanava vastaa yhtä painolevyä tai väriyksikköä; näiden neljän yhdistelmät toistavat suurimman osan painettavissa olevasta väriavaruudesta. Eroaa spottiväreistä, jotka ovat valmiiksi sekoitettuja painovärejä eivätkä synny sekoittumalla painohetkellä."@fi,
+        "Modèle colorimétrique soustractif à quatre canaux utilisé en quadrichromie : cyan, magenta, jaune et noir (Key). Chaque canal correspond à une plaque d'impression ou à un groupe d'encrage ; les combinaisons des quatre reproduisent la majeure partie de l'espace colorimétrique imprimable. Se distingue des tons directs, qui sont des encres prémélangées et non mélangées au moment de l'impression."@fr,
         "प्रोसेस प्रिंटिंग में प्रयुक्त चार-चैनल व्यवकलनात्मक रंग मॉडल: सायन, मैजेंटा, पीला और की (काला)। हर चैनल एक प्रिंटिंग प्लेट या स्याही इकाई से मेल खाता है; चारों के संयोजन अधिकांश मुद्रण-योग्य रंग स्पेस पुनरुत्पादित करते हैं। स्पॉट रंगों से भिन्न, जो प्रिंट के समय मिलाने के बजाय पूर्व-मिश्रित स्याही हैं।"@hi,
+        "Fjögurra rása frádrægt litalíkan sem notað er í fjórlitaprentun: blár (Cyan), rauður (Magenta), gulur (Yellow) og svartur (Key). Hver rás samsvarar prentplötu eða litaverki; samsetningar þessara fjögurra endurgera megnið af prentanlegu litrými. Aðgreint frá sérlitum, sem eru forblandaðir prentlitir en ekki blandaðir við prentun."@is,
         "プロセス印刷で使用される4チャネルの減法混色モデル：シアン、マゼンタ、イエロー、キー（黒）。各チャネルは1枚の刷版または1ユニットのインキに対応し、4色の組み合わせで印刷可能な色域の大部分を再現する。あらかじめ調合されたインキである特色（スポットカラー）とは異なり、印刷時に混色される。"@ja,
         "Den fire-kanals subtraktive fargemodellen som brukes i prosess-trykk: Cyan, Magenta, Yellow og Key (svart). Hver kanal tilsvarer en trykkplate eller blekkenhet; kombinasjoner av de fire gjengir det meste av det trykkbare fargespekteret. Forskjellig fra spotfarger, som er ferdigblandede blekk i stedet for blandet under trykk."@nb,
         "Het vierkanaals subtractieve kleurmodel in procesdruk: cyaan, magenta, geel en zwart (Key). Elk kanaal komt overeen met een drukplaat of inktwerk; combinaties van de vier geven het merendeel van de drukbare kleurruimte weer. Onderscheiden van steunkleuren, die voorgemengde inkten zijn in plaats van gemengd bij het drukken."@nl,
@@ -27,7 +38,10 @@
         "CMYK"@de,
         "CMYK"@en,
         "CMYK"@es,
+        "CMYK"@fi,
+        "CMYK"@fr,
         "CMYK"@hi,
+        "CMYK"@is,
         "CMYK"@ja,
         "CMYK"@nb,
         "CMYK"@nl,
@@ -38,7 +52,10 @@
     skos:scopeNote "Skalenfarben. Für eine genaue CMYK-Ausgabe ist ein ICC-Profil erforderlich (z. B. FOGRA39 für europäischen Offsetdruck auf gestrichenem Papier)."@de,
         "Process colors. To define an exact CMYK output, an ICC profile is required (e.g. FOGRA39 for European offset on coated paper)."@en,
         "Colores proceso. Para definir una salida CMYK exacta se requiere un perfil ICC (p. ej. FOGRA39 para offset europeo sobre papel estucado)."@es,
+        "Prosessivärit. Täsmällisen CMYK-tulosteen määrittelyyn tarvitaan ICC-profiili (esim. FOGRA39 eurooppalaiseen offsetiin päällystetylle paperille)."@fi,
+        "Couleurs de quadrichromie. Pour définir une sortie CMYK exacte, un profil ICC est nécessaire (par ex. FOGRA39 pour l'offset européen sur papier couché)."@fr,
         "प्रोसेस रंग। सटीक CMYK आउटपुट परिभाषित करने के लिए ICC प्रोफ़ाइल आवश्यक (जैसे कोटेड काग़ज़ पर यूरोपीय ऑफसेट के लिए FOGRA39)।"@hi,
+        "Fjórlitir. Til að skilgreina nákvæma CMYK-útkomu þarf ICC-prófíl (t.d. FOGRA39 fyrir evrópska offsetprentun á húðaðan pappír)."@is,
         "プロセスカラー。正確なCMYK出力を定義するには、ICCプロファイル（例：欧州オフセット用コート紙のFOGRA39）が必要である。"@ja,
         "Prosessfarger. For å definere et eksakt CMYK-utseende kreves en ICC-profil (f.eks. FOGRA39 for europeisk offset på belagt papir)."@nb,
         "Cores de processo. Para definir uma saída CMYK exata é necessário um perfil ICC (por exemplo, FOGRA39 para offset europeu em papel revestido)."@pt,

@@ -6,13 +6,16 @@
 <https://ptpge.org/v1/printing/configurations/setup-models/folded-sheet/cross-fold> a skos:Concept ;
     dcterms:created "2026-05-20T10:00:00+00:00"^^xsd:dateTime ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-06T17:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
     skos:broader <https://ptpge.org/v1/printing/configurations/setup-models/folded-sheet> ;
     skos:definition "En falset ark-opbygning med to false vinkelret på hinanden (én lodret, én vandret), der giver 8 paneler i 2 flader. Almindelig til kort, programmer og kompakte foldere fra større ark."@da,
         "Ein Falzbogen-Setup mit einer horizontalen und einer vertikalen Falzung (senkrecht zueinander), das 8 Paneele in einem 2×2-Raster erzeugt."@de,
         "A folded sheet setup with one horizontal fold and one vertical fold (perpendicular to each other), producing 8 panels in a 2×2 grid layout organized into 2 surfaces: Outside (4 quadrants) and Inside (4 quadrants). Each quadrant is roughly square. Used for maps, posters that compact into pocket size, and tablet-format brochures."@en,
         "Una configuración de hoja plegada con un pliegue horizontal y uno vertical (perpendiculares entre sí), que produce 8 paneles en una cuadrícula de 2×2 organizados en 2 superficies: Outside (4 cuadrantes) e Inside (4 cuadrantes). Cada cuadrante es aproximadamente cuadrado. Se usa para mapas, pósteres que se compactan a tamaño de bolsillo y folletos en formato tableta."@es,
+        "Taitetun arkin rakenne, jossa on yksi vaakasuuntainen ja yksi pystysuuntainen taitto (kohtisuorassa toisiinsa nähden); tuloksena on 8 paneelia 2×2-ruudukossa järjestettyinä 2 pintaan: Ulkopuoli (4 neljännestä) ja Sisäpuoli (4 neljännestä). Kukin neljännes on suunnilleen neliön muotoinen. Käytetään karttoihin, taskukokoon taittuviin julisteisiin ja tablettikokoisiin esitteisiin."@fi,
+        "Configuration de feuille pliée comportant un pli horizontal et un pli vertical (perpendiculaires l'un à l'autre), produisant 8 volets disposés en grille 2×2 et organisés en 2 surfaces : Extérieur (4 quadrants) et Intérieur (4 quadrants). Chaque quadrant est à peu près carré. Utilisé pour les cartes, les affiches qui se replient au format de poche et les brochures au format tablette."@fr,
         "एक क्षैतिज और एक ऊर्ध्वाधर (परस्पर लंबवत) फ़ोल्ड वाला फ़ोल्डेड शीट सेटअप, जिससे 2×2 ग्रिड में 8 पैनल बनते हैं, 2 सतहों में: बाहरी (4 चौथाई) और भीतरी (4 चौथाई)। हर चौथाई लगभग वर्गाकार। नक़्शों, जेब में समाने वाले पोस्टरों और टैबलेट-फ़ॉर्मेट ब्रोशर में।"@hi,
+        "Uppsetning brotinnar arkar með einu láréttu broti og einu lóðréttu broti (hornrétt hvort á annað), sem gefur 8 fleti í 2×2 hnitaneti sem skipast í 2 yfirborð: Úthlið (4 fjórðungar) og Innhlið (4 fjórðungar). Hver fjórðungur er nokkurn veginn ferningslaga. Notað fyrir kort, veggspjöld sem brotna saman í vasastærð og bæklinga í spjaldtölvustærð."@is,
         "水平方向1本と垂直方向1本（互いに直交）の折りを持つセットアップ。2×2グリッドの8パネルが2つの面 — Outside（4区画）と Inside（4区画） — に編成される。各区画はほぼ正方形。地図、ポケットサイズに畳めるポスター、タブレット判のパンフレットに使われる。"@ja,
         "Et brettet ark-oppsett med ett horisontalt brett og ett vertikalt brett (vinkelrett på hverandre), som produserer 8 paneler i en 2×2 rutenettlayout organisert i 2 surfaces: Outside (4 kvadranter) og Inside (4 kvadranter). Hver kvadrant er omtrent kvadratisk. Brukes for kart, plakater som komprimerer til lommestørrelse, og nettbrett-format brosjyrer."@nb,
         "Een gevouwen-vel-opbouw met twee vouwen haaks op elkaar (één verticaal, één horizontaal), die 8 panelen in 2 vlakken geeft. Gebruikelijk voor kaarten, programma's en compacte folders uit grotere vellen."@nl,
@@ -26,7 +29,10 @@
         "Kreuzfalz-Setup"@de,
         "Cross Fold Setup"@en,
         "Configuración de plegado cruzado"@es,
+        "Ristitaiton rakenne"@fi,
+        "Configuration pli croisé"@fr,
         "क्रॉस फ़ोल्ड सेटअप"@hi,
+        "Uppsetning krossbrots"@is,
         "クロス折り構成"@ja,
         "Kryss-brett oppsett"@nb,
         "Kruisvouw-opzet"@nl,
@@ -38,14 +44,7 @@
     ptpge:elementType "value" ;
     ptpge:group "configurations" ;
     ptpge:level "element" ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
-                "Table 4.28 · p.76–77" ;
-            ptpge:mappingRow "FoldCatalog" ;
-            ptpge:matchDegree "partial" ;
-            ptpge:sourceElement "FoldingIntent" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "§4.7 · p.75",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.7 · p.75",
                 "§5.6.15 · p.120",
                 "§6.36 · p.202",
                 "§8.21 · p.349" ;
@@ -55,6 +54,13 @@
                 "Folding",
                 "FoldingIntent",
                 "FoldingParams" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
+                "Table 4.28 · p.76–77" ;
+            ptpge:mappingRow "FoldCatalog" ;
+            ptpge:matchDegree "partial" ;
+            ptpge:sourceElement "FoldingIntent" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;

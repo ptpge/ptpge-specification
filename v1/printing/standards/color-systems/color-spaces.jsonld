@@ -17,7 +17,10 @@
     "nl": "Kleurruimten",
     "pl": "Przestrzenie barw",
     "pt": "Espaços de cor",
-    "hi": "रंग स्पेस"
+    "hi": "रंग स्पेस",
+    "fr": "Espaces colorimétriques",
+    "fi": "Väriavaruudet",
+    "is": "Litrými"
   },
   "inScheme": "https://ptpge.org/v1/scheme",
   "group": "standards",
@@ -32,7 +35,7 @@
     "https://ptpge.org/v1/printing/standards/color-systems/color-spaces/cmykogv"
   ],
   "created": "2026-05-18T12:24:03Z",
-  "modified": "2026-09-23T06:50:01Z",
+  "modified": "2026-12-07T10:18:59Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "definition": {
     "en": "Mathematical models that describe colors as numerical coordinates, enabling consistent reproduction across devices, formats, and processes.",
@@ -46,7 +49,10 @@
     "nl": "Wiskundige modellen die kleuren beschrijven als numerieke coördinaten, waardoor consistente weergave over apparaten, formaten en processen mogelijk is.",
     "pl": "Modele matematyczne opisujące barwy jako współrzędne liczbowe, umożliwiające spójną reprodukcję między urządzeniami, formatami i procesami.",
     "pt": "Modelos matemáticos que descrevem cores como coordenadas numéricas, permitindo reprodução consistente entre dispositivos, formatos e processos.",
-    "hi": "गणितीय मॉडल जो रंगों को संख्यात्मक निर्देशांक के रूप में वर्णित करते हैं, जिससे डिवाइस, फ़ॉर्मेट और प्रक्रियाओं में एक-समान पुनरुत्पादन संभव होता है।"
+    "hi": "गणितीय मॉडल जो रंगों को संख्यात्मक निर्देशांक के रूप में वर्णित करते हैं, जिससे डिवाइस, फ़ॉर्मेट और प्रक्रियाओं में एक-समान पुनरुत्पादन संभव होता है।",
+    "fr": "Modèles mathématiques qui décrivent les couleurs sous forme de coordonnées numériques, permettant une reproduction cohérente entre périphériques, formats et procédés.",
+    "fi": "Matemaattiset mallit, jotka kuvaavat värit numeerisina koordinaatteina ja mahdollistavat yhdenmukaisen toiston eri laitteissa, formaateissa ja prosesseissa.",
+    "is": "Stærðfræðileg líkön sem lýsa litum sem tölulegum hnitum og gera samræmda endurgerð mögulega milli tækja, sniða og ferla."
   },
   "scopeNote": {
     "en": "Includes additive RGB-family spaces (sRGB for screens, Adobe RGB for wider gamut), subtractive CMYK for print, and device-independent reference spaces (CIELAB). ICC profiles map between them but live in Quality Assurance.",
@@ -56,7 +62,10 @@
     "es": "Incluye espacios aditivos de la familia RGB (sRGB para pantallas, Adobe RGB para gamut más amplio), CMYK sustractivo para impresión y espacios de referencia independientes del dispositivo (CIELAB). Los perfiles ICC mapean entre ellos pero se gestionan en Gestión › Aseguramiento de Calidad › Gestión de Color.",
     "zh-Hans": "包括加色RGB系列空间（用于屏幕的sRGB、用于更宽色域的Adobe RGB）、用于印刷的减色CMYK以及与设备无关的参考空间（CIELAB）。ICC配置文件在它们之间映射，但位于管理 › 质量保证 › 色彩管理。",
     "pt": "Inclui espaços aditivos da família RGB (sRGB para telas, Adobe RGB para gamut mais amplo), CMYK subtrativo para impressão e espaços de referência independentes de dispositivo (CIELAB). Os perfis ICC mapeiam entre eles, mas ficam em Garantia de qualidade.",
-    "hi": "योगात्मक RGB-परिवार स्पेस (स्क्रीन के लिए sRGB, व्यापक गैमट के लिए Adobe RGB), प्रिंट के लिए व्यवकलनात्मक CMYK और डिवाइस-स्वतंत्र संदर्भ स्पेस (CIELAB) शामिल। ICC प्रोफ़ाइल इनके बीच मैप करती हैं पर गुणवत्ता आश्वासन में रहती हैं।"
+    "hi": "योगात्मक RGB-परिवार स्पेस (स्क्रीन के लिए sRGB, व्यापक गैमट के लिए Adobe RGB), प्रिंट के लिए व्यवकलनात्मक CMYK और डिवाइस-स्वतंत्र संदर्भ स्पेस (CIELAB) शामिल। ICC प्रोफ़ाइल इनके बीच मैप करती हैं पर गुणवत्ता आश्वासन में रहती हैं।",
+    "fr": "Comprend les espaces additifs de la famille RGB (sRGB pour les écrans, Adobe RGB pour un gamut plus large), le CMYK soustractif pour l'impression et les espaces de référence indépendants du périphérique (CIELAB). Les profils ICC assurent la conversion entre eux mais relèvent de l'Assurance qualité.",
+    "fi": "Sisältää additiiviset RGB-perheen avaruudet (sRGB näytöille, Adobe RGB laajempaa toistoalaa varten), subtraktiivisen CMYK:n painamiseen ja laiteriippumattomat vertailuavaruudet (CIELAB). ICC-profiilit tekevät muunnokset niiden välillä, mutta ne kuuluvat Laadunvarmistukseen.",
+    "is": "Nær yfir viðlæg litrými RGB-fjölskyldunnar (sRGB fyrir skjái, Adobe RGB fyrir víðara litasvið), frádrægt CMYK fyrir prentun og tækjaóháð viðmiðunarlitrými (CIELAB). ICC-prófílar varpa á milli þeirra en eiga heima undir Gæðatryggingu."
   },
   "creator": "https://ptpge.org/contributors/ptpge",
   "contributor": [
@@ -72,6 +81,13 @@
     ],
     "pt": [
       "Espaços de cores"
+    ],
+    "fr": [
+      "Espaces de couleur",
+      "Espaces couleur"
+    ],
+    "is": [
+      "Litarúm"
     ]
   },
   "semanticSource": [

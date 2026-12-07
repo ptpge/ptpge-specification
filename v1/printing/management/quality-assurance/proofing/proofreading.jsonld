@@ -17,7 +17,10 @@
     "nl": "Tekstcorrectie",
     "pl": "Korekta tekstu",
     "pt": "Revisão de texto",
-    "hi": "प्रूफ़रीडिंग"
+    "hi": "प्रूफ़रीडिंग",
+    "fr": "Relecture",
+    "fi": "Oikoluku",
+    "is": "Prófarkalestur"
   },
   "inScheme": "https://ptpge.org/v1/scheme",
   "group": "management",
@@ -25,7 +28,7 @@
   "elementType": "value",
   "broader": "https://ptpge.org/v1/printing/management/quality-assurance/proofing",
   "created": "2026-05-18T12:24:03Z",
-  "modified": "2026-09-23T06:54:01Z",
+  "modified": "2026-12-07T10:18:59Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "definition": {
     "en": "Final review of textual content for spelling, grammar, factual errors, and consistency — performed by a human reviewer (or specialized software) before the file is committed to production. Distinct from technical preflight, which checks the file's structure rather than its content.",
@@ -39,7 +42,10 @@
     "nl": "Laatste beoordeling van tekstinhoud op spelling, grammatica, feitelijke fouten en consistentie — uitgevoerd door een menselijke corrector (of gespecialiseerde software) voordat het bestand naar productie gaat.",
     "pl": "Końcowy przegląd treści tekstowej pod kątem ortografii, gramatyki, błędów rzeczowych i spójności — wykonywany przez recenzenta (lub specjalistyczne oprogramowanie) przed przekazaniem pliku do produkcji. W odróżnieniu od technicznego preflightu, który sprawdza strukturę pliku, a nie jego treść.",
     "pt": "Revisão final do conteúdo textual quanto a ortografia, gramática, erros factuais e consistência — realizada por um revisor humano (ou software especializado) antes de o arquivo ser confiado à produção. Distinta do preflight técnico, que verifica a estrutura do arquivo e não seu conteúdo.",
-    "hi": "वर्तनी, व्याकरण, तथ्यात्मक त्रुटियों और संगति के लिए पाठ्य सामग्री की अंतिम समीक्षा — फ़ाइल को उत्पादन में सौंपने से पहले मानव समीक्षक (या विशेष सॉफ़्टवेयर) द्वारा। तकनीकी प्रीफ़्लाइट से भिन्न, जो सामग्री के बजाय फ़ाइल की संरचना जाँचता है।"
+    "hi": "वर्तनी, व्याकरण, तथ्यात्मक त्रुटियों और संगति के लिए पाठ्य सामग्री की अंतिम समीक्षा — फ़ाइल को उत्पादन में सौंपने से पहले मानव समीक्षक (या विशेष सॉफ़्टवेयर) द्वारा। तकनीकी प्रीफ़्लाइट से भिन्न, जो सामग्री के बजाय फ़ाइल की संरचना जाँचता है।",
+    "fr": "Contrôle final du contenu textuel portant sur l'orthographe, la grammaire, les erreurs factuelles et la cohérence — effectué par un relecteur humain (ou un logiciel spécialisé) avant que le fichier ne soit engagé en production. À distinguer du contrôle en amont technique, qui vérifie la structure du fichier et non son contenu.",
+    "fi": "Tekstisisällön lopputarkastus oikeinkirjoituksen, kieliopin, asiavirheiden ja yhdenmukaisuuden osalta — sen tekee ihminen (tai erikoisohjelmisto) ennen kuin tiedosto siirretään tuotantoon. Eri asia kuin tekninen preflight-tarkistus, joka tarkistaa tiedoston rakenteen eikä sen sisältöä.",
+    "is": "Lokayfirferð textaefnis með tilliti til stafsetningar, málfræði, staðreyndavillna og samræmis — unnin af manneskju (eða sérhæfðum hugbúnaði) áður en skráin fer í framleiðslu. Aðgreint frá tæknilegri preflight-athugun, sem kannar uppbyggingu skrárinnar en ekki innihald hennar."
   },
   "creator": "https://ptpge.org/contributors/ptpge",
   "contributor": [
@@ -66,6 +72,20 @@
     "hi": [
       "प्रूफ़ रीडिंग",
       "कॉपी-एडिटिंग"
+    ],
+    "fr": [
+      "correction d'épreuves",
+      "relecture-correction",
+      "correction"
+    ],
+    "fi": [
+      "oikolukeminen",
+      "korjausluku",
+      "korrehtuurin luku"
+    ],
+    "is": [
+      "yfirlestur",
+      "prófarkalesning"
     ]
   },
   "semanticSource": [

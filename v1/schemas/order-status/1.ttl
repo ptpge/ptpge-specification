@@ -6,13 +6,22 @@
 <https://ptpge.org/v1/schemas/order-status/1> a ptpge:Schema ;
     dcterms:created "2026-12-03T10:30:00+00:00"^^xsd:dateTime ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-03T10:30:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
+    skos:altLabel "Tilaustila"@fi,
+        "État de commande"@fr,
+        "Pöntunarstaða"@is ;
     skos:broader <https://ptpge.org/v1/schemas> ;
     skos:definition "A printer's word on one order: where it stands, in one of eight states (received, confirmed, declined, in production, produced, dispatched, delivered, cancelled), with the order's id and spec fingerprint so that it cannot be read as being about something else. A status is a statement, not a command: it changes nothing in the order, and a later status replaces an earlier one. Not published at a known path — it has one recipient."@en,
+        "Painotalon ilmoitus yhdestä tilauksesta: missä se on, yhtenä kahdeksasta tilasta (vastaanotettu, vahvistettu, hylätty, tuotannossa, valmistettu, lähetetty, toimitettu, peruutettu), mukana tilauksen tunniste ja spesifikaation sormenjälki, jotta sitä ei voi lukea koskemaan jotakin muuta. Tila on toteamus, ei käsky: se ei muuta tilauksessa mitään, ja myöhempi tila korvaa aiemman. Ei julkaista tunnetussa polussa — sillä on yksi vastaanottaja."@fi,
+        "La parole d'un imprimeur sur une commande : où elle en est, dans l'un de huit états (reçue, confirmée, refusée, en production, produite, expédiée, livrée, annulée), avec l'identifiant de la commande et l'empreinte de spécification, de sorte qu'il ne puisse pas être lu comme portant sur autre chose. Un statut est une déclaration, non un ordre : il ne change rien à la commande, et un statut ultérieur remplace un statut antérieur. Non publié à un chemin connu — il a un seul destinataire."@fr,
+        "Orð prentsmiðju um eina pöntun: hvar hún er stödd, í einni af átta stöðum (móttekin, staðfest, hafnað, í framleiðslu, framleidd, send, afhent, afturkölluð), með auðkenni pöntunarinnar og fingrafari forskriftarinnar svo ekki sé hægt að lesa hana sem hún eigi við eitthvað annað. Staða er staðhæfing, ekki skipun: hún breytir engu í pöntuninni og síðari staða kemur í stað fyrri. Ekki birt á þekktri slóð — hún hefur einn viðtakanda."@is,
         "Et trykkeris ord om én ordre: hvor den står, i én av åtte tilstander (mottatt, bekreftet, avslått, i produksjon, produsert, sendt, levert, kansellert), med ordrens id og spec-fingeravtrykk slik at det ikke kan leses som å gjelde noe annet. En status er et utsagn, ikke en kommando: den endrer ingenting i ordren, og en senere status erstatter en tidligere. Publiseres ikke på kjent sti – det har én mottaker."@nb ;
     skos:inScheme <https://ptpge.org/v1/scheme> ;
     skos:notation "SCH:ORDER-STATUS" ;
     skos:prefLabel "Order status"@en,
+        "Tilauksen tila"@fi,
+        "Statut de commande"@fr,
+        "Staða pöntunar"@is,
         "Ordrestatus"@nb ;
     ptpge:holds "one of eight states, for one order" ;
     ptpge:jsonSchema <https://ptpge.org/v1/schemas/order-status/1.schema.json> ;

@@ -17,7 +17,10 @@
     "nl": "Vouw- en bindzijde",
     "pl": "Krawędź złamu i oprawy",
     "pt": "Borda de dobra e encadernação",
-    "hi": "फ़ोल्ड और बाइंडिंग किनारा"
+    "hi": "फ़ोल्ड और बाइंडिंग किनारा",
+    "fr": "Bord de pli et de reliure",
+    "fi": "Taitto- ja sidontareuna",
+    "is": "Brot- og bindikantur"
   },
   "inScheme": "https://ptpge.org/v1/scheme",
   "group": "completions",
@@ -29,7 +32,7 @@
     "https://ptpge.org/v1/printing/completions/fold-binding-edge/bottom"
   ],
   "created": "2026-05-18T12:24:03Z",
-  "modified": "2026-09-23T06:12:20Z",
+  "modified": "2026-12-07T10:18:59Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "definition": {
     "en": "The edge of the product where the binding or fold sits — left, right, top or bottom. A shared edge axis, independent of binding/fold type; selected via the Edge variable.",
@@ -43,7 +46,10 @@
     "nl": "De zijde van het product waar de binding of vouw zit — links, rechts, boven of onder. Een gedeelde zijde-as, onafhankelijk van bind-/vouwtype; gekozen via de variabele Zijde.",
     "pl": "Krawędź produktu, na której znajduje się oprawa lub złam — lewa, prawa, górna lub dolna. Wspólna oś krawędzi, niezależna od typu oprawy/złamu; wybierana przez zmienną Krawędź.",
     "pt": "A borda do produto onde fica a encadernação ou a dobra — esquerda, direita, topo ou base. Um eixo de borda compartilhado, independente do tipo de encadernação/dobra; selecionado pela variável Borda.",
-    "hi": "उत्पाद का वह किनारा जहाँ बाइंडिंग या फ़ोल्ड होता है — बायाँ, दायाँ, ऊपर या नीचे। बाइंडिंग/फ़ोल्ड के प्रकार से स्वतंत्र एक साझा किनारा-अक्ष; किनारा वेरिएबल से चुना जाता है।"
+    "hi": "उत्पाद का वह किनारा जहाँ बाइंडिंग या फ़ोल्ड होता है — बायाँ, दायाँ, ऊपर या नीचे। बाइंडिंग/फ़ोल्ड के प्रकार से स्वतंत्र एक साझा किनारा-अक्ष; किनारा वेरिएबल से चुना जाता है।",
+    "fr": "Le bord du produit où se trouve la reliure ou le pli — gauche, droite, haut ou bas. Un axe de bord commun, indépendant du type de reliure ou de pli ; sélectionné via la variable Edge.",
+    "fi": "Tuotteen reuna, jossa sidonta tai taitto sijaitsee — vasen, oikea, ylä- tai alareuna. Yhteinen reuna-akseli, joka ei riipu sidonta- tai taittotyypistä; valitaan Edge-muuttujalla.",
+    "is": "Sú brún vörunnar þar sem bindingin eða brotið er — vinstri, hægri, efri eða neðri. Sameiginlegur brúnarás, óháður tegund bindingar eða brots; valinn með breytunni Edge."
   },
   "scopeNote": {
     "en": "Determines reading direction and binding type compatibility. Left-edge binding is the default for Western-language books and reports. Top-edge binding is used for notepads, calendars, and presentations. Right-edge binding is used for right-to-left languages (Arabic, Hebrew).",
@@ -53,7 +59,10 @@
     "es": "Determina la dirección de lectura y la compatibilidad del tipo de encuadernación. La encuadernación por el lado izquierdo es la predeterminada para libros e informes en lenguas occidentales. La encuadernación superior se utiliza para blocs, calendarios y carpetas de presentación.",
     "zh-Hans": "决定阅读方向和装订类型兼容性。左侧装订是西方语言书籍和报告的默认方向。顶部装订用于便签、日历和演示文件夹。",
     "pt": "Determina o sentido de leitura e a compatibilidade com o tipo de encadernação. Encadernação à esquerda é o padrão para livros e relatórios em línguas ocidentais. Encadernação no topo é usada em blocos, calendários e apresentações. Encadernação à direita é usada em línguas escritas da direita para a esquerda (árabe, hebraico).",
-    "hi": "पढ़ने की दिशा और बाइंडिंग प्रकार की अनुकूलता तय करता है। पश्चिमी भाषाओं की किताबों और रिपोर्टों में बाईं ओर बाइंडिंग डिफ़ॉल्ट है। ऊपर की बाइंडिंग नोटपैड, कैलेंडर और प्रस्तुतियों में। दाईं ओर बाइंडिंग दाएँ-से-बाएँ लिखी भाषाओं (अरबी, हिब्रू; भारत में उर्दू) में।"
+    "hi": "पढ़ने की दिशा और बाइंडिंग प्रकार की अनुकूलता तय करता है। पश्चिमी भाषाओं की किताबों और रिपोर्टों में बाईं ओर बाइंडिंग डिफ़ॉल्ट है। ऊपर की बाइंडिंग नोटपैड, कैलेंडर और प्रस्तुतियों में। दाईं ओर बाइंडिंग दाएँ-से-बाएँ लिखी भाषाओं (अरबी, हिब्रू; भारत में उर्दू) में।",
+    "fr": "Détermine le sens de lecture et la compatibilité avec les types de reliure. La reliure sur le bord gauche est la valeur par défaut pour les livres et rapports en langues occidentales. La reliure sur le bord supérieur est utilisée pour les blocs-notes, les calendriers et les présentations. La reliure sur le bord droit est utilisée pour les langues écrites de droite à gauche (arabe, hébreu).",
+    "fi": "Määrää lukusuunnan ja yhteensopivuuden sidontatyyppien kanssa. Sidonta vasemmassa reunassa on oletus länsimaisilla kielillä julkaistavissa kirjoissa ja raporteissa. Sidontaa yläreunassa käytetään muistilehtiöissä, kalentereissa ja esityksissä. Sidontaa oikeassa reunassa käytetään oikealta vasemmalle kirjoitettavissa kielissä (arabia, heprea).",
+    "is": "Ákvarðar lesátt og samhæfi við bindingartegundir. Binding á vinstri brún er sjálfgefin fyrir bækur og skýrslur á vestrænum tungumálum. Binding á efri brún er notuð fyrir minnisblokkir, dagatöl og kynningar. Binding á hægri brún er notuð fyrir tungumál sem skrifuð eru frá hægri til vinstri (arabíska, hebreska)."
   },
   "creator": "https://ptpge.org/contributors/ptpge",
   "contributor": [

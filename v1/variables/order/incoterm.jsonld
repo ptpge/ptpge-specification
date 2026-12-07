@@ -19,7 +19,10 @@
     "nl": "Incoterm",
     "pl": "Incoterm",
     "pt": "Incoterm",
-    "hi": "इनकोटर्म"
+    "hi": "इनकोटर्म",
+    "fr": "Incoterm",
+    "fi": "Incoterm",
+    "is": "Incoterm"
   },
   "definition": {
     "en": "Configurable axis: Incoterm (enum, single). Allowed values are the Incoterms 2020 terms in the referenced valueDomain.",
@@ -33,7 +36,10 @@
     "nl": "Configureerbare as: Incoterm (enum, enkelvoudig). Toegestane waarden zijn de Incoterms 2020-termen in het gerefereerde waardedomein.",
     "pl": "Oś konfigurowalna: Incoterm (enum, pojedynczy). Dozwolone wartości to reguły Incoterms 2020 z przywołanej valueDomain.",
     "pt": "Eixo configurável: Incoterm (enumeração, único). Os valores permitidos são os termos Incoterms 2020 do valueDomain referenciado.",
-    "hi": "कॉन्फ़िगर करने योग्य अक्ष: इनकोटर्म (enum, एकल)। अनुमत मान संदर्भित valueDomain के Incoterms 2020 पद हैं।"
+    "hi": "कॉन्फ़िगर करने योग्य अक्ष: इनकोटर्म (enum, एकल)। अनुमत मान संदर्भित valueDomain के Incoterms 2020 पद हैं।",
+    "fr": "Axe configurable : Incoterm (énumération, unique). Les valeurs autorisées sont les termes Incoterms 2020 du valueDomain référencé.",
+    "fi": "Konfiguroitava akseli: Incoterm (luettelo, yksi). Sallitut arvot ovat viitatun valueDomainin Incoterms 2020 -ehdot.",
+    "is": "Stillanlegur ás: Incoterm (upptalning, eitt). Leyfileg gildi eru Incoterms 2020-skilmálarnir í tilvísuðu valueDomain."
   },
   "question": {
     "en": "Which delivery terms?",
@@ -54,7 +60,7 @@
   "inScheme": "https://ptpge.org/v1/scheme",
   "broader": "https://ptpge.org/v1/variables/order",
   "created": "2026-06-26T05:36:54Z",
-  "modified": "2026-10-06T19:16:59Z",
+  "modified": "2026-12-07T10:18:59Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "altLabels": {
     "en": [
@@ -76,6 +82,19 @@
       "Incoterms 2020",
       "व्यापार शर्त",
       "डिलीवरी शर्त"
+    ],
+    "fr": [
+      "Incoterms 2020",
+      "Condition de livraison"
+    ],
+    "fi": [
+      "Incoterms 2020",
+      "Toimituslauseke",
+      "Toimitusehto"
+    ],
+    "is": [
+      "Incoterms 2020",
+      "Afhendingarskilmáli"
     ]
   },
   "datatype": "enum",

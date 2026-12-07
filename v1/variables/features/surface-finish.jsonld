@@ -19,7 +19,10 @@
     "nl": "Oppervlakteafwerking",
     "pl": "Wykończenie powierzchni",
     "pt": "Acabamento de superfície",
-    "hi": "सरफ़ेस फ़िनिश"
+    "hi": "सरफ़ेस फ़िनिश",
+    "fr": "Finition de surface",
+    "fi": "Pintakäsittely",
+    "is": "Yfirborðsmeðhöndlun"
   },
   "altLabels": {
     "en": [
@@ -42,6 +45,18 @@
       "लैमिनेशन और कोटिंग",
       "फ़िनिश",
       "सतह फ़िनिश"
+    ],
+    "fr": [
+      "Pelliculage et vernis",
+      "Finition"
+    ],
+    "fi": [
+      "Laminointi ja lakkaus",
+      "Pinnoitus"
+    ],
+    "is": [
+      "Plasthúðun og lökkun",
+      "Áferð"
     ]
   },
   "definition": {
@@ -56,7 +71,10 @@
     "nl": "Configureerbare as: Oppervlakteafwerking. Een drukproduct wordt langs deze variabele geconfigureerd (enum, geordende meerkeuze — tot twee gestapelde afwerkingslagen per vlak). Toegestane waarden komen uit het gerefereerde waardedomein.",
     "pl": "Oś konfigurowalna: Wykończenie powierzchni. Produkt drukowany jest konfigurowany wzdłuż tej zmiennej (enum, uporządkowany wybór wielokrotny — do dwóch nałożonych warstw wykończenia na powierzchnię). Dozwolone wartości pochodzą z przywołanej valueDomain.",
     "pt": "Eixo configurável: Acabamento de Superfície. Um impresso é configurado ao longo desta variável (enumeração, seleção múltipla ordenada — até duas camadas de acabamento empilhadas por face). Os valores permitidos vêm do valueDomain referenciado.",
-    "hi": "कॉन्फ़िगर करने योग्य अक्ष: सरफ़ेस फ़िनिश। मुद्रित उत्पाद इस वेरिएबल के साथ कॉन्फ़िगर होता है (enum, क्रमबद्ध बहु-चयन — प्रति सतह अधिकतम दो परतें)। अनुमत मान संदर्भित valueDomain से लिए जाते हैं।"
+    "hi": "कॉन्फ़िगर करने योग्य अक्ष: सरफ़ेस फ़िनिश। मुद्रित उत्पाद इस वेरिएबल के साथ कॉन्फ़िगर होता है (enum, क्रमबद्ध बहु-चयन — प्रति सतह अधिकतम दो परतें)। अनुमत मान संदर्भित valueDomain से लिए जाते हैं।",
+    "fr": "Axe configurable : Finition de surface. Un produit imprimé est configuré selon cette variable (énumération, sélection multiple ordonnée — jusqu'à deux couches de finition superposées par surface). Les valeurs autorisées proviennent du valueDomain référencé.",
+    "fi": "Konfiguroitava akseli: Pintakäsittely. Painotuote konfiguroidaan tämän muuttujan mukaan (luettelo, järjestetty monivalinta — enintään kaksi päällekkäistä pintakäsittelykerrosta pintaa kohden). Sallitut arvot otetaan viitatusta valueDomainista.",
+    "is": "Stillanlegur ás: Yfirborðsmeðhöndlun. Prentgripur er stilltur eftir þessari breytu (upptalning, raðað fjölval — allt að tvö lög yfirborðsmeðhöndlunar hvort ofan á öðru á hvert yfirborð). Leyfileg gildi eru sótt í tilvísað valueDomain."
   },
   "question": {
     "en": "Which surface finish?",
@@ -75,7 +93,10 @@
   "scopeNote": {
     "en": "Partial domain (laminations). Varnish and soft-touch are not yet fully modeled.",
     "pt": "Domínio parcial (laminações). Verniz e soft-touch ainda não estão totalmente modelados.",
-    "hi": "आंशिक डोमेन (लैमिनेशन)। वार्निश और सॉफ़्ट-टच अभी पूरी तरह मॉडल नहीं किए गए हैं।"
+    "hi": "आंशिक डोमेन (लैमिनेशन)। वार्निश और सॉफ़्ट-टच अभी पूरी तरह मॉडल नहीं किए गए हैं।",
+    "fr": "Domaine partiel (pelliculages). Le vernis et le soft-touch ne sont pas encore entièrement modélisés.",
+    "fi": "Osittainen arvoalue (laminoinnit). Lakkausta ja soft-touchia ei ole vielä mallinnettu kokonaan.",
+    "is": "Gildissvið að hluta (plasthúðun). Lakk og soft-touch eru ekki enn að fullu útfærð í líkaninu."
   },
   "datatype": "enum",
   "cardinality": "multiple",
@@ -85,7 +106,7 @@
   "inScheme": "https://ptpge.org/v1/scheme",
   "broader": "https://ptpge.org/v1/variables/features",
   "created": "2026-05-30T00:00:00Z",
-  "modified": "2026-12-06T17:00:00Z",
+  "modified": "2026-12-07T10:18:59Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "exclusiveGroups": [
     {

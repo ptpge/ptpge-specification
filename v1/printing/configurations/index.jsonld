@@ -17,7 +17,10 @@
     "nl": "Configuraties",
     "pl": "Konfiguracje",
     "pt": "Configurações",
-    "hi": "कॉन्फ़िगरेशन"
+    "hi": "कॉन्फ़िगरेशन",
+    "fr": "Configurations",
+    "fi": "Konfiguraatiot",
+    "is": "Útfærslur"
   },
   "inScheme": "https://ptpge.org/v1/scheme",
   "group": "configurations",
@@ -32,7 +35,7 @@
     "https://ptpge.org/v1/printing/configurations/winding-direction"
   ],
   "created": "2026-05-18T12:24:03Z",
-  "modified": "2026-09-23T06:29:18Z",
+  "modified": "2026-12-07T10:18:59Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "definition": {
     "en": "The structural setup of a printed product: its format (A4, Letter, business card, custom), its orientation or shape (portrait, landscape, square, ellipse, organic), and its Setup Model (flat sheet, folded sheet, multi-page). Configurations is what a buyer typically specifies first when describing a job — every other facet's choices are conditional on it.",
@@ -46,7 +49,10 @@
     "nl": "De structurele opbouw van drukwerk: het formaat (A4, Letter, visitekaartje, maatwerk), de oriëntatie of vorm (staand, liggend, vierkant, ellips, vrije vorm) en het opbouwmodel (vlak vel, gevouwen vel, meerpagina). De configuratie is wat een koper kiest en wat een producent bouwt.",
     "pl": "Strukturalne ustawienie produktu drukowanego: jego format (A4, Letter, wizytówka, niestandardowy), orientacja lub kształt (pionowy, poziomy, kwadrat, elipsa, organiczny) oraz model konfiguracji (arkusz płaski, arkusz złożony, wielostronicowy). Konfiguracje to zwykle pierwsze, co nabywca podaje, opisując zlecenie — wybory we wszystkich pozostałych aspektach są od nich zależne.",
     "pt": "Como um impresso é montado e dimensionado: formatos, orientação, forma, modelos de montagem (folha plana, folha dobrada, multipágina …), orientação do verso e sentido de enrolamento — as decisões de geometria e estrutura que precedem substrato e acabamento.",
-    "hi": "मुद्रित उत्पाद कैसे बना और मापा गया है: फ़ॉर्मेट, ओरिएंटेशन, आकृति, सेटअप मॉडल (फ़्लैट शीट, फ़ोल्डेड शीट, मल्टी-पेज …), पीछे की दिशा और वाइंडिंग दिशा — ज्यामिति और संरचना के वे निर्णय जो सब्सट्रेट और फ़िनिशिंग से पहले आते हैं।"
+    "hi": "मुद्रित उत्पाद कैसे बना और मापा गया है: फ़ॉर्मेट, ओरिएंटेशन, आकृति, सेटअप मॉडल (फ़्लैट शीट, फ़ोल्डेड शीट, मल्टी-पेज …), पीछे की दिशा और वाइंडिंग दिशा — ज्यामिति और संरचना के वे निर्णय जो सब्सट्रेट और फ़िनिशिंग से पहले आते हैं।",
+    "fr": "La configuration structurelle d'un produit imprimé : son format (A4, Letter, carte de visite, sur mesure), son orientation ou sa forme (portrait, paysage, carré, ellipse, forme organique) et son modèle de structure (feuille à plat, feuille pliée, multipage). Les configurations sont ce qu'un acheteur précise généralement en premier lorsqu'il décrit un travail — les choix de toutes les autres facettes en dépendent.",
+    "fi": "Painotuotteen rakenteellinen kokoonpano: sen formaatti (A4, Letter, käyntikortti, mittatilaus), suunta tai muoto (pysty, vaaka, neliö, ellipsi, vapaa muoto) ja rakennemalli (tasoarkki, taitettu arkki, monisivuinen). Konfiguraatiot ovat se, minkä ostaja yleensä määrittelee ensimmäisenä työtä kuvatessaan — kaikkien muiden fasettien valinnat riippuvat siitä.",
+    "is": "Uppbygging prentvöru: stærð hennar (A4, Letter, nafnspjald, sérstærð), stefna eða lögun (lóðrétt, lárétt, ferningur, sporbaugur, frjálst form) og uppsetningarlíkan (flöt örk, brotin örk, margra síðna). Útfærslan er það sem kaupandi tilgreinir yfirleitt fyrst þegar hann lýsir verki — val í öllum öðrum flokkum er háð henni."
   },
   "scopeNote": {
     "en": "Configurations covers dimensions, orientation, shape, and structural Setup Models (flat sheet, folded sheet, multi-page). The folding sequences, cutting patterns, and binding that turn a configured sheet into a finished piece belong to Completions; the substrate it is printed on belongs to Substrates.",
@@ -54,7 +60,10 @@
     "de": "Configurations umfasst Maße, Orientierung, Form und strukturelle Setup Models (Flachbogen, gefalzter Bogen, mehrseitig). Die Falzsequenzen, Schnittmuster und Bindungen, die den konfigurierten Bogen in ein fertiges Produkt verwandeln, gehören zu Completions; der Bedruckstoff, auf dem gedruckt wird, gehört zu Substrates.",
     "ja": "Configurations はサイズ、向き、形状、および構造的 Setup Model（flat sheet、folded sheet、multi-page）を扱う。折り順序、断裁パターン、製本など、構成されたシートを完成品に変えるものは Completions に、印刷される基材は Substrates に属する。",
     "es": "Configuraciones cubre dimensiones, orientación, forma y Setup Models estructurales (hoja plana, hoja plegada, multi-página). Las secuencias de plegado, patrones de corte y encuadernación que convierten la hoja configurada en una pieza acabada pertenecen a Completions; el sustrato sobre el que se imprime pertenece a Substrates.",
-    "zh-Hans": "配置涵盖尺寸、方向、形状以及结构性 Setup Models（平板、折叠、多页）。将配置好的纸张转化为成品的折页顺序、裁切图案和装订属于印后加工；所用承印物属于承印物分组。"
+    "zh-Hans": "配置涵盖尺寸、方向、形状以及结构性 Setup Models（平板、折叠、多页）。将配置好的纸张转化为成品的折页顺序、裁切图案和装订属于印后加工；所用承印物属于承印物分组。",
+    "fr": "Les configurations couvrent les dimensions, l'orientation, la forme et les modèles de structure (feuille à plat, feuille pliée, multipage). Les séquences de pliage, les schémas de découpe et la reliure qui transforment une feuille configurée en pièce finie relèvent des Finitions ; le support sur lequel elle est imprimée relève des Supports.",
+    "fi": "Konfiguraatiot kattavat mitat, suunnan, muodon ja rakennemallit (tasoarkki, taitettu arkki, monisivuinen). Taittojärjestykset, leikkauskuviot ja sidonta, jotka tekevät konfiguroidusta arkista valmiin tuotteen, kuuluvat Viimeistelyyn; materiaali, jolle painetaan, kuuluu Painomateriaaleihin.",
+    "is": "Útfærslur ná yfir mál, stefnu, lögun og uppbyggingarlíkön (flöt örk, brotin örk, margra síðna). Brotaraðir, skurðarmynstur og binding sem breyta útfærðri örk í fullunnið stykki tilheyra Frágangi; efnið sem prentað er á tilheyrir Prentefnum."
   },
   "visual": {
     "color": "#FF6C0E",

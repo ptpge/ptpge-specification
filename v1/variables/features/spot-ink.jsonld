@@ -19,7 +19,10 @@
     "ja": "特色（指定）",
     "zh-Hans": "专色（指定）",
     "pt": "Cor direta (nomeada)",
-    "hi": "स्पॉट स्याही (नामित)"
+    "hi": "स्पॉट स्याही (नामित)",
+    "fr": "Encre de ton direct",
+    "fi": "Nimetty spottiväri",
+    "is": "Sérlitarblek"
   },
   "altLabels": {
     "en": [
@@ -66,6 +69,24 @@
     ],
     "pt": [
       "Número Pantone"
+    ],
+    "fr": [
+      "Ton direct",
+      "Référence Pantone",
+      "Couleur PMS",
+      "Numéro HKS"
+    ],
+    "fi": [
+      "Lisäväri",
+      "PMS-väri",
+      "Pantone-numero",
+      "HKS-numero"
+    ],
+    "is": [
+      "Sérlitur",
+      "Pantone-númer",
+      "PMS-litur",
+      "HKS-númer"
     ]
   },
   "definition": {
@@ -80,7 +101,10 @@
     "ja": "設定可能な軸：各特色レイヤーの背後にある指定インキを、カラーマッチングシステム下のコードとして — Pantone 300 C、HKS 43 K、RAL 5015。値はシステム用語とコード；コードは形式のみ検証され、リストとは照合されない。同一面の特色レイヤーごとに1値（SD-0104）。",
     "zh-Hans": "可配置轴：每个专色层背后的指定油墨，以配色系统下的色号表示 — Pantone 300 C、HKS 43 K、RAL 5015。值为系统术语加色号；色号只检查格式，不与列表比对。同一面上每个专色层一个值（SD-0104）。",
     "pt": "Eixo configurável: a tinta nomeada por trás de cada camada de cor direta, como código sob um sistema de correspondência de cor — Pantone 300 C, HKS 43 K, RAL 5015. O valor é o termo do sistema seguido do código; o código é verificado na forma, nunca contra uma lista. Um valor por camada de cor direta na mesma face (SD-0104).",
-    "hi": "कॉन्फ़िगर करने योग्य अक्ष: प्रत्येक स्पॉट-रंग परत के पीछे नामित स्याही, रंग मिलान प्रणाली के अंतर्गत कोड के रूप में — Pantone 300 C, HKS 43 K, RAL 5015। मान प्रणाली शब्द और कोड है; कोड की केवल बनावट जाँची जाती है, सूची से नहीं। एक ही सतह पर प्रति स्पॉट-रंग परत एक मान (SD-0104)।"
+    "hi": "कॉन्फ़िगर करने योग्य अक्ष: प्रत्येक स्पॉट-रंग परत के पीछे नामित स्याही, रंग मिलान प्रणाली के अंतर्गत कोड के रूप में — Pantone 300 C, HKS 43 K, RAL 5015। मान प्रणाली शब्द और कोड है; कोड की केवल बनावट जाँची जाती है, सूची से नहीं। एक ही सतह पर प्रति स्पॉट-रंग परत एक मान (SD-0104)।",
+    "fr": "Axe configurable : l'encre nommée derrière chaque couche de ton direct, sous la forme d'un code dans un système de correspondance des couleurs — Pantone 300 C, HKS 43 K, RAL 5015. La valeur est le terme du système de correspondance suivi du code (…/pantone-matching-system/300-c) ; la forme du code est vérifiée, jamais sa présence dans une liste, car les nuanciers appartiennent aux systèmes eux-mêmes. Une valeur par couche de ton direct sur la même face (SD-0104).",
+    "fi": "Konfiguroitava akseli: kunkin spottivärikerroksen takana oleva nimetty painoväri, värinmääritysjärjestelmän koodina — Pantone 300 C, HKS 43 K, RAL 5015. Arvo on värinmääritysjärjestelmän termi, jota seuraa koodi (…/pantone-matching-system/300-c); koodista tarkistetaan muoto, ei koskaan vertaamalla luetteloon, koska värikirjastot ovat järjestelmien omia. Yksi arvo kutakin saman puolen spottivärikerrosta kohden (SD-0104).",
+    "is": "Stillanlegur ás: nafngreinda blekið á bak við hvert sérlitarlag, sem kóði í litasamræmingarkerfi — Pantone 300 C, HKS 43 K, RAL 5015. Gildið er hugtak samræmingarkerfisins og síðan kóðinn (…/pantone-matching-system/300-c); form kóðans er athugað, aldrei borið saman við lista, því litasöfnin eru eign kerfanna sjálfra. Eitt gildi fyrir hvert sérlitarlag á sömu hlið (SD-0104)."
   },
   "question": {
     "en": "Which spot ink? (e.g. Pantone 300 C)",
@@ -103,12 +127,15 @@
   "codePattern": "^[a-z0-9][a-z0-9-]*$",
   "scopeNote": {
     "en": "Written as <matching-system term>/<code>, the code lower-cased with spaces as hyphens: Pantone 300 C → …/pantone-matching-system/300-c; HKS 43 K → …/hks/43-k; RAL 5015 → …/ral/5015. The number of spot-ink values on a face must equal the number of spot-color layers bound there; the specification sets no upper limit — the press does (vendor-declaration/1 inkStations).",
-    "nb": "Skrives som <matchingsystem-term>/<kode>, koden i små bokstaver med mellomrom som bindestrek: Pantone 300 C → …/pantone-matching-system/300-c; HKS 43 K → …/hks/43-k; RAL 5015 → …/ral/5015. Antall spot-ink-verdier på en flate må være lik antall spotfargelag bundet der; spesifikasjonen setter ingen øvre grense — det gjør pressen (vendor-declaration/1 inkStations)."
+    "nb": "Skrives som <matchingsystem-term>/<kode>, koden i små bokstaver med mellomrom som bindestrek: Pantone 300 C → …/pantone-matching-system/300-c; HKS 43 K → …/hks/43-k; RAL 5015 → …/ral/5015. Antall spot-ink-verdier på en flate må være lik antall spotfargelag bundet der; spesifikasjonen setter ingen øvre grense — det gjør pressen (vendor-declaration/1 inkStations).",
+    "fr": "S'écrit <terme du système de correspondance>/<code>, le code en minuscules avec des traits d'union à la place des espaces : Pantone 300 C → …/pantone-matching-system/300-c ; HKS 43 K → …/hks/43-k ; RAL 5015 → …/ral/5015. Le nombre de valeurs d'encre de ton direct sur une face doit être égal au nombre de couches de ton direct qui y sont liées ; la spécification ne fixe aucune limite supérieure — c'est la presse qui la fixe (vendor-declaration/1 inkStations).",
+    "fi": "Kirjoitetaan muodossa <värinmääritysjärjestelmän termi>/<koodi>, koodi pienin kirjaimin ja välilyönnit yhdysmerkkeinä: Pantone 300 C → …/pantone-matching-system/300-c; HKS 43 K → …/hks/43-k; RAL 5015 → …/ral/5015. Spottiväriarvojen määrän yhdellä puolella on oltava sama kuin sille sidottujen spottivärikerrosten määrä; spesifikaatio ei aseta ylärajaa — sen asettaa painokone (vendor-declaration/1 inkStations).",
+    "is": "Ritað sem <hugtak samræmingarkerfis>/<kóði>, kóðinn með lágstöfum og bandstrik í stað bila: Pantone 300 C → …/pantone-matching-system/300-c; HKS 43 K → …/hks/43-k; RAL 5015 → …/ral/5015. Fjöldi sérlitarblekgilda á hlið verður að vera jafn fjölda sérlitarlaga sem þar eru bundin; forskriftin setur engin efri mörk — prentvélin gerir það (vendor-declaration/1 inkStations)."
   },
   "inScheme": "https://ptpge.org/v1/scheme",
   "broader": "https://ptpge.org/v1/variables/features",
   "created": "2026-10-12T15:00:00Z",
-  "modified": "2026-12-06T16:30:00Z",
+  "modified": "2026-12-07T10:18:59Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "creator": "https://ptpge.org/contributors/ptpge"
 }

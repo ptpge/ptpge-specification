@@ -18,13 +18,16 @@
     "nl": "Post",
     "pl": "Poczta",
     "pt": "Correio",
-    "hi": "डाक"
+    "hi": "डाक",
+    "fr": "Envoi postal / courrier",
+    "fi": "Posti / kirje",
+    "is": "Póstsending"
   },
   "inScheme": "https://ptpge.org/v1/scheme",
   "group": "distribution",
   "broader": "https://ptpge.org/v1/ordering/distribution/delivery-methods",
   "created": "2026-06-26T05:36:54Z",
-  "modified": "2026-09-22T16:33:00Z",
+  "modified": "2026-12-07T10:18:59Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "elementType": "value",
   "altLabels": {
@@ -48,6 +51,19 @@
       "पत्र डाक",
       "पार्सल पोस्ट",
       "स्पीड पोस्ट"
+    ],
+    "fr": [
+      "Courrier",
+      "Lettre",
+      "Colis postal"
+    ],
+    "fi": [
+      "Kirjeposti",
+      "Postipaketti"
+    ],
+    "is": [
+      "Bréfapóstur",
+      "Bögglapóstur"
     ]
   },
   "definition": {
@@ -62,6 +78,9 @@
     "nl": "Post — een leveringsmethode in het open checkout-vocabulaire. De feitelijke vervoerder, het tarief en het adres zijn commerciële gegevens — van de implementatie, niet van het vocabulaire.",
     "pl": "Poczta — metoda dystrybucji w otwartym słownictwie kasy (checkout). Rzeczywisty przewoźnik, stawka i adres to dane handlowe — implementacji, nie słownictwa.",
     "pt": "Correio — método de distribuição no vocabulário aberto de checkout. A transportadora, a tarifa e o endereço reais são dados comerciais — da implementação, não do vocabulário.",
-    "hi": "डाक — खुले चेकआउट शब्दकोश में एक वितरण विधि। वास्तविक वाहक, दर और पता व्यावसायिक डेटा हैं — कार्यान्वयन के, शब्दावली के नहीं।"
+    "hi": "डाक — खुले चेकआउट शब्दकोश में एक वितरण विधि। वास्तविक वाहक, दर और पता व्यावसायिक डेटा हैं — कार्यान्वयन के, शब्दावली के नहीं।",
+    "fr": "Envoi postal / courrier — mode de distribution du vocabulaire ouvert de validation de commande. Le transporteur, le tarif et l'adresse réels sont des données commerciales, qui relèvent d'une implémentation et non du vocabulaire.",
+    "fi": "Posti / kirje — jakelutapa avoimessa kassasanastossa. Varsinainen kuljetusliike, hinta ja osoite ovat kaupallisia tietoja, jotka kuuluvat toteutukselle, eivät sanastolle.",
+    "is": "Póstsending — dreifingarleið í opna orðasafninu fyrir greiðsluferli. Raunverulegur flutningsaðili, verð og heimilisfang eru viðskiptagögn sem tilheyra útfærslunni, ekki orðasafninu."
   }
 }

@@ -6,14 +6,20 @@
 <https://ptpge.org/v1/variables/substrate/substrate-class> a skos:Concept ;
     dcterms:created "2026-09-03T00:00:00+00:00"^^xsd:dateTime ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-06T16:30:00+00:00"^^xsd:dateTime ;
-    skos:altLabel "klasa papieru"@pl ;
+    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
+    skos:altLabel "Paperiluokka"@fi,
+        "Classe de papier"@fr,
+        "Pappírsflokkur"@is,
+        "klasa papieru"@pl ;
     skos:broader <https://ptpge.org/v1/variables/substrate> ;
     skos:definition "Papirets tryksubstratklasse efter ISO 12647-2:2013 (PS1–PS5). Valgfri præcisering af substratet: bindes den, bliver klassen del af det konfigurerede produkt og dets identitet, fordi klassen — sammen med trykstandarden — forudsiger farveresultatet. Konsistens: PS1–PS4 er bestrøgne klasser, PS5 ubestrøget; en bundet bestrygning skal stemme. Ubundet betyder uspecificeret."@da,
         "Die Bedruckstoffklasse des Papiers nach ISO 12647-2:2013 (PS1–PS5). Optionale Präzisierung des Bedruckstoffs: gebunden wird die Klasse Teil des konfigurierten Produkts und seiner Identität, weil sie — zusammen mit dem Druckstandard — das Farbergebnis vorhersagt. Konsistenz: PS1–PS4 sind gestrichene Klassen, PS5 ungestrichen; ein gebundener Strich muss dazu passen. Ungebunden bedeutet unspezifiziert."@de,
         "The ISO 12647-2:2013 printing-substrate class (PS1–PS5) of the paper. Optional refinement of the substrate: binding it makes the class part of the configured product and its identity, because the class — together with the print standard — predicts the color result. Consistency: PS1–PS4 are coated classes, PS5 is uncoated; a bound coating must agree. Unbound means unspecified."@en,
         "La clase de sustrato de impresión del papel según ISO 12647-2:2013 (PS1–PS5). Refinamiento opcional del sustrato: al vincularla, la clase pasa a formar parte del producto configurado y de su identidad, porque —junto con el estándar de impresión— predice el resultado de color. Coherencia: PS1–PS4 son clases estucadas, PS5 no estucada; un estucado vinculado debe concordar. Sin vincular significa sin especificar."@es,
+        "Paperin ISO 12647-2:2013 -standardin mukainen painomateriaaliluokka (PS1–PS5). Painomateriaalin valinnainen tarkennus: sen sitominen tekee luokasta osan konfiguroitua tuotetta ja sen identiteettiä, koska luokka — yhdessä painostandardin kanssa — ennustaa väritulosta. Johdonmukaisuus: PS1–PS4 ovat päällystettyjä luokkia, PS5 on päällystämätön; sidotun päällystyksen on oltava yhtäpitävä. Sitomaton tarkoittaa määrittelemätöntä."@fi,
+        "La classe de support d'impression ISO 12647-2:2013 (PS1–PS5) du papier. Affinement facultatif du support : la lier fait de la classe une partie du produit configuré et de son identité, car la classe — avec la norme d'impression — prédit le résultat colorimétrique. Cohérence : PS1–PS4 sont des classes couchées, PS5 est non couchée ; un couchage lié doit concorder. Non lié signifie non spécifié."@fr,
         "काग़ज़ का ISO 12647-2:2013 मुद्रण-सब्सट्रेट वर्ग (PS1–PS5)। सब्सट्रेट का वैकल्पिक परिष्करण: इसे बाँधने से वर्ग कॉन्फ़िगर किए उत्पाद और उसकी पहचान का हिस्सा बन जाता है, क्योंकि वर्ग — मुद्रण मानक के साथ — रंग परिणाम की भविष्यवाणी करता है। संगति: PS1–PS4 कोटेड वर्ग हैं, PS5 अनकोटेड; बाँधी गई कोटिंग को इससे मेल खाना चाहिए। अनबाउंड का अर्थ अनिर्दिष्ट।"@hi,
+        "Flokkur prentundirlags pappírsins samkvæmt ISO 12647-2:2013 (PS1–PS5). Valkvæð nánari tilgreining undirlagsins: með því að binda hann verður flokkurinn hluti af stilltu vörunni og auðkenni hennar, því flokkurinn — ásamt prentstaðlinum — segir fyrir um litaútkomuna. Samræmi: PS1–PS4 eru húðaðir flokkar, PS5 er óhúðaður; bundin húðun verður að stemma. Óbundið þýðir ótilgreint."@is,
         "ISO 12647-2:2013 に基づく用紙の印刷用紙クラス（PS1–PS5）。基材の任意の精密化：束縛すると、クラスは構成済み製品とその識別子の一部になる。クラスは印刷標準と併せて色再現結果を予測するためである。整合性：PS1–PS4 は塗工クラス、PS5 は非塗工。束縛された塗工属性と一致すること。未束縛は未指定を意味する。"@ja,
         "Papirets trykksubstrat-klasse etter ISO 12647-2:2013 (PS1–PS5). Valgfri presisering av substratet: bindes den, blir klassen del av det konfigurerte produktet og dets identitet, fordi klassen — sammen med trykkstandarden — forutsier fargeresultatet. Konsistens: PS1–PS4 er bestrøkne klasser, PS5 ubestrøket; en bundet bestrykning må stemme. Ubundet betyr uspesifisert."@nb,
         "De drukdrager-klasse van het papier volgens ISO 12647-2:2013 (PS1–PS5). Optionele verfijning van de drukdrager: gebonden wordt de klasse deel van het geconfigureerde product en zijn identiteit, omdat de klasse — samen met de druknorm — het kleurresultaat voorspelt. Consistentie: PS1–PS4 zijn gestreken klassen, PS5 ongestreken; een gebonden strijklaag moet overeenkomen. Ongebonden betekent niet gespecificeerd."@nl,
@@ -27,7 +33,10 @@
         "Papierklasse"@de,
         "Substrate Class"@en,
         "Clase de papel"@es,
+        "Painomateriaaliluokka"@fi,
+        "Classe de support"@fr,
         "सब्सट्रेट वर्ग"@hi,
+        "Undirlagsflokkur"@is,
         "用紙クラス"@ja,
         "Papirklasse"@nb,
         "Papierklasse"@nl,

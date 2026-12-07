@@ -17,14 +17,17 @@
     "nl": "Proef goedgekeurd",
     "pl": "Proof zatwierdzony",
     "pt": "Prova aprovada",
-    "hi": "प्रूफ़ अनुमोदित"
+    "hi": "प्रूफ़ अनुमोदित",
+    "fr": "Épreuve approuvée",
+    "fi": "Vedos hyväksytty",
+    "is": "Próförk samþykkt"
   },
   "inScheme": "https://ptpge.org/v1/scheme",
   "group": "management",
   "notation": "P:MG§PROOF-APPROVED",
   "broader": "https://ptpge.org/v1/printing/management/quality-assurance/proofing/proof-approval",
   "created": "2026-07-18T00:00:00Z",
-  "modified": "2026-09-23T06:54:01Z",
+  "modified": "2026-12-07T10:18:59Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "definition": {
     "en": "State: the customer approved the proof; the job is released to production.",
@@ -38,7 +41,10 @@
     "nl": "Toestand: de klant heeft de proef goedgekeurd; de opdracht wordt vrijgegeven voor productie.",
     "pl": "Stan: klient zatwierdził proof; zlecenie jest zwolnione do produkcji.",
     "pt": "Estado: o cliente aprovou a prova; o trabalho é liberado para produção.",
-    "hi": "अवस्था: ग्राहक ने प्रूफ़ अनुमोदित किया; काम उत्पादन के लिए जारी।"
+    "hi": "अवस्था: ग्राहक ने प्रूफ़ अनुमोदित किया; काम उत्पादन के लिए जारी।",
+    "fr": "État : le client a approuvé l'épreuve ; le travail est libéré pour la production.",
+    "fi": "Tila: asiakas on hyväksynyt vedoksen; työ vapautetaan tuotantoon.",
+    "is": "Staða: viðskiptavinurinn samþykkti próförkina; verkið er losað til framleiðslu."
   },
   "elementType": "context",
   "semanticSource": [
@@ -58,5 +64,11 @@
       "match": "exact",
       "via": "crosswalk row 14"
     }
-  ]
+  ],
+  "altLabels": {
+    "fr": [
+      "BAT signé",
+      "BAT validé"
+    ]
+  }
 }

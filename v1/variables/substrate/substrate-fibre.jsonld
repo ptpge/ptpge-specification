@@ -19,7 +19,10 @@
     "nl": "Substraatvezel",
     "pl": "Włókno podłoża",
     "pt": "Fibra do substrato",
-    "hi": "सब्सट्रेट रेशा"
+    "hi": "सब्सट्रेट रेशा",
+    "fr": "Fibre du support",
+    "fi": "Painomateriaalin kuitu",
+    "is": "Trefjar undirlags"
   },
   "definition": {
     "en": "Configurable axis: Substrate Fibre (coated / uncoated; enum, single selection). Optional refinement — surface and shade are the buyer-facing axes; coating is the trade's precision layer. Unbound means unspecified, never a requirement (SD-0069).",
@@ -33,7 +36,10 @@
     "nl": "Configureerbare as: Substraatvezel (gestreken/ongestreken; enum, enkelvoudig). Optionele verfijning — oppervlak en tint zijn de kopersgerichte assen; de strijklaag is de precisielaag van het vak. Ongebonden betekent niet gespecificeerd, nooit een vereiste (SD-0069).",
     "pl": "Oś konfigurowalna: Włókno podłoża (powlekany / niepowlekany; enum, wybór pojedynczy). Opcjonalne uściślenie — powierzchnia i odcień to osie skierowane do nabywcy; powlekanie to warstwa precyzji branży. Brak wartości oznacza nieokreślone, nigdy wymaganie (SD-0069).",
     "pt": "Eixo configurável: Revestimento do Substrato (revestido/couché ou não revestido/offset; enumeração, seleção única). Refinamento opcional — superfície e tonalidade são os eixos voltados ao comprador; o revestimento é a camada de precisão do ofício. Não vinculado significa não especificado, nunca um requisito (SD-0069).",
-    "hi": "कॉन्फ़िगर करने योग्य अक्ष: सब्सट्रेट रेशा (कोटेड / अनकोटेड; enum, एकल चयन)। वैकल्पिक परिष्करण — सतह और रंगत खरीदार-उन्मुख अक्ष हैं; कोटिंग बिरादरी की सटीकता वाली परत है। अनबाउंड का अर्थ अनिर्दिष्ट, कभी आवश्यकता नहीं (SD-0069)।"
+    "hi": "कॉन्फ़िगर करने योग्य अक्ष: सब्सट्रेट रेशा (कोटेड / अनकोटेड; enum, एकल चयन)। वैकल्पिक परिष्करण — सतह और रंगत खरीदार-उन्मुख अक्ष हैं; कोटिंग बिरादरी की सटीकता वाली परत है। अनबाउंड का अर्थ अनिर्दिष्ट, कभी आवश्यकता नहीं (SD-0069)।",
+    "fr": "Axe configurable : Fibre du support (couché / non couché ; énumération, sélection unique). Affinement facultatif — la surface et la teinte sont les axes destinés à l'acheteur ; le couchage est le niveau de précision du métier. Non lié signifie non spécifié, jamais une exigence (SD-0069).",
+    "fi": "Konfiguroitava akseli: Painomateriaalin kuitu (päällystetty / päällystämätön; luettelo, yksi valinta). Valinnainen tarkennus — pinta ja sävy ovat ostajalle näkyvät akselit; päällystys on alan tarkkuustaso. Sitomaton tarkoittaa määrittelemätöntä, ei koskaan vaatimusta (SD-0069).",
+    "is": "Stillanlegur ás: Trefjar undirlags (húðað / óhúðað; upptalning, eitt val). Valkvæð nánari tilgreining — yfirborð og litblær eru ásarnir sem snúa að kaupanda; húðun er nákvæmnisstig fagsins. Óbundið þýðir ótilgreint, aldrei krafa (SD-0069)."
   },
   "question": {
     "en": "Which fibre?",
@@ -52,7 +58,7 @@
   "inScheme": "https://ptpge.org/v1/scheme",
   "broader": "https://ptpge.org/v1/variables/substrate",
   "created": "2026-09-23T16:40:00Z",
-  "modified": "2026-10-06T19:16:59Z",
+  "modified": "2026-12-07T10:18:59Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "creator": "https://ptpge.org/contributors/ptpge",
   "datatype": "enum",
@@ -61,7 +67,8 @@
   "valueDomain": "https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-fibre",
   "altLabels": {
     "en": [
-      "Recycled or virgin"
+      "Recycled or virgin",
+      "Substrate Fiber"
     ],
     "nb": [
       "Resirkulert eller ny fiber"
@@ -74,6 +81,15 @@
     ],
     "hi": [
       "रीसाइकल्ड या वर्जिन"
+    ],
+    "fr": [
+      "Recyclé ou fibres vierges"
+    ],
+    "fi": [
+      "Kierrätys- tai ensikuitu"
+    ],
+    "is": [
+      "Endurunnið eða frumtrefjar"
     ]
   }
 }

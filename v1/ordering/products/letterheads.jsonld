@@ -19,7 +19,10 @@
     "nl": "Briefpapier",
     "pl": "Papier firmowy",
     "pt": "Papel timbrado",
-    "hi": "लेटरहेड"
+    "hi": "लेटरहेड",
+    "fr": "Papier à en-tête",
+    "fi": "Kirjelomakkeet",
+    "is": "Bréfsefni"
   },
   "altLabels": {
     "en": [
@@ -92,13 +95,27 @@
       "公司信纸",
       "信笺",
       "办公文具"
+    ],
+    "fr": [
+      "tête de lettre",
+      "papier à lettres",
+      "en-tête de lettre"
+    ],
+    "fi": [
+      "kirjelomake",
+      "kirjepaperi",
+      "lomake"
+    ],
+    "is": [
+      "bréfhaus",
+      "bréfhausar"
     ]
   },
   "inScheme": "https://ptpge.org/v1/scheme",
   "group": "products",
   "broader": "https://ptpge.org/v1/ordering/products",
   "created": "2026-05-18T12:24:24Z",
-  "modified": "2026-09-28T12:25:00Z",
+  "modified": "2026-12-07T10:18:59Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "definition": {
     "en": "Printed business stationery with a company's logo and details at the head of the sheet — for correspondence.",
@@ -112,7 +129,10 @@
     "nl": "Gedrukt zakelijk briefpapier met logo en gegevens van het bedrijf bovenaan het vel — voor correspondentie.",
     "pl": "Drukowana papeteria firmowa z logo i danymi firmy w nagłówku arkusza — do korespondencji.",
     "pt": "Papelaria comercial impressa com o logotipo e os dados da empresa no cabeçalho da folha — para correspondência.",
-    "hi": "शीट के शीर्ष पर कंपनी के लोगो और विवरण के साथ मुद्रित व्यावसायिक स्टेशनरी — पत्राचार के लिए।"
+    "hi": "शीट के शीर्ष पर कंपनी के लोगो और विवरण के साथ मुद्रित व्यावसायिक स्टेशनरी — पत्राचार के लिए।",
+    "fr": "Papeterie d'entreprise imprimée portant le logo et les coordonnées de la société en tête de feuille — pour la correspondance.",
+    "fi": "Painettu yrityksen lomakepaperi, jonka yläreunassa on yrityksen logo ja tiedot — kirjeenvaihtoon.",
+    "is": "Prentað bréfsefni fyrirtækis með merki þess og upplýsingum efst á örkinni — fyrir bréfaskipti."
   },
   "supportsSetupModel": [
     "https://ptpge.org/v1/printing/configurations/setup-models/flat-sheet"

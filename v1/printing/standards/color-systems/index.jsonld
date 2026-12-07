@@ -17,7 +17,10 @@
     "nl": "Kleursystemen",
     "pl": "Systemy barw",
     "pt": "Sistemas de cor",
-    "hi": "रंग प्रणालियाँ"
+    "hi": "रंग प्रणालियाँ",
+    "fr": "Systèmes de couleurs",
+    "fi": "Värijärjestelmät",
+    "is": "Litakerfi"
   },
   "inScheme": "https://ptpge.org/v1/scheme",
   "group": "standards",
@@ -29,7 +32,7 @@
     "https://ptpge.org/v1/printing/standards/color-systems/vendor-ink-ecosystems"
   ],
   "created": "2026-05-18T12:24:03Z",
-  "modified": "2026-09-23T06:50:01Z",
+  "modified": "2026-12-07T10:18:59Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "definition": {
     "en": "Standardized systems for specifying, communicating, and reproducing color across digital and print workflows.",
@@ -43,7 +46,10 @@
     "nl": "Gestandaardiseerde systemen om kleur te specificeren, te communiceren en weer te geven in digitale en gedrukte workflows.",
     "pl": "Ustandaryzowane systemy specyfikowania, komunikowania i reprodukowania barw w cyfrowych i drukarskich przepływach pracy.",
     "pt": "Sistemas padronizados para especificar, comunicar e reproduzir cor em fluxos de trabalho digitais e impressos.",
-    "hi": "डिजिटल और प्रिंट वर्कफ़्लो में रंग निर्दिष्ट करने, संप्रेषित करने और पुनरुत्पादित करने की मानकीकृत प्रणालियाँ।"
+    "hi": "डिजिटल और प्रिंट वर्कफ़्लो में रंग निर्दिष्ट करने, संप्रेषित करने और पुनरुत्पादित करने की मानकीकृत प्रणालियाँ।",
+    "fr": "Systèmes normalisés permettant de spécifier, de communiquer et de reproduire la couleur dans les flux de production numériques et imprimés.",
+    "fi": "Standardoidut järjestelmät värin määrittelyyn, viestintään ja toistoon digitaalisissa ja painotuotannon työnkuluissa.",
+    "is": "Stöðluð kerfi til að tilgreina, miðla og endurgera liti í stafrænum verkferlum og prentferlum."
   },
   "scopeNote": {
     "en": "Color Systems describes the vocabularies and frameworks for specifying color (CMYK, RGB, Pantone, RAL, ICC profiles). Related to but distinct from Print Colors under Features, which describes the actual colors applied to a printed piece. The relationship is referential: a Print Color may reference a Color System (e.g., 'Pantone 185 C' references the Pantone system).",
@@ -53,7 +59,10 @@
     "es": "Color Systems describe los vocabularios y marcos para especificar color (CMYK, RGB, Pantone, RAL, perfiles ICC). Relacionado pero distinto de Print Colors bajo Features, que describe los colores reales aplicados a una pieza impresa. La relación es referencial: un Print Color puede referenciar un Color System (p. ej., 'Pantone 185 C' referencia el sistema Pantone).",
     "zh-Hans": "Color Systems 描述用于指定颜色的词汇与框架（CMYK、RGB、Pantone、RAL、ICC 配置文件）。与 Features 下的 Print Colors 有关但有所区别——后者描述实际应用于印刷品上的颜色。两者关系为引用性：一个 Print Color 可以引用某个 Color System（例如『Pantone 185 C』引用 Pantone 系统）。",
     "pt": "Sistemas de cor descreve os vocabulários e quadros para especificar cor (CMYK, RGB, Pantone, RAL, perfis ICC). Relacionado, mas distinto, de Cores de impressão em Características, que descreve as cores efetivamente aplicadas a uma peça impressa. A relação é referencial: uma Cor de impressão pode referenciar um Sistema de cor (por exemplo, «Pantone 185 C» referencia o sistema Pantone).",
-    "hi": "रंग प्रणालियाँ रंग निर्दिष्ट करने की शब्दावली और ढाँचों (CMYK, RGB, Pantone, RAL, ICC प्रोफ़ाइल) का वर्णन करती हैं। फ़ीचर के अंतर्गत प्रिंट रंग से संबंधित पर भिन्न, जो मुद्रित वस्तु पर वास्तव में लगे रंगों का वर्णन करता है। संबंध संदर्भात्मक है: एक प्रिंट रंग किसी रंग प्रणाली का संदर्भ दे सकता है (जैसे «Pantone 185 C» Pantone प्रणाली का संदर्भ देता है)।"
+    "hi": "रंग प्रणालियाँ रंग निर्दिष्ट करने की शब्दावली और ढाँचों (CMYK, RGB, Pantone, RAL, ICC प्रोफ़ाइल) का वर्णन करती हैं। फ़ीचर के अंतर्गत प्रिंट रंग से संबंधित पर भिन्न, जो मुद्रित वस्तु पर वास्तव में लगे रंगों का वर्णन करता है। संबंध संदर्भात्मक है: एक प्रिंट रंग किसी रंग प्रणाली का संदर्भ दे सकता है (जैसे «Pantone 185 C» Pantone प्रणाली का संदर्भ देता है)।",
+    "fr": "Les Systèmes de couleurs décrivent les vocabulaires et les cadres servant à spécifier la couleur (CMYK, RGB, Pantone, RAL, profils ICC). Notion liée aux Couleurs d'impression, sous Caractéristiques, mais distincte : celles-ci décrivent les couleurs réellement appliquées sur un imprimé. La relation est référentielle : une Couleur d'impression peut renvoyer à un Système de couleurs (par ex. « Pantone 185 C » renvoie au système Pantone).",
+    "fi": "Värijärjestelmät kuvaa sanastot ja viitekehykset, joilla väri määritellään (CMYK, RGB, Pantone, RAL, ICC-profiilit). Liittyy Ominaisuudet-kohdan Painoväreihin mutta on niistä erillinen: Painovärit kuvaa painotuotteeseen todella käytetyt värit. Suhde on viittaava: Painoväri voi viitata Värijärjestelmään (esim. ’Pantone 185 C’ viittaa Pantone-järjestelmään).",
+    "is": "Litakerfi lýsa orðaforða og umgjörð til að tilgreina liti (CMYK, RGB, Pantone, RAL, ICC-prófílar). Tengt Prentlitum undir Eiginleikum en þó aðgreint frá þeim; þeir lýsa litunum sem raunverulega eru settir á prentgrip. Sambandið er tilvísun: Prentlitur getur vísað í Litakerfi (t.d. vísar „Pantone 185 C“ í Pantone-kerfið)."
   },
   "creator": "https://ptpge.org/contributors/ptpge",
   "contributor": [
@@ -69,6 +78,9 @@
     ],
     "pl": [
       "systemy kolorów"
+    ],
+    "fr": [
+      "Systèmes colorimétriques"
     ]
   },
   "semanticSource": [

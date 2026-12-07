@@ -19,7 +19,10 @@
     "da": "Flyers",
     "pl": "Ulotki",
     "pt": "Flyers",
-    "hi": "फ़्लायर"
+    "hi": "फ़्लायर",
+    "fr": "Flyers",
+    "fi": "Lentolehtiset",
+    "is": "Dreifimiðar"
   },
   "altLabels": {
     "en": [
@@ -117,13 +120,33 @@
       "DM单",
       "海报单张",
       "散页广告"
+    ],
+    "fr": [
+      "flyer",
+      "tract",
+      "prospectus",
+      "feuillet",
+      "papillon"
+    ],
+    "fi": [
+      "flyeri",
+      "flyer",
+      "lentolehtinen",
+      "mainoslehtinen",
+      "käsimainos"
+    ],
+    "is": [
+      "einblöðungur",
+      "flyer",
+      "dreifibréf",
+      "dreifimiði"
     ]
   },
   "inScheme": "https://ptpge.org/v1/scheme",
   "group": "products",
   "broader": "https://ptpge.org/v1/ordering/products",
   "created": "2026-05-18T12:24:24Z",
-  "modified": "2026-11-22T09:40:00Z",
+  "modified": "2026-12-07T10:18:59Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "definition": {
     "en": "A single-sheet printed handout for promotion — events, offers and announcements, printed one or both sides.",
@@ -137,7 +160,10 @@
     "nl": "Een gedrukt strooibiljet van één vel voor promotie — evenementen, aanbiedingen en aankondigingen, enkel- of dubbelzijdig gedrukt.",
     "pl": "Jednoarkuszowa drukowana ulotka do promocji — wydarzenia, oferty i ogłoszenia, drukowana jedno- lub dwustronnie.",
     "pt": "Folha única impressa para distribuição promocional — eventos, ofertas e anúncios, impressa em uma ou ambas as faces.",
-    "hi": "प्रचार के लिए बाँटी जाने वाली एक शीट का मुद्रित पर्चा — आयोजन, ऑफ़र और घोषणाएँ, एक या दोनों तरफ़ छपा।"
+    "hi": "प्रचार के लिए बाँटी जाने वाली एक शीट का मुद्रित पर्चा — आयोजन, ऑफ़र और घोषणाएँ, एक या दोनों तरफ़ छपा।",
+    "fr": "Imprimé d'une seule feuille distribué à des fins promotionnelles — événements, offres et annonces, imprimé au recto ou en recto verso.",
+    "fi": "Yhden arkin painettu jaettava mainos — tapahtumiin, tarjouksiin ja ilmoituksiin, painettu yhdelle tai molemmille puolille.",
+    "is": "Prentaður einblöðungur til dreifingar í kynningarskyni — fyrir viðburði, tilboð og tilkynningar, prentaður öðru megin eða báðum megin."
   },
   "supportsSetupModel": [
     "https://ptpge.org/v1/printing/configurations/setup-models/flat-sheet"

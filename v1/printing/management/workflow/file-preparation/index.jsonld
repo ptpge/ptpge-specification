@@ -17,7 +17,10 @@
     "nl": "Bestandsvoorbereiding",
     "pl": "Przygotowanie plików",
     "pt": "Preparação de arquivos",
-    "hi": "फ़ाइल तैयारी"
+    "hi": "फ़ाइल तैयारी",
+    "fr": "Préparation des fichiers",
+    "fi": "Tiedostojen valmistelu",
+    "is": "Undirbúningur skráa"
   },
   "inScheme": "https://ptpge.org/v1/scheme",
   "group": "management",
@@ -27,7 +30,7 @@
     "https://ptpge.org/v1/printing/management/workflow/file-preparation/raster-image-processing"
   ],
   "created": "2026-05-18T12:24:03Z",
-  "modified": "2026-09-23T06:54:01Z",
+  "modified": "2026-12-07T10:18:59Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "definition": {
     "en": "Technical operations that transform print-ready design files into press-specific output — imposition (arranging pages on a sheet), RIP processing (rasterizing for the press), and trapping.",
@@ -41,7 +44,10 @@
     "nl": "Technische bewerkingen die drukklare ontwerpbestanden omzetten naar persspecifieke output — impositie (pagina's schikken op een vel), RIP-verwerking (rasteren voor de pers) en trapping.",
     "pl": "Operacje techniczne przekształcające gotowe do druku pliki projektowe w wyjście właściwe dla maszyny — impozycja (rozmieszczenie stron na arkuszu), przetwarzanie RIP (rasteryzacja dla maszyny) i trapping.",
     "pt": "Operações técnicas que transformam arquivos de design prontos para impressão em saída específica para a máquina — imposição (arranjo de páginas numa folha), processamento RIP (rasterização para a máquina) e trapping.",
-    "hi": "तकनीकी क्रियाएँ जो प्रिंट-रेडी डिज़ाइन फ़ाइलों को प्रेस-विशिष्ट आउटपुट में बदलती हैं — इम्पोज़िशन (शीट पर पेज व्यवस्थित करना), RIP प्रोसेसिंग (प्रेस के लिए रास्टराइज़ करना) और ट्रैपिंग।"
+    "hi": "तकनीकी क्रियाएँ जो प्रिंट-रेडी डिज़ाइन फ़ाइलों को प्रेस-विशिष्ट आउटपुट में बदलती हैं — इम्पोज़िशन (शीट पर पेज व्यवस्थित करना), RIP प्रोसेसिंग (प्रेस के लिए रास्टराइज़ करना) और ट्रैपिंग।",
+    "fr": "Opérations techniques qui transforment les fichiers de création prêts à imprimer en sortie propre à la presse — imposition (disposition des pages sur une feuille), traitement RIP (rastérisation pour la presse) et grossi-maigri.",
+    "fi": "Tekniset toimenpiteet, joilla painovalmiit suunnittelutiedostot muunnetaan painokonekohtaiseksi tulosteeksi — asemointi (sivujen sijoittelu arkille), RIP-käsittely (rasterointi painokonetta varten) ja lihotus.",
+    "is": "Tæknilegar aðgerðir sem breyta prenthæfum hönnunarskrám í úttak sem hentar tiltekinni prentvél — útskot (röðun síðna á örk), RIP-vinnsla (röstun fyrir prentvélina) og trapping."
   },
   "scopeNote": {
     "en": "Includes impositioning (page arrangement, signature layout, gripper margins) and RIP (raster image processing — converting vector PDFs into the bitmap format the press needs). Both are typically integrated into the broader workflow automation platform but exist as distinct technical operations.",
@@ -51,11 +57,22 @@
     "es": "Incluye imposición (disposición de páginas, maquetación de pliegos, márgenes de pinza) y RIP (Raster Image Processor — conversión de PDF vectoriales al formato bitmap que necesita la prensa). Ambos suelen estar integrados en motores de automatización.",
     "zh-Hans": "包括拼版（页面排布、印张布局、咬口边距）和RIP（光栅图像处理器——将矢量PDF转换为印刷机所需的位图格式）。两者通常集成在自动化引擎中。",
     "pt": "Inclui imposição (arranjo de páginas, layout de cadernos, margens de pinça) e RIP (processamento de imagem raster — conversão de PDFs vetoriais no formato bitmap que a máquina precisa). Ambos são normalmente integrados à plataforma mais ampla de automação de fluxo de trabalho, mas existem como operações técnicas distintas.",
-    "hi": "इम्पोज़िशनिंग (पेज व्यवस्था, सिग्नेचर लेआउट, ग्रिपर मार्जिन) और RIP (रास्टर इमेज प्रोसेसिंग — वेक्टर PDF को प्रेस के आवश्यक बिटमैप फ़ॉर्मेट में बदलना) शामिल। दोनों आमतौर पर व्यापक वर्कफ़्लो स्वचालन प्लेटफ़ॉर्म में एकीकृत, पर अलग तकनीकी क्रियाओं के रूप में विद्यमान।"
+    "hi": "इम्पोज़िशनिंग (पेज व्यवस्था, सिग्नेचर लेआउट, ग्रिपर मार्जिन) और RIP (रास्टर इमेज प्रोसेसिंग — वेक्टर PDF को प्रेस के आवश्यक बिटमैप फ़ॉर्मेट में बदलना) शामिल। दोनों आमतौर पर व्यापक वर्कफ़्लो स्वचालन प्लेटफ़ॉर्म में एकीकृत, पर अलग तकनीकी क्रियाओं के रूप में विद्यमान।",
+    "fr": "Comprend l'imposition (disposition des pages, schéma des cahiers, prises de pinces) et le RIP (raster image processing — conversion des PDF vectoriels dans le format bitmap dont la presse a besoin). Les deux sont généralement intégrés à la plateforme d'automatisation des flux au sens large, mais existent en tant qu'opérations techniques distinctes.",
+    "fi": "Sisältää asemoinnin (sivujen sijoittelu, arkkien rakenne, tarrainvarat) ja RIPin (raster image processing — vektorimuotoisten PDF-tiedostojen muuntaminen painokoneen tarvitsemaan bittikarttamuotoon). Molemmat on yleensä integroitu laajempaan työnkulun automaatioalustaan, mutta ne ovat erillisiä teknisiä toimenpiteitä.",
+    "is": "Nær yfir útskot (röðun síðna, uppsetningu arka, gripbrúnir) og RIP (raster image processing — umbreytingu vigur-PDF-skjala í það punktamyndasnið sem prentvélin þarf). Hvort tveggja er yfirleitt samþætt stærra sjálfvirknikerfi verkflæðisins en er til sem aðskildar tæknilegar aðgerðir."
   },
   "creator": "https://ptpge.org/contributors/ptpge",
   "contributor": [
     "https://ptpge.org/contributors/patrik-knutsson"
   ],
-  "notation": "P:MG-WFL-FLPR"
+  "notation": "P:MG-WFL-FLPR",
+  "altLabels": {
+    "fi": [
+      "aineiston valmistelu"
+    ],
+    "is": [
+      "skráaundirbúningur"
+    ]
+  }
 }

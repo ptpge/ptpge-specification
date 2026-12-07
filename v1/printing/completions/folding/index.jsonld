@@ -17,7 +17,10 @@
     "nl": "Vouwen",
     "pl": "Falcowanie",
     "pt": "Dobra",
-    "hi": "फ़ोल्डिंग"
+    "hi": "फ़ोल्डिंग",
+    "fr": "Pliage",
+    "fi": "Taitto",
+    "is": "Brot"
   },
   "altLabels": {
     "en": [
@@ -39,6 +42,19 @@
       "फ़ोल्ड",
       "मोड़",
       "तह"
+    ],
+    "fr": [
+      "plis",
+      "pliure"
+    ],
+    "fi": [
+      "taitot",
+      "taitteet",
+      "taittaminen"
+    ],
+    "is": [
+      "brotvinnsla",
+      "falsning"
     ]
   },
   "inScheme": "https://ptpge.org/v1/scheme",
@@ -60,7 +76,7 @@
     "https://ptpge.org/v1/printing/completions/folding/z-fold"
   ],
   "created": "2026-05-18T12:24:03Z",
-  "modified": "2026-11-22T09:40:00Z",
+  "modified": "2026-12-07T10:18:59Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "definition": {
     "en": "Mechanical operations that fold a printed sheet into a multi-panel product — leaflet, brochure, map, or insert. The fold pattern determines the panel sequence and how the product opens.",
@@ -74,7 +90,10 @@
     "nl": "Mechanische bewerkingen die een bedrukt vel vouwen tot een meerpaneelproduct — folder, brochure, kaart of bijsluiter. Het vouwpatroon bepaalt de paneelvolgorde en hoe het product opent.",
     "pl": "Operacje mechaniczne składające zadrukowany arkusz w produkt wieloskrzydłowy — ulotkę, folder, mapę lub wkładkę. Wzór złamów określa kolejność skrzydeł i sposób otwierania produktu.",
     "pt": "Operações mecânicas que dobram uma folha impressa em um produto de vários painéis — folheto, brochura, mapa ou encarte. O padrão de dobra determina a sequência dos painéis e como o produto se abre.",
-    "hi": "यांत्रिक क्रियाएँ जो छपी शीट को बहु-पैनल उत्पाद में मोड़ती हैं — लीफ़लेट, ब्रोशर, नक़्शा या इन्सर्ट। फ़ोल्ड पैटर्न पैनलों का क्रम और उत्पाद के खुलने का तरीका तय करता है।"
+    "hi": "यांत्रिक क्रियाएँ जो छपी शीट को बहु-पैनल उत्पाद में मोड़ती हैं — लीफ़लेट, ब्रोशर, नक़्शा या इन्सर्ट। फ़ोल्ड पैटर्न पैनलों का क्रम और उत्पाद के खुलने का तरीका तय करता है।",
+    "fr": "Opérations mécaniques qui plient une feuille imprimée en un produit à plusieurs volets — dépliant, brochure, carte ou encart. Le schéma de pliage détermine l'ordre des volets et la façon dont le produit s'ouvre.",
+    "fi": "Mekaaniset työvaiheet, joilla painettu arkki taitetaan monisivuiseksi tuotteeksi — lehtiseksi, esitteeksi, kartaksi tai liitteeksi. Taittotapa määrää sivujen järjestyksen ja sen, miten tuote avautuu.",
+    "is": "Vélrænar aðgerðir sem brjóta prentaða örk í vöru með mörgum flötum — einblöðung, bækling, kort eða innskot. Brotmynstrið ræður röð flatanna og því hvernig varan opnast."
   },
   "scopeNote": {
     "en": "Includes single-axis folds (single fold, tri-fold, Z-fold, accordion, roll fold), gate folds (open, closed, double), parallel and cross folds, and standing fold variants. Folding is performed on dedicated folder machines or inline with the press.",
@@ -84,7 +103,10 @@
     "es": "Incluye pliegues de un solo eje (pliegue simple, tríptico, pliegue en Z, acordeón, enrollado), pliegues en gate (abierto, cerrado, doble), pliegues paralelos y cruzados, y variantes de pliegue vertical. El plegado se realiza en plegadoras dedicadas o como parte de líneas de acabado en línea.",
     "zh-Hans": "包括单轴折页（对折、三折、Z折、风琴折、卷折）、门折（开式、闭式、双门折）、平行与十字折以及立式折变体。折页在专用折页机或印后联线设备上进行。",
     "pt": "Inclui dobras de eixo único (dobra simples, tríptico, dobra Z, sanfona, dobra envolvente), dobras janela (aberta, fechada, dupla), dobras paralelas e cruzadas e variantes de dobra em pé. A dobra é feita em dobradeiras dedicadas ou em linha com a impressora.",
-    "hi": "एक-अक्ष फ़ोल्ड (सिंगल, ट्राई-फ़ोल्ड, Z-फ़ोल्ड, अकॉर्डियन, रोल फ़ोल्ड), गेट फ़ोल्ड (खुला, बंद, डबल), पैरलल और क्रॉस फ़ोल्ड और खड़े फ़ोल्ड वेरिएंट शामिल। फ़ोल्डिंग समर्पित फ़ोल्डर मशीनों पर या प्रेस के साथ इनलाइन की जाती है।"
+    "hi": "एक-अक्ष फ़ोल्ड (सिंगल, ट्राई-फ़ोल्ड, Z-फ़ोल्ड, अकॉर्डियन, रोल फ़ोल्ड), गेट फ़ोल्ड (खुला, बंद, डबल), पैरलल और क्रॉस फ़ोल्ड और खड़े फ़ोल्ड वेरिएंट शामिल। फ़ोल्डिंग समर्पित फ़ोल्डर मशीनों पर या प्रेस के साथ इनलाइन की जाती है।",
+    "fr": "Comprend les plis sur un seul axe (pli simple, pli roulé 2 plis, pli en Z, pli accordéon, pli roulé), les plis portefeuille (ouvert, fermé, double), les plis parallèles et croisés, ainsi que les variantes de plis debout. Le pliage est réalisé sur des plieuses dédiées ou en ligne sur la presse.",
+    "fi": "Sisältää yhden akselin taitot (yksinkertainen taitto, kirjetaitto, Z-taitto, haitaritaitto, rullataitto), ikkunataitot (avoin, suljettu, kaksinkertainen), rinnakkais- ja ristitaitot sekä pystytaittojen muunnelmat. Taitto tehdään erillisillä taittokoneilla tai painokoneen yhteydessä linjassa.",
+    "is": "Nær yfir brot á einum ás (einfalt brot, þríbrot, Z-brot, harmonikkubrot, rúllubrot), gluggabrot (opið, lokað, tvöfalt), samsíða brot og krossbrot, og afbrigði af standandi broti. Brotið er unnið í sérstökum brotvélum eða í línu við prentvélina."
   },
   "creator": "https://ptpge.org/contributors/ptpge",
   "contributor": [

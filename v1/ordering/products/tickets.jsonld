@@ -19,7 +19,10 @@
     "da": "Billetter",
     "pl": "Bilety",
     "pt": "Ingressos",
-    "hi": "टिकट"
+    "hi": "टिकट",
+    "fr": "Billets",
+    "fi": "Liput",
+    "is": "Miðar"
   },
   "altLabels": {
     "en": [
@@ -120,13 +123,31 @@
       "クーポン券",
       "抽選券",
       "回数券"
+    ],
+    "fr": [
+      "billet",
+      "ticket",
+      "billet d'entrée",
+      "billetterie",
+      "coupon"
+    ],
+    "fi": [
+      "lippu",
+      "pääsylippu",
+      "arpalippu",
+      "kuponki"
+    ],
+    "is": [
+      "miði",
+      "aðgöngumiði",
+      "happdrættismiði"
     ]
   },
   "inScheme": "https://ptpge.org/v1/scheme",
   "group": "products",
   "broader": "https://ptpge.org/v1/ordering/products",
   "created": "2026-05-18T12:24:24Z",
-  "modified": "2026-11-03T07:58:54Z",
+  "modified": "2026-12-07T10:18:59Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "definition": {
     "en": "A printed admission ticket, voucher or coupon — often numbered or perforated, for events, transport and promotions.",
@@ -140,7 +161,10 @@
     "nl": "Een gedrukt toegangsbewijs, voucher of coupon — vaak genummerd of geperforeerd, voor evenementen, vervoer en promoties.",
     "pl": "Drukowany bilet wstępu, voucher lub kupon — często numerowany lub perforowany, na wydarzenia, transport i promocje.",
     "pt": "Ingresso, vale ou cupom impresso — muitas vezes numerado ou picotado, para eventos, transporte e promoções.",
-    "hi": "मुद्रित प्रवेश टिकट, वाउचर या कूपन — अक्सर क्रमांकित या छिद्रित, आयोजनों, परिवहन और प्रचार के लिए।"
+    "hi": "मुद्रित प्रवेश टिकट, वाउचर या कूपन — अक्सर क्रमांकित या छिद्रित, आयोजनों, परिवहन और प्रचार के लिए।",
+    "fr": "Billet d'entrée, bon ou coupon imprimé — souvent numéroté ou perforé, pour les événements, les transports et les promotions.",
+    "fi": "Painettu pääsylippu, etuseteli tai kuponki — usein numeroitu tai rei'itetty, tapahtumiin, liikenteeseen ja kampanjoihin.",
+    "is": "Prentaður aðgöngumiði, inneignarmiði eða afsláttarmiði — oft númeraður eða rifgataður, fyrir viðburði, samgöngur og kynningar."
   },
   "supportsSetupModel": [
     "https://ptpge.org/v1/printing/configurations/setup-models/flat-sheet"

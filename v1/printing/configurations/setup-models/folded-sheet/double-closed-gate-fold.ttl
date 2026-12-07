@@ -6,11 +6,15 @@
 <https://ptpge.org/v1/printing/configurations/setup-models/folded-sheet/double-closed-gate-fold> a skos:Concept ;
     dcterms:created "2026-05-20T10:00:00+00:00"^^xsd:dateTime ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-09-23T06:34:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
     skos:altLabel "F8-4"@en,
         "FoldCatalog F8-4"@en,
+        "F8-4"@fi,
+        "F8-4"@fr,
+        "Pli portefeuille"@fr,
         "F8-4"@hi,
         "FoldCatalog F8-4"@hi,
+        "F8-4"@is,
         "F8-4"@pl,
         "FoldCatalog F8-4"@pl,
         "F8-4"@pt,
@@ -20,7 +24,10 @@
         "Eine geschlossene Altarfalz, erneut entlang der vertikalen Mittellinie zur Hälfte gefaltet."@de,
         "A closed gate-fold folded again in half along the vertical centerline, producing a compact 8-panel layout in 2 surfaces: Outside (4 panels visible when fully closed) and Inside (4 panels revealed in a phased opening — first the half-fold, then the gates). Used for layered storytelling, premium invitations, and multi-stage reveal marketing pieces."@en,
         "Un plegado en ventana cerrado plegado de nuevo por la mitad a lo largo de la línea central vertical, que produce un diseño compacto de 8 paneles en 2 superficies: Outside (4 paneles visibles cuando está completamente cerrado) e Inside (4 paneles revelados en una apertura por fases — primero el medio pliegue, luego las puertas). Se usa para narración por capas, invitaciones premium y piezas de marketing de revelación en varias etapas."@es,
+        "Suljettu ikkunataitto, joka taitetaan vielä kahtia pystysuoraa keskilinjaa pitkin; tuloksena on kompakti 8 paneelin asettelu 2 pinnassa: Ulkopuoli (4 paneelia, jotka näkyvät täysin suljettuna) ja Sisäpuoli (4 paneelia, jotka paljastuvat vaiheittain avattaessa — ensin puolitaitto, sitten siivekkeet). Käytetään kerrokselliseen tarinankerrontaan, laadukkaisiin kutsuihin ja monivaiheisesti avautuviin markkinointituotteisiin."@fi,
+        "Pli fenêtre fermé replié une nouvelle fois en deux le long de l'axe vertical central, produisant une mise en page compacte de 8 volets en 2 surfaces : Extérieur (4 volets visibles lorsque le document est entièrement fermé) et Intérieur (4 volets révélés par une ouverture en plusieurs temps — d'abord le pli central, puis les battants). Utilisé pour la narration par étapes, les invitations haut de gamme et les supports marketing à révélation progressive."@fr,
         "बंद गेट-फ़ोल्ड को ऊर्ध्वाधर मध्य रेखा पर फिर से आधा मोड़ा हुआ, जिससे 8 पैनल का सघन लेआउट बनता है, 2 सतहों में: बाहरी (पूरी तरह बंद होने पर दिखने वाले 4 पैनल) और भीतरी (चरणबद्ध खुलने पर दिखने वाले 4 पैनल — पहले आधा फ़ोल्ड, फिर गेट)। परतदार कहानी, प्रीमियम निमंत्रणों और बहु-चरण रिवील मार्केटिंग में।"@hi,
+        "Lokað gluggabrot sem er brotið aftur til helminga eftir lóðréttri miðlínu, sem gefur fyrirferðarlitla 8 flata uppsetningu í 2 yfirborðum: Úthlið (4 fletir sýnilegir þegar allt er lokað) og Innhlið (4 fletir sem koma í ljós í áföngum við opnun — fyrst miðjubrotið, síðan vængirnir). Notað fyrir lagskipta frásögn, vönduð boðskort og markaðsefni með afhjúpun í mörgum þrepum."@is,
         "閉じた観音折りをさらに縦の中心線で半分に折ったもの。コンパクトな8パネル構成が2面に編成される：Outside（完全に閉じた状態で見える4パネル）と Inside（段階的に開いて現れる4パネル — まず半折り、次に扉）。層状のストーリーテリング、プレミアム招待状、多段階リビールのマーケティング資料に使われる。"@ja,
         "En lukket gate-fold brettet på nytt på halvparten langs vertikal midtlinje, som produserer en kompakt 8-panels layout i 2 surfaces: Outside (4 paneler synlig når fullstendig lukket) og Inside (4 paneler avslørt i en fase-åpning — først halv-bretten, deretter gates)."@nb,
         "Een luikvouwvariant waarbij de luiken eerst naar het midden vouwen en de spread daarna nogmaals doormidden wordt gevouwen — geeft 8 panelen in 2 vlakken. Compact gesloten formaat dat in twee stappen opent."@nl,
@@ -34,7 +41,10 @@
         "Doppelter geschlossener Altarfalz-Setup"@de,
         "Double Closed Gate-Fold Setup"@en,
         "Configuración de doble plegado en puerta cerrada"@es,
+        "Kaksinkertaisen suljetun ikkunataiton rakenne"@fi,
+        "Configuration double pli fenêtre fermé"@fr,
         "डबल बंद गेट-फ़ोल्ड सेटअप"@hi,
+        "Uppsetning tvöfalds lokaðs gluggabrots"@is,
         "ダブルクローズドゲートフォールド構成"@ja,
         "Dobbel lukket gate-fold oppsett"@nb,
         "Dubbele gesloten altaarvouw-opzet"@nl,
@@ -46,15 +56,7 @@
     ptpge:elementType "value" ;
     ptpge:group "configurations" ;
     ptpge:level "element" ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
-                "Table 4.28 · p.76–77" ;
-            ptpge:mappingRow "FoldCatalog" ;
-            ptpge:matchDegree "partial" ;
-            ptpge:sourceElement "FoldCatalog F8-4 (Gate fold)",
-                "FoldingIntent" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "§4.7 · p.75",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.7 · p.75",
                 "§5.6.15 · p.120",
                 "§6.36 · p.202",
                 "§8.21 · p.349" ;
@@ -64,6 +66,14 @@
                 "Folding",
                 "FoldingIntent",
                 "FoldingParams" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
+                "Table 4.28 · p.76–77" ;
+            ptpge:mappingRow "FoldCatalog" ;
+            ptpge:matchDegree "partial" ;
+            ptpge:sourceElement "FoldCatalog F8-4 (Gate fold)",
+                "FoldingIntent" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;

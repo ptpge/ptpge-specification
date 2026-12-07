@@ -19,7 +19,10 @@
     "nl": "Substraatdikte",
     "pl": "Grubość podłoża",
     "pt": "Espessura do substrato",
-    "hi": "सब्सट्रेट की मोटाई"
+    "hi": "सब्सट्रेट की मोटाई",
+    "fr": "Épaisseur du support",
+    "fi": "Painomateriaalin paksuus",
+    "is": "Þykkt undirlags"
   },
   "altLabels": {
     "en": [
@@ -71,6 +74,25 @@
       "कैलिपर",
       "गेज",
       "माइक्रोन"
+    ],
+    "fr": [
+      "Épaisseur",
+      "Épaisseur du panneau",
+      "Épaisseur du matériau",
+      "Main",
+      "micron (µm)"
+    ],
+    "fi": [
+      "Paksuus",
+      "Materiaalin paksuus",
+      "Levyn paksuus",
+      "mikroni (µm)"
+    ],
+    "is": [
+      "Þykkt",
+      "Efnisþykkt",
+      "Plötuþykkt",
+      "míkron (µm)"
     ]
   },
   "definition": {
@@ -85,7 +107,10 @@
     "zh-Hans": "可配置轴：基材厚度。印刷品沿此变量进行配置（数值，单选，以毫米计；允许小数）。规范单位为毫米；其他行业单位可精确换算——英寸（3/16 in = 4.76 mm）、美制卡尺点（14 pt = 0.356 mm）、密耳（1 mil = 0.0254 mm）、微米（75 µm = 0.075 mm）和薄膜规格（100 gauge = 1 mil）。",
     "pl": "Oś konfigurowalna: Grubość podłoża. Produkt drukowany jest konfigurowany wzdłuż tej zmiennej (numeryczna, wybór pojedynczy, w mm; dozwolone ułamki dziesiętne). Jednostka kanoniczna to milimetry; inne jednostki branżowe przeliczają się dokładnie — cale (3/16 in = 4,76 mm), amerykańskie punkty grubości (14 pt = 0,014 in = 0,356 mm), mil (1 mil = 0,0254 mm), mikrony (75 µm = 0,075 mm) i gauge folii (100 gauge = 1 mil). Typowe wartości: płyta piankowa 3–10 mm, aluminium kompozytowe 2–4 mm, akryl 2–10 mm, sklejka 3–18 mm, folia magnetyczna 0,3–1 mm.",
     "pt": "Eixo configurável: Espessura do Substrato. Um impresso é configurado ao longo desta variável (numérico, seleção única, em mm; decimais permitidos). A unidade canônica é o milímetro; outras unidades do ofício convertem-se exatamente — polegadas (3/16 in = 4,76 mm), pontos de calibre norte-americanos (14 pt = 0,014 in = 0,356 mm), mil (1 mil = 0,0254 mm), mícrons (75 µm = 0,075 mm) e gauge de filme (100 gauge = 1 mil). Valores típicos: foam board 3–10 mm, ACM 2–4 mm, acrílico 2–10 mm, compensado 3–18 mm, manta magnética 0,3–1 mm.",
-    "hi": "कॉन्फ़िगर करने योग्य अक्ष: सब्सट्रेट की मोटाई। मुद्रित उत्पाद इस वेरिएबल के साथ कॉन्फ़िगर होता है (संख्यात्मक, एकल चयन, मिमी में; दशमलव मान्य)। मानक इकाई मिलीमीटर है; बिरादरी की अन्य इकाइयाँ सटीक रूपांतरित होती हैं — इंच (3/16 इंच = 4.76 मिमी), US कैलिपर पॉइंट (14 pt = 0.014 इंच = 0.356 मिमी), मिल (1 मिल = 0.0254 मिमी), माइक्रोन (75 µm = 0.075 मिमी) और फ़िल्म गेज (100 गेज = 1 मिल)। सामान्य मान: फ़ोम बोर्ड 3–10 मिमी, एल्युमिनियम कंपोज़िट 2–4 मिमी, ऐक्रेलिक 2–10 मिमी, प्लाईवुड 3–18 मिमी, चुंबकीय शीट 0.3–1 मिमी।"
+    "hi": "कॉन्फ़िगर करने योग्य अक्ष: सब्सट्रेट की मोटाई। मुद्रित उत्पाद इस वेरिएबल के साथ कॉन्फ़िगर होता है (संख्यात्मक, एकल चयन, मिमी में; दशमलव मान्य)। मानक इकाई मिलीमीटर है; बिरादरी की अन्य इकाइयाँ सटीक रूपांतरित होती हैं — इंच (3/16 इंच = 4.76 मिमी), US कैलिपर पॉइंट (14 pt = 0.014 इंच = 0.356 मिमी), मिल (1 मिल = 0.0254 मिमी), माइक्रोन (75 µm = 0.075 मिमी) और फ़िल्म गेज (100 गेज = 1 मिल)। सामान्य मान: फ़ोम बोर्ड 3–10 मिमी, एल्युमिनियम कंपोज़िट 2–4 मिमी, ऐक्रेलिक 2–10 मिमी, प्लाईवुड 3–18 मिमी, चुंबकीय शीट 0.3–1 मिमी।",
+    "fr": "Axe configurable : Épaisseur du support. Un produit imprimé est configuré selon cette variable (numérique, sélection unique, en mm ; décimales autorisées). L'unité canonique est le millimètre ; les autres unités du métier se convertissent exactement — pouces (3/16 in = 4.76 mm), points d'épaisseur américains (14 pt = 0.014 in = 0.356 mm), mil (1 mil = 0.0254 mm), microns (75 µm = 0.075 mm) et gauge de film (100 gauge = 1 mil). Valeurs typiques : carton mousse 3–10 mm, composite aluminium 2–4 mm, acrylique 2–10 mm, contreplaqué 3–18 mm, feuille magnétique 0.3–1 mm.",
+    "fi": "Konfiguroitava akseli: Painomateriaalin paksuus. Painotuote konfiguroidaan tämän muuttujan mukaan (numeerinen, yksi valinta, millimetreinä; desimaalit sallittu). Kanoninen yksikkö on millimetri; muut alan yksiköt muunnetaan tarkasti — tuumat (3/16 in = 4.76 mm), yhdysvaltalaiset paksuuspisteet (14 pt = 0.014 in = 0.356 mm), mil (1 mil = 0.0254 mm), mikronit (75 µm = 0.075 mm) ja kalvon gauge (100 gauge = 1 mil). Tyypillisiä arvoja: kapalevy 3–10 mm, alumiinikomposiitti 2–4 mm, akryyli 2–10 mm, vaneri 3–18 mm, magneettikalvo 0.3–1 mm.",
+    "is": "Stillanlegur ás: Þykkt undirlags. Prentgripur er stilltur eftir þessari breytu (tölugildi, eitt val, í mm; aukastafir leyfðir). Stöðluð eining er millimetrar; aðrar einingar fagsins umreiknast nákvæmlega — tommur (3/16 in = 4.76 mm), bandarískir þykktarpunktar (14 pt = 0.014 in = 0.356 mm), mil (1 mil = 0.0254 mm), míkron (75 µm = 0.075 mm) og filmu-gauge (100 gauge = 1 mil). Dæmigerð gildi: frauðplata 3–10 mm, álsamlokuplata 2–4 mm, akrýl 2–10 mm, krossviður 3–18 mm, segulfólía 0.3–1 mm."
   },
   "question": {
     "en": "How thick?",
@@ -110,7 +135,7 @@
   "inScheme": "https://ptpge.org/v1/scheme",
   "broader": "https://ptpge.org/v1/variables/substrate",
   "created": "2026-08-22T00:00:00Z",
-  "modified": "2026-10-06T19:16:59Z",
+  "modified": "2026-12-07T10:18:59Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "semanticSource": [
     {

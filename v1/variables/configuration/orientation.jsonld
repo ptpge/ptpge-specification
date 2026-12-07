@@ -19,7 +19,10 @@
     "nl": "Oriëntatie",
     "pl": "Orientacja",
     "pt": "Orientação",
-    "hi": "ओरिएंटेशन"
+    "hi": "ओरिएंटेशन",
+    "fr": "Orientation",
+    "fi": "Suunta",
+    "is": "Stefna"
   },
   "altLabels": {
     "en": [
@@ -41,6 +44,16 @@
       "दिशा",
       "पोर्ट्रेट/लैंडस्केप",
       "खड़ा/लेटा"
+    ],
+    "fr": [
+      "Portrait/paysage",
+      "À la française / à l'italienne"
+    ],
+    "fi": [
+      "Pysty/vaaka"
+    ],
+    "is": [
+      "Skammsnið/langsnið"
     ]
   },
   "definition": {
@@ -55,7 +68,10 @@
     "nl": "Configureerbare as: Oriëntatie. Een drukproduct wordt langs deze variabele geconfigureerd (enum, enkelvoudig). Toegestane waarden komen uit het gerefereerde waardedomein.",
     "pl": "Oś konfigurowalna: Orientacja. Produkt drukowany jest konfigurowany wzdłuż tej zmiennej (enum, wybór pojedynczy). Dozwolone wartości pochodzą z przywołanej valueDomain.",
     "pt": "Eixo configurável: Orientação. Um impresso é configurado ao longo desta variável (enumeração, seleção única). Os valores permitidos vêm do valueDomain referenciado.",
-    "hi": "कॉन्फ़िगर करने योग्य अक्ष: ओरिएंटेशन। मुद्रित उत्पाद इस वेरिएबल के साथ कॉन्फ़िगर होता है (enum, एकल चयन)। अनुमत मान संदर्भित valueDomain से लिए जाते हैं।"
+    "hi": "कॉन्फ़िगर करने योग्य अक्ष: ओरिएंटेशन। मुद्रित उत्पाद इस वेरिएबल के साथ कॉन्फ़िगर होता है (enum, एकल चयन)। अनुमत मान संदर्भित valueDomain से लिए जाते हैं।",
+    "fr": "Axe configurable : Orientation. Un produit imprimé est configuré selon cette variable (énumération, sélection unique). Les valeurs autorisées proviennent du valueDomain référencé.",
+    "fi": "Konfiguroitava akseli: Suunta. Painotuote konfiguroidaan tämän muuttujan mukaan (luettelo, yksi valinta). Sallitut arvot otetaan viitatusta valueDomainista.",
+    "is": "Stillanlegur ás: Stefna. Prentgripur er stilltur eftir þessari breytu (upptalning, eitt val). Leyfileg gildi eru sótt í tilvísað valueDomain."
   },
   "question": {
     "en": "Portrait or landscape?",
@@ -78,6 +94,6 @@
   "inScheme": "https://ptpge.org/v1/scheme",
   "broader": "https://ptpge.org/v1/variables/configuration",
   "created": "2026-05-30T00:00:00Z",
-  "modified": "2026-10-06T19:16:59Z",
+  "modified": "2026-12-07T10:18:59Z",
   "license": "https://creativecommons.org/licenses/by/4.0/"
 }

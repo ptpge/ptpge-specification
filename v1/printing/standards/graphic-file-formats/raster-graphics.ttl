@@ -7,14 +7,26 @@
     dcterms:created "2026-05-18T12:24:03+00:00"^^xsd:dateTime ;
     dcterms:creator "https://ptpge.org/contributors/ptpge" ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-09-23T06:50:01+00:00"^^xsd:dateTime ;
-    skos:altLabel "grafika bitmapowa"@pl ;
+    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
+    skos:altLabel "Bittikarttagrafiikka"@fi,
+        "Bittikarttakuvat"@fi,
+        "Pikseligrafiikka"@fi,
+        "Graphiques matriciels"@fr,
+        "Images bitmap"@fr,
+        "Images raster"@fr,
+        "Bitamyndir"@is,
+        "Pixlamyndir"@is,
+        "Punktamyndir"@is,
+        "grafika bitmapowa"@pl ;
     skos:broader <https://ptpge.org/v1/printing/standards/graphic-file-formats> ;
     skos:definition "Billedfilformater, der lagrer visuelt indhold som et gitter af pixels, hver med eksplicitte farveværdier — velegnet til fotografier og halvtoneoriginaler."@da,
         "Bilddateiformate, die visuelle Inhalte als Pixelraster mit expliziten Farbwerten je Pixel speichern — geeignet für Fotografien und Halbton-Bildmaterial."@de,
         "Image file formats that store visual content as a grid of pixels, each with explicit color values — appropriate for photographs and continuous-tone artwork."@en,
         "Formatos de archivo de imagen que almacenan el contenido visual como una rejilla de píxeles, cada uno con valores de color explícitos — apropiados para fotografías y obras de tono continuo."@es,
+        "Kuvatiedostomuodot, jotka tallentavat kuvasisällön pikseliruudukkona, jossa jokaisella pikselillä on omat väriarvonsa — soveltuvat valokuviin ja jatkuvasävyisiin kuviin."@fi,
+        "Formats de fichiers image qui stockent le contenu visuel sous forme d'une grille de pixels ayant chacun des valeurs de couleur explicites — adaptés aux photographies et aux illustrations en tons continus."@fr,
         "छवि फ़ाइल फ़ॉर्मेट जो दृश्य सामग्री को पिक्सेल की ग्रिड के रूप में संग्रहीत करते हैं, हर पिक्सेल के स्पष्ट रंग मान — फ़ोटोग्राफ़ और सतत-टोन आर्टवर्क के लिए उपयुक्त।"@hi,
+        "Myndskráarsnið sem geyma myndefni sem net af dílum (pixlum) þar sem hver þeirra hefur tiltekin litagildi — henta fyrir ljósmyndir og myndefni með samfelldum tónum."@is,
         "視覚コンテンツを、それぞれが明示的な色値を持つピクセルのグリッドとして保存する画像ファイル形式 — 写真および連続階調のアートワークに適する。"@ja,
         "Bildefilformater som lagrer visuelt innhold som et rutenett av piksler, hver med eksplisitte fargeverdier — passende for fotografier og kontinuerlig-tonet kunst."@nb,
         "Beeldbestandsformaten die visuele inhoud opslaan als een raster van pixels, elk met expliciete kleurwaarden — geschikt voor foto's en fulltone-originelen."@nl,
@@ -32,7 +44,10 @@
         "Rastergrafik"@de,
         "Raster Graphics"@en,
         "Gráficos Raster"@es,
+        "Rasterigrafiikka"@fi,
+        "Images matricielles"@fr,
         "रास्टर ग्राफ़िक्स"@hi,
+        "Rastagrafík"@is,
         "ラスターグラフィック"@ja,
         "Rastergrafikk"@nb,
         "Rastergraphics"@nl,
@@ -43,7 +58,10 @@
     skos:scopeNote "Umfasst verlustbehaftete Kompression (JPEG), verlustfreie Kompression (PNG, TIFF) und unkomprimierte/minimal verarbeitete Sensordaten (Camera RAW). Auflösung und Farbtiefe bestimmen die Eignung für den Druck in einer bestimmten Größe."@de,
         "Includes lossy compression (JPEG), lossless compression (PNG, TIFF), and uncompressed/minimally-processed sensor data (Camera RAW). Resolution and color depth determine fitness for print at a given size."@en,
         "Incluye compresión con pérdida (JPEG), compresión sin pérdida (PNG, TIFF) y datos de sensor sin comprimir o mínimamente procesados (RAW de cámara). La resolución y la profundidad de color determinan la idoneidad para imprimir a un tamaño dado."@es,
+        "Sisältää häviöllisen pakkauksen (JPEG), häviöttömän pakkauksen (PNG, TIFF) sekä pakkaamattoman tai vain vähän käsitellyn kennodatan (Camera RAW). Resoluutio ja värisyvyys ratkaisevat soveltuvuuden painoon tietyssä koossa."@fi,
+        "Comprend la compression avec perte (JPEG), la compression sans perte (PNG, TIFF) et les données de capteur non compressées ou très peu traitées (Camera RAW). La résolution et la profondeur de couleur déterminent l'aptitude à l'impression à un format donné."@fr,
         "हानिपूर्ण संपीड़न (JPEG), हानिरहित संपीड़न (PNG, TIFF) और असंपीड़ित/न्यूनतम-प्रसंस्कृत सेंसर डेटा (Camera RAW) शामिल। रिज़ॉल्यूशन और रंग गहराई किसी आकार पर प्रिंट की उपयुक्तता तय करते हैं।"@hi,
+        "Nær yfir þjöppun með tapi (JPEG), taplausa þjöppun (PNG, TIFF) og óþjöppuð eða lítt unnin gögn frá myndflögu (Camera RAW). Upplausn og litadýpt ráða því hvort mynd hentar til prentunar í tiltekinni stærð."@is,
         "非可逆圧縮（JPEG）、可逆圧縮（PNG、TIFF）、無圧縮または最小限の処理を施したセンサーデータ（Camera RAW）を含む。解像度と色深度が、特定のサイズで印刷に適するかを決定する。"@ja,
         "Inkluderer tapsbehandlet komprimering (JPEG), tapsfri komprimering (PNG, TIFF) og ubehandlet/minimalt behandlede sensordata (Camera RAW). Oppløsning og fargedybde avgjør egnethet for trykk i en gitt størrelse."@nb,
         "Inclui compressão com perdas (JPEG), sem perdas (PNG, TIFF) e dados de sensor não comprimidos/minimamente processados (Camera RAW). Resolução e profundidade de cor determinam a adequação para impressão num dado tamanho."@pt,

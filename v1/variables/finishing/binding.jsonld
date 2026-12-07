@@ -19,7 +19,10 @@
     "nl": "Binden",
     "pl": "Oprawa",
     "pt": "Encadernação",
-    "hi": "बाइंडिंग"
+    "hi": "बाइंडिंग",
+    "fr": "Reliure",
+    "fi": "Sidonta",
+    "is": "Bókband"
   },
   "altLabels": {
     "en": [
@@ -39,6 +42,15 @@
     "hi": [
       "जिल्दसाज़ी",
       "बाइंडिंग का प्रकार"
+    ],
+    "fr": [
+      "Brochage"
+    ],
+    "fi": [
+      "Kirjansidonta"
+    ],
+    "is": [
+      "Binding"
     ]
   },
   "definition": {
@@ -53,7 +65,10 @@
     "nl": "Configureerbare as: Binden. Een drukproduct wordt langs deze variabele geconfigureerd (enum, enkelvoudig). Waarden: bindwijzen uit printing/completions/binding.",
     "pl": "Oś konfigurowalna: Oprawa. Produkt drukowany jest konfigurowany wzdłuż tej zmiennej (enum, wybór pojedynczy). Wartości: metody oprawy z printing/completions/binding.",
     "pt": "Eixo configurável: Encadernação. Um impresso é configurado ao longo desta variável (enumeração, seleção única). Valores: métodos de encadernação de printing/completions/binding.",
-    "hi": "कॉन्फ़िगर करने योग्य अक्ष: बाइंडिंग। मुद्रित उत्पाद इस वेरिएबल के साथ कॉन्फ़िगर होता है (enum, एकल चयन)। मान: printing/completions/binding की बाइंडिंग विधियाँ।"
+    "hi": "कॉन्फ़िगर करने योग्य अक्ष: बाइंडिंग। मुद्रित उत्पाद इस वेरिएबल के साथ कॉन्फ़िगर होता है (enum, एकल चयन)। मान: printing/completions/binding की बाइंडिंग विधियाँ।",
+    "fr": "Axe configurable : Reliure. Un produit imprimé est configuré selon cette variable (énumération, sélection unique). Valeurs : procédés de reliure issus de printing/completions/binding.",
+    "fi": "Konfiguroitava akseli: Sidonta. Painotuote konfiguroidaan tämän muuttujan mukaan (luettelo, yksi valinta). Arvot: sidontamenetelmät kohteesta printing/completions/binding.",
+    "is": "Stillanlegur ás: Bókband. Prentgripur er stilltur eftir þessari breytu (upptalning, eitt val). Gildi: bókbandsaðferðir úr printing/completions/binding."
   },
   "question": {
     "en": "How is it bound?",
@@ -76,6 +91,6 @@
   "inScheme": "https://ptpge.org/v1/scheme",
   "broader": "https://ptpge.org/v1/variables/finishing",
   "created": "2026-05-30T00:00:00Z",
-  "modified": "2026-10-06T19:16:59Z",
+  "modified": "2026-12-07T10:18:59Z",
   "license": "https://creativecommons.org/licenses/by/4.0/"
 }

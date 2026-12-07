@@ -17,7 +17,10 @@
     "nl": "Kwaliteitsborging",
     "pl": "Zapewnienie jakości",
     "pt": "Garantia de qualidade",
-    "hi": "गुणवत्ता आश्वासन"
+    "hi": "गुणवत्ता आश्वासन",
+    "fr": "Assurance qualité",
+    "fi": "Laadunvarmistus",
+    "is": "Gæðatrygging"
   },
   "inScheme": "https://ptpge.org/v1/scheme",
   "group": "management",
@@ -29,7 +32,7 @@
     "https://ptpge.org/v1/printing/management/quality-assurance/proofing"
   ],
   "created": "2026-05-18T12:24:03Z",
-  "modified": "2026-09-23T06:54:01Z",
+  "modified": "2026-12-07T10:18:59Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "definition": {
     "en": "Processes and tools that verify a print job meets specifications and is suitable for production — applied before printing (preflight, proofing) and during/after (color management, calibration).",
@@ -43,7 +46,10 @@
     "nl": "Processen en tools die verifiëren dat een drukopdracht aan de specificaties voldoet en productieklaar is — toegepast vóór het drukken (preflight, proeven) en tijdens/erna (kleurbeheer, kalibratie).",
     "pl": "Procesy i narzędzia weryfikujące, czy zlecenie drukarskie spełnia specyfikację i nadaje się do produkcji — stosowane przed drukiem (preflight, proofing) oraz w trakcie/po nim (zarządzanie barwą, kalibracja).",
     "pt": "Processos e ferramentas que verificam se um trabalho de impressão atende às especificações e é adequado para produção — aplicados antes da impressão (preflight, provas) e durante/depois (gerenciamento de cor, calibração).",
-    "hi": "प्रक्रियाएँ और औज़ार जो सत्यापित करते हैं कि प्रिंट जॉब विनिर्देशों को पूरा करता है और उत्पादन के लिए उपयुक्त है — मुद्रण से पहले (प्रीफ़्लाइट, प्रूफ़िंग) और दौरान/बाद (रंग प्रबंधन, अंशांकन) लागू।"
+    "hi": "प्रक्रियाएँ और औज़ार जो सत्यापित करते हैं कि प्रिंट जॉब विनिर्देशों को पूरा करता है और उत्पादन के लिए उपयुक्त है — मुद्रण से पहले (प्रीफ़्लाइट, प्रूफ़िंग) और दौरान/बाद (रंग प्रबंधन, अंशांकन) लागू।",
+    "fr": "Processus et outils qui vérifient qu'un travail d'impression respecte les spécifications et convient à la production — appliqués avant l'impression (contrôle en amont, épreuvage) et pendant/après (gestion des couleurs, calibrage).",
+    "fi": "Prosessit ja työkalut, joilla varmistetaan, että painotyö täyttää määritykset ja soveltuu tuotantoon — käytetään ennen painamista (preflight, vedostus) sekä sen aikana ja jälkeen (värinhallinta, kalibrointi).",
+    "is": "Ferli og tól sem sannreyna að prentverk uppfylli forskriftir og henti til framleiðslu — beitt fyrir prentun (preflight, prófarkagerð) og meðan á henni stendur eða eftir hana (litastýring, kvörðun)."
   },
   "scopeNote": {
     "en": "Includes preflight file checking (Enfocus PitStop, Callas PDF Toolbox, Esko Automation Engine), proofing (prepress soft proofs, hard proofs, post-press proofreading), color management (ICC profiles, calibration), and color matching systems. Each step catches errors at successively later stages — preflight finds file problems before plates are made; proofing catches color/layout issues before printing; calibration ensures the press matches the specification.",
@@ -53,11 +59,27 @@
     "es": "Incluye verificación preflight de archivos (Enfocus PitStop, Callas PDF Toolbox, Esko Automation Engine), pruebas (pruebas blandas pre-prensa, pruebas duras, corrección post-prensa), gestión de color (perfiles ICC, calibración) y control de impresión.",
     "zh-Hans": "包括飞检文件检查（Enfocus PitStop、Callas PDF Toolbox、EskoAutomation Engine）、校样（印前软校样、硬校样、印后校对）、色彩管理（ICC配置文件、校准）和印刷控制。",
     "pt": "Inclui verificação de arquivos em preflight (Enfocus PitStop, Callas PDF Toolbox, Esko Automation Engine), provas (provas de tela de pré-impressão, provas físicas, revisão pós-impressão), gerenciamento de cor (perfis ICC, calibração) e sistemas de correspondência de cor. Cada etapa captura erros em estágios sucessivamente posteriores — o preflight encontra problemas de arquivo antes das chapas; as provas capturam problemas de cor/layout antes da impressão; a calibração garante que a máquina corresponda à especificação.",
-    "hi": "प्रीफ़्लाइट फ़ाइल जाँच (Enfocus PitStop, Callas PDF Toolbox, Esko Automation Engine), प्रूफ़िंग (प्रीप्रेस सॉफ़्ट प्रूफ़, हार्ड प्रूफ़, पोस्ट-प्रेस प्रूफ़रीडिंग), रंग प्रबंधन (ICC प्रोफ़ाइल, अंशांकन) और रंग मिलान प्रणालियाँ शामिल। हर चरण क्रमशः बाद के स्तर पर त्रुटियाँ पकड़ता है — प्रीफ़्लाइट प्लेट बनने से पहले फ़ाइल समस्याएँ; प्रूफ़िंग मुद्रण से पहले रंग/लेआउट समस्याएँ; अंशांकन सुनिश्चित करता है कि प्रेस विनिर्देश से मेल खाए।"
+    "hi": "प्रीफ़्लाइट फ़ाइल जाँच (Enfocus PitStop, Callas PDF Toolbox, Esko Automation Engine), प्रूफ़िंग (प्रीप्रेस सॉफ़्ट प्रूफ़, हार्ड प्रूफ़, पोस्ट-प्रेस प्रूफ़रीडिंग), रंग प्रबंधन (ICC प्रोफ़ाइल, अंशांकन) और रंग मिलान प्रणालियाँ शामिल। हर चरण क्रमशः बाद के स्तर पर त्रुटियाँ पकड़ता है — प्रीफ़्लाइट प्लेट बनने से पहले फ़ाइल समस्याएँ; प्रूफ़िंग मुद्रण से पहले रंग/लेआउट समस्याएँ; अंशांकन सुनिश्चित करता है कि प्रेस विनिर्देश से मेल खाए।",
+    "fr": "Comprend le contrôle en amont des fichiers (Enfocus PitStop, Callas PDF Toolbox, Esko Automation Engine), l'épreuvage (épreuves écran prépresse, épreuves papier, relecture post-presse), la gestion des couleurs (profils ICC, calibrage) et les systèmes de correspondance des couleurs. Chaque étape détecte les erreurs à des stades de plus en plus tardifs — le contrôle en amont repère les problèmes de fichier avant la fabrication des plaques ; l'épreuvage détecte les problèmes de couleur et de mise en page avant l'impression ; le calibrage garantit que la presse correspond à la spécification.",
+    "fi": "Sisältää tiedostojen preflight-tarkastuksen (Enfocus PitStop, Callas PDF Toolbox, Esko Automation Engine), vedostuksen (prepress-vaiheen näyttövedokset, paperivedokset, painamisen jälkeinen oikoluku), värinhallinnan (ICC-profiilit, kalibrointi) ja värinmääritysjärjestelmät. Kukin vaihe havaitsee virheet yhä myöhemmässä vaiheessa — preflight löytää tiedosto-ongelmat ennen painolevyjen valmistusta; vedostus havaitsee väri- ja taitto-ongelmat ennen painamista; kalibrointi varmistaa, että painokone vastaa määritystä.",
+    "is": "Nær yfir preflight-skoðun skráa (Enfocus PitStop, Callas PDF Toolbox, Esko Automation Engine), prófarkagerð (skjáprófarkir í forvinnslu, prentaðar prófarkir, prófarkalestur eftir prentun), litastýringu (ICC-prófílar, kvörðun) og litasamsvörunarkerfi. Hvert skref grípur villur á sífellt síðari stigum — preflight finnur vandamál í skrám áður en prentplötur eru gerðar; prófarkagerð grípur lita- og umbrotsvillur fyrir prentun; kvörðun tryggir að prentvélin samræmist forskriftinni."
   },
   "creator": "https://ptpge.org/contributors/ptpge",
   "contributor": [
     "https://ptpge.org/contributors/patrik-knutsson"
   ],
-  "notation": "P:MG-QAS"
+  "notation": "P:MG-QAS",
+  "altLabels": {
+    "fr": [
+      "Contrôle qualité",
+      "AQ"
+    ],
+    "fi": [
+      "Laadunvalvonta"
+    ],
+    "is": [
+      "Gæðaeftirlit",
+      "Gæðastjórnun"
+    ]
+  }
 }

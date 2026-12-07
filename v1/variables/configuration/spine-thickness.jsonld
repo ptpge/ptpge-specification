@@ -19,7 +19,10 @@
     "nl": "Rugdikte",
     "pl": "Grubość grzbietu",
     "pt": "Espessura da lombada",
-    "hi": "स्पाइन की मोटाई"
+    "hi": "स्पाइन की मोटाई",
+    "fr": "Épaisseur du dos",
+    "fi": "Selän paksuus",
+    "is": "Kjalþykkt"
   },
   "definition": {
     "en": "The finished thickness of a bound product's spine (case depth), in millimetres — the third dimension Format does not carry. Numeric axis with a per-template range; canonical unit mm. Buyer-visible for hardcovers and thick paperbacks; producers derive it from page count, paper caliper and binding, but the ordered value is what the identity binds.",
@@ -33,7 +36,10 @@
     "nl": "De afgewerkte dikte van de rug van een gebonden product (banddiepte), in millimeter — de derde dimensie die Format niet draagt. Numerieke as met een bereik per sjabloon; canonieke eenheid mm. Zichtbaar voor de koper bij hardcovers en dikke paperbacks; de producent leidt hem af uit paginatal, papierdikte en bindwijze, maar de bestelde waarde is wat de identiteit bindt.",
     "pl": "Gotowa grubość grzbietu produktu oprawionego (głębokość okładki) w milimetrach — trzeci wymiar, którego Format nie niesie. Oś numeryczna z zakresem per szablon; jednostka kanoniczna mm. Widoczna dla nabywcy przy oprawie twardej i grubych oprawach miękkich; producenci wyprowadzają ją z liczby stron, grubości papieru i oprawy, lecz to zamówiona wartość jest wiązana przez tożsamość.",
     "pt": "A espessura final da lombada de um produto encadernado (profundidade da capa), em milímetros — a terceira dimensão que o Formato não carrega. Eixo numérico com faixa por modelo; unidade canônica mm. Visível ao comprador em capas duras e brochuras grossas; os produtores derivam-na do número de páginas, do calibre do papel e da encadernação, mas o valor pedido é o que a identidade vincula.",
-    "hi": "बँधे उत्पाद की स्पाइन (रीढ़) की तैयार मोटाई (केस की गहराई), मिलीमीटर में — वह तीसरा आयाम जो फ़ॉर्मेट नहीं रखता। हर टेम्पलेट की अपनी सीमा वाला संख्यात्मक अक्ष; मानक इकाई मिमी। हार्डकवर और मोटी पेपरबैक में खरीदार को दिखता है; उत्पादक इसे पृष्ठ संख्या, काग़ज़ की मोटाई और बाइंडिंग से निकालते हैं, पर ऑर्डर किया गया मान ही पहचान में बँधता है।"
+    "hi": "बँधे उत्पाद की स्पाइन (रीढ़) की तैयार मोटाई (केस की गहराई), मिलीमीटर में — वह तीसरा आयाम जो फ़ॉर्मेट नहीं रखता। हर टेम्पलेट की अपनी सीमा वाला संख्यात्मक अक्ष; मानक इकाई मिमी। हार्डकवर और मोटी पेपरबैक में खरीदार को दिखता है; उत्पादक इसे पृष्ठ संख्या, काग़ज़ की मोटाई और बाइंडिंग से निकालते हैं, पर ऑर्डर किया गया मान ही पहचान में बँधता है।",
+    "fr": "Épaisseur finie du dos d'un produit relié (profondeur de la couverture rigide), en millimètres — la troisième dimension que Format ne porte pas. Axe numérique avec une plage par gabarit ; unité canonique mm. Visible pour l'acheteur pour les livres à couverture rigide et les brochés épais ; les producteurs la déduisent du nombre de pages, de l'épaisseur du papier et de la reliure, mais c'est la valeur commandée que l'identité lie.",
+    "fi": "Sidotun tuotteen selän valmis paksuus (kovien kansien syvyys) millimetreinä — kolmas ulottuvuus, jota Formaatti ei kanna. Numeerinen akseli, jolla on mallipohjakohtainen vaihteluväli; kanoninen yksikkö mm. Ostajalle näkyvä kovakantisissa ja paksuissa pehmeäkantisissa kirjoissa; valmistajat johtavat sen sivumäärästä, paperin paksuudesta ja sidonnasta, mutta identiteetti sitoo tilatun arvon.",
+    "is": "Fullunnin þykkt kjalar á bundinni vöru (dýpt spjaldanna), í millimetrum — þriðja víddin sem Stærð ber ekki. Tölulegur ás með bili fyrir hvert sniðmát; stöðluð eining mm. Sýnilegt kaupanda fyrir harðspjaldabækur og þykkar kiljur; framleiðendur leiða hana af blaðsíðufjölda, pappírsþykkt og bókbandi, en það er pantaða gildið sem auðkennið bindur."
   },
   "question": {
     "en": "How thick is the spine?",
@@ -58,7 +64,7 @@
   "inScheme": "https://ptpge.org/v1/scheme",
   "broader": "https://ptpge.org/v1/variables/configuration",
   "created": "2026-09-03T00:00:00Z",
-  "modified": "2026-10-06T19:16:59Z",
+  "modified": "2026-12-07T10:18:59Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "semanticSource": [
     {
@@ -79,6 +85,16 @@
   "altLabels": {
     "pl": [
       "szerokość grzbietu"
+    ],
+    "fr": [
+      "Largeur du dos"
+    ],
+    "fi": [
+      "Selän leveys",
+      "Selkämän paksuus"
+    ],
+    "is": [
+      "Kjalbreidd"
     ]
   }
 }

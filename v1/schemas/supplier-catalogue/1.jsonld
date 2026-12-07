@@ -8,7 +8,10 @@
   "level": "element",
   "label": {
     "en": "Supplier catalogue",
-    "nb": "Produsentkatalog"
+    "nb": "Produsentkatalog",
+    "fr": "Catalogue fabricant",
+    "fi": "Valmistajan tuoteluettelo",
+    "is": "Vörulisti framleiðanda"
   },
   "inScheme": "https://ptpge.org/v1/scheme",
   "broader": "https://ptpge.org/v1/schemas",
@@ -19,10 +22,13 @@
   "jsonSchema": "https://ptpge.org/v1/schemas/supplier-catalogue/1.schema.json",
   "definition": {
     "en": "A maker's own series, grades and models, each mapped to the generic terms it embodies (substrate, weight, technology). Written and kept current by the maker; carries the maker's identity (/v1/suppliers/…). The vocabulary stays free of company names because this document exists.",
-    "nb": "Produsentens egne serier, kvaliteter og modeller, hver knyttet til de generiske termene den representerer (substrat, vekt, teknologi). Skrives og holdes à jour av produsenten; bærer produsentens identitet (/v1/suppliers/…). Vokabularet holdes fritt for firmanavn fordi dette dokumentet finnes."
+    "nb": "Produsentens egne serier, kvaliteter og modeller, hver knyttet til de generiske termene den representerer (substrat, vekt, teknologi). Skrives og holdes à jour av produsenten; bærer produsentens identitet (/v1/suppliers/…). Vokabularet holdes fritt for firmanavn fordi dette dokumentet finnes.",
+    "fr": "Les séries, qualités et modèles propres à un fabricant, chacun rattaché aux termes génériques qu'il incarne (support, grammage, technologie). Rédigé et tenu à jour par le fabricant ; porte l'identité du fabricant (/v1/suppliers/…). Le vocabulaire reste exempt de noms d'entreprises parce que ce document existe.",
+    "fi": "Valmistajan omat sarjat, laadut ja mallit, kukin liitettynä niihin yleisiin termeihin, joita se edustaa (painoalusta, neliöpaino, tekniikka). Valmistajan kirjoittama ja ajan tasalla pitämä; kantaa valmistajan identiteetin (/v1/suppliers/…). Sanasto pysyy vapaana yritysnimistä, koska tämä asiakirja on olemassa.",
+    "is": "Eigin línur, gæðaflokkar og gerðir framleiðanda, hver um sig tengd þeim almennu hugtökum sem hún felur í sér (undirlag, þyngd, tækni). Ritaður og haldið við af framleiðandanum; ber auðkenni framleiðandans (/v1/suppliers/…). Orðasafnið helst laust við fyrirtækjaheiti vegna þess að þetta skjal er til."
   },
   "created": "2026-10-06T19:16:59Z",
-  "modified": "2026-10-10T21:40:00Z",
+  "modified": "2026-12-07T10:18:59Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "location": "https://<domain>/.well-known/ptpge/catalogue.json",
   "carries": [
@@ -33,5 +39,20 @@
   "note": {
     "en": "Published by the maker on its own domain at the known path (SD-0101). The register at ptpge.org points at the domain and validates the document; it never stores a copy. JSON Schema published 2026-10-10 (draft 2020-12): a flat list of items with stable ids and parent links — series, grades, shades, models — each with the vocabulary class it embodies and, per variable, the terms the maker states; product names live only here; a vendor declaration refers to an item as {supplier, item}. Reference validator: tools/validate_declaration.py.",
     "nb": "Publiseres av produsenten på eget domene på den kjente stien (SD-0101). Registeret på ptpge.org peker på domenet og validerer dokumentet; det lagrer aldri en kopi. JSON Schema publisert 2026-10-10 (draft 2020-12): en flat liste av oppføringer med stabile id-er og foreldrelenker — serier, kvaliteter, nyanser, modeller — hver med vokabularklassen den representerer og, per variabel, termene produsenten oppgir; produktnavn finnes bare her; en leverandørdeklarasjon viser til en oppføring som {supplier, item}."
+  },
+  "altLabels": {
+    "en": [
+      "Supplier catalog"
+    ],
+    "fr": [
+      "Catalogue fournisseur"
+    ],
+    "fi": [
+      "Valmistajaluettelo",
+      "Toimittajaluettelo"
+    ],
+    "is": [
+      "Framleiðandalisti"
+    ]
   }
 }

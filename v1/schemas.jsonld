@@ -12,16 +12,22 @@
     "de": "Schemata",
     "sv": "Scheman",
     "da": "Skemaer",
-    "nl": "Schema's"
+    "nl": "Schema's",
+    "fr": "Schémas",
+    "fi": "Skeemat",
+    "is": "Skemu"
   },
   "definition": {
     "en": "The six document forms the vocabulary is used in, and the one block they share. The documents: vendor declaration, supplier catalogue and organization (what a company or a network is and offers, published on its own domain), request and quote (one deal between a buyer and a printer), UCP manifest (how a storefront declares the identity capability to checkout agents). The shared block: product description — the configuration and its fingerprint, written the same way in a request, in a quote and on a checkout line. Each has a schema with a permanent URI and a version; a document carries its owner, the schema carries none. Status: draft. All have published JSON Schemas (five documents 2026-10-10, product description 2026-11-22, organization 2026-11-23), with a reference validator that checks shape, identity or fingerprint, and every term URI against the vocabulary. The rule every schema sets: what a document says about products and options, it says with term URIs, not labels. Proposed 2026-12-03 and under review: order and order status, which carry the deal from a quote, or from a published price, to the printer and back.",
-    "nb": "De seks dokumentformene vokabularet brukes i, og den ene blokken de deler. Dokumentene: leverandørdeklarasjon, produsentkatalog og organisasjon (hva en virksomhet eller et nettverk er og tilbyr, publisert på eget domene), forespørsel og tilbud (én handel mellom kjøper og trykkeri), UCP-manifest (hvordan en nettbutikk deklarerer identitetskapabiliteten overfor kasseagenter). Den delte blokken: produktbeskrivelse — konfigurasjonen og fingeravtrykket, skrevet på samme måte i en forespørsel, i et tilbud og på en kasselinje. Hvert har et skjema med permanent URI og versjon; et dokument bærer sin eier, skjemaet bærer ingen. Status: utkast. Alle har publisert JSON Schema (fem dokumenter 2026-10-10, produktbeskrivelse 2026-11-22, organisasjon 2026-11-23), med en referansevalidator som sjekker form, identitet eller fingeravtrykk, og hver term-URI mot vokabularet. Regelen hvert skjema setter: det et dokument sier om produkter og valg, sier det med term-URI-er, ikke etiketter. Foreslått 2026-12-03 og til gjennomgang: ordre og ordrestatus, som bærer handelen fra et tilbud, eller fra en publisert pris, til trykkeriet og tilbake."
+    "nb": "De seks dokumentformene vokabularet brukes i, og den ene blokken de deler. Dokumentene: leverandørdeklarasjon, produsentkatalog og organisasjon (hva en virksomhet eller et nettverk er og tilbyr, publisert på eget domene), forespørsel og tilbud (én handel mellom kjøper og trykkeri), UCP-manifest (hvordan en nettbutikk deklarerer identitetskapabiliteten overfor kasseagenter). Den delte blokken: produktbeskrivelse — konfigurasjonen og fingeravtrykket, skrevet på samme måte i en forespørsel, i et tilbud og på en kasselinje. Hvert har et skjema med permanent URI og versjon; et dokument bærer sin eier, skjemaet bærer ingen. Status: utkast. Alle har publisert JSON Schema (fem dokumenter 2026-10-10, produktbeskrivelse 2026-11-22, organisasjon 2026-11-23), med en referansevalidator som sjekker form, identitet eller fingeravtrykk, og hver term-URI mot vokabularet. Regelen hvert skjema setter: det et dokument sier om produkter og valg, sier det med term-URI-er, ikke etiketter. Foreslått 2026-12-03 og til gjennomgang: ordre og ordrestatus, som bærer handelen fra et tilbud, eller fra en publisert pris, til trykkeriet og tilbake.",
+    "fr": "Les six formes de document dans lesquelles le vocabulaire est utilisé, et le bloc qu'elles partagent. Les documents : déclaration de vendeur, catalogue fabricant et organisation (ce qu'une entreprise ou un réseau est et propose, publié sur son propre domaine), demande et devis (une transaction entre un acheteur et un imprimeur), manifeste UCP (la manière dont une boutique en ligne déclare la capacité d'identité aux agents de paiement). Le bloc partagé : description de produit — la configuration et son empreinte, écrites de la même manière dans une demande, dans un devis et sur une ligne de panier. Chacun a un schéma doté d'un URI permanent et d'une version ; un document porte son propriétaire, le schéma n'en porte aucun. Statut : projet. Tous ont des JSON Schemas publiés (cinq documents le 2026-10-10, description de produit le 2026-11-22, organisation le 2026-11-23), avec un validateur de référence qui vérifie la forme, l'identité ou l'empreinte, et chaque URI de terme par rapport au vocabulaire. La règle que pose chaque schéma : ce qu'un document dit des produits et des options, il le dit avec des URI de termes, non avec des libellés. Proposés le 2026-12-03 et en cours d'examen : commande et statut de commande, qui portent la transaction depuis un devis, ou depuis un prix publié, jusqu'à l'imprimeur et retour.",
+    "fi": "Kuusi asiakirjamuotoa, joissa sanastoa käytetään, ja niiden yhteinen lohko. Asiakirjat: toimittajailmoitus, valmistajan tuoteluettelo ja organisaatio (mitä yritys tai verkosto on ja tarjoaa, julkaistuna sen omassa verkkotunnuksessa), pyyntö ja tarjous (yksi kauppa ostajan ja painotalon välillä), UCP-manifesti (miten verkkokauppa ilmoittaa identiteettikyvykkyyden kassa-agenteille). Yhteinen lohko: tuotekuvaus — konfiguraatio ja sen sormenjälki, kirjoitettuna samalla tavalla pyynnössä, tarjouksessa ja kassan tuoterivillä. Kullakin on skeema, jolla on pysyvä URI ja versio; asiakirja kantaa omistajaansa, skeema ei kanna ketään. Tila: luonnos. Kaikilla on julkaistut JSON Schemat (viisi asiakirjaa 2026-10-10, tuotekuvaus 2026-11-22, organisaatio 2026-11-23) sekä viitevalidaattori, joka tarkistaa muodon, identiteetin tai sormenjäljen ja jokaisen termi-URI:n sanastoa vasten. Sääntö, jonka jokainen skeema asettaa: sen, mitä asiakirja sanoo tuotteista ja vaihtoehdoista, se sanoo termi-URI:lla, ei nimikkeillä. Ehdotettu 2026-12-03 ja arvioitavana: tilaus ja tilauksen tila, jotka vievät kaupan tarjouksesta tai julkaistusta hinnasta painotalolle ja takaisin.",
+    "is": "Skjalaformin sex sem orðasafnið er notað í og blokkin sem þau deila. Skjölin: yfirlýsing söluaðila, vörulisti framleiðanda og samtök (hvað fyrirtæki eða net er og býður, birt á eigin léni), beiðni og tilboð (ein viðskipti milli kaupanda og prentsmiðju), UCP-manifest (hvernig vefverslun lýsir auðkennisgetunni fyrir greiðsluferlis-agentum). Sameiginlega blokkin: vörulýsing — uppsetningin og fingrafar hennar, rituð á sama hátt í beiðni, í tilboði og í körfulínu. Hvert þeirra hefur skema með varanlegu URI og útgáfu; skjal ber eiganda sinn, skemað ber engan. Staða: drög. Öll hafa birt JSON Schema (fimm skjöl 2026-10-10, vörulýsing 2026-11-22, samtök 2026-11-23), ásamt viðmiðunarprófara sem kannar lögun, auðkenni eða fingrafar og hvert hugtaks-URI gagnvart orðasafninu. Reglan sem hvert skema setur: það sem skjal segir um vörur og valkosti segir það með hugtaks-URI, ekki heitum. Lagt til 2026-12-03 og í rýni: pöntun og staða pöntunar, sem flytja viðskiptin frá tilboði, eða frá birtu verði, til prentsmiðjunnar og til baka."
   },
   "inScheme": "https://ptpge.org/v1/scheme",
   "topConceptOf": "https://ptpge.org/v1/scheme",
   "created": "2026-10-06T19:16:59Z",
-  "modified": "2026-12-03T10:30:00Z",
+  "modified": "2026-12-07T10:18:59Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "narrower": [
     "https://ptpge.org/v1/schemas/vendor-declaration/1",
@@ -33,5 +39,16 @@
     "https://ptpge.org/v1/schemas/order-status/1",
     "https://ptpge.org/v1/schemas/ucp-manifest/1",
     "https://ptpge.org/v1/schemas/product-description/1"
-  ]
+  ],
+  "altLabels": {
+    "fr": [
+      "Schémas de documents"
+    ],
+    "fi": [
+      "Asiakirjaskeemat"
+    ],
+    "is": [
+      "Skjalaskemu"
+    ]
+  }
 }

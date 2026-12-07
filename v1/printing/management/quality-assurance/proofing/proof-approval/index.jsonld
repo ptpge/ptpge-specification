@@ -17,14 +17,17 @@
     "nl": "Proefgoedkeuring",
     "pl": "Akceptacja proofa",
     "pt": "Aprovação de prova",
-    "hi": "प्रूफ़ अनुमोदन"
+    "hi": "प्रूफ़ अनुमोदन",
+    "fr": "Validation de l'épreuve",
+    "fi": "Vedoksen hyväksyntä",
+    "is": "Samþykkt prófarkar"
   },
   "inScheme": "https://ptpge.org/v1/scheme",
   "group": "management",
   "notation": "P:MG-QAS-PROF-APPR",
   "broader": "https://ptpge.org/v1/printing/management/quality-assurance/proofing",
   "created": "2026-07-18T00:00:00Z",
-  "modified": "2026-09-23T06:54:01Z",
+  "modified": "2026-12-07T10:18:59Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "definition": {
     "en": "The customer-facing approval step of proofing: the formal release of a submitted proof to production, or the request for another correction cycle. Named as a concept so commerce protocols and workflow systems can reference the step and its states with stable URIs.",
@@ -38,7 +41,10 @@
     "nl": "De klantgerichte goedkeuringsstap van het proeven: de formele vrijgave van een ingediende proef naar productie, of het verzoek om nog een correctieronde. Als concept benoemd zodat handelsprotocollen en agenten naar de toestanden kunnen verwijzen.",
     "pl": "Etap proofingu skierowany do klienta: formalne zwolnienie przedłożonego proofa do produkcji lub prośba o kolejny cykl korekt. Nazwany jako pojęcie, aby protokoły handlowe i systemy workflow mogły odwoływać się do tego etapu i jego stanów stabilnymi URI.",
     "pt": "A etapa de aprovação voltada ao cliente nas provas: a liberação formal de uma prova enviada para produção, ou o pedido de mais um ciclo de correção. Nomeada como conceito para que protocolos de comércio e sistemas de fluxo de trabalho possam referenciar a etapa e seus estados com URIs estáveis.",
-    "hi": "प्रूफ़िंग का ग्राहक-सम्मुख अनुमोदन चरण: प्रस्तुत प्रूफ़ को उत्पादन के लिए औपचारिक रूप से जारी करना, या एक और सुधार चक्र का अनुरोध। अवधारणा के रूप में नामित ताकि वाणिज्य प्रोटोकॉल और वर्कफ़्लो सिस्टम इस चरण और इसकी अवस्थाओं को स्थिर URI से संदर्भित कर सकें।"
+    "hi": "प्रूफ़िंग का ग्राहक-सम्मुख अनुमोदन चरण: प्रस्तुत प्रूफ़ को उत्पादन के लिए औपचारिक रूप से जारी करना, या एक और सुधार चक्र का अनुरोध। अवधारणा के रूप में नामित ताकि वाणिज्य प्रोटोकॉल और वर्कफ़्लो सिस्टम इस चरण और इसकी अवस्थाओं को स्थिर URI से संदर्भित कर सकें।",
+    "fr": "Étape de validation de l'épreuvage côté client : la libération formelle d'une épreuve soumise pour la production, ou la demande d'un nouveau cycle de corrections. Nommée comme concept afin que les protocoles de commerce et les systèmes de flux puissent référencer l'étape et ses états par des URI stables.",
+    "fi": "Vedostuksen asiakkaalle näkyvä hyväksyntävaihe: toimitetun vedoksen muodollinen vapautus tuotantoon tai uuden korjauskierroksen pyytäminen. Nimetty käsitteeksi, jotta kaupankäyntiprotokollat ja työnkulkujärjestelmät voivat viitata vaiheeseen ja sen tiloihin pysyvillä URI-tunnisteilla.",
+    "is": "Samþykktarskref prófarkagerðar sem snýr að viðskiptavininum: formleg losun innsendrar prófarkar til framleiðslu eða beiðni um aðra leiðréttingarumferð. Nefnt sem hugtak svo að viðskiptasamskiptareglur og verkflæðiskerfi geti vísað í skrefið og stöður þess með stöðugum URI-auðkennum."
   },
   "creator": "https://ptpge.org/contributors/ptpge",
   "contributor": [
@@ -66,5 +72,20 @@
       "match": "exact",
       "via": "crosswalk row 14"
     }
-  ]
+  ],
+  "altLabels": {
+    "fr": [
+      "bon à tirer",
+      "BAT",
+      "approbation de l'épreuve"
+    ],
+    "fi": [
+      "painolupa",
+      "vedoshyväksyntä"
+    ],
+    "is": [
+      "prentleyfi",
+      "prófarkasamþykki"
+    ]
+  }
 }

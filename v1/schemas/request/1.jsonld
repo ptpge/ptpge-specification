@@ -8,7 +8,10 @@
   "level": "element",
   "label": {
     "en": "Request",
-    "nb": "Forespørsel"
+    "nb": "Forespørsel",
+    "fr": "Demande",
+    "fi": "Pyyntö",
+    "is": "Beiðni"
   },
   "inScheme": "https://ptpge.org/v1/scheme",
   "broader": "https://ptpge.org/v1/schemas",
@@ -19,13 +22,29 @@
   "jsonSchema": "https://ptpge.org/v1/schemas/request/1.schema.json",
   "definition": {
     "en": "A buyer's or agent's ask: one validated configuration (bindings on vocabulary URIs, resolving to a ptpge-cfs/1 fingerprint) plus quantity and delivery terms, addressed to one or many vendors. The document a receiving system acts on without a human in between.",
-    "nb": "A buyer's or agent's ask: one validated configuration (bindings on vocabulary URIs, resolving to a ptpge-cfs/1 fingerprint) plus quantity and delivery terms, addressed to one or many vendors. The document a receiving system acts on without a human in between."
+    "nb": "A buyer's or agent's ask: one validated configuration (bindings on vocabulary URIs, resolving to a ptpge-cfs/1 fingerprint) plus quantity and delivery terms, addressed to one or many vendors. The document a receiving system acts on without a human in between.",
+    "fr": "La demande d'un acheteur ou d'un agent : une configuration validée (des liaisons sur des URI du vocabulaire, se résolvant en une empreinte ptpge-cfs/1) plus la quantité et les conditions de livraison, adressée à un ou plusieurs vendeurs. Le document sur lequel un système destinataire agit sans intervention humaine.",
+    "fi": "Ostajan tai agentin pyyntö: yksi validoitu konfiguraatio (sidonnat sanaston URI:hin, jotka ratkeavat ptpge-cfs/1-sormenjäljeksi) sekä määrä ja toimitusehdot, osoitettuna yhdelle tai usealle toimittajalle. Asiakirja, jonka perusteella vastaanottava järjestelmä toimii ilman ihmistä välissä.",
+    "is": "Ósk kaupanda eða agents: ein sannreynd uppsetning (bindingar við URI orðasafnsins sem leysast upp í ptpge-cfs/1-fingrafar) ásamt magni og afhendingarskilmálum, stíluð á einn eða fleiri söluaðila. Skjalið sem móttökukerfi bregst við án þess að manneskja komi þar á milli."
   },
   "created": "2026-10-06T19:16:59Z",
-  "modified": "2026-10-10T22:10:00Z",
+  "modified": "2026-12-07T10:18:59Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "note": {
     "en": "JSON Schema published 2026-10-10 (draft 2020-12): buyer, recipients (register identities), one configuration (product template + bindings on variable URIs → term URIs or numbers, surface-scoped where the variable is), the ptpge-cfs/1 fingerprint (spec, optionally offer), quantity and alternatives, delivery, artwork hash-first. Any recipient recomputes the fingerprint; a document whose identity and statement disagree is refused. Reference validator: tools/validate_declaration.py.",
     "nb": "JSON Schema publisert 2026-10-10 (draft 2020-12): kjøper, mottakere (registeridentiteter), én konfigurasjon (produktmal + bindinger på variabel-URI-er → term-URI-er eller tall, flatebundet der variabelen er det), ptpge-cfs/1-fingeravtrykket (spec, eventuelt offer), antall og alternativer, levering, trykkfil hash først. Mottakeren regner fingeravtrykket på nytt; et dokument der identitet og utsagn ikke stemmer, avvises."
+  },
+  "altLabels": {
+    "fr": [
+      "Demande de devis",
+      "Demande de prix"
+    ],
+    "fi": [
+      "Tarjouspyyntö"
+    ],
+    "is": [
+      "Verðfyrirspurn",
+      "Tilboðsbeiðni"
+    ]
   }
 }

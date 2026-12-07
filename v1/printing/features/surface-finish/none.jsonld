@@ -17,7 +17,10 @@
     "nl": "Geen (zonder oppervlakteafwerking)",
     "pl": "Brak (bez wykończenia powierzchni)",
     "pt": "Nenhum (sem acabamento de superfície)",
-    "hi": "कोई नहीं (बिना सतह फ़िनिश)"
+    "hi": "कोई नहीं (बिना सतह फ़िनिश)",
+    "fr": "Aucune (aucune finition de surface)",
+    "fi": "Ei mitään (ei pintakäsittelyä)",
+    "is": "Engin (engin yfirborðsáferð)"
   },
   "altLabels": {
     "en": [
@@ -83,6 +86,24 @@
       "बिना वार्निश",
       "अनलैमिनेटेड",
       "बिना कोटिंग"
+    ],
+    "fr": [
+      "Sans pelliculage",
+      "Sans vernis",
+      "Non pelliculé",
+      "Non verni"
+    ],
+    "fi": [
+      "Laminoimaton",
+      "Lakkaamaton",
+      "Ei laminointia",
+      "Ei lakkausta"
+    ],
+    "is": [
+      "Óplasthúðað",
+      "Ólakkað",
+      "Engin plasthúðun",
+      "Ekkert lakk"
     ]
   },
   "definition": {
@@ -97,13 +118,16 @@
     "nl": "Geen oppervlakteafwerking op het vlak: geen laminaat en geen lak. Een expliciete uitspraak — het bedrukte vlak blijft zoals substraat en inkt het achterlaten — anders dan de as open laten, waarbij de leverancier een afwerking mag voorstellen. Staat alleen: duldt geen andere afwerkingswaarde op hetzelfde vlak.",
     "pl": "Brak wykończenia powierzchni na tej stronie: ani laminowania, ani lakieru. Wyraźne oświadczenie — zadrukowana powierzchnia pozostaje taka, jaką zostawiają podłoże i farba — w odróżnieniu od pozostawienia osi nieokreślonej, co pozwala dostawcy zaproponować wykończenie. Wartość samodzielna: nie toleruje innej wartości wykończenia na tej samej stronie.",
     "pt": "Nenhum acabamento de superfície aplicado à face: nem laminação nem verniz. Uma declaração explícita — a superfície impressa fica como substrato e tinta a deixam — distinta de deixar o eixo sem especificar, o que permite ao fornecedor propor um acabamento. Vai sozinho: não tolera outro valor de acabamento na mesma face.",
-    "hi": "सतह पर कोई सतह फ़िनिश नहीं: न लैमिनेशन, न वार्निश। एक स्पष्ट कथन — छपी सतह वैसी ही रहती है जैसी सब्सट्रेट और स्याही छोड़ते हैं — अक्ष को अनिर्दिष्ट छोड़ने से अलग, जो विक्रेता को फ़िनिश सुझाने देता है। अकेला रहता है: उसी सतह पर कोई अन्य फ़िनिश मान सहन नहीं करता।"
+    "hi": "सतह पर कोई सतह फ़िनिश नहीं: न लैमिनेशन, न वार्निश। एक स्पष्ट कथन — छपी सतह वैसी ही रहती है जैसी सब्सट्रेट और स्याही छोड़ते हैं — अक्ष को अनिर्दिष्ट छोड़ने से अलग, जो विक्रेता को फ़िनिश सुझाने देता है। अकेला रहता है: उसी सतह पर कोई अन्य फ़िनिश मान सहन नहीं करता।",
+    "fr": "Aucune finition de surface appliquée sur la face : ni pelliculage ni vernis. Une déclaration explicite — la surface imprimée reste telle que le support et l'encre la laissent — distincte du fait de laisser l'axe non spécifié, ce qui permet au fournisseur de proposer une finition. Valeur exclusive : elle ne tolère aucune autre valeur de finition de surface sur la même face.",
+    "fi": "Pinnalle ei tehdä pintakäsittelyä: ei laminointia eikä lakkausta. Nimenomainen ilmoitus — painettu pinta jää sellaiseksi kuin painoalusta ja painoväri sen jättävät — joka eroaa akselin jättämisestä määrittelemättä, jolloin toimittaja voi ehdottaa pintakäsittelyä. Esiintyy yksin: samalla pinnalla ei sallita mitään muuta pintakäsittelyarvoa.",
+    "is": "Engin yfirborðsáferð sett á hliðina: hvorki plasthúðun né lakk. Skýr yfirlýsing — prentaði flöturinn helst eins og undirlagið og prentliturinn skilja við hann — aðgreind frá því að láta ásinn ótilgreindan, sem gerir söluaðila kleift að leggja til áferð. Stendur eitt og sér: það þolir ekkert annað yfirborðsáferðargildi á sömu hlið."
   },
   "inScheme": "https://ptpge.org/v1/scheme",
   "group": "features",
   "broader": "https://ptpge.org/v1/printing/features/surface-finish",
   "created": "2026-09-22T11:55:00Z",
-  "modified": "2026-10-07T18:30:00Z",
+  "modified": "2026-12-07T10:18:59Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "notation": "P:FT§NO-SURFACE-FINISH",
   "elementType": "value",

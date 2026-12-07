@@ -19,7 +19,10 @@
     "nl": "Kleurmodus",
     "pl": "Tryb koloru",
     "pt": "Modo de cor",
-    "hi": "कलर मोड"
+    "hi": "कलर मोड",
+    "fr": "Mode couleur",
+    "fi": "Väritila",
+    "is": "Litahamur"
   },
   "altLabels": {
     "en": [
@@ -46,6 +49,19 @@
       "प्रिंट कलर",
       "स्याही के रंग",
       "छपाई के रंग"
+    ],
+    "fr": [
+      "Couleurs d'impression",
+      "Chromie",
+      "Impression couleur"
+    ],
+    "fi": [
+      "Värillisyys",
+      "Painovärit"
+    ],
+    "is": [
+      "Litir",
+      "Prentlitir"
     ]
   },
   "definition": {
@@ -60,7 +76,10 @@
     "nl": "Configureerbare as: Kleurmodus. Een drukproduct wordt langs deze variabele geconfigureerd (enum, enkelvoudig). Toegestane waarden komen uit het gerefereerde waardedomein.",
     "pl": "Oś konfigurowalna: Tryb koloru. Powierzchnia jest konfigurowana jedną lub kilkoma warstwami barwnymi z przywołanej valueDomain, w kolejności druku — np. Biel + CMYK (podkład biały na ciemnych, przezroczystych lub niepapierowych podłożach), CMYK + kolor dodatkowy lub Czerń + Biel. Pojedyncza warstwa pozostaje typowym przypadkiem.",
     "pt": "Eixo configurável: Modo de Cor. Uma face é configurada com uma ou mais camadas de cor do valueDomain referenciado, em ordem de impressão — p. ex. Branco + CMYK (base branca sobre substratos escuros, transparentes ou não papel), CMYK + Cor especial, ou Preto + Branco. Uma única camada continua sendo o caso comum.",
-    "hi": "कॉन्फ़िगर करने योग्य अक्ष: कलर मोड। किसी सतह को संदर्भित valueDomain से एक या अधिक रंग परतों के साथ, छपाई के क्रम में, कॉन्फ़िगर किया जाता है — जैसे सफ़ेद + CMYK (गहरे, पारदर्शी या ग़ैर-काग़ज़ सब्सट्रेट पर सफ़ेद अंडरप्रिंट), CMYK + स्पॉट, या काला + सफ़ेद। एक ही परत अब भी सामान्य मामला है।"
+    "hi": "कॉन्फ़िगर करने योग्य अक्ष: कलर मोड। किसी सतह को संदर्भित valueDomain से एक या अधिक रंग परतों के साथ, छपाई के क्रम में, कॉन्फ़िगर किया जाता है — जैसे सफ़ेद + CMYK (गहरे, पारदर्शी या ग़ैर-काग़ज़ सब्सट्रेट पर सफ़ेद अंडरप्रिंट), CMYK + स्पॉट, या काला + सफ़ेद। एक ही परत अब भी सामान्य मामला है।",
+    "fr": "Axe configurable : Mode couleur. Une surface est configurée avec une ou plusieurs couches de couleur issues du valueDomain référencé, dans l'ordre d'impression — p. ex. Blanc + CMYK (blanc de soutien sur supports foncés, transparents ou non papier), CMYK + ton direct, ou Noir + Blanc. Une couche unique reste le cas courant.",
+    "fi": "Konfiguroitava akseli: Väritila. Pinta konfiguroidaan yhdellä tai useammalla viitatun valueDomainin värikerroksella painojärjestyksessä — esim. Valkoinen + CMYK (valkoinen pohjapainatus tummille, kirkkaille tai muille kuin paperimateriaaleille), CMYK + spottiväri tai Musta + Valkoinen. Yksi kerros on edelleen tavallisin tapaus.",
+    "is": "Stillanlegur ás: Litahamur. Yfirborð er stillt með einu eða fleiri litalögum úr tilvísuðu valueDomain, í prentröð — t.d. Hvítt + CMYK (hvít undirprentun á dökkt, glært eða annað undirlag en pappír), CMYK + sérlitur, eða Svart + Hvítt. Eitt lag er áfram algengasta tilvikið."
   },
   "question": {
     "en": "Printed in which colours?",
@@ -83,7 +102,7 @@
   "inScheme": "https://ptpge.org/v1/scheme",
   "broader": "https://ptpge.org/v1/variables/features",
   "created": "2026-05-30T00:00:00Z",
-  "modified": "2026-10-06T19:16:59Z",
+  "modified": "2026-12-07T10:18:59Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "exclusiveGroups": [
     {

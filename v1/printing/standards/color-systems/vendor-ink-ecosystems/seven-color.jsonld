@@ -17,7 +17,10 @@
     "nl": "Zevenkleurendruk met uitgebreid gamma",
     "pl": "Rozszerzony gamut siedmiokolorowy",
     "pt": "Gamut estendido de sete cores",
-    "hi": "सात-रंग विस्तारित गैमट"
+    "hi": "सात-रंग विस्तारित गैमट",
+    "fr": "Gamut étendu sept couleurs",
+    "fi": "Seitsemän värin laajennettu toistoala",
+    "is": "Sjö lita útvíkkað litasvið"
   },
   "definition": {
     "en": "Extended-gamut printing using seven inks (typically CMYK + Orange + Green + Violet, or similar variants). Captures up to 97% of Pantone solid colors using process inks only — eliminating the need for spot inks for most brand colors. Standardized in commercial digital and offset production by Esko and Heidelberg systems.",
@@ -31,7 +34,10 @@
     "nl": "Druk met uitgebreid gamma met zeven inkten (doorgaans CMYK + oranje + groen + violet of vergelijkbare varianten). Vangt tot 97% van de Pantone-steunkleuren met alleen procesinkten — en maakt steunkleuren voor de meeste merkkleuren overbodig. Gestandaardiseerd in commerciële digitale en offsetproductie door Esko- en Heidelberg-systemen.",
     "pl": "Druk o rozszerzonym gamucie z użyciem siedmiu farb (zwykle CMYK + pomarańcz + zieleń + fiolet lub podobne warianty). Oddaje do 97% pełnych kolorów Pantone wyłącznie farbami procesowymi — eliminując potrzebę farb dodatkowych dla większości kolorów firmowych. Ustandaryzowany w komercyjnej produkcji cyfrowej i offsetowej przez systemy Esko i Heidelberg.",
     "pt": "Impressão de gamut estendido usando sete tintas (normalmente CMYK + Laranja + Verde + Violeta, ou variantes similares). Captura até 97 % das cores sólidas Pantone usando apenas tintas de processo — eliminando a necessidade de tintas especiais para a maioria das cores de marca. Padronizada na produção digital e offset comercial pelos sistemas Esko e Heidelberg.",
-    "hi": "सात स्याही (आमतौर पर CMYK + नारंगी + हरा + बैंगनी, या समान वेरिएंट) से विस्तारित-गैमट मुद्रण। केवल प्रोसेस स्याही से 97% तक Pantone ठोस रंग समेटता है — अधिकांश ब्रांड रंगों के लिए स्पॉट स्याही की ज़रूरत ख़त्म। Esko और Heidelberg प्रणालियों द्वारा व्यावसायिक डिजिटल और ऑफसेट उत्पादन में मानकीकृत।"
+    "hi": "सात स्याही (आमतौर पर CMYK + नारंगी + हरा + बैंगनी, या समान वेरिएंट) से विस्तारित-गैमट मुद्रण। केवल प्रोसेस स्याही से 97% तक Pantone ठोस रंग समेटता है — अधिकांश ब्रांड रंगों के लिए स्पॉट स्याही की ज़रूरत ख़त्म। Esko और Heidelberg प्रणालियों द्वारा व्यावसायिक डिजिटल और ऑफसेट उत्पादन में मानकीकृत।",
+    "fr": "Impression à gamut étendu utilisant sept encres (généralement CMYK + orange + vert + violet, ou variantes similaires). Couvre jusqu'à 97 % des couleurs Pantone en aplat avec les seules encres de quadrichromie — ce qui supprime le besoin d'encres en ton direct pour la plupart des couleurs de marque. Standardisée en production numérique et offset commerciale par les systèmes Esko et Heidelberg.",
+    "fi": "Laajennetun toistoalan painatus seitsemällä painovärillä (tyypillisesti CMYK + oranssi + vihreä + violetti tai vastaavat muunnelmat). Kattaa jopa 97 % Pantonen spottiväreistä pelkillä prosessiväreillä — jolloin spottivärejä ei tarvita useimpiin brändiväreihin. Vakiintunut kaupallisessa digitaali- ja offsettuotannossa Eskon ja Heidelbergin järjestelmien myötä.",
+    "is": "Prentun með útvíkkuðu litasviði þar sem notaðir eru sjö prentlitir (yfirleitt CMYK + appelsínugulur + grænn + fjólublár, eða svipuð afbrigði). Nær allt að 97% af heilum Pantone-litum með vinnslulitum eingöngu — og gerir sérliti óþarfa fyrir flesta vörumerkjaliti. Staðlað í stafrænni prentun og offsetprentun með kerfum frá Esko og Heidelberg."
   },
   "inScheme": "https://ptpge.org/v1/scheme",
   "group": "standards",
@@ -50,7 +56,7 @@
     "colorModel": "subtractive"
   },
   "created": "2026-05-19T20:00:00Z",
-  "modified": "2026-12-06T16:30:00Z",
+  "modified": "2026-12-07T10:18:59Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "notation": "P:ST§SEVEN-COLOR-EXTENDED-GAMUT",
   "elementType": "reference",
@@ -68,6 +74,21 @@
     ],
     "hi": [
       "7-रंग",
+      "ECG"
+    ],
+    "fr": [
+      "Heptachromie",
+      "CMYK+OGV",
+      "ECG"
+    ],
+    "fi": [
+      "Seitsenväripainatus",
+      "CMYK+OGV",
+      "ECG"
+    ],
+    "is": [
+      "Sjölitaprentun",
+      "CMYK+OGV",
       "ECG"
     ]
   },

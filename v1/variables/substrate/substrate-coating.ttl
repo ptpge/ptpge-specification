@@ -6,9 +6,13 @@
 <https://ptpge.org/v1/variables/substrate/substrate-coating> a skos:Concept ;
     dcterms:created "2026-08-22T00:00:00+00:00"^^xsd:dateTime ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-10-06T19:16:59+00:00"^^xsd:dateTime ;
-    skos:altLabel "आर्ट पेपर या मैपलिथो"@hi,
+    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
+    skos:altLabel "Päällystetty/päällystämätön"@fi,
+        "Päällystys"@fi,
+        "Couché / non couché"@fr,
+        "आर्ट पेपर या मैपलिथो"@hi,
         "कोटेड / अनकोटेड"@hi,
+        "Húðað/óhúðað"@is,
         "couché / offset"@pt,
         "papel revestido ou não revestido"@pt ;
     skos:broader <https://ptpge.org/v1/variables/substrate> ;
@@ -16,7 +20,10 @@
         "Konfigurierbare Achse: Papierstrich (gestrichen/ungestrichen; Enum, Einfachauswahl). Optionale Präzisierung — Oberfläche und Farbton sind die käufernahen Achsen; der Strich ist die Präzisionsebene des Fachs. Ungebunden bedeutet unspezifiziert, nie eine Pflicht (SD-0069)."@de,
         "Configurable axis: Substrate Coating (coated / uncoated; enum, single selection). Optional refinement — surface and shade are the buyer-facing axes; coating is the trade's precision layer. Unbound means unspecified, never a requirement (SD-0069)."@en,
         "Eje configurable: Estucado (estucado/sin estucar; enum, selección única). Refinamiento opcional: superficie y tono son los ejes del comprador; el estucado es la capa de precisión del sector. Sin vincular significa sin especificar, nunca un requisito (SD-0069)."@es,
+        "Konfiguroitava akseli: Painomateriaalin päällystys (päällystetty / päällystämätön; luettelo, yksi valinta). Valinnainen tarkennus — pinta ja sävy ovat ostajalle näkyvät akselit; päällystys on alan tarkkuustaso. Sitomaton tarkoittaa määrittelemätöntä, ei koskaan vaatimusta (SD-0069)."@fi,
+        "Axe configurable : Couchage du support (couché / non couché ; énumération, sélection unique). Affinement facultatif — la surface et la teinte sont les axes destinés à l'acheteur ; le couchage est le niveau de précision du métier. Non lié signifie non spécifié, jamais une exigence (SD-0069)."@fr,
         "कॉन्फ़िगर करने योग्य अक्ष: सब्सट्रेट कोटिंग (कोटेड / अनकोटेड; enum, एकल चयन)। वैकल्पिक परिष्करण — सतह और रंगत खरीदार-उन्मुख अक्ष हैं; कोटिंग बिरादरी की सटीकता वाली परत है। अनबाउंड का अर्थ अनिर्दिष्ट, कभी आवश्यकता नहीं (SD-0069)।"@hi,
+        "Stillanlegur ás: Húðun undirlags (húðað / óhúðað; upptalning, eitt val). Valkvæð nánari tilgreining — yfirborð og litblær eru ásarnir sem snúa að kaupanda; húðun er nákvæmnisstig fagsins. Óbundið þýðir ótilgreint, aldrei krafa (SD-0069)."@is,
         "構成可能な軸：塗工（塗工紙／非塗工紙。列挙、単一選択）。任意の精密化 — 表面と色調が購入者向けの軸であり、塗工は業界の精密層。未束縛は未指定を意味し、必須ではない（SD-0069）。"@ja,
         "Konfigurerbar akse: Bestrykning (bestrøket/ubestrøket; enum, enkeltvalg). Valgfri presisjon — overflate og nyanse er kjøperens akser; bestrykning er fagets presisjonslag. Ubundet betyr uspesifisert, aldri et krav (SD-0069)."@nb,
         "Configureerbare as: Strijklaag (gestreken/ongestreken; enum, enkelvoudig). Optionele verfijning — oppervlak en tint zijn de kopersgerichte assen; de strijklaag is de precisielaag van het vak. Ongebonden betekent niet gespecificeerd, nooit een vereiste (SD-0069)."@nl,
@@ -30,7 +37,10 @@
         "Papierstrich"@de,
         "Substrate Coating"@en,
         "Estucado"@es,
+        "Painomateriaalin päällystys"@fi,
+        "Couchage du support"@fr,
         "सब्सट्रेट कोटिंग"@hi,
+        "Húðun undirlags"@is,
         "塗工"@ja,
         "Bestrykning"@nb,
         "Strijklaag"@nl,

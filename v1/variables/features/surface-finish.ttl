@@ -6,12 +6,18 @@
 <https://ptpge.org/v1/variables/features/surface-finish> a skos:Concept ;
     dcterms:created "2026-05-30T00:00:00+00:00"^^xsd:dateTime ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-06T17:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
     skos:altLabel "Coating & Lamination"@en,
         "Finish"@en,
+        "Laminointi ja lakkaus"@fi,
+        "Pinnoitus"@fi,
+        "Finition"@fr,
+        "Pelliculage et vernis"@fr,
         "फ़िनिश"@hi,
         "लैमिनेशन और कोटिंग"@hi,
         "सतह फ़िनिश"@hi,
+        "Plasthúðun og lökkun"@is,
+        "Áferð"@is,
         "Lakk og laminering"@nb,
         "Overflatebehandling"@nb,
         "lakier i laminowanie"@pl,
@@ -23,7 +29,10 @@
         "Konfigurierbare Achse: Oberflächenveredelung. Ein Druckprodukt wird entlang dieser Variablen konfiguriert (Enum, geordnete Mehrfachauswahl — bis zu zwei gestapelte Veredelungslagen je Oberfläche). Zulässige Werte stammen aus der referenzierten valueDomain."@de,
         "Configurable axis: Surface Finish. A printed product is configured along this variable (enum, multiple ordered selection — up to two stacked finish layers per surface). Allowed values are drawn from the referenced valueDomain."@en,
         "Eje configurable: Acabado superficial. Un producto impreso se configura a lo largo de esta variable (enum, selección múltiple ordenada — hasta dos capas de acabado apiladas por superficie). Los valores permitidos provienen del valueDomain referenciado."@es,
+        "Konfiguroitava akseli: Pintakäsittely. Painotuote konfiguroidaan tämän muuttujan mukaan (luettelo, järjestetty monivalinta — enintään kaksi päällekkäistä pintakäsittelykerrosta pintaa kohden). Sallitut arvot otetaan viitatusta valueDomainista."@fi,
+        "Axe configurable : Finition de surface. Un produit imprimé est configuré selon cette variable (énumération, sélection multiple ordonnée — jusqu'à deux couches de finition superposées par surface). Les valeurs autorisées proviennent du valueDomain référencé."@fr,
         "कॉन्फ़िगर करने योग्य अक्ष: सरफ़ेस फ़िनिश। मुद्रित उत्पाद इस वेरिएबल के साथ कॉन्फ़िगर होता है (enum, क्रमबद्ध बहु-चयन — प्रति सतह अधिकतम दो परतें)। अनुमत मान संदर्भित valueDomain से लिए जाते हैं।"@hi,
+        "Stillanlegur ás: Yfirborðsmeðhöndlun. Prentgripur er stilltur eftir þessari breytu (upptalning, raðað fjölval — allt að tvö lög yfirborðsmeðhöndlunar hvort ofan á öðru á hvert yfirborð). Leyfileg gildi eru sótt í tilvísað valueDomain."@is,
         "構成可能な軸：表面加工。印刷物はこの変数に沿って構成される（列挙型、順序付き複数選択 — 面ごとに最大2層まで重ねられる）。許容値は参照先の valueDomain から取得される。"@ja,
         "Konfigurerbar akse: Overflatefinish. Et trykkprodukt konfigureres langs denne variabelen (enum, flere ordnede valg — inntil to stablede finish-lag per surface). Verdier hentes fra value-domain."@nb,
         "Configureerbare as: Oppervlakteafwerking. Een drukproduct wordt langs deze variabele geconfigureerd (enum, geordende meerkeuze — tot twee gestapelde afwerkingslagen per vlak). Toegestane waarden komen uit het gerefereerde waardedomein."@nl,
@@ -37,7 +46,10 @@
         "Oberflächenveredelung"@de,
         "Surface Finish"@en,
         "Acabado superficial"@es,
+        "Pintakäsittely"@fi,
+        "Finition de surface"@fr,
         "सरफ़ेस फ़िनिश"@hi,
+        "Yfirborðsmeðhöndlun"@is,
         "表面加工"@ja,
         "Overflatefinish"@nb,
         "Oppervlakteafwerking"@nl,
@@ -46,7 +58,10 @@
         "Ytbehandling"@sv,
         "表面处理"@zh-Hans ;
     skos:scopeNote "Partial domain (laminations). Varnish and soft-touch are not yet fully modeled."@en,
+        "Osittainen arvoalue (laminoinnit). Lakkausta ja soft-touchia ei ole vielä mallinnettu kokonaan."@fi,
+        "Domaine partiel (pelliculages). Le vernis et le soft-touch ne sont pas encore entièrement modélisés."@fr,
         "आंशिक डोमेन (लैमिनेशन)। वार्निश और सॉफ़्ट-टच अभी पूरी तरह मॉडल नहीं किए गए हैं।"@hi,
+        "Gildissvið að hluta (plasthúðun). Lakk og soft-touch eru ekki enn að fullu útfærð í líkaninu."@is,
         "Domínio parcial (laminações). Verniz e soft-touch ainda não estão totalmente modelados."@pt ;
     ptpge:cardinality "multiple" ;
     ptpge:datatype "enum" ;

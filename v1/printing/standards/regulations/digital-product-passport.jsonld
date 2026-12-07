@@ -17,14 +17,17 @@
     "nl": "Digitaal productpaspoort (DPP)",
     "pl": "Cyfrowy paszport produktu (DPP)",
     "pt": "Passaporte digital de produto (DPP)",
-    "hi": "डिजिटल उत्पाद पासपोर्ट (DPP)"
+    "hi": "डिजिटल उत्पाद पासपोर्ट (DPP)",
+    "fr": "Passeport numérique de produit (DPP)",
+    "fi": "Digitaalinen tuotepassi (DPP)",
+    "is": "Stafrænt vöruvegabréf (DPP)"
   },
   "inScheme": "https://ptpge.org/v1/scheme",
   "group": "standards",
   "notation": "P:ST§DIGITAL-PRODUCT-PASSPORT",
   "broader": "https://ptpge.org/v1/printing/standards/regulations",
   "created": "2026-07-18T00:00:00Z",
-  "modified": "2026-09-23T06:50:01Z",
+  "modified": "2026-12-07T10:18:59Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "definition": {
     "en": "Machine-readable product passport required by the EU Ecodesign for Sustainable Products Regulation (ESPR); carries origin, material and sustainability data through the value chain. Referenced here as the regulatory anchor for machine-readable sustainability proof — PTPGE terms supply the print-domain semantics such a passport points into.",
@@ -38,7 +41,10 @@
     "nl": "Machineleesbaar productpaspoort, vereist door de EU-verordening ecologisch ontwerp voor duurzame producten (ESPR); draagt herkomst-, materiaal- en duurzaamheidsdata door de waardeketen. Hier gerefereerd als het regulatoire anker voor machineleesbaar duurzaamheidsbewijs — de PTPGE-termen leveren de drukvakspecifieke semantiek waar zo'n paspoort naar verwijst.",
     "pl": "Maszynowo czytelny paszport produktu wymagany przez unijne rozporządzenie w sprawie ekoprojektu dla zrównoważonych produktów (ESPR); niesie dane o pochodzeniu, materiałach i zrównoważoności przez cały łańcuch wartości. Przywołany tu jako regulacyjna kotwica maszynowo czytelnego dowodu zrównoważoności — terminy PTPGE dostarczają semantyki dziedziny druku, na którą taki paszport wskazuje.",
     "pt": "Passaporte de produto legível por máquina exigido pelo Regulamento de Ecodesign para Produtos Sustentáveis da UE (ESPR); transporta dados de origem, material e sustentabilidade ao longo da cadeia de valor. Referenciado aqui como âncora regulatória para prova de sustentabilidade legível por máquina — os termos PTPGE fornecem a semântica do domínio gráfico para a qual tal passaporte aponta.",
-    "hi": "EU Ecodesign for Sustainable Products Regulation (ESPR) द्वारा अनिवार्य मशीन-पठनीय उत्पाद पासपोर्ट; मूल्य श्रृंखला में मूल, सामग्री और स्थिरता डेटा ले जाता है। यहाँ मशीन-पठनीय स्थिरता प्रमाण के नियामक लंगर के रूप में संदर्भित — PTPGE पद वह प्रिंट-क्षेत्र शब्दार्थ देते हैं जिसकी ओर ऐसा पासपोर्ट इशारा करता है।"
+    "hi": "EU Ecodesign for Sustainable Products Regulation (ESPR) द्वारा अनिवार्य मशीन-पठनीय उत्पाद पासपोर्ट; मूल्य श्रृंखला में मूल, सामग्री और स्थिरता डेटा ले जाता है। यहाँ मशीन-पठनीय स्थिरता प्रमाण के नियामक लंगर के रूप में संदर्भित — PTPGE पद वह प्रिंट-क्षेत्र शब्दार्थ देते हैं जिसकी ओर ऐसा पासपोर्ट इशारा करता है।",
+    "fr": "Passeport produit lisible par machine exigé par le règlement de l'UE sur l'écoconception pour des produits durables (ESPR) ; il transporte les données d'origine, de matériaux et de durabilité tout au long de la chaîne de valeur. Référencé ici comme point d'ancrage réglementaire pour la preuve de durabilité lisible par machine — les termes de PTPGE fournissent la sémantique du domaine de l'impression vers laquelle un tel passeport renvoie.",
+    "fi": "Koneluettava tuotepassi, jota EU:n kestävien tuotteiden ekosuunnitteluasetus (ESPR) edellyttää; se kuljettaa alkuperä-, materiaali- ja kestävyystiedot arvoketjun läpi. Viitataan tässä koneluettavan kestävyystodisteen sääntelylliseksi kiinnekohdaksi — PTPGE:n termit tarjoavat painoalan semantiikan, johon tällainen passi viittaa.",
+    "is": "Tölvulesanlegt vöruvegabréf sem reglugerð ESB um visthönnun sjálfbærra vara (ESPR) krefst; það ber gögn um uppruna, efni og sjálfbærni í gegnum virðiskeðjuna. Vísað er til þess hér sem reglubundins festipunkts fyrir tölvulesanlega staðfestingu á sjálfbærni — hugtök PTPGE leggja til merkingarfræði prentgreinarinnar sem slíkt vegabréf vísar í."
   },
   "elementType": "reference",
   "altLabels": {
@@ -53,6 +59,16 @@
     "hi": [
       "DPP",
       "Digital Product Passport"
+    ],
+    "fr": [
+      "DPP",
+      "passeport numérique des produits"
+    ],
+    "fi": [
+      "DPP"
+    ],
+    "is": [
+      "DPP"
     ]
   }
 }

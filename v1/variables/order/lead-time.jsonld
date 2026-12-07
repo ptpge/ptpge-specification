@@ -19,7 +19,10 @@
     "nl": "Levertijd",
     "pl": "Czas realizacji",
     "pt": "Prazo de produção",
-    "hi": "लीड टाइम"
+    "hi": "लीड टाइम",
+    "fr": "Délai de fabrication",
+    "fi": "Toimitusaika",
+    "is": "Afgreiðslutími"
   },
   "definition": {
     "en": "Configurable axis: Lead Time (numeric, single, in days). A numeric literal — no enumerated domain.",
@@ -33,7 +36,10 @@
     "nl": "Configureerbare as: Levertijd (numeriek, enkelvoudig, in dagen). Een numerieke literal — geen opgesomd domein.",
     "pl": "Oś konfigurowalna: Czas realizacji (numeryczna, pojedynczy, w dniach). Literał liczbowy — brak dziedziny wyliczeniowej.",
     "pt": "Eixo configurável: Prazo de Produção (numérico, único, em dias). Literal numérico — sem domínio enumerado.",
-    "hi": "कॉन्फ़िगर करने योग्य अक्ष: लीड टाइम (संख्यात्मक, एकल, दिनों में)। संख्यात्मक लिटरल — कोई enum डोमेन नहीं।"
+    "hi": "कॉन्फ़िगर करने योग्य अक्ष: लीड टाइम (संख्यात्मक, एकल, दिनों में)। संख्यात्मक लिटरल — कोई enum डोमेन नहीं।",
+    "fr": "Axe configurable : Délai de fabrication (numérique, unique, en jours). Un littéral numérique — pas de domaine énuméré.",
+    "fi": "Konfiguroitava akseli: Toimitusaika (numeerinen, yksi, päivinä). Numeerinen literaali — ei lueteltua arvoaluetta.",
+    "is": "Stillanlegur ás: Afgreiðslutími (tölugildi, eitt, í dögum). Tölulegt gildi — ekkert upptalið gildissvið."
   },
   "question": {
     "en": "When do you need it?",
@@ -54,7 +60,7 @@
   "inScheme": "https://ptpge.org/v1/scheme",
   "broader": "https://ptpge.org/v1/variables/order",
   "created": "2026-06-26T05:36:54Z",
-  "modified": "2026-10-06T19:16:59Z",
+  "modified": "2026-12-07T10:18:59Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "altLabels": {
     "en": [
@@ -82,6 +88,19 @@
       "उत्पादन समय",
       "डिलीवरी समय",
       "कितने दिन"
+    ],
+    "fr": [
+      "Délai de production",
+      "Délai de livraison",
+      "Délai"
+    ],
+    "fi": [
+      "Tuotantoaika",
+      "Läpimenoaika"
+    ],
+    "is": [
+      "Framleiðslutími",
+      "Afhendingartími"
     ]
   },
   "datatype": "numeric",

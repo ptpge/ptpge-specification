@@ -19,7 +19,10 @@
     "nl": "Substraatgewicht",
     "pl": "Gramatura podłoża",
     "pt": "Gramatura do substrato",
-    "hi": "सब्सट्रेट का वज़न"
+    "hi": "सब्सट्रेट का वज़न",
+    "fr": "Grammage du support",
+    "fi": "Painomateriaalin neliöpaino",
+    "is": "Þyngd undirlags"
   },
   "altLabels": {
     "en": [
@@ -47,6 +50,22 @@
       "ग्रामेज",
       "GSM",
       "पेपर वेट"
+    ],
+    "fr": [
+      "Grammage",
+      "Grammage du papier",
+      "g/m²"
+    ],
+    "fi": [
+      "Neliöpaino",
+      "Grammapaino",
+      "Paperin paino",
+      "g/m²"
+    ],
+    "is": [
+      "Pappírsþyngd",
+      "Grammþyngd",
+      "g/m²"
     ]
   },
   "definition": {
@@ -61,7 +80,10 @@
     "nl": "Configureerbare as: Substraatgewicht. Een drukproduct wordt langs deze variabele geconfigureerd (numeriek, enkelvoudig, in g/m²). Toegestane waarden komen uit het gerefereerde waardedomein.",
     "pl": "Oś konfigurowalna: Gramatura podłoża. Produkt drukowany jest konfigurowany wzdłuż tej zmiennej (numeryczna, wybór pojedynczy, w g/m²). Dozwolone wartości pochodzą z przywołanej valueDomain.",
     "pt": "Eixo configurável: Gramatura do Substrato. Um impresso é configurado ao longo desta variável (numérico, seleção única, em g/m²). Os valores permitidos vêm do valueDomain referenciado.",
-    "hi": "कॉन्फ़िगर करने योग्य अक्ष: सब्सट्रेट का वज़न (ग्रामेज)। मुद्रित उत्पाद इस वेरिएबल के साथ कॉन्फ़िगर होता है (संख्यात्मक, एकल चयन, GSM में)। अनुमत मान संदर्भित valueDomain से लिए जाते हैं।"
+    "hi": "कॉन्फ़िगर करने योग्य अक्ष: सब्सट्रेट का वज़न (ग्रामेज)। मुद्रित उत्पाद इस वेरिएबल के साथ कॉन्फ़िगर होता है (संख्यात्मक, एकल चयन, GSM में)। अनुमत मान संदर्भित valueDomain से लिए जाते हैं।",
+    "fr": "Axe configurable : Grammage du support. Un produit imprimé est configuré selon cette variable (numérique, sélection unique, en gsm). Les valeurs autorisées proviennent du valueDomain référencé.",
+    "fi": "Konfiguroitava akseli: Painomateriaalin neliöpaino. Painotuote konfiguroidaan tämän muuttujan mukaan (numeerinen, yksi valinta, yksikkönä gsm). Sallitut arvot otetaan viitatusta valueDomainista.",
+    "is": "Stillanlegur ás: Þyngd undirlags. Prentgripur er stilltur eftir þessari breytu (tölugildi, eitt val, í gsm). Leyfileg gildi eru sótt í tilvísað valueDomain."
   },
   "question": {
     "en": "How heavy a paper?",
@@ -87,6 +109,6 @@
   "inScheme": "https://ptpge.org/v1/scheme",
   "broader": "https://ptpge.org/v1/variables/substrate",
   "created": "2026-05-30T00:00:00Z",
-  "modified": "2026-10-06T19:16:59Z",
+  "modified": "2026-12-07T10:18:59Z",
   "license": "https://creativecommons.org/licenses/by/4.0/"
 }

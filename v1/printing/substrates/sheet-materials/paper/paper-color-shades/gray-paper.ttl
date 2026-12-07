@@ -7,7 +7,7 @@
     dcterms:created "2026-05-18T12:24:03+00:00"^^xsd:dateTime ;
     dcterms:creator "https://ptpge.org/contributors/ptpge" ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-09-23T06:24:41+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
     skos:altLabel "Grey Paper"@en,
         "Grey Paper (CIE 60–80)"@en,
         "ग्रे पेपर"@hi,
@@ -22,7 +22,10 @@
         "Papier mit einem CIE-Weißegrad zwischen 60 und 80 — ein neutraler Grauton, häufig eingesetzt für redaktionelle Gestaltung, Fotobücher und minimalistisches Branding."@de,
         "Paper with a CIE whiteness index between 60 and 80 — a neutral gray tone, often used for editorial design, photography books, and minimalist branding."@en,
         "Papel con tono gris natural o teñido — utilizado para diseño editorial y productos especiales con efecto cromático intencional."@es,
+        "Paperi, jonka CIE-valkoisuusindeksi on 60–80 — neutraali harmaa sävy, jota käytetään usein julkaisusuunnittelussa, valokuvakirjoissa ja minimalistisessa brändi-ilmeessä."@fi,
+        "Papier dont l'indice de blancheur CIE se situe entre 60 et 80 — un ton gris neutre, souvent utilisé pour le design éditorial, les livres de photographie et les identités de marque minimalistes."@fr,
         "60 से 80 के बीच CIE सफ़ेदी सूचकांक वाला काग़ज़ — तटस्थ ग्रे टोन, अक्सर संपादकीय डिज़ाइन, फ़ोटोग्राफ़ी पुस्तकों और मिनिमल ब्रांडिंग में।"@hi,
+        "Pappír með CIE-hvítleikastuðul á bilinu 60 til 80 — hlutlaus grár tónn, oft notaður í ritstjórnarhönnun, ljósmyndabækur og mínímalíska vörumerkjahönnun."@is,
         "CIE白色度指数が60〜80の紙 — 中性的なグレー調で、エディトリアルデザイン、写真集、ミニマリストブランディングに使用されることが多い。"@ja,
         "Papir med CIE-hvithetsindeks mellom 60 og 80 — en nøytral gråtone, ofte brukt til redaksjonell design, fotobøker og minimalistisk merkevarebygging."@nb,
         "Papier met een CIE-witheidsindex tussen 60 en 80 — een neutrale grijstint, vaak gebruikt voor redactioneel ontwerp, fotoboeken en minimalistische branding."@nl,
@@ -36,7 +39,10 @@
         "Graues Papier (CIE 60–80)"@de,
         "Gray Paper (CIE 60–80)"@en,
         "Papel Gris (CIE 60–80)"@es,
+        "Harmaa paperi (CIE 60–80)"@fi,
+        "Papier gris (CIE 60–80)"@fr,
         "ग्रे काग़ज़ (CIE 60–80)"@hi,
+        "Grár pappír (CIE 60–80)"@is,
         "グレー用紙（CIE 60〜80）"@ja,
         "Grått papir (CIE 60–80)"@nb,
         "Grijs papier (CIE 60–80)"@nl,
@@ -47,18 +53,18 @@
     ptpge:elementType "value" ;
     ptpge:group "substrates" ;
     ptpge:level "element" ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.11 · p.79",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§6.57 · p.229" ;
+            ptpge:mappingRow "crosswalk row 36" ;
+            ptpge:matchDegree "exact" ;
+            ptpge:sourceElement "Media" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "§4.11 · p.79",
                 "§6.57 · p.229" ;
             ptpge:mappingRow "crosswalk row 29" ;
             ptpge:matchDegree "exact" ;
             ptpge:sourceElement "Media",
                 "MediaIntent" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "§6.57 · p.229" ;
-            ptpge:mappingRow "crosswalk row 36" ;
-            ptpge:matchDegree "exact" ;
-            ptpge:sourceElement "Media" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;

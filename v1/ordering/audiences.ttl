@@ -6,13 +6,16 @@
 <https://ptpge.org/v1/ordering/audiences> a skos:Concept ;
     dcterms:created "2026-05-20T10:00:00+00:00"^^xsd:dateTime ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-06T17:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
     skos:broader <https://ptpge.org/v1/ordering> ;
     skos:definition "Kontrolleret vokabular, der beskriver typiske målgrupper for trykte produkter. Refereres af produktskabeloner via `ptpge:typicalAudience`, som er en liste af URI-referencer ind i denne kategori. Giver standardiseret købersprog til søgning, filtrering og produktmatchning."@da,
         "Kontrolliertes Vokabular zur Beschreibung typischer Zielgruppen für Druckprodukte. Wird von Product Templates über `ptpge:typicalAudience` referenziert."@de,
         "Controlled vocabulary describing typical audiences for printed products. Referenced by Product Templates via `ptpge:typicalAudience`, which is a list of URI references into this category. Provides standardized buyer-facing language for search, filtering, and product matching."@en,
         "Vocabulario controlado que describe las audiencias típicas de los productos impresos. Es referenciado por Product Templates mediante `ptpge:typicalAudience`, una lista de referencias URI dentro de esta categoría. Proporciona un lenguaje estandarizado orientado al comprador para búsqueda, filtrado y emparejamiento de productos."@es,
+        "Kontrolloitu sanasto, joka kuvaa painotuotteiden tyypillisiä kohderyhmiä. Tuotemallit (Product Templates) viittaavat siihen `ptpge:typicalAudience`-viittauksella, joka on luettelo tähän kategoriaan osoittavia URI-viittauksia. Tarjoaa yhdenmukaisen, ostajalle suunnatun kielen hakuun, suodatukseen ja tuotteiden kohdistamiseen."@fi,
+        "Vocabulaire contrôlé décrivant les publics types des produits imprimés. Référencé par les gabarits de produit (Product Templates) via `ptpge:typicalAudience`, qui est une liste de références URI vers cette catégorie. Fournit un langage normalisé orienté acheteur pour la recherche, le filtrage et la mise en correspondance des produits."@fr,
         "मुद्रित उत्पादों के सामान्य लक्षित वर्गों का नियंत्रित शब्दकोश। उत्पाद टेम्पलेट `ptpge:typicalAudience` के ज़रिए इसे संदर्भित करते हैं — इस श्रेणी में URI संदर्भों की सूची। खोज, फ़िल्टर और उत्पाद मिलान के लिए खरीदार-उन्मुख मानकीकृत भाषा देता है।"@hi,
+        "Stýrt orðasafn sem lýsir dæmigerðum markhópum prentvara. Vörusniðmát (Product Templates) vísa í það með `ptpge:typicalAudience`, sem er listi URI-tilvísana í þennan flokk. Veitir staðlað orðfæri sem snýr að kaupendum fyrir leit, síun og vörupörun."@is,
         "印刷物の典型的なターゲット層を記述する統制語彙。Product Templates から `ptpge:typicalAudience`（このカテゴリ内のURI参照のリスト）を介して参照される。検索、フィルタリング、製品マッチングのための、購入者向けに標準化された言語を提供する。"@ja,
         "Kontrollert vokabular som beskriver typiske målgrupper for trykkprodukter. Refereres av Product Templates via `ptpge:typicalAudience`, som er en liste av URI-referanser inn i denne kategorien. Gir standardisert kjøper-rettet språk for søk, filtrering og produktmatching."@nb,
         "Gecontroleerd vocabulaire dat typische doelgroepen voor drukwerk beschrijft. Wordt door productsjablonen gerefereerd via `ptpge:typicalAudience`, een lijst van URI-verwijzingen naar deze categorie. Biedt gestandaardiseerde kopersgerichte taal voor zoeken, filteren en productmatching."@nl,
@@ -33,7 +36,10 @@
         "Zielgruppen"@de,
         "Audiences"@en,
         "Audiencias"@es,
+        "Kohderyhmät"@fi,
+        "Publics cibles"@fr,
         "लक्षित वर्ग"@hi,
+        "Markhópar"@is,
         "ターゲット"@ja,
         "Målgrupper"@nb,
         "Doelgroepen"@nl,
@@ -42,7 +48,10 @@
         "Målgrupper"@sv,
         "目标受众"@zh-Hans ;
     skos:scopeNote "v1 ships with 7 initial audiences covering the most common buyer-segment distinctions. The vocabulary expands as new product domains are modeled."@en,
+        "v1 sisältää 7 alkuvaiheen kohderyhmää, jotka kattavat yleisimmät ostajasegmenttien erot. Sanasto laajenee sitä mukaa kuin uusia tuotealueita mallinnetaan."@fi,
+        "La v1 est livrée avec 7 publics initiaux couvrant les distinctions de segments d'acheteurs les plus courantes. Le vocabulaire s'étend à mesure que de nouveaux domaines de produits sont modélisés."@fr,
         "v1 में 7 प्रारंभिक लक्षित वर्ग हैं जो खरीदार-खंड के सबसे आम भेद कवर करते हैं। नए उत्पाद क्षेत्र मॉडल होने पर शब्दकोश बढ़ता है।"@hi,
+        "v1 kemur með 7 upphaflegum markhópum sem ná yfir algengustu aðgreiningar kaupendahópa. Orðasafnið stækkar eftir því sem ný vörusvið eru sett í líkan."@is,
         "A v1 traz 7 públicos iniciais que cobrem as distinções mais comuns de segmento de comprador. O vocabulário cresce à medida que novos domínios de produto são modelados."@pt ;
     ptpge:group "audiences" ;
     ptpge:level "category" ;

@@ -17,7 +17,10 @@
     "nl": "Raster Image Processing (RIP)",
     "pl": "Przetwarzanie rastrowe (RIP)",
     "pt": "Processamento de imagem raster (RIP)",
-    "hi": "रास्टर इमेज प्रोसेसिंग (RIP)"
+    "hi": "रास्टर इमेज प्रोसेसिंग (RIP)",
+    "fr": "Rastérisation (RIP)",
+    "fi": "Rasterikuvan prosessointi (RIP)",
+    "is": "Rastavinnsla (RIP)"
   },
   "inScheme": "https://ptpge.org/v1/scheme",
   "group": "management",
@@ -25,7 +28,7 @@
   "elementType": "value",
   "broader": "https://ptpge.org/v1/printing/management/workflow/file-preparation",
   "created": "2026-05-18T12:24:03Z",
-  "modified": "2026-09-23T06:54:01Z",
+  "modified": "2026-12-07T10:18:59Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "definition": {
     "en": "Raster Image Processing (RIP) — conversion of vector and high-level page-description files (PostScript, PDF) into the bitmap format the press or digital print engine actually outputs. The RIP determines screening, color separation, and press-specific output characteristics.",
@@ -39,7 +42,10 @@
     "nl": "Raster Image Processing (RIP) — conversie van vector- en paginabeschrijvingsbestanden (PostScript, PDF) naar het bitmapformaat dat de pers of digitale drukengine daadwerkelijk uitvoert. De RIP verzorgt ook rastering en kleurscheiding.",
     "pl": "Przetwarzanie rastrowe (RIP) — konwersja plików wektorowych i wysokopoziomowych opisów strony (PostScript, PDF) do formatu bitmapowego, który faktycznie wyprowadza maszyna lub cyfrowy silnik druku. RIP decyduje o rastrowaniu, separacji barw i charakterystyce wyjścia właściwej dla maszyny.",
     "pt": "Processamento de imagem raster (RIP) — conversão de arquivos vetoriais e de descrição de página de alto nível (PostScript, PDF) no formato bitmap que a máquina ou o motor de impressão digital efetivamente produz. O RIP determina a reticulagem, a separação de cor e as características de saída específicas da máquina.",
-    "hi": "रास्टर इमेज प्रोसेसिंग (RIP) — वेक्टर और उच्च-स्तरीय पेज-विवरण फ़ाइलों (PostScript, PDF) को उस बिटमैप फ़ॉर्मेट में बदलना जो प्रेस या डिजिटल प्रिंट इंजन वास्तव में आउटपुट करता है। RIP स्क्रीनिंग, रंग सेपरेशन और प्रेस-विशिष्ट आउटपुट विशेषताएँ तय करता है।"
+    "hi": "रास्टर इमेज प्रोसेसिंग (RIP) — वेक्टर और उच्च-स्तरीय पेज-विवरण फ़ाइलों (PostScript, PDF) को उस बिटमैप फ़ॉर्मेट में बदलना जो प्रेस या डिजिटल प्रिंट इंजन वास्तव में आउटपुट करता है। RIP स्क्रीनिंग, रंग सेपरेशन और प्रेस-विशिष्ट आउटपुट विशेषताएँ तय करता है।",
+    "fr": "Raster Image Processing (RIP) — conversion des fichiers vectoriels et des fichiers de description de page de haut niveau (PostScript, PDF) dans le format bitmap que la presse ou le moteur d'impression numérique restitue effectivement. Le RIP détermine le tramage, la séparation des couleurs et les caractéristiques de sortie propres à la presse.",
+    "fi": "Raster Image Processing (RIP) — vektorimuotoisten ja korkean tason sivunkuvaustiedostojen (PostScript, PDF) muuntaminen bittikarttamuotoon, jonka painokone tai digitaalinen tulostusyksikkö todella tulostaa. RIP määrää rasteroinnin, värierottelun ja painokonekohtaiset tulostusominaisuudet.",
+    "is": "Raster Image Processing (RIP) — umbreyting vigurskráa og síðulýsingarskráa á háu stigi (PostScript, PDF) í það punktamyndasnið sem prentvélin eða stafræna prenteiningin skilar í raun. RIP ákvarðar röstun, litgreiningu og úttakseiginleika sem eiga við tiltekna prentvél."
   },
   "creator": "https://ptpge.org/contributors/ptpge",
   "contributor": [
@@ -68,6 +74,22 @@
       "RIP",
       "रास्टराइज़िंग",
       "रास्टर इमेज प्रोसेसर"
+    ],
+    "fr": [
+      "RIP",
+      "ripage",
+      "processeur d'image tramée",
+      "flashage"
+    ],
+    "fi": [
+      "RIP",
+      "rippaus",
+      "rasterikuvaprosessori"
+    ],
+    "is": [
+      "RIP",
+      "rippun",
+      "röstun"
     ]
   },
   "semanticSource": [

@@ -19,7 +19,10 @@
     "nl": "Papierklasse",
     "pl": "Klasa podłoża",
     "pt": "Classe de substrato",
-    "hi": "सब्सट्रेट वर्ग"
+    "hi": "सब्सट्रेट वर्ग",
+    "fr": "Classe de support",
+    "fi": "Painomateriaaliluokka",
+    "is": "Undirlagsflokkur"
   },
   "definition": {
     "en": "The ISO 12647-2:2013 printing-substrate class (PS1–PS5) of the paper. Optional refinement of the substrate: binding it makes the class part of the configured product and its identity, because the class — together with the print standard — predicts the color result. Consistency: PS1–PS4 are coated classes, PS5 is uncoated; a bound coating must agree. Unbound means unspecified.",
@@ -33,7 +36,10 @@
     "nl": "De drukdrager-klasse van het papier volgens ISO 12647-2:2013 (PS1–PS5). Optionele verfijning van de drukdrager: gebonden wordt de klasse deel van het geconfigureerde product en zijn identiteit, omdat de klasse — samen met de druknorm — het kleurresultaat voorspelt. Consistentie: PS1–PS4 zijn gestreken klassen, PS5 ongestreken; een gebonden strijklaag moet overeenkomen. Ongebonden betekent niet gespecificeerd.",
     "pl": "Klasa podłoża drukowego wg ISO 12647-2:2013 (PS1–PS5) papieru. Opcjonalne uściślenie podłoża: związanie jej czyni klasę częścią skonfigurowanego produktu i jego tożsamości, ponieważ klasa — wraz ze standardem druku — przewiduje wynik barwny. Spójność: PS1–PS4 to klasy powlekane, PS5 jest niepowlekana; związane powlekanie musi się zgadzać. Brak wartości oznacza nieokreślone.",
     "pt": "A classe de substrato de impressão ISO 12647-2:2013 (PS1–PS5) do papel. Refinamento opcional do substrato: vinculá-la torna a classe parte do produto configurado e de sua identidade, porque a classe — junto com a norma de impressão — prevê o resultado de cor. Consistência: PS1–PS4 são classes revestidas, PS5 é não revestida; um revestimento vinculado deve concordar. Não vinculado significa não especificado.",
-    "hi": "काग़ज़ का ISO 12647-2:2013 मुद्रण-सब्सट्रेट वर्ग (PS1–PS5)। सब्सट्रेट का वैकल्पिक परिष्करण: इसे बाँधने से वर्ग कॉन्फ़िगर किए उत्पाद और उसकी पहचान का हिस्सा बन जाता है, क्योंकि वर्ग — मुद्रण मानक के साथ — रंग परिणाम की भविष्यवाणी करता है। संगति: PS1–PS4 कोटेड वर्ग हैं, PS5 अनकोटेड; बाँधी गई कोटिंग को इससे मेल खाना चाहिए। अनबाउंड का अर्थ अनिर्दिष्ट।"
+    "hi": "काग़ज़ का ISO 12647-2:2013 मुद्रण-सब्सट्रेट वर्ग (PS1–PS5)। सब्सट्रेट का वैकल्पिक परिष्करण: इसे बाँधने से वर्ग कॉन्फ़िगर किए उत्पाद और उसकी पहचान का हिस्सा बन जाता है, क्योंकि वर्ग — मुद्रण मानक के साथ — रंग परिणाम की भविष्यवाणी करता है। संगति: PS1–PS4 कोटेड वर्ग हैं, PS5 अनकोटेड; बाँधी गई कोटिंग को इससे मेल खाना चाहिए। अनबाउंड का अर्थ अनिर्दिष्ट।",
+    "fr": "La classe de support d'impression ISO 12647-2:2013 (PS1–PS5) du papier. Affinement facultatif du support : la lier fait de la classe une partie du produit configuré et de son identité, car la classe — avec la norme d'impression — prédit le résultat colorimétrique. Cohérence : PS1–PS4 sont des classes couchées, PS5 est non couchée ; un couchage lié doit concorder. Non lié signifie non spécifié.",
+    "fi": "Paperin ISO 12647-2:2013 -standardin mukainen painomateriaaliluokka (PS1–PS5). Painomateriaalin valinnainen tarkennus: sen sitominen tekee luokasta osan konfiguroitua tuotetta ja sen identiteettiä, koska luokka — yhdessä painostandardin kanssa — ennustaa väritulosta. Johdonmukaisuus: PS1–PS4 ovat päällystettyjä luokkia, PS5 on päällystämätön; sidotun päällystyksen on oltava yhtäpitävä. Sitomaton tarkoittaa määrittelemätöntä.",
+    "is": "Flokkur prentundirlags pappírsins samkvæmt ISO 12647-2:2013 (PS1–PS5). Valkvæð nánari tilgreining undirlagsins: með því að binda hann verður flokkurinn hluti af stilltu vörunni og auðkenni hennar, því flokkurinn — ásamt prentstaðlinum — segir fyrir um litaútkomuna. Samræmi: PS1–PS4 eru húðaðir flokkar, PS5 er óhúðaður; bundin húðun verður að stemma. Óbundið þýðir ótilgreint."
   },
   "question": {
     "en": "Which paper class?",
@@ -56,7 +62,7 @@
   "inScheme": "https://ptpge.org/v1/scheme",
   "broader": "https://ptpge.org/v1/variables/substrate",
   "created": "2026-09-03T00:00:00Z",
-  "modified": "2026-12-06T16:30:00Z",
+  "modified": "2026-12-07T10:18:59Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "related": [
     "https://ptpge.org/v1/variables/compliance/print-standard",
@@ -81,6 +87,15 @@
   "altLabels": {
     "pl": [
       "klasa papieru"
+    ],
+    "fr": [
+      "Classe de papier"
+    ],
+    "fi": [
+      "Paperiluokka"
+    ],
+    "is": [
+      "Pappírsflokkur"
     ]
   }
 }

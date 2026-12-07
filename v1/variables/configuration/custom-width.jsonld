@@ -19,7 +19,10 @@
     "nl": "Breedte op maat",
     "pl": "Szerokość niestandardowa",
     "pt": "Largura personalizada",
-    "hi": "कस्टम चौड़ाई"
+    "hi": "कस्टम चौड़ाई",
+    "fr": "Largeur personnalisée",
+    "fi": "Mukautettu leveys",
+    "is": "Sérsniðin breidd"
   },
   "altLabels": {
     "en": [
@@ -40,6 +43,12 @@
     "hi": [
       "कस्टम साइज़ चौड़ाई",
       "मनचाही चौड़ाई"
+    ],
+    "fr": [
+      "Largeur sur mesure"
+    ],
+    "fi": [
+      "Vapaa leveys"
     ]
   },
   "definition": {
@@ -54,7 +63,10 @@
     "nl": "Configureerbare as: Breedte op maat. Eindbreedte van een product op maat in millimeters (numeriek, enkelvoudig). Wordt samen met Hoogte op maat gebonden dan en slechts dan als Formaat = Op maat. Het canonieke paar wordt genormaliseerd zodat breedte ≤ hoogte; gebruiksrotatie wordt uitgedrukt via de variabele Oriëntatie (SD-0066).",
     "pl": "Oś konfigurowalna: Szerokość niestandardowa. Szerokość gotowego produktu o niestandardowym formacie w milimetrach (numeryczna, wybór pojedynczy). Wiązana razem z Wysokością niestandardową wtedy i tylko wtedy, gdy Format = Niestandardowy. Kanoniczna para jest znormalizowana tak, że szerokość ≤ wysokość; obrót użycia wyraża zmienna Orientacja (SD-0066).",
     "pt": "Eixo configurável: Largura Personalizada. A largura final de um produto de tamanho personalizado, em milímetros (numérico, seleção única). Vinculada junto com a Altura Personalizada se e somente se Formato = Personalizado. O par canônico é normalizado de modo que largura ≤ altura; a rotação de uso é expressa pela variável Orientação (SD-0066).",
-    "hi": "कॉन्फ़िगर करने योग्य अक्ष: कस्टम चौड़ाई। कस्टम आकार के उत्पाद की तैयार चौड़ाई मिलीमीटर में (संख्यात्मक, एकल चयन)। कस्टम ऊँचाई के साथ तभी बाँधी जाती है जब फ़ॉर्मेट = कस्टम हो। मानक जोड़ी को इस तरह सामान्य किया जाता है कि चौड़ाई ≤ ऊँचाई; उपयोग की दिशा ओरिएंटेशन वेरिएबल से व्यक्त होती है (SD-0066)।"
+    "hi": "कॉन्फ़िगर करने योग्य अक्ष: कस्टम चौड़ाई। कस्टम आकार के उत्पाद की तैयार चौड़ाई मिलीमीटर में (संख्यात्मक, एकल चयन)। कस्टम ऊँचाई के साथ तभी बाँधी जाती है जब फ़ॉर्मेट = कस्टम हो। मानक जोड़ी को इस तरह सामान्य किया जाता है कि चौड़ाई ≤ ऊँचाई; उपयोग की दिशा ओरिएंटेशन वेरिएबल से व्यक्त होती है (SD-0066)।",
+    "fr": "Axe configurable : Largeur personnalisée. Largeur finie d'un produit au format personnalisé, en millimètres (numérique, sélection unique). Liée conjointement avec Hauteur personnalisée si et seulement si Format = Personnalisé. La paire canonique est normalisée de sorte que largeur ≤ hauteur ; la rotation à l'usage est exprimée par la variable Orientation (SD-0066).",
+    "fi": "Konfiguroitava akseli: Mukautettu leveys. Mukautetun kokoisen tuotteen valmis leveys millimetreinä (numeerinen, yksi valinta). Sidotaan yhdessä muuttujan Mukautettu korkeus kanssa, jos ja vain jos Formaatti = Mukautettu. Kanoninen pari normalisoidaan siten, että leveys ≤ korkeus; käyttöasennon kierto ilmaistaan Suunta-muuttujalla (SD-0066).",
+    "is": "Stillanlegur ás: Sérsniðin breidd. Fullunnin breidd vöru í sérsniðinni stærð, í millimetrum (tölugildi, eitt val). Bundin ásamt breytunni Sérsniðin hæð þá og því aðeins að Stærð = Sérsniðin. Staðlaða parið er normað þannig að breidd ≤ hæð; snúningur við notkun er tjáður með breytunni Stefna (SD-0066)."
   },
   "question": {
     "en": "How wide?",
@@ -79,7 +91,7 @@
   "inScheme": "https://ptpge.org/v1/scheme",
   "broader": "https://ptpge.org/v1/variables/configuration",
   "created": "2026-08-21T00:00:00Z",
-  "modified": "2026-10-06T19:16:59Z",
+  "modified": "2026-12-07T10:18:59Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "semanticSource": [
     {

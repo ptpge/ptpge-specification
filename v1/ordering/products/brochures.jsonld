@@ -19,7 +19,10 @@
     "da": "Foldere",
     "pl": "Ulotki składane",
     "pt": "Folhetos dobrados",
-    "hi": "ब्रोशर"
+    "hi": "ब्रोशर",
+    "fr": "Dépliants",
+    "fi": "Esitteet",
+    "is": "Brotnir bæklingar"
   },
   "altLabels": {
     "en": [
@@ -133,6 +136,25 @@
       "彩页",
       "产品手册",
       "价目表"
+    ],
+    "fr": [
+      "dépliant",
+      "plaquette",
+      "prospectus plié",
+      "triptyque",
+      "dépliant 3 volets"
+    ],
+    "fi": [
+      "esite",
+      "taitettu esite",
+      "taitelehtinen",
+      "lehtinen",
+      "haitariesite"
+    ],
+    "is": [
+      "bæklingur",
+      "brotinn bæklingur",
+      "kynningarbæklingur"
     ]
   },
   "definition": {
@@ -147,7 +169,10 @@
     "nl": "Een gedrukte brochure van één gevouwen vel, voor promotionele en informatieve inhoud — folders, programma's, menukaarten en productpresentaties. De vouwtopologie wordt geconfigureerd via de opbouwmodel-variabele (enkele vouw, wikkelvouw, zigzagvouw, luikvouw, leporello, kruisvouw, rolvouw e.a. — zie supportsSetupModel); het paneelaantal via de paginatal-variabele.",
     "pl": "Drukowana ulotka z jednego złożonego arkusza, do treści promocyjnych i informacyjnych — ulotki, programy, menu i prezentacje produktów. Topologię złamu konfiguruje zmienna model konfiguracji (jeden złam, na C, w Z, okienkowo, harmonijkowo, na krzyż, zwijane i pokrewne — patrz supportsSetupModel); liczbę skrzydeł numeryczna zmienna liczba stron (variables/configuration/page-count — osie numeryczne nie mają listy wartości; nominalny układ skrzydeł każdego złamu jest publikowany jako panelProportions na terminie modelu konfiguracji). Format wiąże wymiar gotowy (po złożeniu); arkusz rozłożony jest geometrią produkcyjną wyprowadzaną przez producenta. Złożony arkusz ma 2 powierzchnie (Zewnętrzna i Wewnętrzna), każda konfigurowana niezależnie z własnym stosem warstw druku. Reguły poprawności kombinacji topologia/liczba skrzydeł to logika implementacji (konfigurator), nie słownictwa.",
     "pt": "Folheto impresso feito de uma única folha dobrada, para conteúdo promocional e informativo — panfletos, programas, cardápios e apresentações de produto. A topologia da dobra é configurada pela variável de modelo de montagem (dobra simples, tríptico, dobra Z, dobra janela, sanfona, dobra cruzada, dobra envolvente e afins — ver supportsSetupModel); o número de painéis pela variável numérica de número de páginas (variables/configuration/page-count — eixos numéricos não têm lista de envelope; a proporção nominal dos painéis de cada dobra é publicada como panelProportions no termo do modelo de montagem). O formato vincula o tamanho final (fechado); a folha aberta é geometria de produção derivada pelo produtor. A folha dobrada expõe 2 Faces (Exterior e Interior), cada uma configurável de forma independente com sua própria pilha de camadas de impressão. As regras de validade para combinações topologia/número de painéis são lógica da Camada 2 (Configurador).",
-    "hi": "एक ही मुड़ी हुई शीट से बना मुद्रित ब्रोशर, प्रचार और सूचना सामग्री के लिए — लीफ़लेट, कार्यक्रम, मेन्यू और उत्पाद प्रस्तुतियाँ। फ़ोल्ड की बनावट सेटअप-मॉडल वेरिएबल से तय होती है (सिंगल फ़ोल्ड, ट्राई-फ़ोल्ड, Z-फ़ोल्ड, गेट-फ़ोल्ड, अकॉर्डियन, क्रॉस-फ़ोल्ड, रोल-फ़ोल्ड आदि — देखें supportsSetupModel); पैनल संख्या संख्यात्मक पृष्ठ-संख्या वेरिएबल से (variables/configuration/page-count — संख्यात्मक अक्षों में एन्वेलप सूची नहीं होती; हर फ़ोल्ड का नाममात्र पैनल लेआउट सेटअप-मॉडल पद पर panelProportions के रूप में प्रकाशित है)। फ़ॉर्मेट तैयार (बंद) आकार को बाँधता है; खुली शीट उत्पादक द्वारा निकाली गई उत्पादन ज्यामिति है। मुड़ी शीट की 2 सतहें (बाहरी और भीतरी) होती हैं, हर एक अपनी प्रिंट लेयर स्टैक के साथ स्वतंत्र रूप से कॉन्फ़िगर होती है। बनावट/पैनल-संख्या संयोजनों की वैधता के नियम लेयर 2 (कॉन्फ़िगरेटर) का तर्क हैं।"
+    "hi": "एक ही मुड़ी हुई शीट से बना मुद्रित ब्रोशर, प्रचार और सूचना सामग्री के लिए — लीफ़लेट, कार्यक्रम, मेन्यू और उत्पाद प्रस्तुतियाँ। फ़ोल्ड की बनावट सेटअप-मॉडल वेरिएबल से तय होती है (सिंगल फ़ोल्ड, ट्राई-फ़ोल्ड, Z-फ़ोल्ड, गेट-फ़ोल्ड, अकॉर्डियन, क्रॉस-फ़ोल्ड, रोल-फ़ोल्ड आदि — देखें supportsSetupModel); पैनल संख्या संख्यात्मक पृष्ठ-संख्या वेरिएबल से (variables/configuration/page-count — संख्यात्मक अक्षों में एन्वेलप सूची नहीं होती; हर फ़ोल्ड का नाममात्र पैनल लेआउट सेटअप-मॉडल पद पर panelProportions के रूप में प्रकाशित है)। फ़ॉर्मेट तैयार (बंद) आकार को बाँधता है; खुली शीट उत्पादक द्वारा निकाली गई उत्पादन ज्यामिति है। मुड़ी शीट की 2 सतहें (बाहरी और भीतरी) होती हैं, हर एक अपनी प्रिंट लेयर स्टैक के साथ स्वतंत्र रूप से कॉन्फ़िगर होती है। बनावट/पैनल-संख्या संयोजनों की वैधता के नियम लेयर 2 (कॉन्फ़िगरेटर) का तर्क हैं।",
+    "fr": "Dépliant imprimé réalisé à partir d'une seule feuille pliée, utilisé pour des contenus promotionnels et informatifs — prospectus, programmes, menus et présentations de produits. La topologie de pliage est configurée par la variable setup-model (pli simple, pli 3 volets, pli en Z, pli fenêtre, pli accordéon, pli croisé, pli roulé et apparentés — voir supportsSetupModel) ; le nombre de volets par la variable numérique page-count (variables/configuration/page-count — les axes numériques ne portent pas de liste d'enveloppe ; la disposition nominale des volets de chaque pli est publiée sous panelProportions sur le terme setup-model). Le format fixe la taille finie (fermée) ; la feuille à plat est une géométrie de production déduite par le producteur. La feuille pliée présente 2 Surfaces (Extérieur et Intérieur), chacune configurable indépendamment avec sa propre Pile de couches d'impression. Les règles de validité des combinaisons topologie/nombre de volets relèvent de la logique d'une implémentation (un configurateur), non du vocabulaire.",
+    "fi": "Yhdestä taitetusta arkista valmistettu painettu esite, jota käytetään mainos- ja tiedotussisältöön — lehtisiin, ohjelmiin, ruokalistoihin ja tuote-esittelyihin. Taittotopologia määritetään setup-model-muuttujalla (yksitaite, kolmiosainen taite, Z-taite, ikkunataite, haitaritaite, ristitaite, rullataite ja vastaavat — katso supportsSetupModel); paneelien määrä numeerisella page-count-muuttujalla (variables/configuration/page-count — numeerisilla akseleilla ei ole kehysluetteloa; kunkin taitteen nimellinen paneelijako julkaistaan setup-model-termin panelProportions-arvona). Formaatti sitoo valmiin (suljetun) koon; avoin arkki on tuotantogeometriaa, jonka valmistaja johtaa. Taitetussa arkissa on 2 Pintaa (Ulkopuoli ja Sisäpuoli), joista kumpikin on erikseen konfiguroitavissa omalla Painokerrospinollaan. Topologian ja paneelimäärän yhdistelmien kelpoisuussäännöt ovat toteutuksen (konfiguraattorin) logiikkaa, eivät sanaston.",
+    "is": "Prentaður bæklingur úr einni brotinni örk, notaður fyrir kynningar- og upplýsingaefni — einblöðunga, dagskrár, matseðla og vörukynningar. Brotgerðin er stillt með breytunni setup-model (einfalt brot, þríbrot, Z-brot, hliðbrot, harmonikkubrot, krossbrot, rúllubrot og skyld brot — sjá supportsSetupModel); fjöldi flata með tölulegu breytunni page-count (variables/configuration/page-count — tölulegir ásar bera engan rammalista; nafnskipan flata í hverju broti er birt sem panelProportions á setup-model hugtakinu). Stærðin bindur fullunna (lokaða) stærð; óbrotna örkin er framleiðslurúmfræði sem framleiðandinn leiðir út. Brotna örkin hefur 2 Fleti (Úthlið og Innhlið), sem hvor um sig er stillanlegur sjálfstætt með eigin Prentlagastafla. Gildisreglur um samsetningar brotgerðar og flatafjölda eru rökfræði útfærslu (stillingarviðmóts), ekki orðasafnsins."
   },
   "inScheme": "https://ptpge.org/v1/scheme",
   "group": "products",
@@ -257,7 +282,7 @@
   ],
   "fulfilmentClass": "folded",
   "created": "2026-06-04T00:00:00Z",
-  "modified": "2026-12-06T17:00:00Z",
+  "modified": "2026-12-07T10:18:59Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "creator": "https://ptpge.org/contributors/ptpge",
   "contributor": [

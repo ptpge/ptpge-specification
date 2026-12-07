@@ -17,7 +17,10 @@
     "nl": "Verpakking",
     "pl": "Pakowanie",
     "pt": "Embalagem",
-    "hi": "पैकेजिंग"
+    "hi": "पैकेजिंग",
+    "fr": "Emballage",
+    "fi": "Pakkaus",
+    "is": "Pökkun"
   },
   "inScheme": "https://ptpge.org/v1/scheme",
   "group": "completions",
@@ -34,7 +37,7 @@
     "https://ptpge.org/v1/printing/completions/packaging/postal-trays"
   ],
   "created": "2026-05-18T12:24:03Z",
-  "modified": "2026-09-23T06:12:20Z",
+  "modified": "2026-12-07T10:18:59Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "definition": {
     "en": "Materials and methods used to protect, group, and ship the finished printed product — from individual envelopes to pallet-loaded shipments.",
@@ -48,7 +51,10 @@
     "nl": "Materialen en methoden om het afgewerkte drukproduct te beschermen, te bundelen en te verzenden — van losse enveloppen tot palletzendingen.",
     "pl": "Materiały i metody stosowane do ochrony, grupowania i wysyłki gotowego produktu drukowanego — od pojedynczych kopert po przesyłki paletowe.",
     "pt": "Materiais e métodos usados para proteger, agrupar e expedir o impresso acabado — de envelopes individuais a remessas paletizadas.",
-    "hi": "तैयार मुद्रित उत्पाद को बचाने, समूहबद्ध करने और भेजने की सामग्री और विधियाँ — अलग-अलग लिफ़ाफ़ों से लेकर पैलेट पर लदी खेप तक।"
+    "hi": "तैयार मुद्रित उत्पाद को बचाने, समूहबद्ध करने और भेजने की सामग्री और विधियाँ — अलग-अलग लिफ़ाफ़ों से लेकर पैलेट पर लदी खेप तक।",
+    "fr": "Matériaux et méthodes utilisés pour protéger, regrouper et expédier le produit imprimé fini — des enveloppes individuelles aux expéditions sur palette.",
+    "fi": "Materiaalit ja menetelmät, joilla valmis painotuote suojataan, niputetaan ja lähetetään — yksittäisistä kirjekuorista lavoille lastattuihin lähetyksiin.",
+    "is": "Efni og aðferðir sem notaðar eru til að verja, flokka saman og senda fullunna prentvöru — frá stökum umslögum til sendinga á brettum."
   },
   "scopeNote": {
     "en": "Includes protective materials (bubble wrap, shrink wrap), shipping containers (cardboard boxes, tubes, envelopes), and bulk handling (palletized packaging, roll paper). The packaging itself can be a printed product, in which case it falls under the regular taxonomy as the product being made.",
@@ -58,7 +64,10 @@
     "es": "Incluye materiales protectores (plástico de burbujas, film retráctil), contenedores de envío (cajas de cartón, tubos, sobres) y manejo a granel (embalaje paletizado, papel en rollo). El embalaje mismo puede ser un producto impreso.",
     "zh-Hans": "包括保护材料（气泡膜、收缩膜）、运输容器（瓦楞纸箱、纸筒、信封）和大宗处理（托盘式包装、卷筒纸）。包装本身可以是一种印刷品。",
     "pt": "Inclui materiais de proteção (plástico-bolha, filme retrátil), recipientes de envio (caixas de papelão, tubos, envelopes) e manuseio a granel (paletização, rolo). A própria embalagem pode ser um impresso; nesse caso, entra na taxonomia regular como o produto que está sendo feito.",
-    "hi": "सुरक्षात्मक सामग्री (बबल रैप, श्रिंक रैप), शिपिंग कंटेनर (गत्ते के डिब्बे, ट्यूब, लिफ़ाफ़े) और थोक हैंडलिंग (पैलेट पैकेजिंग, रोल) शामिल। पैकेजिंग स्वयं मुद्रित उत्पाद हो सकती है; तब वह बनाए जा रहे उत्पाद के रूप में नियमित वर्गीकरण में आती है।"
+    "hi": "सुरक्षात्मक सामग्री (बबल रैप, श्रिंक रैप), शिपिंग कंटेनर (गत्ते के डिब्बे, ट्यूब, लिफ़ाफ़े) और थोक हैंडलिंग (पैलेट पैकेजिंग, रोल) शामिल। पैकेजिंग स्वयं मुद्रित उत्पाद हो सकती है; तब वह बनाए जा रहे उत्पाद के रूप में नियमित वर्गीकरण में आती है।",
+    "fr": "Comprend les matériaux de protection (papier bulle, film rétractable), les contenants d'expédition (cartons, tubes, enveloppes) et la manutention en gros (conditionnement sur palette, rouleau). L'emballage peut lui-même être un produit imprimé ; il relève alors de la taxonomie ordinaire en tant que produit fabriqué.",
+    "fi": "Sisältää suojamateriaalit (kuplamuovi, kutistekalvo), lähetyspakkaukset (pahvilaatikot, putket, kirjekuoret) ja suurten erien käsittelyn (lavapakkaus, rullapakkaus). Pakkaus voi itse olla painotuote, jolloin se kuuluu tavalliseen taksonomiaan valmistettavana tuotteena.",
+    "is": "Nær yfir hlífðarefni (bóluplast, herpifilmu), flutningsumbúðir (pappakassa, hólka, umslög) og meðhöndlun í magni (pökkun á bretti, rúllupökkun). Umbúðirnar geta sjálfar verið prentvara og falla þá undir venjulegu flokkunina sem varan sem verið er að framleiða."
   },
   "creator": "https://ptpge.org/contributors/ptpge",
   "contributor": [
@@ -86,5 +95,13 @@
       "match": "exact",
       "via": "crosswalk row 48"
     }
-  ]
+  ],
+  "altLabels": {
+    "fr": [
+      "Conditionnement"
+    ],
+    "is": [
+      "Umbúðir"
+    ]
+  }
 }

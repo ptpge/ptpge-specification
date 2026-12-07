@@ -6,14 +6,22 @@
 <https://ptpge.org/v1/variables/configuration/winding-direction> a skos:Concept ;
     dcterms:created "2026-09-05T00:00:00+00:00"^^xsd:dateTime ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-10-06T19:16:59+00:00"^^xsd:dateTime ;
-    skos:altLabel "pozycja nawoju FINAT"@pl ;
+    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
+    skos:altLabel "Aukikelaussuunta"@fi,
+        "Rullaussuunta"@fi,
+        "Sens de bobinage"@fr,
+        "Sens de sortie"@fr,
+        "Rúllustefna"@is,
+        "pozycja nawoju FINAT"@pl ;
     skos:broader <https://ptpge.org/v1/variables/configuration> ;
     skos:definition "Hvilken af de otte FINAT-rullepositioner de færdige etiketter har på rullen — trykside ud eller ind, og hvilken kant der går først (top, bund, højre, venstre). Bindbar, fordi en applikator accepterer præcis én retning. Overtaget fra XJDF Component/@WindingResult, der henviser til FINAT-nummereringen. Kun rulleprodukter; ubundet betyder uspecificeret."@da,
         "Welche der acht FINAT-Wickelpositionen die fertigen Etiketten auf der Rolle einnehmen — Druckseite außen oder innen, und welche Kante vorausläuft (oben, unten, rechts, links). Bindbar, weil ein Etikettenspender genau eine Richtung akzeptiert. Übernommen aus XJDF Component/@WindingResult, das auf die FINAT-Nummerierung verweist. Nur für Rollenprodukte; ungebunden bedeutet nicht spezifiziert."@de,
         "Which of the eight FINAT winding positions the finished labels or stickers take on the roll — printed face out or in, and which edge leads (top, bottom, right, left). Bindable because a label applicator accepts exactly one direction. Adopted from XJDF Component/@WindingResult, which references the FINAT numbering. Applies to roll-supplied products only; unbound means unspecified."@en,
         "Cuál de las ocho posiciones de bobinado FINAT adoptan las etiquetas o adhesivos acabados en la bobina — cara impresa hacia fuera o hacia dentro, y qué borde va primero (superior, inferior, derecho, izquierdo). Vinculable porque una aplicadora acepta exactamente una dirección. Adoptado de XJDF Component/@WindingResult, que remite a la numeración FINAT. Solo para productos en bobina; sin vincular significa sin especificar."@es,
+        "Mikä kahdeksasta FINAT-kelausasennosta valmiilla etiketeillä tai tarroilla on rullalla — painettu puoli ulos- vai sisäänpäin ja mikä reuna tulee ensin (ylä, ala, oikea, vasen). Sidottavissa, koska etiketöintilaite hyväksyy täsmälleen yhden suunnan. Otettu XJDF:n elementistä Component/@WindingResult, joka viittaa FINAT-numerointiin. Koskee vain rullalla toimitettavia tuotteita; sitomaton tarkoittaa määrittelemätöntä."@fi,
+        "Laquelle des huit positions d'enroulement FINAT les étiquettes ou autocollants finis occupent sur la bobine — face imprimée à l'extérieur ou à l'intérieur, et quel bord sort en premier (haut, bas, droite, gauche). Peut être lié parce qu'une étiqueteuse n'accepte qu'un seul sens. Repris de XJDF Component/@WindingResult, qui renvoie à la numérotation FINAT. S'applique uniquement aux produits livrés en bobine ; non lié signifie non spécifié."@fr,
         "तैयार लेबल या स्टिकर रोल पर आठ FINAT वाइंडिंग स्थितियों में से कौन-सी लेते हैं — छपा हुआ चेहरा बाहर या अंदर, और कौन-सा किनारा आगे (ऊपर, नीचे, दाएँ, बाएँ)। बाँधने योग्य क्योंकि लेबल एप्लिकेटर ठीक एक ही दिशा स्वीकार करता है। XJDF Component/@WindingResult से लिया गया, जो FINAT क्रमांकन को संदर्भित करता है। केवल रोल में दिए जाने वाले उत्पादों पर लागू; अनबाउंड का अर्थ अनिर्दिष्ट।"@hi,
+        "Hverja af átta FINAT-vafningsstöðum fullunnir merkimiðar eða límmiðar hafa á rúllunni — prentuð hlið út eða inn og hvaða brún kemur fyrst (efri, neðri, hægri, vinstri). Hægt að binda vegna þess að miðaálímingarvél tekur við nákvæmlega einni stefnu. Tekið upp úr XJDF Component/@WindingResult, sem vísar í FINAT-númerakerfið. Á aðeins við um vörur afhentar á rúllu; óbundið þýðir ótilgreint."@is,
         "仕上がったラベル／ステッカーがロール上で取る 8 つの FINAT 巻き位置のいずれか——外巻きか内巻きか、どの辺が先行するか（上・下・右・左）。ラベラーは一方向しか受け付けないため束縛可能。FINAT 番号を参照する XJDF Component/@WindingResult から採用。ロール供給製品のみに適用。未束縛は未指定を意味する。"@ja,
         "Hvilken av de åtte FINAT-viklingsposisjonene de ferdige etikettene eller stickerne har på rullen — trykkside ut eller inn, og hvilken kant som går først (topp, bunn, høyre, venstre). Bindbar fordi en etikettapplikator tar imot nøyaktig én retning. Adoptert fra XJDF Component/@WindingResult, som refererer FINAT-nummereringen. Gjelder bare produkter levert på rull; ubundet betyr uspesifisert."@nb,
         "Welke van de acht FINAT-wikkelposities de afgewerkte etiketten op de rol innemen — beeld buiten of binnen, en welke rand voorop gaat (boven, onder, rechts, links). Bindbaar omdat een applicator precies één richting accepteert. Overgenomen uit XJDF Component/@WindingResult, dat naar de FINAT-nummering verwijst. Alleen voor rolproducten; ongebonden betekent niet gespecificeerd."@nl,
@@ -27,7 +35,10 @@
         "Wickelrichtung"@de,
         "Winding Direction"@en,
         "Sentido de bobinado"@es,
+        "Kelaussuunta"@fi,
+        "Sens d'enroulement"@fr,
         "वाइंडिंग दिशा"@hi,
+        "Vafningsstefna"@is,
         "巻き方向"@ja,
         "Viklingsretning"@nb,
         "Wikkelrichting"@nl,

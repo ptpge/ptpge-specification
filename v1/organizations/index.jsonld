@@ -12,16 +12,22 @@
     "de": "Organisationen",
     "sv": "Organisationer",
     "da": "Organisationer",
-    "nl": "Organisaties"
+    "nl": "Organisaties",
+    "fr": "Organisations",
+    "fi": "Organisaatiot",
+    "is": "Samtök"
   },
   "definition": {
     "en": "The register of networks, associations and groups that print businesses belong to — each with one permanent PTPGE identity. An organization does not print and does not sell; one that also takes orders has a vendor identity as well. A vendor states its membership in its own vendor declaration (memberOf); the organization's entry lists its members. A membership counts as confirmed only when both point at each other. A register, not the specification: the vocabulary itself carries no organization names.",
-    "nb": "Registeret over nettverk, foreninger og grupper som trykkerier tilhører – hver med én permanent PTPGE-identitet. En organisasjon trykker ikke og selger ikke; en som også tar imot bestillinger har i tillegg en vendor-identitet. Et trykkeri oppgir medlemskapet i sin egen leverandørdeklarasjon (memberOf); organisasjonens oppføring lister medlemmene. Et medlemskap regnes som bekreftet først når begge peker på hverandre. Et register, ikke spesifikasjonen: selve vokabularet bærer ingen organisasjonsnavn."
+    "nb": "Registeret over nettverk, foreninger og grupper som trykkerier tilhører – hver med én permanent PTPGE-identitet. En organisasjon trykker ikke og selger ikke; en som også tar imot bestillinger har i tillegg en vendor-identitet. Et trykkeri oppgir medlemskapet i sin egen leverandørdeklarasjon (memberOf); organisasjonens oppføring lister medlemmene. Et medlemskap regnes som bekreftet først når begge peker på hverandre. Et register, ikke spesifikasjonen: selve vokabularet bærer ingen organisasjonsnavn.",
+    "fr": "Le registre des réseaux, associations et groupements auxquels appartiennent les entreprises d'impression — chacun doté d'une identité PTPGE permanente. Une organisation n'imprime pas et ne vend pas ; celle qui prend aussi des commandes possède en outre une identité de vendeur. Un vendeur déclare son adhésion dans sa propre déclaration de vendeur (memberOf) ; l'entrée de l'organisation énumère ses membres. Une adhésion n'est considérée comme confirmée que lorsque les deux renvoient l'une à l'autre. Un registre, pas la spécification : le vocabulaire lui-même ne contient aucun nom d'organisation.",
+    "fi": "Rekisteri verkostoista, yhdistyksistä ja ryhmittymistä, joihin painoalan yritykset kuuluvat — kullakin on yksi pysyvä PTPGE-identiteetti. Organisaatio ei paina eikä myy; jos se ottaa myös tilauksia vastaan, sillä on lisäksi myyjäidentiteetti. Myyjä ilmoittaa jäsenyytensä omassa myyjäilmoituksessaan (memberOf); organisaation tietue luettelee sen jäsenet. Jäsenyys katsotaan vahvistetuksi vain, kun molemmat viittaavat toisiinsa. Rekisteri, ei spesifikaatio: itse sanasto ei sisällä organisaatioiden nimiä.",
+    "is": "Skrá yfir tengslanet, félög og hópa sem prentfyrirtæki eiga aðild að — hvert með eitt varanlegt PTPGE-auðkenni. Samtök prenta ekki og selja ekki; þau sem taka einnig við pöntunum hafa að auki auðkenni söluaðila. Söluaðili tilgreinir aðild sína í eigin söluaðilayfirlýsingu (memberOf); færsla samtakanna telur upp aðildarfélaga þeirra. Aðild telst aðeins staðfest þegar báðir aðilar vísa hvor á annan. Skrá, ekki forskriftin: orðaforðinn sjálfur inniheldur engin heiti samtaka."
   },
   "inScheme": "https://ptpge.org/v1/scheme",
   "topConceptOf": "https://ptpge.org/v1/scheme",
   "created": "2026-11-22T20:00:00Z",
-  "modified": "2026-11-26T09:00:00Z",
+  "modified": "2026-12-07T10:18:59Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "narrower": [
     "https://ptpge.org/v1/organizations/aeppi",
@@ -53,5 +59,19 @@
     "https://ptpge.org/v1/organizations/uniic",
     "https://ptpge.org/v1/organizations/vigc",
     "https://ptpge.org/v1/organizations/vsd"
-  ]
+  ],
+  "altLabels": {
+    "en": [
+      "Organisations"
+    ],
+    "fr": [
+      "organismes"
+    ],
+    "fi": [
+      "järjestöt"
+    ],
+    "is": [
+      "félagasamtök"
+    ]
+  }
 }

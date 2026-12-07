@@ -20,7 +20,10 @@
     "nl": "Kranten",
     "pl": "Gazety",
     "pt": "Jornais",
-    "hi": "अख़बार"
+    "hi": "अख़बार",
+    "fr": "Journaux",
+    "fi": "Sanomalehdet",
+    "is": "Dagblöð"
   },
   "definition": {
     "en": "A folded multi-page publication on lightweight newsprint-style paper — tabloid and custom formats, for news, events, weddings and brand storytelling.",
@@ -34,7 +37,10 @@
     "nl": "Een gevouwen meerpaginapublicatie op licht krantenpapier — tabloid- en maatwerkformaten, voor nieuws, evenementen, huwelijken en merkverhalen.",
     "pl": "Złożona wielostronicowa publikacja na lekkim papierze gazetowym — formaty tabloidowe i niestandardowe, na wiadomości, wydarzenia, śluby i opowieści marek.",
     "pt": "Publicação dobrada de várias páginas em papel leve tipo jornal — formatos tabloide e personalizados, para notícias, eventos, casamentos e storytelling de marca.",
-    "hi": "हल्के न्यूज़प्रिंट-शैली काग़ज़ पर मुड़ा बहु-पृष्ठ प्रकाशन — टैब्लॉइड और कस्टम फ़ॉर्मेट, समाचार, आयोजनों, विवाह और ब्रांड कहानी के लिए।"
+    "hi": "हल्के न्यूज़प्रिंट-शैली काग़ज़ पर मुड़ा बहु-पृष्ठ प्रकाशन — टैब्लॉइड और कस्टम फ़ॉर्मेट, समाचार, आयोजनों, विवाह और ब्रांड कहानी के लिए।",
+    "fr": "Publication pliée de plusieurs pages sur papier léger de type papier journal — formats tabloïd et sur mesure, pour l'actualité, les événements, les mariages et la narration de marque.",
+    "fi": "Taitettu monisivuinen julkaisu kevyellä sanomalehtipaperin kaltaisella paperilla — tabloid- ja mittatilausformaatit, uutisiin, tapahtumiin, häihin ja brändin tarinankerrontaan.",
+    "is": "Brotið margra síðna rit á léttum pappír í ætt við dagblaðapappír — tabloid-stærð og sérstærðir, fyrir fréttir, viðburði, brúðkaup og frásagnir vörumerkja."
   },
   "altLabels": {
     "en": [
@@ -116,13 +122,28 @@
       "कस्टम अख़बार",
       "शादी का अख़बार",
       "न्यूज़प्रिंट प्रकाशन"
+    ],
+    "fr": [
+      "journal",
+      "tabloïd",
+      "gazette"
+    ],
+    "fi": [
+      "sanomalehti",
+      "tabloidi",
+      "lehti"
+    ],
+    "is": [
+      "blað",
+      "fréttablað",
+      "dagblað"
     ]
   },
   "inScheme": "https://ptpge.org/v1/scheme",
   "group": "products",
   "broader": "https://ptpge.org/v1/ordering/products",
   "created": "2026-08-12T00:00:00Z",
-  "modified": "2026-12-04T15:00:00Z",
+  "modified": "2026-12-07T10:18:59Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "supportsSetupModel": [
     "https://ptpge.org/v1/printing/configurations/setup-models/multi-page"

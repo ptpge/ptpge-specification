@@ -7,13 +7,18 @@
     dcterms:created "2026-05-18T12:24:03+00:00"^^xsd:dateTime ;
     dcterms:creator "https://ptpge.org/contributors/ptpge" ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-09-23T06:50:01+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
+    skos:altLabel "Graafiset tiedostomuodot"@fi,
+        "Kuvatiedostomuodot"@fi ;
     skos:broader <https://ptpge.org/v1/printing/standards> ;
     skos:definition "Filformater til at lagre og udveksle grafisk indhold — tekst, billeder, vektorgrafik og sidelayouts — gennem prepress- og trykleverancekæden."@da,
         "Dateiformate zur Speicherung und zum Austausch grafischer Inhalte — Text, Bilder, Vektorgrafiken und Seitenlayouts — über die Druckvorstufen- und Drucklieferkette hinweg."@de,
         "File formats used to store and exchange graphic content — text, images, vector art, and page layouts — across the prepress and printing supply chain."@en,
         "Formatos de archivo utilizados para almacenar e intercambiar contenido gráfico — texto, imágenes, arte vectorial y maquetaciones — a lo largo de la cadena de suministro de pre-prensa e impresión."@es,
+        "Tiedostomuodot, joilla graafista sisältöä — tekstiä, kuvia, vektorigrafiikkaa ja sivutaittoja — tallennetaan ja siirretään prepress- ja painoketjussa."@fi,
+        "Formats de fichiers utilisés pour stocker et échanger des contenus graphiques — texte, images, dessins vectoriels et mises en page — tout au long de la chaîne du prépresse et de l'impression."@fr,
         "प्रीप्रेस और मुद्रण आपूर्ति श्रृंखला में ग्राफ़िक सामग्री — पाठ, चित्र, वेक्टर कला और पेज लेआउट — संग्रहीत और विनिमय करने के फ़ाइल फ़ॉर्मेट।"@hi,
+        "Skráarsnið sem notuð eru til að geyma og skiptast á grafísku efni — texta, myndum, vigurteikningum og umbroti — í allri aðfangakeðju forvinnslu og prentunar."@is,
         "製版および印刷のサプライチェーン全体で、グラフィックコンテンツ — テキスト、画像、ベクターアート、ページレイアウト — を保存・交換するために使用されるファイル形式。"@ja,
         "Filformater som brukes til å lagre og utveksle grafisk innhold — tekst, bilder, vektorgrafikk og sideoppsett — gjennom trykkpreparasjons- og produksjonskjeden."@nb,
         "Bestandsformaten om grafische inhoud op te slaan en uit te wisselen — tekst, beelden, vectorgraphics en paginalay-outs — door de prepress- en drukleveringsketen."@nl,
@@ -31,7 +36,10 @@
         "Grafische Dateiformate"@de,
         "Graphic File Formats"@en,
         "Formatos de Archivo Gráfico"@es,
+        "Grafiikkatiedostomuodot"@fi,
+        "Formats de fichiers graphiques"@fr,
         "ग्राफ़िक फ़ाइल फ़ॉर्मेट"@hi,
+        "Grafísk skráarsnið"@is,
         "グラフィックファイル形式"@ja,
         "Grafiske filformater"@nb,
         "Grafische bestandsformaten"@nl,
@@ -42,7 +50,10 @@
     skos:scopeNote "Umfasst Raster (PNG, JPEG, TIFF, RAW), Vektor (SVG), Hybrid (PDF und seine ISO-Varianten, EPS) und anwendungseigene Dateien (Adobe, Microsoft, Apple, QuarkXPress). Kompressionsalgorithmen, eingebettete Farbprofile und Schriftformate werden anderswo in der Taxonomie geführt."@de,
         "Includes raster (PNG, JPEG, TIFF, RAW), vector (SVG), hybrid (PDF and its ISO variants, EPS), and native application files (Adobe, Microsoft, Apple, QuarkXPress). Compression algorithms, embedded color profiles, and font formats live elsewhere in the taxonomy."@en,
         "Incluye raster (PNG, JPEG, TIFF, RAW), vectorial (SVG), híbridos (PDF y sus variantes ISO, EPS) y archivos nativos de aplicación (Adobe, Microsoft, Apple, QuarkXPress). Los algoritmos de compresión y los perfiles de color embebidos se rastrean dentro de cada formato."@es,
+        "Sisältää rasterimuodot (PNG, JPEG, TIFF, RAW), vektorimuodot (SVG), hybridimuodot (PDF ja sen ISO-muunnelmat, EPS) sekä sovellusten natiivitiedostot (Adobe, Microsoft, Apple, QuarkXPress). Pakkausalgoritmit, upotetut väriprofiilit ja fonttimuodot ovat muualla taksonomiassa."@fi,
+        "Comprend les formats matriciels (PNG, JPEG, TIFF, RAW), vectoriels (SVG), hybrides (PDF et ses variantes ISO, EPS) et les fichiers natifs d'applications (Adobe, Microsoft, Apple, QuarkXPress). Les algorithmes de compression, les profils colorimétriques incorporés et les formats de polices figurent ailleurs dans la taxonomie."@fr,
         "रास्टर (PNG, JPEG, TIFF, RAW), वेक्टर (SVG), हाइब्रिड (PDF और इसके ISO वेरिएंट, EPS) और नेटिव एप्लिकेशन फ़ाइलें (Adobe, Microsoft, Apple, QuarkXPress) शामिल। संपीड़न एल्गोरिदम, एम्बेडेड रंग प्रोफ़ाइल और फ़ॉन्ट फ़ॉर्मेट वर्गीकरण में अन्यत्र।"@hi,
+        "Nær yfir rastasnið (PNG, JPEG, TIFF, RAW), vigursnið (SVG), blönduð snið (PDF og ISO-afbrigði þess, EPS) og upprunaskrár forrita (Adobe, Microsoft, Apple, QuarkXPress). Þjöppunaralgrím, innfelldir litaprófílar og letursnið eru annars staðar í flokkunarkerfinu."@is,
         "ラスター（PNG、JPEG、TIFF、RAW）、ベクター（SVG）、ハイブリッド（PDFおよびそのISOバリアント、EPS）、ネイティブアプリケーションファイル（Adobe、Microsoft、Apple、QuarkXPress）を含む。圧縮アルゴリズム、埋め込みカラープロファイル、フォント形式は他の場所に分類される。"@ja,
         "Inkluderer raster (PNG, JPEG, TIFF, RAW), vektor (SVG), hybride (PDF og dets ISO-varianter, EPS), og programspesifikke filer (Adobe, Microsoft, Apple, QuarkXPress). Komprimeringsalgoritmer, innebygde fargeprofiler og fontformater hører til andre steder i taksonomien."@nb,
         "Inclui raster (PNG, JPEG, TIFF, RAW), vetorial (SVG), híbrido (PDF e suas variantes ISO, EPS) e arquivos nativos de aplicativos (Adobe, Microsoft, Apple, QuarkXPress). Algoritmos de compressão, perfis de cor incorporados e formatos de fonte ficam em outra parte da taxonomia."@pt,

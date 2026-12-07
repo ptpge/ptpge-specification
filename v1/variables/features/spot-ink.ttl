@@ -7,7 +7,7 @@
     dcterms:created "2026-10-12T15:00:00+00:00"^^xsd:dateTime ;
     dcterms:creator "https://ptpge.org/contributors/ptpge" ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-06T16:30:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
     skos:altLabel "PMS-farve"@da,
         "Pantone-nummer"@da,
         "HKS-Nummer"@de,
@@ -19,6 +19,18 @@
         "Pantone number"@en,
         "Spot colour reference"@en,
         "Número Pantone"@es,
+        "HKS-numero"@fi,
+        "Lisäväri"@fi,
+        "PMS-väri"@fi,
+        "Pantone-numero"@fi,
+        "Couleur PMS"@fr,
+        "Numéro HKS"@fr,
+        "Référence Pantone"@fr,
+        "Ton direct"@fr,
+        "HKS-númer"@is,
+        "PMS-litur"@is,
+        "Pantone-númer"@is,
+        "Sérlitur"@is,
         "PANTONE 指定"@ja,
         "パントン番号"@ja,
         "Navngitt spotfarge"@nb,
@@ -36,7 +48,10 @@
         "Konfigurierbare Achse: die benannte Farbe hinter jeder Sonderfarbenebene, als Code unter einem Farbsystem — Pantone 300 C, HKS 43 K, RAL 5015. Der Wert ist der Systembegriff gefolgt vom Code; der Code wird auf Form geprüft, nie gegen eine Liste. Ein Wert je Sonderfarbenebene auf derselben Fläche (SD-0104)."@de,
         "Configurable axis: the named ink behind each spot-color layer, as a code under a color matching system — Pantone 300 C, HKS 43 K, RAL 5015. The value is the matching-system term followed by the code (…/pantone-matching-system/300-c); the code is checked for form, never against a list, because the libraries are the systems' own. One value per spot-color layer on the same face (SD-0104)."@en,
         "Eje configurable: la tinta nombrada detrás de cada capa de tinta directa, como código bajo un sistema de referencia de color — Pantone 300 C, HKS 43 K, RAL 5015. El valor es el término del sistema seguido del código; el código se comprueba por su forma, nunca contra una lista. Un valor por capa de tinta directa en la misma cara (SD-0104)."@es,
+        "Konfiguroitava akseli: kunkin spottivärikerroksen takana oleva nimetty painoväri, värinmääritysjärjestelmän koodina — Pantone 300 C, HKS 43 K, RAL 5015. Arvo on värinmääritysjärjestelmän termi, jota seuraa koodi (…/pantone-matching-system/300-c); koodista tarkistetaan muoto, ei koskaan vertaamalla luetteloon, koska värikirjastot ovat järjestelmien omia. Yksi arvo kutakin saman puolen spottivärikerrosta kohden (SD-0104)."@fi,
+        "Axe configurable : l'encre nommée derrière chaque couche de ton direct, sous la forme d'un code dans un système de correspondance des couleurs — Pantone 300 C, HKS 43 K, RAL 5015. La valeur est le terme du système de correspondance suivi du code (…/pantone-matching-system/300-c) ; la forme du code est vérifiée, jamais sa présence dans une liste, car les nuanciers appartiennent aux systèmes eux-mêmes. Une valeur par couche de ton direct sur la même face (SD-0104)."@fr,
         "कॉन्फ़िगर करने योग्य अक्ष: प्रत्येक स्पॉट-रंग परत के पीछे नामित स्याही, रंग मिलान प्रणाली के अंतर्गत कोड के रूप में — Pantone 300 C, HKS 43 K, RAL 5015। मान प्रणाली शब्द और कोड है; कोड की केवल बनावट जाँची जाती है, सूची से नहीं। एक ही सतह पर प्रति स्पॉट-रंग परत एक मान (SD-0104)।"@hi,
+        "Stillanlegur ás: nafngreinda blekið á bak við hvert sérlitarlag, sem kóði í litasamræmingarkerfi — Pantone 300 C, HKS 43 K, RAL 5015. Gildið er hugtak samræmingarkerfisins og síðan kóðinn (…/pantone-matching-system/300-c); form kóðans er athugað, aldrei borið saman við lista, því litasöfnin eru eign kerfanna sjálfra. Eitt gildi fyrir hvert sérlitarlag á sömu hlið (SD-0104)."@is,
         "設定可能な軸：各特色レイヤーの背後にある指定インキを、カラーマッチングシステム下のコードとして — Pantone 300 C、HKS 43 K、RAL 5015。値はシステム用語とコード；コードは形式のみ検証され、リストとは照合されない。同一面の特色レイヤーごとに1値（SD-0104）。"@ja,
         "Konfigurerbar akse: den navngitte blekkfargen bak hvert spotfargelag, som en kode under et fargematchingsystem — Pantone 300 C, HKS 43 K, RAL 5015. Verdien er systemtermen fulgt av koden (…/pantone-matching-system/300-c); koden sjekkes på form, aldri mot en liste, for bibliotekene er systemenes egne. Én verdi per spotfargelag på samme flate (SD-0104)."@nb,
         "Configureerbare as: de benoemde inkt achter elke steunkleurlaag, als code onder een kleurmatchingsysteem — Pantone 300 C, HKS 43 K, RAL 5015. De waarde is de systeemterm gevolgd door de code; de code wordt op vorm gecontroleerd, nooit tegen een lijst. Eén waarde per steunkleurlaag op hetzelfde vlak (SD-0104)."@nl,
@@ -50,7 +65,10 @@
         "Sonderfarbe (benannt)"@de,
         "Spot Ink"@en,
         "Tinta directa (nombrada)"@es,
+        "Nimetty spottiväri"@fi,
+        "Encre de ton direct"@fr,
         "स्पॉट स्याही (नामित)"@hi,
+        "Sérlitarblek"@is,
         "特色（指定）"@ja,
         "Spotfarge (navngitt)"@nb,
         "Steunkleur (benoemd)"@nl,
@@ -59,6 +77,9 @@
         "Dekorfärg (namngiven)"@sv,
         "专色（指定）"@zh-Hans ;
     skos:scopeNote "Written as <matching-system term>/<code>, the code lower-cased with spaces as hyphens: Pantone 300 C → …/pantone-matching-system/300-c; HKS 43 K → …/hks/43-k; RAL 5015 → …/ral/5015. The number of spot-ink values on a face must equal the number of spot-color layers bound there; the specification sets no upper limit — the press does (vendor-declaration/1 inkStations)."@en,
+        "Kirjoitetaan muodossa <värinmääritysjärjestelmän termi>/<koodi>, koodi pienin kirjaimin ja välilyönnit yhdysmerkkeinä: Pantone 300 C → …/pantone-matching-system/300-c; HKS 43 K → …/hks/43-k; RAL 5015 → …/ral/5015. Spottiväriarvojen määrän yhdellä puolella on oltava sama kuin sille sidottujen spottivärikerrosten määrä; spesifikaatio ei aseta ylärajaa — sen asettaa painokone (vendor-declaration/1 inkStations)."@fi,
+        "S'écrit <terme du système de correspondance>/<code>, le code en minuscules avec des traits d'union à la place des espaces : Pantone 300 C → …/pantone-matching-system/300-c ; HKS 43 K → …/hks/43-k ; RAL 5015 → …/ral/5015. Le nombre de valeurs d'encre de ton direct sur une face doit être égal au nombre de couches de ton direct qui y sont liées ; la spécification ne fixe aucune limite supérieure — c'est la presse qui la fixe (vendor-declaration/1 inkStations)."@fr,
+        "Ritað sem <hugtak samræmingarkerfis>/<kóði>, kóðinn með lágstöfum og bandstrik í stað bila: Pantone 300 C → …/pantone-matching-system/300-c; HKS 43 K → …/hks/43-k; RAL 5015 → …/ral/5015. Fjöldi sérlitarblekgilda á hlið verður að vera jafn fjölda sérlitarlaga sem þar eru bundin; forskriftin setur engin efri mörk — prentvélin gerir það (vendor-declaration/1 inkStations)."@is,
         "Skrives som <matchingsystem-term>/<kode>, koden i små bokstaver med mellomrom som bindestrek: Pantone 300 C → …/pantone-matching-system/300-c; HKS 43 K → …/hks/43-k; RAL 5015 → …/ral/5015. Antall spot-ink-verdier på en flate må være lik antall spotfargelag bundet der; spesifikasjonen setter ingen øvre grense — det gjør pressen (vendor-declaration/1 inkStations)."@nb ;
     ptpge:cardinality "multiple" ;
     ptpge:datatype "code" ;

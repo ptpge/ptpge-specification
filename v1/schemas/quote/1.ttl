@@ -6,13 +6,23 @@
 <https://ptpge.org/v1/schemas/quote/1> a ptpge:Schema ;
     dcterms:created "2026-10-09T17:30:00+00:00"^^xsd:dateTime ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-10-10T22:10:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
+    skos:altLabel "Hintatarjous"@fi,
+        "Offre"@fr,
+        "Offre de prix"@fr,
+        "Verðtilboð"@is ;
     skos:broader <https://ptpge.org/v1/schemas> ;
     skos:definition "A printer's answer to one request: the same configuration (the ptpge-cfs/1 fingerprint it was asked for), a quantity, a price in one currency, delivery terms and a validity period, addressed to the buyer who asked. Together with the request it is one deal; its acceptance is the event an implementation acts on. Not published at a known path — it has a recipient."@en,
+        "Painotalon vastaus yhteen pyyntöön: sama konfiguraatio (se ptpge-cfs/1-sormenjälki, jota pyydettiin), määrä, hinta yhdessä valuutassa, toimitusehdot ja voimassaoloaika, osoitettuna pyynnön esittäneelle ostajalle. Yhdessä pyynnön kanssa se on yksi kauppa; sen hyväksyminen on tapahtuma, jonka perusteella toteutus toimii. Ei julkaista tunnetussa polussa — sillä on vastaanottaja."@fi,
+        "La réponse d'un imprimeur à une demande : la même configuration (l'empreinte ptpge-cfs/1 qui lui a été demandée), une quantité, un prix dans une seule devise, des conditions de livraison et une durée de validité, adressée à l'acheteur qui a fait la demande. Avec la demande, il constitue une transaction ; son acceptation est l'événement sur lequel une implémentation agit. Non publié à un chemin connu — il a un destinataire."@fr,
+        "Svar prentsmiðju við einni beiðni: sama uppsetning (ptpge-cfs/1-fingrafarið sem beðið var um), magn, verð í einum gjaldmiðli, afhendingarskilmálar og gildistími, stílað á kaupandann sem spurði. Ásamt beiðninni er það ein viðskipti; samþykki þess er atburðurinn sem útfærsla bregst við. Ekki birt á þekktri slóð — það hefur viðtakanda."@is,
         "Et trykkeris svar på én forespørsel: samme konfigurasjon (ptpge-cfs/1-fingeravtrykket det ble spurt om), et antall, en pris i én valuta, leveringsvilkår og en gyldighetsperiode, adressert til kjøperen som spurte. Sammen med forespørselen utgjør det én handel; aksepten er hendelsen en implementasjon handler på. Publiseres ikke på kjent sti – det har en mottaker."@nb ;
     skos:inScheme <https://ptpge.org/v1/scheme> ;
     skos:notation "SCH:QUOTE" ;
     skos:prefLabel "Quote"@en,
+        "Tarjous"@fi,
+        "Devis"@fr,
+        "Tilboð"@is,
         "Tilbud"@nb ;
     ptpge:holds "price · quantity · delivery · validity, for one configuration" ;
     ptpge:jsonSchema <https://ptpge.org/v1/schemas/quote/1.schema.json> ;

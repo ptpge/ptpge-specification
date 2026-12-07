@@ -7,13 +7,23 @@
     dcterms:created "2026-05-18T12:24:03+00:00"^^xsd:dateTime ;
     dcterms:creator "https://ptpge.org/contributors/ptpge" ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-09-23T06:50:01+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
+    skos:altLabel "Vektorikuvat"@fi,
+        "Dessin vectoriel"@fr,
+        "Graphiques vectoriels"@fr,
+        "Vectoriel"@fr,
+        "Vektorgrafík"@is,
+        "Vektormyndir"@is,
+        "Vigurmyndir"@is ;
     skos:broader <https://ptpge.org/v1/printing/standards/graphic-file-formats> ;
     skos:definition "Billedfilformater, der lagrer visuelt indhold som matematiske kurver, punkter og former — skalerbare til enhver størrelse uden kvalitetstab."@da,
         "Bilddateiformate, die visuelle Inhalte als mathematische Pfade, Punkte und Formen speichern — verlustfrei auf jede Größe skalierbar."@de,
         "Image file formats that store visual content as mathematical paths, points, and shapes — scalable to any size without quality loss."@en,
         "Formatos de archivo de imagen que almacenan el contenido visual como trayectorias matemáticas, puntos y formas — escalables a cualquier tamaño sin pérdida de calidad."@es,
+        "Kuvatiedostomuodot, jotka tallentavat kuvasisällön matemaattisina polkuina, pisteinä ja muotoina — skaalattavissa mihin tahansa kokoon laadun kärsimättä."@fi,
+        "Formats de fichiers image qui stockent le contenu visuel sous forme de tracés, de points et de formes mathématiques — redimensionnables à n'importe quelle taille sans perte de qualité."@fr,
         "छवि फ़ाइल फ़ॉर्मेट जो दृश्य सामग्री को गणितीय पथ, बिंदु और आकृतियों के रूप में संग्रहीत करते हैं — गुणवत्ता खोए बिना किसी भी आकार तक स्केलेबल।"@hi,
+        "Myndskráarsnið sem geyma myndefni sem stærðfræðilegar slóðir, punkta og form — skalanleg í hvaða stærð sem er án gæðataps."@is,
         "視覚コンテンツを数学的な経路、点、形状として保存する画像ファイル形式 — 品質を損なうことなく任意のサイズに拡大縮小可能。"@ja,
         "Bildefilformater som lagrer visuelt innhold som matematiske baner, punkter og former — skalerbare til enhver størrelse uten kvalitetstap."@nb,
         "Beeldbestandsformaten die visuele inhoud opslaan als wiskundige paden, punten en vormen — schaalbaar naar elk formaat zonder kwaliteitsverlies."@nl,
@@ -28,7 +38,10 @@
         "Vektorgrafik"@de,
         "Vector Graphics"@en,
         "Gráficos Vectoriales"@es,
+        "Vektorigrafiikka"@fi,
+        "Images vectorielles"@fr,
         "वेक्टर ग्राफ़िक्स"@hi,
+        "Vigurgrafík"@is,
         "ベクターグラフィック"@ja,
         "Vektorgrafikk"@nb,
         "Vectorgraphics"@nl,
@@ -39,7 +52,10 @@
     skos:scopeNote "Im Mittelpunkt steht SVG (der offene W3C-Standard) für die Web- und Drucklieferung. Anwendungseigene Vektordateien (Illustrator) werden unter Native Files geführt; Hybridformate mit sowohl Vektor- als auch Rasterinhalten (PDF, EPS) gehören zu Hybrid Graphics."@de,
         "Centered on SVG (the open W3C standard) for web and print delivery. Native vector files from design applications (Illustrator) are categorized under Native Files; hybrid formats containing both vector and raster (PDF, EPS) are in Hybrid Graphics."@en,
         "Centrado en SVG (la norma abierta del W3C) para entrega web e impresa. Los archivos vectoriales nativos de aplicaciones de diseño (Illustrator) se categorizan en Archivos Nativos; los formatos híbridos que contienen tanto contenido vectorial como raster pertenecen a Gráficos Híbridos."@es,
+        "Keskittyy SVG:hen (W3C:n avoin standardi) verkko- ja painokäyttöön. Suunnitteluohjelmien (Illustrator) natiivit vektoritiedostot luokitellaan kohtaan Natiivitiedostot; sekä vektori- että rasterisisältöä sisältävät hybridimuodot (PDF, EPS) ovat kohdassa Hybridigrafiikka."@fi,
+        "Centré sur le SVG (la norme ouverte du W3C) pour la diffusion web et imprimée. Les fichiers vectoriels natifs des applications de création (Illustrator) sont classés sous Fichiers natifs ; les formats hybrides contenant à la fois du vectoriel et du matriciel (PDF, EPS) se trouvent dans Graphiques hybrides."@fr,
         "वेब और प्रिंट डिलीवरी के लिए SVG (खुला W3C मानक) पर केंद्रित। डिज़ाइन एप्लिकेशनों (Illustrator) की नेटिव वेक्टर फ़ाइलें नेटिव फ़ाइलों में; वेक्टर और रास्टर दोनों वाले हाइब्रिड फ़ॉर्मेट (PDF, EPS) हाइब्रिड ग्राफ़िक्स में।"@hi,
+        "Snýst um SVG (opinn staðal W3C) fyrir vef og prentun. Upprunalegar vigurskrár úr hönnunarforritum (Illustrator) eru flokkaðar undir Upprunaskrár; blönduð snið sem innihalda bæði vigur- og rastaefni (PDF, EPS) eru undir Blönduð grafík."@is,
         "ウェブおよび印刷納品向けのオープンなW3C規格であるSVGを中心とする。デザインアプリケーション（Illustrator）のネイティブベクターファイルはNative Filesに分類され、ベクターとラスターの両方を含むハイブリッド形式（PDF、EPS）はHybrid Graphicsに属する。"@ja,
         "Sentrert rundt SVG (den åpne W3C-standarden) for web- og trykklevering. Programspesifikke vektorfiler fra designprogrammer (Illustrator) er kategorisert under Native Files; hybridformater med både vektor og raster (PDF, EPS) hører til Hybrid Graphics."@nb,
         "Centrado no SVG (a norma aberta do W3C) para entrega web e impressa. Arquivos vetoriais nativos de aplicativos de design (Illustrator) ficam em Arquivos nativos; formatos híbridos com vetor e raster (PDF, EPS) ficam em Gráficos híbridos."@pt,

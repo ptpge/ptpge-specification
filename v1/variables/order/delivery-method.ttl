@@ -6,12 +6,16 @@
 <https://ptpge.org/v1/variables/order/delivery-method> a skos:Concept ;
     dcterms:created "2026-06-26T05:36:54+00:00"^^xsd:dateTime ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-10-06T19:16:59+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
     skos:altLabel "Fulfilment method"@en,
         "Shipping method"@en,
+        "Lähetystapa"@fi,
+        "Toimitusmuoto"@fi,
+        "Mode d'expédition"@fr,
         "फ़ुलफ़िलमेंट विधि"@hi,
         "भेजने का तरीका"@hi,
         "शिपिंग विधि"@hi,
+        "Sendingarmáti"@is,
         "Forsendelsesmetode"@nb,
         "metoda realizacji"@pl,
         "sposób dostawy"@pl,
@@ -24,7 +28,10 @@
         "Konfigurierbare Achse: Versandart (Enum, Einfachauswahl). Zulässige Werte stammen aus der referenzierten valueDomain."@de,
         "Configurable axis: Delivery Method (enum, single). Allowed values are drawn from the referenced valueDomain."@en,
         "Eje configurable: Método de entrega (enum, selección única). Los valores permitidos provienen del valueDomain referenciado."@es,
+        "Konfiguroitava akseli: Toimitustapa (luettelo, yksi). Sallitut arvot otetaan viitatusta valueDomainista."@fi,
+        "Axe configurable : Mode de livraison (énumération, unique). Les valeurs autorisées proviennent du valueDomain référencé."@fr,
         "कॉन्फ़िगर करने योग्य अक्ष: डिलीवरी विधि (enum, एकल)। अनुमत मान संदर्भित valueDomain से लिए जाते हैं।"@hi,
+        "Stillanlegur ás: Afhendingarmáti (upptalning, eitt). Leyfileg gildi eru sótt í tilvísað valueDomain."@is,
         "構成可能な軸：配送方法（列挙型、単一選択）。許容値は参照先の valueDomain から取得される。"@ja,
         "Konfigurerbar akse: Leveringsmetode (enum, single). Verdier hentes fra value-domain."@nb,
         "Configureerbare as: Leveringsmethode. Een drukproduct wordt langs deze variabele geconfigureerd (enum, enkelvoudig). Toegestane waarden komen uit het gerefereerde waardedomein."@nl,
@@ -38,7 +45,10 @@
         "Versandart"@de,
         "Delivery Method"@en,
         "Método de entrega"@es,
+        "Toimitustapa"@fi,
+        "Mode de livraison"@fr,
         "डिलीवरी विधि"@hi,
+        "Afhendingarmáti"@is,
         "配送方法"@ja,
         "Leveringsmetode"@nb,
         "Leveringsmethode"@nl,

@@ -6,13 +6,20 @@
 <https://ptpge.org/v1/schemas/order/1> a ptpge:Schema ;
     dcterms:created "2026-12-03T10:30:00+00:00"^^xsd:dateTime ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-03T10:30:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
+    skos:altLabel "Bon de commande"@fr ;
     skos:broader <https://ptpge.org/v1/schemas> ;
     skos:definition "A buyer's commitment to one printer: the configuration and its ptpge-cfs/1 fingerprint, a quantity, the agreed price, where it is delivered and who is invoiced. It closes the chain request → quote → order. After a quote it repeats the quote's three fingerprints unchanged; at a published price it stands alone, with no request and no quote before it, and still carries the spec fingerprint. Not published at a known path — it has one recipient."@en,
+        "Ostajan sitoumus yhdelle painotalolle: konfiguraatio ja sen ptpge-cfs/1-sormenjälki, määrä, sovittu hinta, toimituspaikka ja laskutettava. Se päättää ketjun pyyntö → tarjous → tilaus. Tarjouksen jälkeen se toistaa tarjouksen kolme sormenjälkeä muuttumattomina; julkaistulla hinnalla se on itsenäinen, ilman edeltävää pyyntöä tai tarjousta, ja kantaa silti spesifikaation sormenjäljen. Ei julkaista tunnetussa polussa — sillä on yksi vastaanottaja."@fi,
+        "L'engagement d'un acheteur envers un imprimeur : la configuration et son empreinte ptpge-cfs/1, une quantité, le prix convenu, le lieu de livraison et le destinataire de la facture. Elle clôt la chaîne demande → devis → commande. Après un devis, elle reprend sans les modifier les trois empreintes du devis ; à un prix publié, elle existe seule, sans demande ni devis préalables, et porte tout de même l'empreinte de spécification. Non publiée à un chemin connu — elle a un seul destinataire."@fr,
+        "Skuldbinding kaupanda gagnvart einni prentsmiðju: uppsetningin og ptpge-cfs/1-fingrafar hennar, magn, umsamið verð, afhendingarstaður og hver fær reikninginn. Hún lokar keðjunni beiðni → tilboð → pöntun. Eftir tilboð endurtekur hún fingraför tilboðsins þrjú óbreytt; á birtu verði stendur hún ein, án undanfarandi beiðni eða tilboðs, og ber samt fingrafar forskriftarinnar. Ekki birt á þekktri slóð — hún hefur einn viðtakanda."@is,
         "En kjøpers forpliktelse overfor ett trykkeri: konfigurasjonen og dens ptpge-cfs/1-fingeravtrykk, et antall, den avtalte prisen, hvor det leveres og hvem som faktureres. Det lukker kjeden forespørsel → tilbud → ordre. Etter et tilbud gjentar det tilbudets tre fingeravtrykk uendret; til en publisert pris står det alene, uten forespørsel og tilbud foran seg, og bærer likevel spec-fingeravtrykket. Publiseres ikke på kjent sti – det har én mottaker."@nb ;
     skos:inScheme <https://ptpge.org/v1/scheme> ;
     skos:notation "SCH:ORDER" ;
     skos:prefLabel "Order"@en,
+        "Tilaus"@fi,
+        "Commande"@fr,
+        "Pöntun"@is,
         "Ordre"@nb ;
     ptpge:holds "the agreed deal: configuration · quantity · price · delivery · invoice" ;
     ptpge:jsonSchema <https://ptpge.org/v1/schemas/order/1.schema.json> ;

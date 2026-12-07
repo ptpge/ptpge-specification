@@ -17,7 +17,10 @@
     "nl": "Plaatmaterialen",
     "pl": "Materiały płytowe",
     "pt": "Materiais em chapa",
-    "hi": "बोर्ड सामग्री"
+    "hi": "बोर्ड सामग्री",
+    "fr": "Supports rigides",
+    "fi": "Levymateriaalit",
+    "is": "Plötuefni"
   },
   "inScheme": "https://ptpge.org/v1/scheme",
   "group": "substrates",
@@ -32,7 +35,7 @@
     "https://ptpge.org/v1/printing/substrates/board-materials/wood"
   ],
   "created": "2026-05-18T12:24:03Z",
-  "modified": "2026-09-23T06:24:41Z",
+  "modified": "2026-12-07T10:18:59Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "definition": {
     "en": "Rigid flat-panel substrates used as printing surfaces — typically thicker than 1 mm, requiring specialized presses or wide-format printers.",
@@ -46,7 +49,10 @@
     "nl": "Stijve vlakke plaatsubstraten als drukoppervlak — doorgaans dikker dan 1 mm, vereisen gespecialiseerde persen of grootformaatprinters.",
     "pl": "Sztywne płaskie podłoża płytowe używane jako powierzchnie drukowe — zwykle grubsze niż 1 mm, wymagające specjalistycznych maszyn lub ploterów wielkoformatowych.",
     "pt": "Substratos rígidos em painel plano usados como superfície de impressão — normalmente com mais de 1 mm, exigindo impressoras especializadas ou de grande formato.",
-    "hi": "छपाई की सतह के रूप में प्रयुक्त कठोर सपाट पैनल सब्सट्रेट — आमतौर पर 1 मिमी से मोटे, विशेष प्रेस या वाइड-फॉर्मेट प्रिंटर की ज़रूरत।"
+    "hi": "छपाई की सतह के रूप में प्रयुक्त कठोर सपाट पैनल सब्सट्रेट — आमतौर पर 1 मिमी से मोटे, विशेष प्रेस या वाइड-फॉर्मेट प्रिंटर की ज़रूरत।",
+    "fr": "Supports en panneaux plats rigides utilisés comme surfaces d'impression — généralement d'une épaisseur supérieure à 1 mm, nécessitant des presses spécialisées ou des imprimantes grand format.",
+    "fi": "Jäykät tasolevyt, joita käytetään painopintoina — tyypillisesti yli 1 mm paksuja, ja ne vaativat erikoispainokoneita tai suurkuvatulostimia.",
+    "is": "Stíf, flöt plötuefni sem notuð eru sem prentfletir — yfirleitt þykkari en 1 mm og krefjast sérhæfðra prentvéla eða stórprentara."
   },
   "scopeNote": {
     "en": "Includes acrylic, foam, glass, plastic, wood, and metal panels. Used for signage, exhibition graphics, durable displays, and architectural applications. Industrial uses such as direct-to-product printing fall under Object Materials.",
@@ -56,7 +62,10 @@
     "es": "Incluye acrílico, foam, vidrio, plástico, madera y paneles metálicos. Utilizados para señalética, gráficos para exposiciones, expositores duraderos y aplicaciones arquitectónicas. Los usos industriales como la impresión directa sobre producto pertenecen a materiales-objeto.",
     "zh-Hans": "包括亚克力、泡沫、玻璃、塑料、木材和金属面板。用于标识、展览图形、耐用展示和建筑应用。工业用途如直接对产品印刷属于物体材料。",
     "pt": "Inclui acrílico, espuma, vidro, plástico, madeira e painéis metálicos. Usados em sinalização, gráficos de exposição, displays duráveis e aplicações arquitetônicas. Usos industriais como impressão direta no produto ficam em Materiais-objeto.",
-    "hi": "ऐक्रेलिक, फ़ोम, काँच, प्लास्टिक, लकड़ी और धातु पैनल शामिल। साइनेज, प्रदर्शनी ग्राफ़िक्स, टिकाऊ डिस्प्ले और वास्तु अनुप्रयोगों में। सीधे उत्पाद पर छपाई जैसे औद्योगिक उपयोग वस्तु सामग्री के अंतर्गत आते हैं।"
+    "hi": "ऐक्रेलिक, फ़ोम, काँच, प्लास्टिक, लकड़ी और धातु पैनल शामिल। साइनेज, प्रदर्शनी ग्राफ़िक्स, टिकाऊ डिस्प्ले और वास्तु अनुप्रयोगों में। सीधे उत्पाद पर छपाई जैसे औद्योगिक उपयोग वस्तु सामग्री के अंतर्गत आते हैं।",
+    "fr": "Comprend les panneaux en acrylique, mousse, verre, plastique, bois et métal. Utilisés pour la signalétique, les visuels d'exposition, les présentoirs durables et les applications architecturales. Les usages industriels tels que l'impression directe sur produit relèvent des Objets.",
+    "fi": "Sisältää akryyli-, vaahto-, lasi-, muovi-, puu- ja metallilevyt. Käytetään opasteissa, messugrafiikassa, kestävissä esillepanoissa ja arkkitehtonisissa kohteissa. Teolliset käyttökohteet, kuten suoraan tuotteeseen tulostaminen, kuuluvat Esinemateriaaleihin.",
+    "is": "Nær yfir plötur úr akrýl, frauði, gleri, plasti, viði og málmi. Notað í skilti, sýningargrafík, endingargóðar framsetningar og byggingartengd verk. Iðnaðarnot á borð við prentun beint á vöru falla undir Hluti."
   },
   "creator": "https://ptpge.org/contributors/ptpge",
   "contributor": [
@@ -80,6 +89,19 @@
   "altLabels": {
     "pl": [
       "płyty"
+    ],
+    "fr": [
+      "panneaux rigides",
+      "plaques",
+      "matériaux en plaques"
+    ],
+    "fi": [
+      "levyt",
+      "jäykät materiaalit"
+    ],
+    "is": [
+      "plötur",
+      "stíf efni"
     ]
   }
 }

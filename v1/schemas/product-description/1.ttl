@@ -6,13 +6,20 @@
 <https://ptpge.org/v1/schemas/product-description/1> a ptpge:Schema ;
     dcterms:created "2026-11-22T10:30:00+00:00"^^xsd:dateTime ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-11-22T10:30:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
+    skos:altLabel "Descriptif produit"@fr ;
     skos:broader <https://ptpge.org/v1/schemas> ;
     skos:definition "The product object: what a printed product is, and the identity that follows from it — one configuration (a product template plus bindings on vocabulary URIs) and the ptpge-cfs/1 fingerprint computed from it. Not a document of its own, but the block that a request, a quote and a checkout line item all carry in the same form, so a product is written one way wherever it travels."@en,
+        "Tuoteobjekti: mikä painotuote on ja siitä seuraava identiteetti — yksi konfiguraatio (tuotemalli sekä sidonnat sanaston URI:hin) ja siitä laskettu ptpge-cfs/1-sormenjälki. Ei oma asiakirjansa vaan lohko, jota pyyntö, tarjous ja kassan tuoterivi kaikki kantavat samassa muodossa, joten tuote kirjoitetaan yhdellä tavalla kaikkialla, missä se kulkee."@fi,
+        "L'objet produit : ce qu'est un produit imprimé, et l'identité qui en découle — une configuration (un modèle de produit plus des liaisons sur des URI du vocabulaire) et l'empreinte ptpge-cfs/1 calculée à partir d'elle. Ce n'est pas un document en soi, mais le bloc qu'une demande, un devis et une ligne de panier portent tous sous la même forme, de sorte qu'un produit s'écrit d'une seule manière où qu'il circule."@fr,
+        "Vöruhluturinn: hvað prentuð vara er og auðkennið sem af því leiðir — ein uppsetning (vörusniðmát ásamt bindingum við URI orðasafnsins) og ptpge-cfs/1-fingrafarið sem reiknað er úr henni. Ekki sjálfstætt skjal heldur blokkin sem beiðni, tilboð og körfulína bera öll á sama formi, svo að vara er rituð á einn veg hvar sem hún fer."@is,
         "Produktobjektet: hva en trykksak er, og identiteten som følger av det — én konfigurasjon (en produktmal pluss bindinger på vokabular-URI-er) og ptpge-cfs/1-fingeravtrykket som regnes ut av den. Ikke et eget dokument, men blokken som en forespørsel, et tilbud og en kasselinje alle bærer i samme form, slik at et produkt skrives på én måte uansett hvor det reiser."@nb ;
     skos:inScheme <https://ptpge.org/v1/scheme> ;
     skos:notation "SCH:PRODUCT-DESCRIPTION" ;
     skos:prefLabel "Product description"@en,
+        "Tuotekuvaus"@fi,
+        "Description de produit"@fr,
+        "Vörulýsing"@is,
         "Produktbeskrivelse"@nb ;
     ptpge:holds "one configuration (product template + bindings) and its ptpge-cfs/1 fingerprint" ;
     ptpge:jsonSchema <https://ptpge.org/v1/schemas/product-description/1.schema.json> ;

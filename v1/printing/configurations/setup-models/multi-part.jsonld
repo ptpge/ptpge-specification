@@ -19,7 +19,10 @@
     "da": "Flerdelt (selvkopierende)",
     "pl": "Konfiguracja wieloczęściowa",
     "pt": "Montagem multivias",
-    "hi": "मल्टी-पार्ट सेटअप"
+    "hi": "मल्टी-पार्ट सेटअप",
+    "fr": "Configuration liasse",
+    "fi": "Moniosainen rakenne",
+    "is": "Fjölhluta uppsetning"
   },
   "altLabels": {
     "en": [
@@ -46,6 +49,17 @@
       "कार्बनलेस सेटअप",
       "NCR सेटअप",
       "डुप्लीकेट/ट्रिप्लीकेट सेटअप"
+    ],
+    "fr": [
+      "Liasse NCR"
+    ],
+    "fi": [
+      "Itsejäljentävä lomakesarja",
+      "NCR-sarja"
+    ],
+    "is": [
+      "Sjálfkalkerandi sett",
+      "NCR-sett"
     ]
   },
   "definition": {
@@ -60,7 +74,10 @@
     "nl": "Een set gestapelde vellen die een afdruk van het bovenste deel doorschrijven naar de delen eronder — zelfkopiërende (NCR) blokken en formulieren in twee-, drie- of meervoud. Elk deel is een adresseerbaar vlak (Deel 1, Deel 2 …), doorgaans aan de voorzijde bedrukt, vergaard en gelijmd.",
     "pl": "Zestaw ułożonych arkuszy przenoszących zapis z górnej części na części poniżej — bloczki i formularze samokopiujące (NCR) w dwóch, trzech itd. egzemplarzach. Każda Część jest adresowalną powierzchnią (Część 1, Część 2 …), zwykle zadrukowaną z przodu, zbieraną w sekwencji oznaczonej kolorami i klejoną w bloczki lub zeszyty. Liczba części jest zmienna i ustalana przez Konfigurator. Odpowiada cyfrowej/offsetowej produkcji druków akcydensowych z zbieraniem i klejeniem bloczków.",
     "pt": "Conjunto de folhas empilhadas que transferem a impressão da via de cima para as vias abaixo — blocos e formulários autocopiativos (NCR) em duas, três vias etc. Cada Via é uma face endereçável (Via 1, Via 2 …), normalmente impressa na frente, intercalada em sequência com código de cores e colada em bloco ou talão. O número de vias é variável e resolvido pelo Configurador. Corresponde à produção digital/offset de formulários comerciais com intercalação e colagem.",
-    "hi": "एक के ऊपर एक रखी शीटों का सेट जो ऊपरी प्रति की छाप नीचे की प्रतियों पर उतारता है — कार्बनलेस (NCR) पैड और फ़ॉर्म दो, तीन प्रतियों में। हर प्रति एक पता-योग्य सतह है (प्रति 1, प्रति 2 …), आमतौर पर सामने छपी, रंग-कोडित क्रम में लगाई और पैड या बुक में बँधी। प्रतियों की संख्या परिवर्तनशील है और कॉन्फ़िगरेटर तय करता है। कोलेशन और पैडिंग के साथ डिजिटल/ऑफसेट बिज़नेस-फ़ॉर्म उत्पादन से मेल खाता है।"
+    "hi": "एक के ऊपर एक रखी शीटों का सेट जो ऊपरी प्रति की छाप नीचे की प्रतियों पर उतारता है — कार्बनलेस (NCR) पैड और फ़ॉर्म दो, तीन प्रतियों में। हर प्रति एक पता-योग्य सतह है (प्रति 1, प्रति 2 …), आमतौर पर सामने छपी, रंग-कोडित क्रम में लगाई और पैड या बुक में बँधी। प्रतियों की संख्या परिवर्तनशील है और कॉन्फ़िगरेटर तय करता है। कोलेशन और पैडिंग के साथ डिजिटल/ऑफसेट बिज़नेस-फ़ॉर्म उत्पादन से मेल खाता है।",
+    "fr": "Ensemble de feuillets superposés qui transfèrent une impression du feuillet supérieur aux feuillets situés en dessous — blocs et formulaires autocopiants (NCR) en duplicata, triplicata, etc. Chaque Feuillet est une surface adressable (Feuillet 1, Feuillet 2…), généralement imprimée au recto, assemblée selon une séquence à code couleur puis encollée en bloc ou reliée en carnet. Le nombre de feuillets est variable et résolu par le Configurateur. Correspond à la production numérique/offset de formulaires commerciaux avec assemblage et encollage.",
+    "fi": "Päällekkäisten arkkien sarja, jossa jälki siirtyy päällimmäisestä osasta alla oleviin — itsejäljentävät (NCR) lehtiöt ja lomakkeet kahtena, kolmena jne. kappaleena. Jokainen Osa on osoitettava pinta (Osa 1, Osa 2 …), tavallisesti painettu etupuolelle, koottu värikoodattuun järjestykseen ja liimattu lehtiöksi tai sidottu vihkoksi. Osien määrä vaihtelee, ja Konfiguraattori ratkaisee sen. Vastaa digi-/offsetpainettua lomaketuotantoa, johon kuuluvat keräily ja lehtiöinti.",
+    "is": "Sett af stöfluðum örkum sem flytja áletrun af efsta hlutanum yfir á hlutana undir — sjálfkalkerandi (NCR) blokkir og eyðublöð í tvíriti, þríriti o.s.frv. Hver Hluti er aðgengilegt yfirborð (Hluti 1, Hluti 2 …), yfirleitt prentaður á framhlið, raðað í litakóðaða röð og límdur í blokk eða bundinn í hefti. Fjöldi hluta er breytilegur og Stillirinn ákvarðar hann. Samsvarar stafrænni/offset eyðublaðaframleiðslu með röðun og blokkalímingu."
   },
   "langStatus": {
     "en": "production",
@@ -87,9 +104,12 @@
   "scopeNote": {
     "en": "The number of parts (duplicate, triplicate …) is variable and resolved by the Configurator; parts are usually printed on the front and collated in a colour-coded sequence, then padded or booked. Quantity is counted in sets.",
     "pt": "O número de vias (duas, três …) é variável e resolvido pelo Configurador; as vias são normalmente impressas na frente e intercaladas em sequência com código de cores, depois coladas em bloco ou talão. A quantidade é contada em jogos.",
-    "hi": "प्रतियों की संख्या (दो, तीन …) परिवर्तनशील है और कॉन्फ़िगरेटर तय करता है; प्रतियाँ आमतौर पर सामने छपती हैं और रंग-कोडित क्रम में लगकर पैड या बुक में बँधती हैं। मात्रा सेट में गिनी जाती है।"
+    "hi": "प्रतियों की संख्या (दो, तीन …) परिवर्तनशील है और कॉन्फ़िगरेटर तय करता है; प्रतियाँ आमतौर पर सामने छपती हैं और रंग-कोडित क्रम में लगकर पैड या बुक में बँधती हैं। मात्रा सेट में गिनी जाती है।",
+    "fr": "Le nombre de feuillets (duplicata, triplicata…) est variable et résolu par le Configurateur ; les feuillets sont généralement imprimés au recto et assemblés selon une séquence à code couleur, puis encollés en bloc ou reliés en carnet. La quantité se compte en liasses.",
+    "fi": "Osien määrä (kaksi, kolme …) vaihtelee, ja Konfiguraattori ratkaisee sen; osat painetaan tavallisesti etupuolelle ja kootaan värikoodattuun järjestykseen, minkä jälkeen ne liimataan lehtiöksi tai sidotaan vihkoksi. Määrä lasketaan sarjoina.",
+    "is": "Fjöldi hluta (tvírit, þrírit …) er breytilegur og Stillirinn ákvarðar hann; hlutarnir eru yfirleitt prentaðir á framhlið og raðað í litakóðaða röð, síðan límdir í blokk eða bundnir í hefti. Magn er talið í settum."
   },
   "created": "2026-06-22T00:00:00Z",
-  "modified": "2026-09-23T06:34:00Z",
+  "modified": "2026-12-07T10:18:59Z",
   "license": "https://creativecommons.org/licenses/by/4.0/"
 }

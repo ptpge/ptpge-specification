@@ -6,13 +6,19 @@
 <https://ptpge.org/v1/schemas/ucp-manifest/1> a ptpge:Schema ;
     dcterms:created "2026-10-06T19:16:59+00:00"^^xsd:dateTime ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-10-10T22:50:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
     skos:broader <https://ptpge.org/v1/schemas> ;
     skos:definition "How a storefront carries the PTPGE identity in a Universal Commerce Protocol manifest: the fingerprint on the line item, the configuration behind it resolvable at ptpge.org/f. The bridge from the specification to agentic checkout."@en,
+        "Miten verkkokauppa kantaa PTPGE-identiteettiä Universal Commerce Protocol -manifestissa: sormenjälki tuoterivillä, sen takana oleva konfiguraatio ratkaistavissa osoitteessa ptpge.org/f. Silta spesifikaatiosta agenttipohjaiseen kassaan."@fi,
+        "La manière dont une boutique en ligne porte l'identité PTPGE dans un manifeste Universal Commerce Protocol : l'empreinte sur la ligne de panier, la configuration qui la sous-tend résoluble à ptpge.org/f. Le pont entre la spécification et le paiement agentique."@fr,
+        "Hvernig vefverslun ber PTPGE-auðkennið í Universal Commerce Protocol-manifesti: fingrafarið á körfulínunni, uppsetningin að baki því uppleysanleg á ptpge.org/f. Brúin frá forskriftinni yfir í greiðsluferli agenta."@is,
         "How a storefront carries the PTPGE identity in a Universal Commerce Protocol manifest: the fingerprint on the line item, the configuration behind it resolvable at ptpge.org/f. The bridge from the specification to agentic checkout."@nb ;
     skos:inScheme <https://ptpge.org/v1/scheme> ;
     skos:notation "SCH:UCP-MANIFEST" ;
     skos:prefLabel "UCP manifest"@en,
+        "UCP-manifesti"@fi,
+        "Manifeste UCP"@fr,
+        "UCP-manifest"@is,
         "UCP-manifest"@nb ;
     ptpge:holds "the PTPGE identity on a checkout line" ;
     ptpge:jsonSchema <https://ptpge.org/v1/schemas/ucp-manifest/1.schema.json> ;

@@ -18,7 +18,10 @@
     "nl": "Postbakken",
     "pl": "Pojemniki pocztowe",
     "pt": "Caixas postais (bandejas)",
-    "hi": "डाक ट्रे"
+    "hi": "डाक ट्रे",
+    "fr": "Bacs postaux",
+    "fi": "Postituslaatikot",
+    "is": "Póstbakkar"
   },
   "definition": {
     "en": "Packing finished print in reusable postal trays or crates for injection into the mail stream — standard for direct mail, magazines and addressed distribution.",
@@ -32,14 +35,17 @@
     "nl": "Afgewerkt drukwerk verpakken in herbruikbare postbakken of -kratten voor aanlevering aan de poststroom — standaard voor direct mail, magazines en geadresseerde distributie.",
     "pl": "Pakowanie gotowego druku do zwrotnych pojemników lub skrzynek pocztowych w celu nadania do obiegu pocztowego — standard dla direct mail, czasopism i dystrybucji adresowanej.",
     "pt": "Acondicionar o impresso acabado em bandejas ou caixas postais reutilizáveis para entrada no fluxo postal — padrão para mala direta, revistas e distribuição endereçada.",
-    "hi": "तैयार मुद्रित सामग्री को डाक प्रवाह में डालने के लिए पुन: प्रयोज्य डाक ट्रे या क्रेट में भरना — डायरेक्ट मेल, पत्रिकाओं और पते वाले वितरण के लिए मानक।"
+    "hi": "तैयार मुद्रित सामग्री को डाक प्रवाह में डालने के लिए पुन: प्रयोज्य डाक ट्रे या क्रेट में भरना — डायरेक्ट मेल, पत्रिकाओं और पते वाले वितरण के लिए मानक।",
+    "fr": "Conditionnement des imprimés finis dans des bacs ou caisses postaux réutilisables en vue de leur injection dans le circuit postal — standard pour le publipostage, les magazines et la distribution adressée.",
+    "fi": "Valmiiden painotuotteiden pakkaaminen uudelleenkäytettäviin postin laatikoihin tai häkkeihin postin jakeluun jättämistä varten — vakiotapa suoramainonnassa, aikakauslehdissä ja osoitteellisessa jakelussa.",
+    "is": "Fullunninni prentvöru pakkað í margnota póstbakka eða póstkassa til afhendingar inn í póstkerfið — venjan við markpóst, tímarit og dreifingu með áritun."
   },
   "inScheme": "https://ptpge.org/v1/scheme",
   "group": "completions",
   "broader": "https://ptpge.org/v1/printing/completions/packaging",
   "elementType": "value",
   "created": "2026-08-12T11:02:25Z",
-  "modified": "2026-09-23T06:12:20Z",
+  "modified": "2026-12-07T10:18:59Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "creator": "https://ptpge.org/contributors/ptpge",
   "semanticSource": [
@@ -63,5 +69,13 @@
       "match": "exact",
       "via": "crosswalk row 48"
     }
-  ]
+  ],
+  "altLabels": {
+    "fr": [
+      "Caissettes postales"
+    ],
+    "fi": [
+      "Postin laatikot"
+    ]
+  }
 }

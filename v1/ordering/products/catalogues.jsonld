@@ -19,7 +19,10 @@
     "da": "Kataloger",
     "pl": "Katalogi",
     "pt": "Catálogos",
-    "hi": "कैटलॉग"
+    "hi": "कैटलॉग",
+    "fr": "Catalogues",
+    "fi": "Kuvastot",
+    "is": "Vörulistar"
   },
   "altLabels": {
     "en": [
@@ -93,13 +96,29 @@
       "製品カタログ",
       "ルックブック",
       "総合カタログ"
+    ],
+    "fr": [
+      "catalogue produits",
+      "catalogue",
+      "lookbook"
+    ],
+    "fi": [
+      "tuoteluettelo",
+      "tuotekuvasto",
+      "katalogi",
+      "luettelo"
+    ],
+    "is": [
+      "vörulisti",
+      "katalógur",
+      "vörubæklingur"
     ]
   },
   "inScheme": "https://ptpge.org/v1/scheme",
   "group": "products",
   "broader": "https://ptpge.org/v1/ordering/products",
   "created": "2026-05-18T12:24:24Z",
-  "modified": "2026-12-04T15:00:00Z",
+  "modified": "2026-12-07T10:18:59Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "definition": {
     "en": "A multi-page bound publication presenting a range of products or services with images, descriptions and prices.",
@@ -113,7 +132,10 @@
     "nl": "Een meerpagina gebonden publicatie die een assortiment producten of diensten presenteert met beelden, beschrijvingen en prijzen.",
     "pl": "Wielostronicowa oprawiona publikacja prezentująca ofertę produktów lub usług ze zdjęciami, opisami i cenami.",
     "pt": "Publicação encadernada de várias páginas que apresenta uma linha de produtos ou serviços com imagens, descrições e preços.",
-    "hi": "चित्रों, विवरणों और कीमतों के साथ उत्पादों या सेवाओं की श्रेणी प्रस्तुत करने वाला बहु-पृष्ठ बँधा प्रकाशन।"
+    "hi": "चित्रों, विवरणों और कीमतों के साथ उत्पादों या सेवाओं की श्रेणी प्रस्तुत करने वाला बहु-पृष्ठ बँधा प्रकाशन।",
+    "fr": "Publication reliée de plusieurs pages présentant une gamme de produits ou de services avec images, descriptions et prix.",
+    "fi": "Monisivuinen sidottu julkaisu, joka esittelee tuote- tai palveluvalikoiman kuvin, kuvauksin ja hinnoin.",
+    "is": "Margra síðna innbundið rit sem kynnir úrval vara eða þjónustu með myndum, lýsingum og verði."
   },
   "supportsSetupModel": [
     "https://ptpge.org/v1/printing/configurations/setup-models/multi-page"

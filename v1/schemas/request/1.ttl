@@ -6,13 +6,24 @@
 <https://ptpge.org/v1/schemas/request/1> a ptpge:Schema ;
     dcterms:created "2026-10-06T19:16:59+00:00"^^xsd:dateTime ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-10-10T22:10:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
+    skos:altLabel "Tarjouspyyntö"@fi,
+        "Demande de devis"@fr,
+        "Demande de prix"@fr,
+        "Tilboðsbeiðni"@is,
+        "Verðfyrirspurn"@is ;
     skos:broader <https://ptpge.org/v1/schemas> ;
     skos:definition "A buyer's or agent's ask: one validated configuration (bindings on vocabulary URIs, resolving to a ptpge-cfs/1 fingerprint) plus quantity and delivery terms, addressed to one or many vendors. The document a receiving system acts on without a human in between."@en,
+        "Ostajan tai agentin pyyntö: yksi validoitu konfiguraatio (sidonnat sanaston URI:hin, jotka ratkeavat ptpge-cfs/1-sormenjäljeksi) sekä määrä ja toimitusehdot, osoitettuna yhdelle tai usealle toimittajalle. Asiakirja, jonka perusteella vastaanottava järjestelmä toimii ilman ihmistä välissä."@fi,
+        "La demande d'un acheteur ou d'un agent : une configuration validée (des liaisons sur des URI du vocabulaire, se résolvant en une empreinte ptpge-cfs/1) plus la quantité et les conditions de livraison, adressée à un ou plusieurs vendeurs. Le document sur lequel un système destinataire agit sans intervention humaine."@fr,
+        "Ósk kaupanda eða agents: ein sannreynd uppsetning (bindingar við URI orðasafnsins sem leysast upp í ptpge-cfs/1-fingrafar) ásamt magni og afhendingarskilmálum, stíluð á einn eða fleiri söluaðila. Skjalið sem móttökukerfi bregst við án þess að manneskja komi þar á milli."@is,
         "A buyer's or agent's ask: one validated configuration (bindings on vocabulary URIs, resolving to a ptpge-cfs/1 fingerprint) plus quantity and delivery terms, addressed to one or many vendors. The document a receiving system acts on without a human in between."@nb ;
     skos:inScheme <https://ptpge.org/v1/scheme> ;
     skos:notation "SCH:REQUEST" ;
     skos:prefLabel "Request"@en,
+        "Pyyntö"@fi,
+        "Demande"@fr,
+        "Beiðni"@is,
         "Forespørsel"@nb ;
     ptpge:holds "a configuration + quantity, asked of one or many vendors" ;
     ptpge:jsonSchema <https://ptpge.org/v1/schemas/request/1.schema.json> ;

@@ -18,7 +18,10 @@
     "nl": "Toepassingen",
     "pl": "Przypadki użycia",
     "pt": "Casos de uso",
-    "hi": "उपयोग के मामले"
+    "hi": "उपयोग के मामले",
+    "fr": "Cas d'usage",
+    "fi": "Käyttötarkoitukset",
+    "is": "Notkunarsvið"
   },
   "definition": {
     "en": "Controlled vocabulary describing how printed products are typically used. Referenced by Product Templates via `ptpge:typicalUse`, which is a list of URI references into this category. Provides standardized buyer-facing language for search, filtering, and product matching.",
@@ -32,12 +35,18 @@
     "nl": "Gecontroleerd vocabulaire dat beschrijft hoe drukwerk doorgaans wordt gebruikt. Wordt door productsjablonen gerefereerd via `ptpge:typicalUse`, een lijst van URI-verwijzingen naar deze categorie. Biedt gestandaardiseerde kopersgerichte taal voor zoeken, filteren en productmatching.",
     "pl": "Kontrolowane słownictwo opisujące typowe zastosowania produktów drukowanych. Przywoływane przez szablony produktów poprzez `ptpge:typicalUse`, będące listą odwołań URI do tej kategorii. Dostarcza ustandaryzowanego języka zorientowanego na nabywcę do wyszukiwania, filtrowania i dopasowywania produktów.",
     "pt": "Vocabulário controlado que descreve como os impressos são normalmente usados. Referenciado pelos Modelos de Produto via `ptpge:typicalUse`, uma lista de referências URI para esta categoria. Fornece linguagem padronizada, voltada ao comprador, para busca, filtragem e correspondência de produtos.",
-    "hi": "मुद्रित उत्पादों के सामान्य उपयोग का वर्णन करने वाला नियंत्रित शब्दकोश। उत्पाद टेम्पलेट `ptpge:typicalUse` के ज़रिए इसे संदर्भित करते हैं — इस श्रेणी में URI संदर्भों की सूची। खोज, फ़िल्टर और उत्पाद मिलान के लिए खरीदार-उन्मुख मानकीकृत भाषा देता है।"
+    "hi": "मुद्रित उत्पादों के सामान्य उपयोग का वर्णन करने वाला नियंत्रित शब्दकोश। उत्पाद टेम्पलेट `ptpge:typicalUse` के ज़रिए इसे संदर्भित करते हैं — इस श्रेणी में URI संदर्भों की सूची। खोज, फ़िल्टर और उत्पाद मिलान के लिए खरीदार-उन्मुख मानकीकृत भाषा देता है।",
+    "fr": "Vocabulaire contrôlé décrivant l'usage habituel des produits imprimés. Référencé par les modèles de produit via `ptpge:typicalUse`, qui est une liste de références URI vers cette catégorie. Fournit un langage normalisé, orienté acheteur, pour la recherche, le filtrage et la mise en correspondance des produits.",
+    "fi": "Kontrolloitu sanasto, joka kuvaa painotuotteiden tyypillistä käyttöä. Tuotemallit viittaavat siihen ominaisuudella `ptpge:typicalUse`, joka on luettelo tähän luokkaan osoittavia URI-viittauksia. Tarjoaa yhtenäisen, ostajalle suunnatun kielen hakuun, suodatukseen ja tuotteiden kohdistamiseen.",
+    "is": "Stýrður orðaforði sem lýsir því hvernig prentvörur eru að jafnaði notaðar. Vörusniðmát vísa í hann með `ptpge:typicalUse`, sem er listi URI-tilvísana í þennan flokk. Veitir samræmt orðfæri sem snýr að kaupanda fyrir leit, síun og vörupörun."
   },
   "scopeNote": {
     "en": "v1 ships with 10 initial use cases covering the most common buyer intents. The vocabulary expands as new product domains are modeled. New values follow the standard term-addition workflow (see PTPGE-Product-Model.md § 11.3).",
     "pt": "A v1 traz 10 casos de uso iniciais que cobrem as intenções de compra mais comuns. O vocabulário cresce à medida que novos domínios de produto são modelados. Novos valores seguem o fluxo padrão de adição de termos (ver PTPGE-Product-Model.md § 11.3).",
-    "hi": "v1 में 10 प्रारंभिक उपयोग-मामले हैं जो खरीदार के सबसे आम इरादे कवर करते हैं। नए उत्पाद क्षेत्र मॉडल होने पर शब्दकोश बढ़ता है। नए मान मानक पद-जोड़ने की प्रक्रिया का पालन करते हैं (देखें PTPGE-Product-Model.md § 11.3)।"
+    "hi": "v1 में 10 प्रारंभिक उपयोग-मामले हैं जो खरीदार के सबसे आम इरादे कवर करते हैं। नए उत्पाद क्षेत्र मॉडल होने पर शब्दकोश बढ़ता है। नए मान मानक पद-जोड़ने की प्रक्रिया का पालन करते हैं (देखें PTPGE-Product-Model.md § 11.3)।",
+    "fr": "La v1 est livrée avec 10 cas d'usage initiaux couvrant les intentions d'achat les plus courantes. Le vocabulaire s'étend à mesure que de nouveaux domaines de produits sont modélisés. Les nouvelles valeurs suivent le processus habituel d'ajout de termes (voir PTPGE-Product-Model.md § 11.3).",
+    "fi": "v1 sisältää 10 ensimmäistä käyttötarkoitusta, jotka kattavat yleisimmät ostajan tarpeet. Sanasto laajenee sitä mukaa kuin uusia tuotealueita mallinnetaan. Uudet arvot noudattavat tavanomaista termien lisäämisen työnkulkua (ks. PTPGE-Product-Model.md § 11.3).",
+    "is": "v1 kemur með 10 upphaflegum notkunarsviðum sem ná yfir algengustu þarfir kaupenda. Orðaforðinn stækkar eftir því sem ný vörusvið eru sett í líkan. Ný gildi fylgja hefðbundnu verkferli við að bæta við hugtökum (sjá PTPGE-Product-Model.md § 11.3)."
   },
   "langStatus": {
     "en": "production",
@@ -65,6 +74,6 @@
     "https://ptpge.org/v1/ordering/use-cases/educational"
   ],
   "created": "2026-05-20T10:00:00Z",
-  "modified": "2026-12-06T17:00:00Z",
+  "modified": "2026-12-07T10:18:59Z",
   "license": "https://creativecommons.org/licenses/by/4.0/"
 }

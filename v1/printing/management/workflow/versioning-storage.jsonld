@@ -17,7 +17,10 @@
     "nl": "Versiebeheer & opslag",
     "pl": "Wersjonowanie i przechowywanie",
     "pt": "Versionamento e armazenamento",
-    "hi": "संस्करण और भंडारण"
+    "hi": "संस्करण और भंडारण",
+    "fr": "Gestion des versions & stockage",
+    "fi": "Versiointi & tallennus",
+    "is": "Útgáfustýring & geymsla"
   },
   "inScheme": "https://ptpge.org/v1/scheme",
   "group": "management",
@@ -25,7 +28,7 @@
   "elementType": "value",
   "broader": "https://ptpge.org/v1/printing/management/workflow",
   "created": "2026-05-18T12:24:03Z",
-  "modified": "2026-09-23T06:54:01Z",
+  "modified": "2026-12-07T10:18:59Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "definition": {
     "en": "Maintaining an auditable history of file versions and providing long-term storage of approved production files — for reprints, archival compliance, and rollback if errors are discovered after delivery.",
@@ -39,7 +42,10 @@
     "nl": "Het bijhouden van een controleerbare historie van bestandsversies en langdurige opslag van goedgekeurde productiebestanden — voor herdrukken, archiefverplichtingen en terugdraaien als na productie fouten worden ontdekt.",
     "pl": "Utrzymywanie audytowalnej historii wersji plików i długoterminowe przechowywanie zatwierdzonych plików produkcyjnych — do dodruków, zgodności archiwalnej i wycofania zmian, jeśli błędy zostaną wykryte po dostawie.",
     "pt": "Manutenção de um histórico auditável de versões de arquivo e armazenamento de longo prazo dos arquivos de produção aprovados — para reimpressões, conformidade de arquivamento e reversão caso erros sejam descobertos após a entrega.",
-    "hi": "फ़ाइल संस्करणों का ऑडिट-योग्य इतिहास बनाए रखना और अनुमोदित उत्पादन फ़ाइलों का दीर्घकालिक भंडारण — पुनर्मुद्रण, संग्रहण अनुपालन और डिलीवरी के बाद त्रुटि मिलने पर रोलबैक के लिए।"
+    "hi": "फ़ाइल संस्करणों का ऑडिट-योग्य इतिहास बनाए रखना और अनुमोदित उत्पादन फ़ाइलों का दीर्घकालिक भंडारण — पुनर्मुद्रण, संग्रहण अनुपालन और डिलीवरी के बाद त्रुटि मिलने पर रोलबैक के लिए।",
+    "fr": "Tenue d'un historique vérifiable des versions de fichiers et stockage à long terme des fichiers de production approuvés — pour les réimpressions, la conformité en matière d'archivage et le retour en arrière si des erreurs sont découvertes après la livraison.",
+    "fi": "Tiedostoversioiden jäljitettävän historian ylläpito ja hyväksyttyjen tuotantotiedostojen pitkäaikainen säilytys — uusintapainoksia, arkistointivaatimusten täyttämistä ja aiempaan versioon palaamista varten, jos virheitä havaitaan toimituksen jälkeen.",
+    "is": "Viðhald rekjanlegrar sögu skráarútgáfna og langtímageymsla samþykktra framleiðsluskráa — vegna endurprentana, krafna um skjalavörslu og til að geta horfið aftur til fyrri útgáfu ef villur uppgötvast eftir afhendingu."
   },
   "creator": "https://ptpge.org/contributors/ptpge",
   "contributor": [
@@ -69,6 +75,20 @@
       "संस्करण",
       "फ़ाइल भंडारण",
       "संस्करण नियंत्रण"
+    ],
+    "fr": [
+      "versionnage",
+      "archivage des fichiers",
+      "contrôle de version"
+    ],
+    "fi": [
+      "versionhallinta",
+      "tiedostojen säilytys",
+      "arkistointi"
+    ],
+    "is": [
+      "útgáfustjórnun",
+      "skráageymsla"
     ]
   }
 }

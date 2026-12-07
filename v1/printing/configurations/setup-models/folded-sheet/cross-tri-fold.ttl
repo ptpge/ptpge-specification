@@ -6,13 +6,16 @@
 <https://ptpge.org/v1/printing/configurations/setup-models/folded-sheet/cross-tri-fold> a skos:Concept ;
     dcterms:created "2026-05-20T10:00:00+00:00"^^xsd:dateTime ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-06T17:00:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
     skos:broader <https://ptpge.org/v1/printing/configurations/setup-models/folded-sheet> ;
     skos:definition "En kombineret opbygning med en krydsfals efterfulgt af en trefals — giver 12 paneler i 2 flader. Bruges til kort og kompakte kampagneformater, der foldes ud til stort format."@da,
         "Eine Kombination aus Wickelfalz (3 parallele Falzungen) und einer zusätzlichen senkrechten Falzung."@de,
         "A combination setup with a tri-fold (3 parallel folds) plus an additional perpendicular fold, producing 12 panels organized into 2 surfaces: Outside (6 panels — 2 rows × 3 columns) and Inside (6 panels — 2 rows × 3 columns). Used for compact maps, multi-tier marketing materials, and tabletop reveal pieces where dense layered content is required."@en,
         "Una configuración combinada: un tríptico (3 pliegues paralelos) más un pliegue perpendicular adicional, que produce 12 paneles organizados en 2 superficies: Outside (6 paneles — 2 filas × 3 columnas) e Inside (6 paneles — 2 filas × 3 columnas). Se usa para mapas compactos, materiales de marketing de varios niveles y piezas de revelación de sobremesa donde se requiere contenido denso en capas."@es,
+        "Yhdistelmärakenne, jossa on kirjetaitto (3 rinnakkaista taittoa) ja lisäksi yksi kohtisuora taitto; tuloksena on 12 paneelia järjestettyinä 2 pintaan: Ulkopuoli (6 paneelia — 2 riviä × 3 saraketta) ja Sisäpuoli (6 paneelia — 2 riviä × 3 saraketta). Käytetään kompakteihin karttoihin, monitasoisiin markkinointimateriaaleihin ja pöydälle asetettaviin, vaiheittain avautuviin tuotteisiin, joissa tarvitaan tiivistä kerroksellista sisältöä."@fi,
+        "Configuration combinée associant un pli roulé (3 plis parallèles) et un pli perpendiculaire supplémentaire, produisant 12 volets organisés en 2 surfaces : Extérieur (6 volets — 2 rangées × 3 colonnes) et Intérieur (6 volets — 2 rangées × 3 colonnes). Utilisé pour les cartes compactes, les supports marketing à plusieurs niveaux et les supports de table à effet de révélation lorsqu'un contenu dense et stratifié est requis."@fr,
         "ट्राई-फ़ोल्ड (3 समानांतर फ़ोल्ड) और एक अतिरिक्त लंबवत फ़ोल्ड का संयुक्त सेटअप, जिससे 12 पैनल बनते हैं, 2 सतहों में: बाहरी (6 पैनल — 2 पंक्ति × 3 स्तंभ) और भीतरी (6 पैनल — 2 पंक्ति × 3 स्तंभ)। कॉम्पैक्ट नक़्शों, बहु-स्तरीय मार्केटिंग सामग्री और टेबलटॉप रिवील सामग्री में, जहाँ सघन परतदार सामग्री चाहिए।"@hi,
+        "Samsett uppsetning með túristabroti (3 samsíða brot) og einu hornréttu broti til viðbótar, sem gefur 12 fleti sem skipast í 2 yfirborð: Úthlið (6 fletir — 2 raðir × 3 dálkar) og Innhlið (6 fletir — 2 raðir × 3 dálkar). Notað fyrir fyrirferðarlítil kort, marglaga markaðsefni og borðefni með afhjúpun þar sem þörf er á þéttu, lagskiptu efni."@is,
         "三つ折り（3本の平行折り）に直交する折りを1本加えた複合セットアップ。12パネルが2面 — Outside（6パネル：2行×3列）と Inside（6パネル：2行×3列） — に編成される。コンパクトな地図、多層のマーケティング資料、密度の高い層状コンテンツが必要な卓上リビール資料に使われる。"@ja,
         "En kombinasjons-oppsett med en tri-fold (3 parallelle brett) pluss en ekstra vinkelrett brett, som produserer 12 paneler organisert i 2 surfaces: Outside (6 paneler — 2 rader × 3 kolonner) og Inside (6 paneler — 2 rader × 3 kolonner). Brukes for kompakte kart, flertrinns markedsmateriell, og bord-display avsløringsstykker."@nb,
         "Een gecombineerde opbouw met een kruisvouw gevolgd door een wikkelvouw — geeft 12 panelen in 2 vlakken. Gebruikt voor kaarten en compacte campagneformaten die uitvouwen naar groot formaat."@nl,
@@ -26,7 +29,10 @@
         "Kreuz-Wickelfalz-Setup"@de,
         "Cross Tri-Fold Setup"@en,
         "Configuración de tríptico cruzado"@es,
+        "Ristikirjetaiton rakenne"@fi,
+        "Configuration pli roulé croisé"@fr,
         "क्रॉस ट्राई-फ़ोल्ड सेटअप"@hi,
+        "Uppsetning kross-túristabrots"@is,
         "クロス三つ折り構成"@ja,
         "Kryss tri-fold oppsett"@nb,
         "Kruis-wikkelvouw-opzet"@nl,
@@ -38,14 +44,7 @@
     ptpge:elementType "value" ;
     ptpge:group "configurations" ;
     ptpge:level "element" ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
-                "Table 4.28 · p.76–77" ;
-            ptpge:mappingRow "FoldCatalog" ;
-            ptpge:matchDegree "partial" ;
-            ptpge:sourceElement "FoldingIntent" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "§4.7 · p.75",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.7 · p.75",
                 "§5.6.15 · p.120",
                 "§6.36 · p.202",
                 "§8.21 · p.349" ;
@@ -55,6 +54,13 @@
                 "Folding",
                 "FoldingIntent",
                 "FoldingParams" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
+                "Table 4.28 · p.76–77" ;
+            ptpge:mappingRow "FoldCatalog" ;
+            ptpge:matchDegree "partial" ;
+            ptpge:sourceElement "FoldingIntent" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
