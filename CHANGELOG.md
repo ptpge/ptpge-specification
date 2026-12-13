@@ -3,6 +3,14 @@
 What changed in each data release, newest first. Mirrors https://ptpge.org/changelog/.
 Data releases are versioned by date; the API contract is `v1`.
 
+## 2026-12-13
+
+### Data: A fifth print shop in the register, by its own hand
+
+The register of print shops has a new entry, `vendors/bittebesonders` (Germany). The claim rests on `document-on-domain`: the shop published its vendor declaration on its own domain and claimed the identity at [ptpge.org/adopt](/adopt/). The steward reviewed and approved it on 13 December.Built from the published specification. The declaration names the shop's own generator. It was not written with the form on this site, and it is the first in the register made that way: four production lines, 21 offerings, and every term address in it resolves.No term, template, schema or fingerprint has changed in this release.
+
+- `https://ptpge.org/v1/vendors/bittebesonders`
+
 ## 2026-12-07
 
 ### Data: French, Finnish and Icelandic
