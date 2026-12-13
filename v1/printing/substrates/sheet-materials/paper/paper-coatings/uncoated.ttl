@@ -6,8 +6,15 @@
 <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-coatings/uncoated> a skos:Concept ;
     dcterms:created "2026-08-22T00:00:00+00:00"^^xsd:dateTime ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
-    skos:altLabel "Offsetpaperi"@fi,
+    dcterms:modified "2026-12-13T19:32:10+00:00"^^xsd:dateTime ;
+    skos:altLabel "Offsetpapir"@da,
+        "Ubestrøget papir"@da,
+        "Naturpapier"@de,
+        "Offsetpapier"@de,
+        "Ungestrichenes Papier"@de,
+        "Offset paper"@en,
+        "Uncoated paper"@en,
+        "Offsetpaperi"@fi,
         "Päällystämätön paperi"@fi,
         "Papier non couché"@fr,
         "Papier offset"@fr,
@@ -16,12 +23,18 @@
         "बिना लेप का काग़ज़"@hi,
         "मैपलिथो"@hi,
         "Óhúðaður pappír"@is,
+        "Offsetpapir"@nb,
+        "Ubestrøket papir"@nb,
+        "Offsetpapier"@nl,
+        "Ongestreken papier"@nl,
         "papier niepowlekany"@pl,
         "papier offsetowy"@pl,
         "não revestido"@pt,
         "offset"@pt,
         "papel offset"@pt,
-        "sem revestimento"@pt ;
+        "sem revestimento"@pt,
+        "Obestruket papper"@sv,
+        "Offsetpapper"@sv ;
     skos:broader <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-coatings> ;
     skos:definition "Papir uden mineralsk bestrygning — den naturlige, åbne fiberoverflade. Taktilt og mat af natur; almindeligt til bøger, kontortryksager og designpapir. Teksturen udtrykkes via overfladeaksen."@da,
         "Papier ohne mineralischen Strich — die natürliche, offene Faseroberfläche. Von Natur aus haptisch und matt; üblich für Bücher, Geschäftsdrucksachen und Designpapiere. Die Textur wird über die Oberflächenachse ausgedrückt."@de,
@@ -58,16 +71,16 @@
     ptpge:elementType "value" ;
     ptpge:group "substrates" ;
     ptpge:level "element" ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.11 · p.79",
-                "§6.57 · p.229" ;
-            ptpge:mappingRow "crosswalk row 29" ;
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§6.57 · p.229 · §4.11 · p.79" ;
+            ptpge:mappingRow "crosswalk row 35" ;
             ptpge:matchDegree "exact" ;
             ptpge:sourceElement "Media",
                 "MediaIntent" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "§6.57 · p.229 · §4.11 · p.79" ;
-            ptpge:mappingRow "crosswalk row 35" ;
+        [ dcterms:bibliographicCitation "§4.11 · p.79",
+                "§6.57 · p.229" ;
+            ptpge:mappingRow "crosswalk row 29" ;
             ptpge:matchDegree "exact" ;
             ptpge:sourceElement "Media",
                 "MediaIntent" ;

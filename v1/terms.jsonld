@@ -814,7 +814,7 @@
       "group": "completions",
       "broader": "https://ptpge.org/v1/printing/completions/binding",
       "created": "2026-05-30T00:00:00Z",
-      "modified": "2026-12-07T10:18:59Z",
+      "modified": "2026-12-13T19:32:10Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "altLabels": {
         "en": [
@@ -823,7 +823,8 @@
           "Hardback",
           "Casebound",
           "Cased",
-          "Edition binding"
+          "Edition binding",
+          "Hard cover"
         ],
         "nb": [
           "Hardcover",
@@ -833,7 +834,9 @@
         "da": [
           "Indbundet",
           "Hardback",
-          "Hardcover"
+          "Hardcover",
+          "Indbinding i stift bind",
+          "Stift bind"
         ],
         "de": [
           "Gebunden",
@@ -870,7 +873,9 @@
           "couverture rigide",
           "reliure rigide",
           "cartonné",
-          "emboîtage"
+          "emboîtage",
+          "relié",
+          "reliure cartonnée rigide"
         ],
         "fi": [
           "kovakantinen",
@@ -1275,7 +1280,7 @@
       "group": "completions",
       "broader": "https://ptpge.org/v1/printing/completions/binding",
       "created": "2026-05-30T00:00:00Z",
-      "modified": "2026-12-07T10:18:59Z",
+      "modified": "2026-12-13T19:32:26Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "altLabels": {
         "en": [
@@ -1284,7 +1289,8 @@
           "Paperback binding",
           "Perfect bound",
           "Perfect-bound",
-          "Glue bound"
+          "Glue bound",
+          "Softcover binding"
         ],
         "nb": [
           "Limbinding",
@@ -1298,11 +1304,15 @@
           "Limbunden"
         ],
         "da": [
-          "Limbundet"
+          "Limbundet",
+          "Limfræsning",
+          "Limfræset"
         ],
         "de": [
           "Klebebindung",
-          "Klebegebunden"
+          "Klebegebunden",
+          "Broschur",
+          "Klebebroschur"
         ],
         "pl": [
           "oprawa miękka klejona",
@@ -1340,6 +1350,10 @@
           "kiljubinding",
           "límt í kjöl",
           "límheft"
+        ],
+        "nl": [
+          "Garenloos gebonden",
+          "Gelijmde rug"
         ]
       },
       "semanticSource": [
@@ -29697,6 +29711,20 @@
           "Glansandi plasthúðun",
           "Glanshúðun",
           "Glanslaminering"
+        ],
+        "da": [
+          "Blank kachering",
+          "Blankkacheret",
+          "Blank folie"
+        ],
+        "de": [
+          "Glanzfolienkaschierung",
+          "Glanzkaschierung",
+          "Glanz cellophaniert"
+        ],
+        "sv": [
+          "Blanklaminering",
+          "Blankt laminat"
         ]
       },
       "definition": {
@@ -29726,7 +29754,7 @@
         "filmType": "plastic-film"
       },
       "created": "2026-05-19T20:00:00Z",
-      "modified": "2026-12-07T10:18:59Z",
+      "modified": "2026-12-13T19:32:10Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "notation": "P:FT§GLOSS-LAMINATION",
       "elementType": "value",
@@ -29818,6 +29846,20 @@
         "is": [
           "Matthúðun",
           "Mattlaminering"
+        ],
+        "da": [
+          "Mat kachering",
+          "Matkacheret",
+          "Mat folie"
+        ],
+        "de": [
+          "Mattfolienkaschierung",
+          "Mattkaschierung",
+          "Matt cellophaniert"
+        ],
+        "sv": [
+          "Mattlaminering",
+          "Matt laminat"
         ]
       },
       "definition": {
@@ -29847,7 +29889,7 @@
         "filmType": "plastic-film"
       },
       "created": "2026-05-19T20:00:00Z",
-      "modified": "2026-12-07T10:18:59Z",
+      "modified": "2026-12-13T19:32:10Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "notation": "P:FT§MATTE-LAMINATION",
       "elementType": "value",
@@ -51512,7 +51554,7 @@
       "group": "substrates",
       "broader": "https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-coatings",
       "created": "2026-08-22T00:00:00Z",
-      "modified": "2026-12-07T10:18:59Z",
+      "modified": "2026-12-13T19:32:10Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "semanticSource": [
         {
@@ -51570,6 +51612,31 @@
         ],
         "is": [
           "Óhúðaður pappír"
+        ],
+        "en": [
+          "Uncoated paper",
+          "Offset paper"
+        ],
+        "da": [
+          "Ubestrøget papir",
+          "Offsetpapir"
+        ],
+        "nb": [
+          "Ubestrøket papir",
+          "Offsetpapir"
+        ],
+        "de": [
+          "Ungestrichenes Papier",
+          "Offsetpapier",
+          "Naturpapier"
+        ],
+        "sv": [
+          "Obestruket papper",
+          "Offsetpapper"
+        ],
+        "nl": [
+          "Ongestreken papier",
+          "Offsetpapier"
         ]
       }
     },
@@ -51968,7 +52035,8 @@
         "fr": [
           "Papier crème",
           "Papier blanc cassé",
-          "Papier ivoiré"
+          "Papier ivoiré",
+          "Crème"
         ],
         "fi": [
           "Kermanvärinen paperi",
@@ -51979,6 +52047,20 @@
           "Kremaður pappír",
           "Beinhvítur pappír",
           "Gulleitur pappír"
+        ],
+        "da": [
+          "Cremefarvet papir",
+          "Creme papir"
+        ],
+        "de": [
+          "Cremefarbenes Papier",
+          "Chamois"
+        ],
+        "sv": [
+          "Cremefärgat papper"
+        ],
+        "nl": [
+          "Crèmekleurig papier"
         ]
       },
       "inScheme": "https://ptpge.org/v1/scheme",
@@ -51987,7 +52069,7 @@
       "elementType": "value",
       "broader": "https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-color-shades",
       "created": "2026-05-18T12:24:03Z",
-      "modified": "2026-12-07T10:18:59Z",
+      "modified": "2026-12-13T19:32:10Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "definition": {
         "en": "Off-white paper with a slight yellow-cream tint and CIE whiteness index between 80 and 90 — warm and traditional, used for stationery, classical book printing, and elegant invitations.",
@@ -72937,7 +73019,7 @@
       "@context": "https://ptpge.org/v1/context.jsonld",
       "id": "https://ptpge.org/v1/ordering/products/books",
       "type": "skos:Concept",
-      "version": "2026-12-04",
+      "version": "2026-12-14",
       "status": "proposed",
       "level": "element",
       "notation": "O:PR§BOOKS",
@@ -72963,7 +73045,7 @@
       "group": "products",
       "broader": "https://ptpge.org/v1/ordering/products",
       "created": "2026-05-18T12:24:24Z",
-      "modified": "2026-12-07T10:18:59Z",
+      "modified": "2026-12-13T19:32:10Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "definition": {
         "en": "A bound multi-page publication with a cover — paperback or hardcover, for fiction, non-fiction, manuals and reports.",
@@ -73236,7 +73318,10 @@
       "supportsSubstrateWeight": [
         "https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights/light-paper",
         "https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights/light-medium-paper",
-        "https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights/medium-paper"
+        "https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights/medium-paper",
+        "https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights/heavy-medium-paper",
+        "https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights/heavy-paper",
+        "https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights/extra-heavy-paper"
       ],
       "supportsSubstrateFinish": [
         "https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-surfaces/matte-paper",
@@ -79592,7 +79677,7 @@
       "@context": "https://ptpge.org/v1/context.jsonld",
       "id": "https://ptpge.org/v1/ordering/products/magazines",
       "type": "skos:Concept",
-      "version": "2026-12-04",
+      "version": "2026-12-14",
       "status": "proposed",
       "level": "element",
       "notation": "O:PR§MAGAZINES",
@@ -79709,7 +79794,7 @@
       "group": "products",
       "broader": "https://ptpge.org/v1/ordering/products",
       "created": "2026-05-18T12:24:24Z",
-      "modified": "2026-12-07T10:18:59Z",
+      "modified": "2026-12-13T19:32:10Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "definition": {
         "en": "A periodical multi-page publication of articles, features and advertising — saddle-stitched or perfect-bound.",
@@ -79757,7 +79842,9 @@
       "supportsSubstrateWeight": [
         "https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights/light-paper",
         "https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights/light-medium-paper",
-        "https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights/medium-paper"
+        "https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights/medium-paper",
+        "https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights/heavy-medium-paper",
+        "https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights/heavy-paper"
       ],
       "supportsSubstrateFinish": [
         "https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-surfaces/matte-paper",

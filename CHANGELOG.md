@@ -3,6 +3,15 @@
 What changed in each data release, newest first. Mirrors https://ptpge.org/changelog/.
 Data releases are versioned by date; the API contract is `v1`.
 
+## 2026-12-14
+
+### Templates: Heavier paper on the covers of books and magazines
+
+The template Books stopped at Medium Paper (179 gsm), so a paperback with a 300 gsm cover was refused as a book and the validator pointed to Booklets instead. Books now takes Heavy Medium, Heavy and Extra Heavy Paper as well (up to 449 gsm). Magazines had the same limit and now takes Heavy Medium and Heavy Paper (up to 309 gsm), as Booklets already did.The weight is bound per part, `cover` or `inside`, as before. A template still has one list for the whole product, so the wider list also admits a heavy inside. Which weight belongs to which part is for the configurator and the print shop to say; separate lists per part are a later step.Trade words. 48 alternative labels on six existing terms, so that the words a buyer writes find the term: perfect binding, case binding, uncoated paper, ivory paper, matte and gloss lamination, in Danish, German, French, Swedish, Dutch, Norwegian and English («Limfræsning», «Broschur», «relié», «Offsetpapier», «Chamois», «Mat kachering» …). They are drafts, as the other translations are.Additive. No address, notation or fingerprint has changed.
+
+- `https://ptpge.org/v1/ordering/products/books`
+- `https://ptpge.org/v1/ordering/products/magazines`
+
 ## 2026-12-13
 
 ### Data: A fifth print shop in the register, by its own hand

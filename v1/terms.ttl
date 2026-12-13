@@ -6215,7 +6215,7 @@
 <https://ptpge.org/v1/ordering/products/books> a skos:Concept ;
     dcterms:created "2026-05-18T12:24:24+00:00"^^xsd:dateTime ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-13T19:32:10+00:00"^^xsd:dateTime ;
     skos:altLabel "bog"@da,
         "hæftet bog"@da,
         "indbundet bog"@da,
@@ -6532,7 +6532,10 @@
         <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-fibre/recycled-fibre> ;
     ptpge:supportsSubstrateFinish <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-surfaces/matte-paper>,
         <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-surfaces/silk-paper> ;
-    ptpge:supportsSubstrateWeight <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights/light-medium-paper>,
+    ptpge:supportsSubstrateWeight <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights/extra-heavy-paper>,
+        <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights/heavy-medium-paper>,
+        <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights/heavy-paper>,
+        <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights/light-medium-paper>,
         <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights/light-paper>,
         <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights/medium-paper> ;
     ptpge:supportsSurfaceFinish <https://ptpge.org/v1/printing/features/surface-finish/lamination/anti-scratch>,
@@ -6544,7 +6547,7 @@
         <https://ptpge.org/v1/printing/technologies/printing-technologies/digital/inkjet>,
         <https://ptpge.org/v1/printing/technologies/printing-technologies/digital/laser>,
         <https://ptpge.org/v1/printing/technologies/printing-technologies/hybrid/digital-offset> ;
-    ptpge:version "2026-12-04" .
+    ptpge:version "2026-12-14" .
 
 <https://ptpge.org/v1/ordering/products/brochures> a skos:Concept ;
     dcterms:created "2026-06-04T00:00:00+00:00"^^xsd:dateTime ;
@@ -10536,7 +10539,7 @@
 <https://ptpge.org/v1/ordering/products/magazines> a skos:Concept ;
     dcterms:created "2026-05-18T12:24:24+00:00"^^xsd:dateTime ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-13T19:32:10+00:00"^^xsd:dateTime ;
     skos:altLabel "blad"@da,
         "kundemagasin"@da,
         "magasin"@da,
@@ -10697,7 +10700,9 @@
     ptpge:supportsSubstrateFinish <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-surfaces/glossy-paper>,
         <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-surfaces/matte-paper>,
         <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-surfaces/silk-paper> ;
-    ptpge:supportsSubstrateWeight <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights/light-medium-paper>,
+    ptpge:supportsSubstrateWeight <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights/heavy-medium-paper>,
+        <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights/heavy-paper>,
+        <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights/light-medium-paper>,
         <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights/light-paper>,
         <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights/medium-paper> ;
     ptpge:supportsTechnology <https://ptpge.org/v1/printing/technologies/printing-technologies/analog/gravure>,
@@ -10705,7 +10710,7 @@
         <https://ptpge.org/v1/printing/technologies/printing-technologies/digital/inkjet>,
         <https://ptpge.org/v1/printing/technologies/printing-technologies/digital/laser>,
         <https://ptpge.org/v1/printing/technologies/printing-technologies/hybrid/digital-offset> ;
-    ptpge:version "2026-12-04" .
+    ptpge:version "2026-12-14" .
 
 <https://ptpge.org/v1/ordering/products/magnets> a skos:Concept ;
     dcterms:created "2026-06-22T00:00:00+00:00"^^xsd:dateTime ;
@@ -16426,15 +16431,7 @@
     ptpge:elementType "value" ;
     ptpge:group "completions" ;
     ptpge:level "element" ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "§5.6.33 · p.132",
-                "§5.6.4 · p.114" ;
-            ptpge:mappingRow "crosswalk row 46" ;
-            ptpge:matchDegree "partial" ;
-            ptpge:sourceElement "Bundling",
-                "Strapping" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "§5.6.25 · p.126",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§5.6.25 · p.126",
                 "§5.6.28 · p.128",
                 "§5.6.3 · p.113",
                 "§5.6.39 · p.135",
@@ -16446,6 +16443,14 @@
                 "Palletizing",
                 "Shrinking",
                 "Wrapping" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "§5.6.33 · p.132",
+                "§5.6.4 · p.114" ;
+            ptpge:mappingRow "crosswalk row 46" ;
+            ptpge:matchDegree "partial" ;
+            ptpge:sourceElement "Bundling",
+                "Strapping" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
@@ -19707,14 +19712,7 @@
     ptpge:level "element" ;
     ptpge:pageCountConstraint "even" ;
     ptpge:pageCountRange [ ] ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
-                "Table 4.28 · p.76–77" ;
-            ptpge:mappingRow "FoldCatalog" ;
-            ptpge:matchDegree "partial" ;
-            ptpge:sourceElement "FoldingIntent" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "§4.7 · p.75",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.7 · p.75",
                 "§5.6.15 · p.120",
                 "§6.36 · p.202",
                 "§8.21 · p.349" ;
@@ -19724,6 +19722,13 @@
                 "Folding",
                 "FoldingIntent",
                 "FoldingParams" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
+                "Table 4.28 · p.76–77" ;
+            ptpge:mappingRow "FoldCatalog" ;
+            ptpge:matchDegree "partial" ;
+            ptpge:sourceElement "FoldingIntent" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
@@ -19782,15 +19787,7 @@
     ptpge:group "configurations" ;
     ptpge:level "element" ;
     ptpge:panelProportions ( "1/4" "1/2" "1/4" ) ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
-                "Table 4.28 · p.76–77" ;
-            ptpge:mappingRow "FoldCatalog" ;
-            ptpge:matchDegree "exact" ;
-            ptpge:sourceElement "FoldCatalog F6-3 (Altar fold)",
-                "FoldingIntent" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "§4.7 · p.75",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.7 · p.75",
                 "§5.6.15 · p.120",
                 "§6.36 · p.202",
                 "§8.21 · p.349" ;
@@ -19800,6 +19797,14 @@
                 "Folding",
                 "FoldingIntent",
                 "FoldingParams" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
+                "Table 4.28 · p.76–77" ;
+            ptpge:mappingRow "FoldCatalog" ;
+            ptpge:matchDegree "exact" ;
+            ptpge:sourceElement "FoldCatalog F6-3 (Altar fold)",
+                "FoldingIntent" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
@@ -20500,15 +20505,7 @@
     ptpge:group "configurations" ;
     ptpge:level "element" ;
     ptpge:panelProportions ( "1/3" "1/3" "1/3" ) ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
-                "Table 4.28 · p.76–77" ;
-            ptpge:mappingRow "FoldCatalog" ;
-            ptpge:matchDegree "exact" ;
-            ptpge:sourceElement "FoldCatalog F6-4 (Tri-fold)",
-                "FoldingIntent" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "§4.7 · p.75",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.7 · p.75",
                 "§5.6.15 · p.120",
                 "§6.36 · p.202",
                 "§8.21 · p.349" ;
@@ -20518,6 +20515,14 @@
                 "Folding",
                 "FoldingIntent",
                 "FoldingParams" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
+                "Table 4.28 · p.76–77" ;
+            ptpge:mappingRow "FoldCatalog" ;
+            ptpge:matchDegree "exact" ;
+            ptpge:sourceElement "FoldCatalog F6-4 (Tri-fold)",
+                "FoldingIntent" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
@@ -20652,15 +20657,7 @@
     ptpge:group "configurations" ;
     ptpge:level "element" ;
     ptpge:panelProportions ( "1/3" "1/3" "1/3" ) ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
-                "Table 4.28 · p.76–77" ;
-            ptpge:mappingRow "FoldCatalog" ;
-            ptpge:matchDegree "exact" ;
-            ptpge:sourceElement "FoldCatalog F6-1 (Zigzag fold)",
-                "FoldingIntent" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "§4.7 · p.75",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.7 · p.75",
                 "§5.6.15 · p.120",
                 "§6.36 · p.202",
                 "§8.21 · p.349" ;
@@ -20670,6 +20667,14 @@
                 "Folding",
                 "FoldingIntent",
                 "FoldingParams" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
+                "Table 4.28 · p.76–77" ;
+            ptpge:mappingRow "FoldCatalog" ;
+            ptpge:matchDegree "exact" ;
+            ptpge:sourceElement "FoldCatalog F6-1 (Zigzag fold)",
+                "FoldingIntent" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
@@ -27945,18 +27950,18 @@
     ptpge:elementType "value" ;
     ptpge:group "substrates" ;
     ptpge:level "element" ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "§6.57 · p.229" ;
-            ptpge:mappingRow "crosswalk row 36" ;
-            ptpge:matchDegree "exact" ;
-            ptpge:sourceElement "Media" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "§4.11 · p.79",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.11 · p.79",
                 "§6.57 · p.229" ;
             ptpge:mappingRow "crosswalk row 29" ;
             ptpge:matchDegree "exact" ;
             ptpge:sourceElement "Media",
                 "MediaIntent" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "§6.57 · p.229" ;
+            ptpge:mappingRow "crosswalk row 36" ;
+            ptpge:matchDegree "exact" ;
+            ptpge:sourceElement "Media" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
@@ -28033,13 +28038,18 @@
     dcterms:created "2026-05-18T12:24:03+00:00"^^xsd:dateTime ;
     dcterms:creator "https://ptpge.org/contributors/ptpge" ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
-    skos:altLabel "Cream Paper"@en,
+    dcterms:modified "2026-12-13T19:32:10+00:00"^^xsd:dateTime ;
+    skos:altLabel "Creme papir"@da,
+        "Cremefarvet papir"@da,
+        "Chamois"@de,
+        "Cremefarbenes Papier"@de,
+        "Cream Paper"@en,
         "Off-White Paper"@en,
         "Yellow-Toned Paper"@en,
         "Ivory-paperi"@fi,
         "Kellertävä paperi"@fi,
         "Kermanvärinen paperi"@fi,
+        "Crème"@fr,
         "Papier blanc cassé"@fr,
         "Papier crème"@fr,
         "Papier ivoiré"@fr,
@@ -28053,13 +28063,15 @@
         "Elfenben"@nb,
         "Gultonet papir"@nb,
         "Kremfarget papir"@nb,
+        "Crèmekleurig papier"@nl,
         "papier ecru"@pl,
         "papier kremowy"@pl,
         "papier w odcieniu żółtawym"@pl,
         "papel amarelado"@pt,
         "papel creme"@pt,
         "papel marfim"@pt,
-        "papel off-white"@pt ;
+        "papel off-white"@pt,
+        "Cremefärgat papper"@sv ;
     skos:broader <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-color-shades> ;
     skos:definition "Offwhite papir med et let gul-cremet skær og CIE-hvidhedsindeks mellem 80 og 90 — varmt og traditionelt, brugt til kontorpapir, klassisk bogtryk og elegante invitationer."@da,
         "Gebrochen-weißes Papier mit leicht gelb-cremefarbenem Ton und CIE-Weißegrad zwischen 80 und 90 — warm und traditionell, verwendet für Korrespondenzpapier, klassischen Buchdruck und elegante Einladungen."@de,
@@ -28173,18 +28185,18 @@
     ptpge:elementType "value" ;
     ptpge:group "substrates" ;
     ptpge:level "element" ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "§6.57 · p.229" ;
-            ptpge:mappingRow "crosswalk row 36" ;
-            ptpge:matchDegree "exact" ;
-            ptpge:sourceElement "Media" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "§4.11 · p.79",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.11 · p.79",
                 "§6.57 · p.229" ;
             ptpge:mappingRow "crosswalk row 29" ;
             ptpge:matchDegree "exact" ;
             ptpge:sourceElement "Media",
                 "MediaIntent" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "§6.57 · p.229" ;
+            ptpge:mappingRow "crosswalk row 36" ;
+            ptpge:matchDegree "exact" ;
+            ptpge:sourceElement "Media" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
@@ -28321,18 +28333,18 @@
     ptpge:elementType "value" ;
     ptpge:group "substrates" ;
     ptpge:level "element" ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "§6.57 · p.229" ;
-            ptpge:mappingRow "crosswalk row 36" ;
-            ptpge:matchDegree "exact" ;
-            ptpge:sourceElement "Media" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "§4.11 · p.79",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.11 · p.79",
                 "§6.57 · p.229" ;
             ptpge:mappingRow "crosswalk row 29" ;
             ptpge:matchDegree "exact" ;
             ptpge:sourceElement "Media",
                 "MediaIntent" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "§6.57 · p.229" ;
+            ptpge:mappingRow "crosswalk row 36" ;
+            ptpge:matchDegree "exact" ;
+            ptpge:sourceElement "Media" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
@@ -43641,13 +43653,13 @@
     ptpge:group "substrates" ;
     ptpge:level "element" ;
     ptpge:semanticSource [ dcterms:bibliographicCitation "§6.57 · p.229" ;
-            ptpge:mappingRow "crosswalk row 37" ;
+            ptpge:mappingRow "crosswalk row 32" ;
             ptpge:matchDegree "partial" ;
             ptpge:sourceElement "Media" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ],
         [ dcterms:bibliographicCitation "§6.57 · p.229" ;
-            ptpge:mappingRow "crosswalk row 32" ;
+            ptpge:mappingRow "crosswalk row 37" ;
             ptpge:matchDegree "partial" ;
             ptpge:sourceElement "Media" ;
             ptpge:sourceStandard "XJDF" ;
@@ -44719,16 +44731,19 @@
 <https://ptpge.org/v1/printing/completions/binding/case-binding> a skos:Concept ;
     dcterms:created "2026-05-30T00:00:00+00:00"^^xsd:dateTime ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-13T19:32:10+00:00"^^xsd:dateTime ;
     skos:altLabel "Hardback"@da,
         "Hardcover"@da,
+        "Indbinding i stift bind"@da,
         "Indbundet"@da,
+        "Stift bind"@da,
         "Festeinband"@de,
         "Gebunden"@de,
         "Hardcover"@de,
         "Casebound"@en,
         "Cased"@en,
         "Edition binding"@en,
+        "Hard cover"@en,
         "Hardback"@en,
         "Hardcover"@en,
         "Hardcover binding"@en,
@@ -44738,7 +44753,9 @@
         "cartonné"@fr,
         "couverture rigide"@fr,
         "emboîtage"@fr,
+        "reliure cartonnée rigide"@fr,
         "reliure rigide"@fr,
+        "relié"@fr,
         "केसबाउंड"@hi,
         "पक्की जिल्द"@hi,
         "हार्डकवर"@hi,
@@ -48752,8 +48769,15 @@
 <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-coatings/uncoated> a skos:Concept ;
     dcterms:created "2026-08-22T00:00:00+00:00"^^xsd:dateTime ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
-    skos:altLabel "Offsetpaperi"@fi,
+    dcterms:modified "2026-12-13T19:32:10+00:00"^^xsd:dateTime ;
+    skos:altLabel "Offsetpapir"@da,
+        "Ubestrøget papir"@da,
+        "Naturpapier"@de,
+        "Offsetpapier"@de,
+        "Ungestrichenes Papier"@de,
+        "Offset paper"@en,
+        "Uncoated paper"@en,
+        "Offsetpaperi"@fi,
         "Päällystämätön paperi"@fi,
         "Papier non couché"@fr,
         "Papier offset"@fr,
@@ -48762,12 +48786,18 @@
         "बिना लेप का काग़ज़"@hi,
         "मैपलिथो"@hi,
         "Óhúðaður pappír"@is,
+        "Offsetpapir"@nb,
+        "Ubestrøket papir"@nb,
+        "Offsetpapier"@nl,
+        "Ongestreken papier"@nl,
         "papier niepowlekany"@pl,
         "papier offsetowy"@pl,
         "não revestido"@pt,
         "offset"@pt,
         "papel offset"@pt,
-        "sem revestimento"@pt ;
+        "sem revestimento"@pt,
+        "Obestruket papper"@sv,
+        "Offsetpapper"@sv ;
     skos:broader <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-coatings> ;
     skos:definition "Papir uden mineralsk bestrygning — den naturlige, åbne fiberoverflade. Taktilt og mat af natur; almindeligt til bøger, kontortryksager og designpapir. Teksturen udtrykkes via overfladeaksen."@da,
         "Papier ohne mineralischen Strich — die natürliche, offene Faseroberfläche. Von Natur aus haptisch und matt; üblich für Bücher, Geschäftsdrucksachen und Designpapiere. Die Textur wird über die Oberflächenachse ausgedrückt."@de,
@@ -50591,9 +50621,13 @@
 <https://ptpge.org/v1/printing/completions/binding/perfect-binding> a skos:Concept ;
     dcterms:created "2026-05-30T00:00:00+00:00"^^xsd:dateTime ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-13T19:32:26+00:00"^^xsd:dateTime ;
     skos:altLabel "Limbundet"@da,
+        "Limfræset"@da,
+        "Limfræsning"@da,
+        "Broschur"@de,
         "Klebebindung"@de,
+        "Klebebroschur"@de,
         "Klebegebunden"@de,
         "Adhesive binding"@en,
         "Glue bound"@en,
@@ -50601,6 +50635,7 @@
         "Paperback binding"@en,
         "Perfect bound"@en,
         "Perfect-bound"@en,
+        "Softcover binding"@en,
         "liimanidonta"@fi,
         "liimaselkä"@fi,
         "liimasidottu"@fi,
@@ -50623,6 +50658,8 @@
         "Limfres"@nb,
         "Limfrest"@nb,
         "Myk perm"@nb,
+        "Garenloos gebonden"@nl,
+        "Gelijmde rug"@nl,
         "klejenie grzbietu"@pl,
         "oprawa bezszwowa"@pl,
         "oprawa miękka klejona"@pl,
@@ -52927,18 +52964,18 @@
         "范围从牛皮纸和天然纸（CIE 60–80，暖调）经象牙和灰色（中间）到白色和亮白色（CIE 90+）。选择影响印刷颜色的感知色调和产品的整体视觉特性。"@zh-Hans ;
     ptpge:group "substrates" ;
     ptpge:level "sub-category" ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.11 · p.79",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§6.57 · p.229" ;
+            ptpge:mappingRow "crosswalk row 36" ;
+            ptpge:matchDegree "exact" ;
+            ptpge:sourceElement "Media" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "§4.11 · p.79",
                 "§6.57 · p.229" ;
             ptpge:mappingRow "crosswalk row 29" ;
             ptpge:matchDegree "exact" ;
             ptpge:sourceElement "Media",
                 "MediaIntent" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "§6.57 · p.229" ;
-            ptpge:mappingRow "crosswalk row 36" ;
-            ptpge:matchDegree "exact" ;
-            ptpge:sourceElement "Media" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
@@ -56934,70 +56971,6 @@
     ptpge:status "proposed" ;
     ptpge:version "2026-06-05" .
 
-<https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights/extra-heavy-paper> a skos:Concept ;
-    dcterms:created "2026-05-18T12:24:03+00:00"^^xsd:dateTime ;
-    dcterms:creator "https://ptpge.org/contributors/ptpge" ;
-    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
-    skos:altLabel "Cardstock"@en,
-        "Kartonki"@fi,
-        "Papier cartonné"@fr,
-        "कार्डस्टॉक"@hi,
-        "बोर्ड"@hi,
-        "मोटा कार्ड"@hi,
-        "Karton"@is,
-        "Kartong"@nb,
-        "karton"@pl,
-        "cartolina pesada"@pt,
-        "cartão"@pt ;
-    skos:broader <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights> ;
-    skos:definition "Papir i området 310–449 g/m² — typisk betegnet som karton. Stift og holdbart, brugt til eksklusive visitkort, postkort, bogomslag og emballage af høj kvalitet."@da,
-        "Papier im Bereich 310–449 g/m² — typischerweise als Karton bezeichnet. Steif und langlebig, eingesetzt für Premium-Visitenkarten, Postkarten, Buchcover und hochwertige Verpackungen."@de,
-        "Paper in the 310–449 gsm range — typically referred to as cardstock. Stiff and durable, used for premium business cards, postcards, book covers, and high-quality packaging."@en,
-        "Papel extra pesado, 250–350 gsm — cartulina utilizada para tarjetas de visita, invitaciones y materiales promocionales rígidos."@es,
-        "Paperi, jonka neliöpaino on 310–449 g/m² — kutsutaan tyypillisesti kartongiksi. Jäykkä ja kestävä; käytetään laadukkaisiin käyntikortteihin, postikortteihin, kirjankansiin ja korkealaatuisiin pakkauksiin."@fi,
-        "Papier de 310 à 449 g/m² — généralement appelé papier cartonné. Rigide et durable, utilisé pour les cartes de visite haut de gamme, les cartes postales, les couvertures de livres et les emballages de haute qualité."@fr,
-        "310–449 GSM रेंज का काग़ज़ — आमतौर पर कार्डस्टॉक कहा जाता है। कड़ा और टिकाऊ, प्रीमियम विज़िटिंग कार्ड, पोस्टकार्ड, किताब के कवर और उच्च गुणवत्ता की पैकेजिंग में।"@hi,
-        "Pappír á bilinu 310–449 g/m² — yfirleitt kallaður karton. Stífur og endingargóður, notaður í vönduð nafnspjöld, póstkort, bókarkápur og hágæðaumbúðir."@is,
-        "310〜449gsmの坪量範囲の紙 — 通常はカード紙と呼ばれる。硬く耐久性があり、プレミアム名刺、ハガキ、書籍カバー、高級パッケージに使用される。"@ja,
-        "Papir i området 310–449 gsm — vanligvis kalt kartong. Stivt og holdbart, brukt til premium-visittkort, postkort, bokomslag og høykvalitets emballasje."@nb,
-        "Papier in het bereik 310–449 g/m² — doorgaans aangeduid als karton. Stijf en duurzaam, gebruikt voor premium visitekaartjes, kaarten, boekomslagen en hoogwaardige verpakkingen."@nl,
-        "Papier w zakresie 310–449 g/m² — zwykle nazywany kartonem. Sztywny i trwały, używany do wizytówek premium, pocztówek, okładek książek i wysokiej jakości opakowań."@pl,
-        "Papel na faixa de 310–449 g/m² — normalmente chamado de cartão. Rígido e durável, usado em cartões de visita premium, postais, capas de livro e embalagens de alta qualidade."@pt,
-        "Papper i intervallet 310–449 g/m² — kallas typiskt kartong. Styvt och tåligt, används för exklusiva visitkort, vykort, bokomslag och kvalitetsförpackningar."@sv,
-        "超重纸，250–350克 —— 用于名片、请柬和刚性宣传材料的卡纸。"@zh-Hans ;
-    skos:inScheme <https://ptpge.org/v1/scheme> ;
-    skos:notation "P:SB§EXTRA-HEAVY-PAPER" ;
-    skos:prefLabel "Ekstra tungt papir (310–449 g/m²)"@da,
-        "Extra schweres Papier (310–449 g/m²)"@de,
-        "Extra Heavy Paper (310–449 gsm)"@en,
-        "Papel Extra Pesado (310–449 gsm)"@es,
-        "Erittäin raskas paperi (310–449 g/m²)"@fi,
-        "Papier très lourd (310–449 g/m²)"@fr,
-        "एक्स्ट्रा हेवी काग़ज़ (310–449 GSM)"@hi,
-        "Mjög þungur pappír (310–449 g/m²)"@is,
-        "超厚紙（310〜449 gsm）"@ja,
-        "Ekstra tungt papir (310–449 g/m²)"@nb,
-        "Extra zwaar papier (310–449 g/m²)"@nl,
-        "Papier bardzo ciężki (310–449 g/m²)"@pl,
-        "Papel extra pesado (310–449 g/m²)"@pt,
-        "Extra tungt papper (310–449 g/m²)"@sv,
-        "超重纸 (310–449克)"@zh-Hans ;
-    ptpge:elementType "value" ;
-    ptpge:group "substrates" ;
-    ptpge:hasProperty [ ptpge:unit "gsm" ] ;
-    ptpge:level "element" ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.11 · p.79",
-                "§6.57 · p.229" ;
-            ptpge:mappingRow "crosswalk row 29" ;
-            ptpge:matchDegree "exact" ;
-            ptpge:sourceElement "Media",
-                "MediaIntent" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ] ;
-    ptpge:status "proposed" ;
-    ptpge:version "2026-06-05" .
-
 <https://ptpge.org/v1/variables/substrate/substrate-fibre> a skos:Concept ;
     dcterms:created "2026-09-23T16:40:00+00:00"^^xsd:dateTime ;
     dcterms:creator "https://ptpge.org/contributors/ptpge" ;
@@ -57345,6 +57318,70 @@
             ptpge:matchDegree "exact" ;
             ptpge:sourceElement "Laminating",
                 "LaminatingIntent" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ] ;
+    ptpge:status "proposed" ;
+    ptpge:version "2026-06-05" .
+
+<https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights/extra-heavy-paper> a skos:Concept ;
+    dcterms:created "2026-05-18T12:24:03+00:00"^^xsd:dateTime ;
+    dcterms:creator "https://ptpge.org/contributors/ptpge" ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
+    skos:altLabel "Cardstock"@en,
+        "Kartonki"@fi,
+        "Papier cartonné"@fr,
+        "कार्डस्टॉक"@hi,
+        "बोर्ड"@hi,
+        "मोटा कार्ड"@hi,
+        "Karton"@is,
+        "Kartong"@nb,
+        "karton"@pl,
+        "cartolina pesada"@pt,
+        "cartão"@pt ;
+    skos:broader <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights> ;
+    skos:definition "Papir i området 310–449 g/m² — typisk betegnet som karton. Stift og holdbart, brugt til eksklusive visitkort, postkort, bogomslag og emballage af høj kvalitet."@da,
+        "Papier im Bereich 310–449 g/m² — typischerweise als Karton bezeichnet. Steif und langlebig, eingesetzt für Premium-Visitenkarten, Postkarten, Buchcover und hochwertige Verpackungen."@de,
+        "Paper in the 310–449 gsm range — typically referred to as cardstock. Stiff and durable, used for premium business cards, postcards, book covers, and high-quality packaging."@en,
+        "Papel extra pesado, 250–350 gsm — cartulina utilizada para tarjetas de visita, invitaciones y materiales promocionales rígidos."@es,
+        "Paperi, jonka neliöpaino on 310–449 g/m² — kutsutaan tyypillisesti kartongiksi. Jäykkä ja kestävä; käytetään laadukkaisiin käyntikortteihin, postikortteihin, kirjankansiin ja korkealaatuisiin pakkauksiin."@fi,
+        "Papier de 310 à 449 g/m² — généralement appelé papier cartonné. Rigide et durable, utilisé pour les cartes de visite haut de gamme, les cartes postales, les couvertures de livres et les emballages de haute qualité."@fr,
+        "310–449 GSM रेंज का काग़ज़ — आमतौर पर कार्डस्टॉक कहा जाता है। कड़ा और टिकाऊ, प्रीमियम विज़िटिंग कार्ड, पोस्टकार्ड, किताब के कवर और उच्च गुणवत्ता की पैकेजिंग में।"@hi,
+        "Pappír á bilinu 310–449 g/m² — yfirleitt kallaður karton. Stífur og endingargóður, notaður í vönduð nafnspjöld, póstkort, bókarkápur og hágæðaumbúðir."@is,
+        "310〜449gsmの坪量範囲の紙 — 通常はカード紙と呼ばれる。硬く耐久性があり、プレミアム名刺、ハガキ、書籍カバー、高級パッケージに使用される。"@ja,
+        "Papir i området 310–449 gsm — vanligvis kalt kartong. Stivt og holdbart, brukt til premium-visittkort, postkort, bokomslag og høykvalitets emballasje."@nb,
+        "Papier in het bereik 310–449 g/m² — doorgaans aangeduid als karton. Stijf en duurzaam, gebruikt voor premium visitekaartjes, kaarten, boekomslagen en hoogwaardige verpakkingen."@nl,
+        "Papier w zakresie 310–449 g/m² — zwykle nazywany kartonem. Sztywny i trwały, używany do wizytówek premium, pocztówek, okładek książek i wysokiej jakości opakowań."@pl,
+        "Papel na faixa de 310–449 g/m² — normalmente chamado de cartão. Rígido e durável, usado em cartões de visita premium, postais, capas de livro e embalagens de alta qualidade."@pt,
+        "Papper i intervallet 310–449 g/m² — kallas typiskt kartong. Styvt och tåligt, används för exklusiva visitkort, vykort, bokomslag och kvalitetsförpackningar."@sv,
+        "超重纸，250–350克 —— 用于名片、请柬和刚性宣传材料的卡纸。"@zh-Hans ;
+    skos:inScheme <https://ptpge.org/v1/scheme> ;
+    skos:notation "P:SB§EXTRA-HEAVY-PAPER" ;
+    skos:prefLabel "Ekstra tungt papir (310–449 g/m²)"@da,
+        "Extra schweres Papier (310–449 g/m²)"@de,
+        "Extra Heavy Paper (310–449 gsm)"@en,
+        "Papel Extra Pesado (310–449 gsm)"@es,
+        "Erittäin raskas paperi (310–449 g/m²)"@fi,
+        "Papier très lourd (310–449 g/m²)"@fr,
+        "एक्स्ट्रा हेवी काग़ज़ (310–449 GSM)"@hi,
+        "Mjög þungur pappír (310–449 g/m²)"@is,
+        "超厚紙（310〜449 gsm）"@ja,
+        "Ekstra tungt papir (310–449 g/m²)"@nb,
+        "Extra zwaar papier (310–449 g/m²)"@nl,
+        "Papier bardzo ciężki (310–449 g/m²)"@pl,
+        "Papel extra pesado (310–449 g/m²)"@pt,
+        "Extra tungt papper (310–449 g/m²)"@sv,
+        "超重纸 (310–449克)"@zh-Hans ;
+    ptpge:elementType "value" ;
+    ptpge:group "substrates" ;
+    ptpge:hasProperty [ ptpge:unit "gsm" ] ;
+    ptpge:level "element" ;
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.11 · p.79",
+                "§6.57 · p.229" ;
+            ptpge:mappingRow "crosswalk row 29" ;
+            ptpge:matchDegree "exact" ;
+            ptpge:sourceElement "Media",
+                "MediaIntent" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
@@ -58182,71 +58219,6 @@
     ptpge:valueDomain <https://ptpge.org/v1/printing/features/embellishments> ;
     ptpge:version "2026-06-05" .
 
-<https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights/heavy-paper> a skos:Concept ;
-    dcterms:created "2026-05-18T12:24:03+00:00"^^xsd:dateTime ;
-    dcterms:creator "https://ptpge.org/contributors/ptpge" ;
-    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
-    skos:altLabel "Light Card"@en,
-        "Kevyt kartonki"@fi,
-        "Carte légère"@fr,
-        "Papier fort grammage"@fr,
-        "भारी काग़ज़"@hi,
-        "लाइट कार्ड"@hi,
-        "हल्का कार्ड"@hi,
-        "Létt karton"@is,
-        "Tynn kartong"@nb,
-        "karton lekki"@pl,
-        "cartolina leve"@pt,
-        "cartão leve"@pt ;
-    skos:broader <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights> ;
-    skos:definition "Papir i området 240–309 g/m² — på grænsen mellem tungt papir og let karton. Bruges til postkort, visitkort (indstigsniveau) og eksklusive omslag."@da,
-        "Papier im Bereich 240–309 g/m² — an der Grenze zwischen schwerem Papier und leichtem Karton. Eingesetzt für Postkarten, Visitenkarten (Einsteigerklasse) und Premium-Umschläge."@de,
-        "Paper in the 240–309 gsm range — at the boundary between heavy paper and light cardstock. Used for postcards, business cards (entry level), and premium covers."@en,
-        "Papel pesado, 200–250 gsm — utilizado para portadas, tarjetas postales y publicaciones premium."@es,
-        "Paperi, jonka neliöpaino on 240–309 g/m² — raskaan paperin ja kevyen kartongin rajalla. Käytetään postikortteihin, käyntikortteihin (perustaso) ja laadukkaisiin kansiin."@fi,
-        "Papier de 240 à 309 g/m² — à la limite entre le papier lourd et le papier cartonné léger. Utilisé pour les cartes postales, les cartes de visite (entrée de gamme) et les couvertures haut de gamme."@fr,
-        "240–309 GSM रेंज का काग़ज़ — भारी काग़ज़ और हल्के कार्डस्टॉक की सीमा पर। पोस्टकार्ड, विज़िटिंग कार्ड (प्रारंभिक स्तर) और प्रीमियम कवर में।"@hi,
-        "Pappír á bilinu 240–309 g/m² — á mörkum þungs pappírs og létts kartons. Notaður í póstkort, nafnspjöld (grunnflokkur) og vandaðar kápur."@is,
-        "240〜309gsmの坪量範囲の紙 — 重量紙と軽量カード紙の境界に位置する。ハガキ、エントリーレベルの名刺、プレミアム表紙に使用される。"@ja,
-        "Papir i området 240–309 gsm — i grenseland mellom tungt papir og lett kartong. Brukt til postkort, visittkort (enklere kvalitet) og premium-omslag."@nb,
-        "Papier in het bereik 240–309 g/m² — op de grens tussen zwaar papier en licht karton. Gebruikt voor kaarten, visitekaartjes (instapniveau) en exclusieve omslagen."@nl,
-        "Papier w zakresie 240–309 g/m² — na granicy między ciężkim papierem a lekkim kartonem. Używany do pocztówek, wizytówek (klasa podstawowa) i okładek premium."@pl,
-        "Papel na faixa de 240–309 g/m² — na fronteira entre papel pesado e cartão leve. Usado em postais, cartões de visita (básicos) e capas premium."@pt,
-        "Papper i intervallet 240–309 g/m² — på gränsen mellan tungt papper och lätt kartong. Används för vykort, visitkort (instegsnivå) och exklusiva omslag."@sv,
-        "重纸，200–250克 —— 用于封面、明信片和高级出版物。"@zh-Hans ;
-    skos:inScheme <https://ptpge.org/v1/scheme> ;
-    skos:notation "P:SB§HEAVY-PAPER" ;
-    skos:prefLabel "Tungt papir (240–309 g/m²)"@da,
-        "Schweres Papier (240–309 g/m²)"@de,
-        "Heavy Paper (240–309 gsm)"@en,
-        "Papel Pesado (240–309 gsm)"@es,
-        "Raskas paperi (240–309 g/m²)"@fi,
-        "Papier lourd (240–309 g/m²)"@fr,
-        "हेवी काग़ज़ (240–309 GSM)"@hi,
-        "Þungur pappír (240–309 g/m²)"@is,
-        "厚紙（240〜309 gsm）"@ja,
-        "Tungt papir (240–309 g/m²)"@nb,
-        "Zwaar papier (240–309 g/m²)"@nl,
-        "Papier ciężki (240–309 g/m²)"@pl,
-        "Papel pesado (240–309 g/m²)"@pt,
-        "Tungt papper (240–309 g/m²)"@sv,
-        "重纸 (240–309克)"@zh-Hans ;
-    ptpge:elementType "value" ;
-    ptpge:group "substrates" ;
-    ptpge:hasProperty [ ptpge:unit "gsm" ] ;
-    ptpge:level "element" ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.11 · p.79",
-                "§6.57 · p.229" ;
-            ptpge:mappingRow "crosswalk row 29" ;
-            ptpge:matchDegree "exact" ;
-            ptpge:sourceElement "Media",
-                "MediaIntent" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ] ;
-    ptpge:status "proposed" ;
-    ptpge:version "2026-06-05" .
-
 <https://ptpge.org/v1/printing/technologies/printing-finishing-equipment/finishing-equipment> a skos:Concept ;
     dcterms:created "2026-05-18T12:24:03+00:00"^^xsd:dateTime ;
     dcterms:creator "https://ptpge.org/contributors/ptpge" ;
@@ -58469,66 +58441,6 @@
     ptpge:status "proposed" ;
     ptpge:version "2026-06-05" .
 
-<https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights/heavy-medium-paper> a skos:Concept ;
-    dcterms:created "2026-05-18T12:24:03+00:00"^^xsd:dateTime ;
-    dcterms:creator "https://ptpge.org/contributors/ptpge" ;
-    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
-    skos:altLabel "Heavyweight Text"@en,
-        "भारी मध्यम काग़ज़"@hi,
-        "हेवीवेट टेक्स्ट"@hi,
-        "Tykt papir"@nb,
-        "papier tekstowy ciężki"@pl,
-        "papel pesado leve"@pt,
-        "texto pesado"@pt ;
-    skos:broader <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights> ;
-    skos:definition "Papir i området 180–239 g/m² — tungere end standard tekstpapir, brugt til brevpapir af høj kvalitet, postkort og eksklusive brochureomslag."@da,
-        "Papier im Bereich 180–239 g/m² — schwerer als Standard-Textpapier, eingesetzt für hochwertige Briefbögen, Postkarten und Premium-Broschürenumschläge."@de,
-        "Paper in the 180–239 gsm range — heavier than standard text paper, used for high-quality letterheads, postcards, and premium brochure covers."@en,
-        "Papel de gramaje medio a pesado, 170–200 gsm — para portadas ligeras, postales y publicidad."@es,
-        "Paperi, jonka neliöpaino on 180–239 g/m² — tavallista sisäsivupaperia raskaampi; käytetään korkealaatuisiin kirjelomakkeisiin, postikortteihin ja laadukkaisiin esitteiden kansiin."@fi,
-        "Papier de 180 à 239 g/m² — plus lourd que le papier intérieur standard, utilisé pour le papier à en-tête de haute qualité, les cartes postales et les couvertures de brochures haut de gamme."@fr,
-        "180–239 GSM रेंज का काग़ज़ — मानक टेक्स्ट पेपर से भारी, उच्च गुणवत्ता के लेटरहेड, पोस्टकार्ड और प्रीमियम ब्रोशर कवर में।"@hi,
-        "Pappír á bilinu 180–239 g/m² — þyngri en hefðbundinn innsíðupappír, notaður í vandaða bréfhausa, póstkort og vandaðar bæklingakápur."@is,
-        "180〜239gsmの坪量範囲の紙 — 標準的な本文用紙より重く、高品質の便箋、ハガキ、プレミアムブローシュアの表紙に使用される。"@ja,
-        "Papir i området 180–239 gsm — tyngre enn standard tekstpapir, brukt til høykvalitets-brevhoder, postkort og premium-brosjyrforsider."@nb,
-        "Papier in het bereik 180–239 g/m² — zwaarder dan standaard tekstpapier, gebruikt voor hoogwaardig briefpapier, kaarten en exclusieve brochureomslagen."@nl,
-        "Papier w zakresie 180–239 g/m² — cięższy niż standardowy papier tekstowy, używany do wysokiej jakości papierów firmowych, pocztówek i okładek broszur premium."@pl,
-        "Papel na faixa de 180–239 g/m² — mais pesado que o papel de texto padrão, usado em papel timbrado de alta qualidade, postais e capas de folheto premium."@pt,
-        "Papper i intervallet 180–239 g/m² — tyngre än vanligt textpapper, används för kvalitetsbrevpapper, vykort och exklusiva broschyromslag."@sv,
-        "中等到重克重纸，170–200克 —— 用于轻量封面、明信片和广告。"@zh-Hans ;
-    skos:inScheme <https://ptpge.org/v1/scheme> ;
-    skos:notation "P:SB§HEAVY-MEDIUM-PAPER" ;
-    skos:prefLabel "Tungt mellempapir (180–239 g/m²)"@da,
-        "Mittelschweres Papier (180–239 g/m²)"@de,
-        "Heavy Medium Paper (180–239 gsm)"@en,
-        "Papel Medio-Pesado (180–239 gsm)"@es,
-        "Keskiraskas paperi (180–239 g/m²)"@fi,
-        "Papier mi-lourd (180–239 g/m²)"@fr,
-        "हेवी मीडियम काग़ज़ (180–239 GSM)"@hi,
-        "Meðalþungur pappír (180–239 g/m²)"@is,
-        "中重量紙（180〜239 gsm）"@ja,
-        "Tungt medium-papir (180–239 g/m²)"@nb,
-        "Zwaar-medium papier (180–239 g/m²)"@nl,
-        "Papier średnio ciężki (180–239 g/m²)"@pl,
-        "Papel médio pesado (180–239 g/m²)"@pt,
-        "Tungt mellanpapper (180–239 g/m²)"@sv,
-        "中-重纸 (180–239克)"@zh-Hans ;
-    ptpge:elementType "value" ;
-    ptpge:group "substrates" ;
-    ptpge:hasProperty [ ptpge:unit "gsm" ] ;
-    ptpge:level "element" ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.11 · p.79",
-                "§6.57 · p.229" ;
-            ptpge:mappingRow "crosswalk row 29" ;
-            ptpge:matchDegree "exact" ;
-            ptpge:sourceElement "Media",
-                "MediaIntent" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ] ;
-    ptpge:status "proposed" ;
-    ptpge:version "2026-06-05" .
-
 <https://ptpge.org/v1/printing/configurations/formats/a-series/a5> a skos:Concept ;
     dcterms:created "2026-05-18T12:24:03+00:00"^^xsd:dateTime ;
     dcterms:creator "https://ptpge.org/contributors/ptpge" ;
@@ -58603,6 +58515,71 @@
             ptpge:matchDegree "exact" ;
             ptpge:sourceElement "LayoutIntent",
                 "Media" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ] ;
+    ptpge:status "proposed" ;
+    ptpge:version "2026-06-05" .
+
+<https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights/heavy-paper> a skos:Concept ;
+    dcterms:created "2026-05-18T12:24:03+00:00"^^xsd:dateTime ;
+    dcterms:creator "https://ptpge.org/contributors/ptpge" ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
+    skos:altLabel "Light Card"@en,
+        "Kevyt kartonki"@fi,
+        "Carte légère"@fr,
+        "Papier fort grammage"@fr,
+        "भारी काग़ज़"@hi,
+        "लाइट कार्ड"@hi,
+        "हल्का कार्ड"@hi,
+        "Létt karton"@is,
+        "Tynn kartong"@nb,
+        "karton lekki"@pl,
+        "cartolina leve"@pt,
+        "cartão leve"@pt ;
+    skos:broader <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights> ;
+    skos:definition "Papir i området 240–309 g/m² — på grænsen mellem tungt papir og let karton. Bruges til postkort, visitkort (indstigsniveau) og eksklusive omslag."@da,
+        "Papier im Bereich 240–309 g/m² — an der Grenze zwischen schwerem Papier und leichtem Karton. Eingesetzt für Postkarten, Visitenkarten (Einsteigerklasse) und Premium-Umschläge."@de,
+        "Paper in the 240–309 gsm range — at the boundary between heavy paper and light cardstock. Used for postcards, business cards (entry level), and premium covers."@en,
+        "Papel pesado, 200–250 gsm — utilizado para portadas, tarjetas postales y publicaciones premium."@es,
+        "Paperi, jonka neliöpaino on 240–309 g/m² — raskaan paperin ja kevyen kartongin rajalla. Käytetään postikortteihin, käyntikortteihin (perustaso) ja laadukkaisiin kansiin."@fi,
+        "Papier de 240 à 309 g/m² — à la limite entre le papier lourd et le papier cartonné léger. Utilisé pour les cartes postales, les cartes de visite (entrée de gamme) et les couvertures haut de gamme."@fr,
+        "240–309 GSM रेंज का काग़ज़ — भारी काग़ज़ और हल्के कार्डस्टॉक की सीमा पर। पोस्टकार्ड, विज़िटिंग कार्ड (प्रारंभिक स्तर) और प्रीमियम कवर में।"@hi,
+        "Pappír á bilinu 240–309 g/m² — á mörkum þungs pappírs og létts kartons. Notaður í póstkort, nafnspjöld (grunnflokkur) og vandaðar kápur."@is,
+        "240〜309gsmの坪量範囲の紙 — 重量紙と軽量カード紙の境界に位置する。ハガキ、エントリーレベルの名刺、プレミアム表紙に使用される。"@ja,
+        "Papir i området 240–309 gsm — i grenseland mellom tungt papir og lett kartong. Brukt til postkort, visittkort (enklere kvalitet) og premium-omslag."@nb,
+        "Papier in het bereik 240–309 g/m² — op de grens tussen zwaar papier en licht karton. Gebruikt voor kaarten, visitekaartjes (instapniveau) en exclusieve omslagen."@nl,
+        "Papier w zakresie 240–309 g/m² — na granicy między ciężkim papierem a lekkim kartonem. Używany do pocztówek, wizytówek (klasa podstawowa) i okładek premium."@pl,
+        "Papel na faixa de 240–309 g/m² — na fronteira entre papel pesado e cartão leve. Usado em postais, cartões de visita (básicos) e capas premium."@pt,
+        "Papper i intervallet 240–309 g/m² — på gränsen mellan tungt papper och lätt kartong. Används för vykort, visitkort (instegsnivå) och exklusiva omslag."@sv,
+        "重纸，200–250克 —— 用于封面、明信片和高级出版物。"@zh-Hans ;
+    skos:inScheme <https://ptpge.org/v1/scheme> ;
+    skos:notation "P:SB§HEAVY-PAPER" ;
+    skos:prefLabel "Tungt papir (240–309 g/m²)"@da,
+        "Schweres Papier (240–309 g/m²)"@de,
+        "Heavy Paper (240–309 gsm)"@en,
+        "Papel Pesado (240–309 gsm)"@es,
+        "Raskas paperi (240–309 g/m²)"@fi,
+        "Papier lourd (240–309 g/m²)"@fr,
+        "हेवी काग़ज़ (240–309 GSM)"@hi,
+        "Þungur pappír (240–309 g/m²)"@is,
+        "厚紙（240〜309 gsm）"@ja,
+        "Tungt papir (240–309 g/m²)"@nb,
+        "Zwaar papier (240–309 g/m²)"@nl,
+        "Papier ciężki (240–309 g/m²)"@pl,
+        "Papel pesado (240–309 g/m²)"@pt,
+        "Tungt papper (240–309 g/m²)"@sv,
+        "重纸 (240–309克)"@zh-Hans ;
+    ptpge:elementType "value" ;
+    ptpge:group "substrates" ;
+    ptpge:hasProperty [ ptpge:unit "gsm" ] ;
+    ptpge:level "element" ;
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.11 · p.79",
+                "§6.57 · p.229" ;
+            ptpge:mappingRow "crosswalk row 29" ;
+            ptpge:matchDegree "exact" ;
+            ptpge:sourceElement "Media",
+                "MediaIntent" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
@@ -58842,6 +58819,66 @@
         "光面纸"@zh-Hans ;
     ptpge:elementType "value" ;
     ptpge:group "substrates" ;
+    ptpge:level "element" ;
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.11 · p.79",
+                "§6.57 · p.229" ;
+            ptpge:mappingRow "crosswalk row 29" ;
+            ptpge:matchDegree "exact" ;
+            ptpge:sourceElement "Media",
+                "MediaIntent" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ] ;
+    ptpge:status "proposed" ;
+    ptpge:version "2026-06-05" .
+
+<https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights/heavy-medium-paper> a skos:Concept ;
+    dcterms:created "2026-05-18T12:24:03+00:00"^^xsd:dateTime ;
+    dcterms:creator "https://ptpge.org/contributors/ptpge" ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
+    skos:altLabel "Heavyweight Text"@en,
+        "भारी मध्यम काग़ज़"@hi,
+        "हेवीवेट टेक्स्ट"@hi,
+        "Tykt papir"@nb,
+        "papier tekstowy ciężki"@pl,
+        "papel pesado leve"@pt,
+        "texto pesado"@pt ;
+    skos:broader <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights> ;
+    skos:definition "Papir i området 180–239 g/m² — tungere end standard tekstpapir, brugt til brevpapir af høj kvalitet, postkort og eksklusive brochureomslag."@da,
+        "Papier im Bereich 180–239 g/m² — schwerer als Standard-Textpapier, eingesetzt für hochwertige Briefbögen, Postkarten und Premium-Broschürenumschläge."@de,
+        "Paper in the 180–239 gsm range — heavier than standard text paper, used for high-quality letterheads, postcards, and premium brochure covers."@en,
+        "Papel de gramaje medio a pesado, 170–200 gsm — para portadas ligeras, postales y publicidad."@es,
+        "Paperi, jonka neliöpaino on 180–239 g/m² — tavallista sisäsivupaperia raskaampi; käytetään korkealaatuisiin kirjelomakkeisiin, postikortteihin ja laadukkaisiin esitteiden kansiin."@fi,
+        "Papier de 180 à 239 g/m² — plus lourd que le papier intérieur standard, utilisé pour le papier à en-tête de haute qualité, les cartes postales et les couvertures de brochures haut de gamme."@fr,
+        "180–239 GSM रेंज का काग़ज़ — मानक टेक्स्ट पेपर से भारी, उच्च गुणवत्ता के लेटरहेड, पोस्टकार्ड और प्रीमियम ब्रोशर कवर में।"@hi,
+        "Pappír á bilinu 180–239 g/m² — þyngri en hefðbundinn innsíðupappír, notaður í vandaða bréfhausa, póstkort og vandaðar bæklingakápur."@is,
+        "180〜239gsmの坪量範囲の紙 — 標準的な本文用紙より重く、高品質の便箋、ハガキ、プレミアムブローシュアの表紙に使用される。"@ja,
+        "Papir i området 180–239 gsm — tyngre enn standard tekstpapir, brukt til høykvalitets-brevhoder, postkort og premium-brosjyrforsider."@nb,
+        "Papier in het bereik 180–239 g/m² — zwaarder dan standaard tekstpapier, gebruikt voor hoogwaardig briefpapier, kaarten en exclusieve brochureomslagen."@nl,
+        "Papier w zakresie 180–239 g/m² — cięższy niż standardowy papier tekstowy, używany do wysokiej jakości papierów firmowych, pocztówek i okładek broszur premium."@pl,
+        "Papel na faixa de 180–239 g/m² — mais pesado que o papel de texto padrão, usado em papel timbrado de alta qualidade, postais e capas de folheto premium."@pt,
+        "Papper i intervallet 180–239 g/m² — tyngre än vanligt textpapper, används för kvalitetsbrevpapper, vykort och exklusiva broschyromslag."@sv,
+        "中等到重克重纸，170–200克 —— 用于轻量封面、明信片和广告。"@zh-Hans ;
+    skos:inScheme <https://ptpge.org/v1/scheme> ;
+    skos:notation "P:SB§HEAVY-MEDIUM-PAPER" ;
+    skos:prefLabel "Tungt mellempapir (180–239 g/m²)"@da,
+        "Mittelschweres Papier (180–239 g/m²)"@de,
+        "Heavy Medium Paper (180–239 gsm)"@en,
+        "Papel Medio-Pesado (180–239 gsm)"@es,
+        "Keskiraskas paperi (180–239 g/m²)"@fi,
+        "Papier mi-lourd (180–239 g/m²)"@fr,
+        "हेवी मीडियम काग़ज़ (180–239 GSM)"@hi,
+        "Meðalþungur pappír (180–239 g/m²)"@is,
+        "中重量紙（180〜239 gsm）"@ja,
+        "Tungt medium-papir (180–239 g/m²)"@nb,
+        "Zwaar-medium papier (180–239 g/m²)"@nl,
+        "Papier średnio ciężki (180–239 g/m²)"@pl,
+        "Papel médio pesado (180–239 g/m²)"@pt,
+        "Tungt mellanpapper (180–239 g/m²)"@sv,
+        "中-重纸 (180–239克)"@zh-Hans ;
+    ptpge:elementType "value" ;
+    ptpge:group "substrates" ;
+    ptpge:hasProperty [ ptpge:unit "gsm" ] ;
     ptpge:level "element" ;
     ptpge:semanticSource [ dcterms:bibliographicCitation "§4.11 · p.79",
                 "§6.57 · p.229" ;
@@ -61976,8 +62013,14 @@
 <https://ptpge.org/v1/printing/features/surface-finish/lamination/gloss> a skos:Concept ;
     dcterms:created "2026-05-19T20:00:00+00:00"^^xsd:dateTime ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
-    skos:altLabel "Gloss laminate"@en,
+    dcterms:modified "2026-12-13T19:32:10+00:00"^^xsd:dateTime ;
+    skos:altLabel "Blank folie"@da,
+        "Blank kachering"@da,
+        "Blankkacheret"@da,
+        "Glanz cellophaniert"@de,
+        "Glanzfolienkaschierung"@de,
+        "Glanzkaschierung"@de,
+        "Gloss laminate"@en,
         "Gloss laminated"@en,
         "Glossy Lamination"@en,
         "Glossy lamination"@en,
@@ -62004,7 +62047,9 @@
         "BOPP brilho"@pt,
         "laminado brilho"@pt,
         "laminação brilhante"@pt,
-        "plastificação brilho"@pt ;
+        "plastificação brilho"@pt,
+        "Blanklaminering"@sv,
+        "Blankt laminat"@sv ;
     skos:broader <https://ptpge.org/v1/printing/features/surface-finish/lamination> ;
     skos:definition "Blank plastfilm lamineret på den trykte overflade. Giver en stærkt reflekterende, skinnende finish, der intensiverer trykkets farver. Modstår slid og fugt. Almindelig på emballage, omslag og salgsmateriale."@da,
         "Glänzender Kunststofffilm, der auf die bedruckte Oberfläche laminiert wird. Bietet ein stark reflektierendes, glänzendes Finish."@de,
@@ -62261,8 +62306,14 @@
 <https://ptpge.org/v1/printing/features/surface-finish/lamination/matte> a skos:Concept ;
     dcterms:created "2026-05-19T20:00:00+00:00"^^xsd:dateTime ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
-    skos:altLabel "Dull lamination"@en,
+    dcterms:modified "2026-12-13T19:32:10+00:00"^^xsd:dateTime ;
+    skos:altLabel "Mat folie"@da,
+        "Mat kachering"@da,
+        "Matkacheret"@da,
+        "Matt cellophaniert"@de,
+        "Mattfolienkaschierung"@de,
+        "Mattkaschierung"@de,
+        "Dull lamination"@en,
         "Matt Lamination"@en,
         "Matt laminated"@en,
         "Matt lamination"@en,
@@ -62290,7 +62341,9 @@
         "laminado fosco"@pt,
         "laminação fosca"@pt,
         "laminação mate"@pt,
-        "plastificação fosca"@pt ;
+        "plastificação fosca"@pt,
+        "Matt laminat"@sv,
+        "Mattlaminering"@sv ;
     skos:broader <https://ptpge.org/v1/printing/features/surface-finish/lamination> ;
     skos:definition "Mat plastfilm lamineret på den trykte overflade. Giver en glat, ikke-reflekterende finish, der føles fløjlsagtig. Reducerer genskin i direkte lys og giver et sofistikeret, moderne udtryk."@da,
         "Matter Kunststofffilm, der auf die bedruckte Oberfläche laminiert wird. Bietet ein glattes, nicht reflektierendes Finish."@de,
