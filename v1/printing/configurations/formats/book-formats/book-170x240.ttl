@@ -1,0 +1,65 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ptpge: <https://ptpge.org/ns/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ptpge.org/v1/printing/configurations/formats/book-formats/book-170x240> a skos:Concept ;
+    dcterms:created "2026-12-13T19:50:01+00:00"^^xsd:dateTime ;
+    dcterms:creator "https://ptpge.org/contributors/ptpge" ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-13T19:50:01+00:00"^^xsd:dateTime ;
+    skos:altLabel "17 x 24 cm"@en,
+        "170 x 240"@en,
+        "170 × 240 mm"@en,
+        "170x240"@en,
+        "17x24"@en ;
+    skos:broader <https://ptpge.org/v1/printing/configurations/formats/book-formats> ;
+    skos:definition "170 × 240 mm, den lukkede bog, stående — et bogformat, der er almindeligt på det europæiske kontinent. Det har ikke noget fast branchenavn og er navngivet efter sit mål."@da,
+        "170 × 240 mm, das geschlossene Buch, Hochformat — ein in Kontinentaleuropa verbreitetes Buchformat. Es hat keinen festen Branchennamen und ist nach seinem Maß benannt."@de,
+        "170 × 240 mm, the closed book, portrait — a book trim size common in continental Europe. It has no settled trade name and is named by its measure."@en,
+        "170 × 240 mm, el libro cerrado, vertical — un formato de libro habitual en la Europa continental. No tiene un nombre comercial asentado y se nombra por su medida."@es,
+        "170 × 240 mm, suljettu kirja, pysty — Manner-Euroopassa yleinen kirjakoko. Sillä ei ole vakiintunutta alan nimeä, ja se on nimetty mittansa mukaan."@fi,
+        "170 × 240 mm, le livre fermé, portrait — un format de livre courant en Europe continentale. Il n'a pas de nom professionnel établi et est désigné par ses dimensions."@fr,
+        "170 × 240 mm, बंद किताब, खड़ा — महाद्वीपीय यूरोप में प्रचलित किताब का आकार। इसका कोई स्थापित व्यापारिक नाम नहीं है और इसे इसके माप से पुकारा जाता है।"@hi,
+        "170 × 240 mm, lokuð bók, skammsnið — bókastærð sem er algeng á meginlandi Evrópu. Hún á sér ekkert fast heiti í greininni og er nefnd eftir máli sínu."@is,
+        "170 × 240 mm、閉じた状態の本、縦長 — 欧州大陸で一般的な書籍の仕上がり寸法。定着した呼び名がなく、寸法で呼ばれる。"@ja,
+        "170 × 240 mm, den lukkede boken, stående — et bokformat som er vanlig på det europeiske kontinentet. Det har ikke noe fast bransjenavn og er navngitt etter målet."@nb,
+        "170 × 240 mm, het gesloten boek, staand — een boekformaat dat gangbaar is op het Europese vasteland. Het heeft geen vaste vaknaam en is naar zijn maat genoemd."@nl,
+        "170 × 240 mm, zamknięta książka, pionowo — format książki powszechny w Europie kontynentalnej. Nie ma ustalonej nazwy branżowej i nosi nazwę od swojego wymiaru."@pl,
+        "170 × 240 mm, o livro fechado, vertical — um formato de livro comum na Europa continental. Não tem um nome comercial estabelecido e é nomeado pela sua medida."@pt,
+        "170 × 240 mm, den stängda boken, stående — ett bokformat som är vanligt på den europeiska kontinenten. Det har inget fast branschnamn och benämns efter sitt mått."@sv,
+        "170 × 240 mm，合上的书，竖版 — 欧洲大陆常见的图书成品尺寸。没有固定的行业名称，以尺寸命名。"@zh-Hans ;
+    skos:inScheme <https://ptpge.org/v1/scheme> ;
+    skos:notation "P:CF§BOOK-170X240" ;
+    skos:prefLabel "Bog 170 x 240 mm"@da,
+        "Buch 170 x 240 mm"@de,
+        "Book 170 x 240 mm"@en,
+        "Libro 170 x 240 mm"@es,
+        "Kirja 170 x 240 mm"@fi,
+        "Livre 170 x 240 mm"@fr,
+        "पुस्तक 170 x 240 mm"@hi,
+        "Bók 170 x 240 mm"@is,
+        "書籍 170 x 240 mm"@ja,
+        "Bok 170 x 240 mm"@nb,
+        "Boek 170 x 240 mm"@nl,
+        "Książka 170 x 240 mm"@pl,
+        "Livro 170 x 240 mm"@pt,
+        "Bok 170 x 240 mm"@sv,
+        "图书 170 x 240 mm"@zh-Hans ;
+    ptpge:elementType "value" ;
+    ptpge:group "configurations" ;
+    ptpge:hasProperty [ ptpge:area 40800.0 ;
+            ptpge:aspectRatio 1.4118 ;
+            ptpge:height 240.0 ;
+            ptpge:standard "convention" ;
+            ptpge:unit "mm" ;
+            ptpge:width 170.0 ] ;
+    ptpge:level "element" ;
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§ 7.3 LayoutIntent/FinishedDimensions" ;
+            ptpge:sourceElement "LayoutIntent",
+                "Media" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ] ;
+    ptpge:status "proposed" ;
+    ptpge:version "2026-12-14" .
+

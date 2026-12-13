@@ -1,0 +1,84 @@
+{
+  "@context": "https://ptpge.org/v1/context.jsonld",
+  "id": "https://ptpge.org/v1/printing/configurations/formats/book-formats/b-format",
+  "type": "skos:Concept",
+  "version": "2026-12-14",
+  "status": "proposed",
+  "notation": "P:CF§BOOK-B-FORMAT",
+  "level": "element",
+  "elementType": "value",
+  "label": {
+    "en": "Book B Format (129 x 198 mm)",
+    "nb": "Bok B Format (129 x 198 mm)",
+    "de": "Buch B Format (129 x 198 mm)",
+    "es": "Libro B Format (129 x 198 mm)",
+    "ja": "書籍 B Format (129 x 198 mm)",
+    "zh-Hans": "图书 B Format (129 x 198 mm)",
+    "sv": "Bok B Format (129 x 198 mm)",
+    "da": "Bog B Format (129 x 198 mm)",
+    "nl": "Boek B Format (129 x 198 mm)",
+    "pl": "Książka B Format (129 x 198 mm)",
+    "pt": "Livro B Format (129 x 198 mm)",
+    "hi": "पुस्तक B Format (129 x 198 mm)",
+    "fr": "Livre B Format (129 x 198 mm)",
+    "fi": "Kirja B Format (129 x 198 mm)",
+    "is": "Bók B Format (129 x 198 mm)"
+  },
+  "altLabels": {
+    "en": [
+      "B Format",
+      "B-format",
+      "B format paperback",
+      "129 x 198 mm",
+      "129x198"
+    ]
+  },
+  "inScheme": "https://ptpge.org/v1/scheme",
+  "group": "configurations",
+  "broader": "https://ptpge.org/v1/printing/configurations/formats/book-formats",
+  "properties": {
+    "width": 129,
+    "height": 198,
+    "unit": "mm",
+    "aspectRatio": 1.5349,
+    "standard": "convention",
+    "area": 25542
+  },
+  "created": "2026-12-13T19:50:01Z",
+  "modified": "2026-12-13T19:50:01Z",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "semanticSource": [
+    {
+      "standard": "XJDF",
+      "version": "2.2",
+      "elements": [
+        "LayoutIntent",
+        "Media"
+      ],
+      "refs": [
+        "§ 7.3 LayoutIntent/FinishedDimensions"
+      ]
+    }
+  ],
+  "definition": {
+    "en": "129 × 198 mm (5.08 × 7.8 in), the closed book, portrait — the book trim size the British and American trade calls «B Format».",
+    "nb": "129 × 198 mm (5.08 × 7.8 in), den lukkede boken, stående — bokformatet britisk og amerikansk bransje kaller «B Format».",
+    "de": "129 × 198 mm (5.08 × 7.8 in), das geschlossene Buch, Hochformat — das Buchformat, das die britische und amerikanische Branche «B Format» nennt.",
+    "es": "129 × 198 mm (5.08 × 7.8 in), el libro cerrado, vertical — el formato de libro que el sector británico y estadounidense llama «B Format».",
+    "ja": "129 × 198 mm（5.08 × 7.8 インチ）、閉じた状態の本、縦長 — 英国および米国の業界で「B Format」と呼ばれる書籍の仕上がり寸法。",
+    "zh-Hans": "129 × 198 mm（5.08 × 7.8 英寸），合上的书，竖版 — 英国和美国行业称为“B Format”的图书成品尺寸。",
+    "sv": "129 × 198 mm (5.08 × 7.8 in), den stängda boken, stående — bokformatet som brittisk och amerikansk bransch kallar «B Format».",
+    "da": "129 × 198 mm (5.08 × 7.8 in), den lukkede bog, stående — det bogformat, som den britiske og amerikanske branche kalder «B Format».",
+    "nl": "129 × 198 mm (5.08 × 7.8 in), het gesloten boek, staand — het boekformaat dat de Britse en Amerikaanse branche «B Format» noemt.",
+    "pl": "129 × 198 mm (5.08 × 7.8 in), zamknięta książka, pionowo — format książki, który branża brytyjska i amerykańska nazywa «B Format».",
+    "pt": "129 × 198 mm (5.08 × 7.8 in), o livro fechado, vertical — o formato de livro que o setor britânico e norte-americano chama de «B Format».",
+    "hi": "129 × 198 mm (5.08 × 7.8 इंच), बंद किताब, खड़ा — किताब का वह आकार जिसे ब्रिटिश और अमेरिकी उद्योग «B Format» कहता है।",
+    "fr": "129 × 198 mm (5.08 × 7.8 in), le livre fermé, portrait — le format de livre que la profession britannique et américaine appelle «B Format».",
+    "fi": "129 × 198 mm (5.08 × 7.8 in), suljettu kirja, pysty — kirjakoko, jota brittiläinen ja amerikkalainen ala kutsuu nimellä «B Format».",
+    "is": "129 × 198 mm (5.08 × 7.8 in), lokuð bók, skammsnið — bókastærðin sem breska og bandaríska greinin kallar «B Format»."
+  },
+  "creator": "https://ptpge.org/contributors/ptpge",
+  "contributor": [
+    "https://ptpge.org/contributors/patrik-knutsson"
+  ]
+}

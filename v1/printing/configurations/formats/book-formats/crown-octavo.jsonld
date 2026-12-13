@@ -1,0 +1,83 @@
+{
+  "@context": "https://ptpge.org/v1/context.jsonld",
+  "id": "https://ptpge.org/v1/printing/configurations/formats/book-formats/crown-octavo",
+  "type": "skos:Concept",
+  "version": "2026-12-14",
+  "status": "proposed",
+  "notation": "P:CF§BOOK-CROWN-OCTAVO",
+  "level": "element",
+  "elementType": "value",
+  "label": {
+    "en": "Book Crown Octavo (137 x 203 mm)",
+    "nb": "Bok Crown Octavo (137 x 203 mm)",
+    "de": "Buch Crown Octavo (137 x 203 mm)",
+    "es": "Libro Crown Octavo (137 x 203 mm)",
+    "ja": "書籍 Crown Octavo (137 x 203 mm)",
+    "zh-Hans": "图书 Crown Octavo (137 x 203 mm)",
+    "sv": "Bok Crown Octavo (137 x 203 mm)",
+    "da": "Bog Crown Octavo (137 x 203 mm)",
+    "nl": "Boek Crown Octavo (137 x 203 mm)",
+    "pl": "Książka Crown Octavo (137 x 203 mm)",
+    "pt": "Livro Crown Octavo (137 x 203 mm)",
+    "hi": "पुस्तक Crown Octavo (137 x 203 mm)",
+    "fr": "Livre Crown Octavo (137 x 203 mm)",
+    "fi": "Kirja Crown Octavo (137 x 203 mm)",
+    "is": "Bók Crown Octavo (137 x 203 mm)"
+  },
+  "altLabels": {
+    "en": [
+      "Crown Octavo",
+      "Crown 8vo",
+      "137 x 203 mm",
+      "137x203"
+    ]
+  },
+  "inScheme": "https://ptpge.org/v1/scheme",
+  "group": "configurations",
+  "broader": "https://ptpge.org/v1/printing/configurations/formats/book-formats",
+  "properties": {
+    "width": 137,
+    "height": 203,
+    "unit": "mm",
+    "aspectRatio": 1.4818,
+    "standard": "convention",
+    "area": 27811
+  },
+  "created": "2026-12-13T19:50:01Z",
+  "modified": "2026-12-13T19:50:01Z",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "semanticSource": [
+    {
+      "standard": "XJDF",
+      "version": "2.2",
+      "elements": [
+        "LayoutIntent",
+        "Media"
+      ],
+      "refs": [
+        "§ 7.3 LayoutIntent/FinishedDimensions"
+      ]
+    }
+  ],
+  "definition": {
+    "en": "137 × 203 mm (5.38 × 8 in), the closed book, portrait — the book trim size the British and American trade calls «Crown Octavo».",
+    "nb": "137 × 203 mm (5.38 × 8 in), den lukkede boken, stående — bokformatet britisk og amerikansk bransje kaller «Crown Octavo».",
+    "de": "137 × 203 mm (5.38 × 8 in), das geschlossene Buch, Hochformat — das Buchformat, das die britische und amerikanische Branche «Crown Octavo» nennt.",
+    "es": "137 × 203 mm (5.38 × 8 in), el libro cerrado, vertical — el formato de libro que el sector británico y estadounidense llama «Crown Octavo».",
+    "ja": "137 × 203 mm（5.38 × 8 インチ）、閉じた状態の本、縦長 — 英国および米国の業界で「Crown Octavo」と呼ばれる書籍の仕上がり寸法。",
+    "zh-Hans": "137 × 203 mm（5.38 × 8 英寸），合上的书，竖版 — 英国和美国行业称为“Crown Octavo”的图书成品尺寸。",
+    "sv": "137 × 203 mm (5.38 × 8 in), den stängda boken, stående — bokformatet som brittisk och amerikansk bransch kallar «Crown Octavo».",
+    "da": "137 × 203 mm (5.38 × 8 in), den lukkede bog, stående — det bogformat, som den britiske og amerikanske branche kalder «Crown Octavo».",
+    "nl": "137 × 203 mm (5.38 × 8 in), het gesloten boek, staand — het boekformaat dat de Britse en Amerikaanse branche «Crown Octavo» noemt.",
+    "pl": "137 × 203 mm (5.38 × 8 in), zamknięta książka, pionowo — format książki, który branża brytyjska i amerykańska nazywa «Crown Octavo».",
+    "pt": "137 × 203 mm (5.38 × 8 in), o livro fechado, vertical — o formato de livro que o setor britânico e norte-americano chama de «Crown Octavo».",
+    "hi": "137 × 203 mm (5.38 × 8 इंच), बंद किताब, खड़ा — किताब का वह आकार जिसे ब्रिटिश और अमेरिकी उद्योग «Crown Octavo» कहता है।",
+    "fr": "137 × 203 mm (5.38 × 8 in), le livre fermé, portrait — le format de livre que la profession britannique et américaine appelle «Crown Octavo».",
+    "fi": "137 × 203 mm (5.38 × 8 in), suljettu kirja, pysty — kirjakoko, jota brittiläinen ja amerikkalainen ala kutsuu nimellä «Crown Octavo».",
+    "is": "137 × 203 mm (5.38 × 8 in), lokuð bók, skammsnið — bókastærðin sem breska og bandaríska greinin kallar «Crown Octavo»."
+  },
+  "creator": "https://ptpge.org/contributors/ptpge",
+  "contributor": [
+    "https://ptpge.org/contributors/patrik-knutsson"
+  ]
+}

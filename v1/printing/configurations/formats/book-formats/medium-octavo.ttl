@@ -1,0 +1,64 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ptpge: <https://ptpge.org/ns/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ptpge.org/v1/printing/configurations/formats/book-formats/medium-octavo> a skos:Concept ;
+    dcterms:created "2026-12-13T19:50:01+00:00"^^xsd:dateTime ;
+    dcterms:creator "https://ptpge.org/contributors/ptpge" ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-13T19:50:01+00:00"^^xsd:dateTime ;
+    skos:altLabel "165 x 235 mm"@en,
+        "165x235"@en,
+        "Medium 8vo"@en,
+        "Medium Octavo"@en ;
+    skos:broader <https://ptpge.org/v1/printing/configurations/formats/book-formats> ;
+    skos:definition "165 × 235 mm (6.5 × 9.25 in), den lukkede bog, stående — det bogformat, som den britiske og amerikanske branche kalder «Medium Octavo»."@da,
+        "165 × 235 mm (6.5 × 9.25 in), das geschlossene Buch, Hochformat — das Buchformat, das die britische und amerikanische Branche «Medium Octavo» nennt."@de,
+        "165 × 235 mm (6.5 × 9.25 in), the closed book, portrait — the book trim size the British and American trade calls «Medium Octavo»."@en,
+        "165 × 235 mm (6.5 × 9.25 in), el libro cerrado, vertical — el formato de libro que el sector británico y estadounidense llama «Medium Octavo»."@es,
+        "165 × 235 mm (6.5 × 9.25 in), suljettu kirja, pysty — kirjakoko, jota brittiläinen ja amerikkalainen ala kutsuu nimellä «Medium Octavo»."@fi,
+        "165 × 235 mm (6.5 × 9.25 in), le livre fermé, portrait — le format de livre que la profession britannique et américaine appelle «Medium Octavo»."@fr,
+        "165 × 235 mm (6.5 × 9.25 इंच), बंद किताब, खड़ा — किताब का वह आकार जिसे ब्रिटिश और अमेरिकी उद्योग «Medium Octavo» कहता है।"@hi,
+        "165 × 235 mm (6.5 × 9.25 in), lokuð bók, skammsnið — bókastærðin sem breska og bandaríska greinin kallar «Medium Octavo»."@is,
+        "165 × 235 mm（6.5 × 9.25 インチ）、閉じた状態の本、縦長 — 英国および米国の業界で「Medium Octavo」と呼ばれる書籍の仕上がり寸法。"@ja,
+        "165 × 235 mm (6.5 × 9.25 in), den lukkede boken, stående — bokformatet britisk og amerikansk bransje kaller «Medium Octavo»."@nb,
+        "165 × 235 mm (6.5 × 9.25 in), het gesloten boek, staand — het boekformaat dat de Britse en Amerikaanse branche «Medium Octavo» noemt."@nl,
+        "165 × 235 mm (6.5 × 9.25 in), zamknięta książka, pionowo — format książki, który branża brytyjska i amerykańska nazywa «Medium Octavo»."@pl,
+        "165 × 235 mm (6.5 × 9.25 in), o livro fechado, vertical — o formato de livro que o setor britânico e norte-americano chama de «Medium Octavo»."@pt,
+        "165 × 235 mm (6.5 × 9.25 in), den stängda boken, stående — bokformatet som brittisk och amerikansk bransch kallar «Medium Octavo»."@sv,
+        "165 × 235 mm（6.5 × 9.25 英寸），合上的书，竖版 — 英国和美国行业称为“Medium Octavo”的图书成品尺寸。"@zh-Hans ;
+    skos:inScheme <https://ptpge.org/v1/scheme> ;
+    skos:notation "P:CF§BOOK-MEDIUM-OCTAVO" ;
+    skos:prefLabel "Bog Medium Octavo (165 x 235 mm)"@da,
+        "Buch Medium Octavo (165 x 235 mm)"@de,
+        "Book Medium Octavo (165 x 235 mm)"@en,
+        "Libro Medium Octavo (165 x 235 mm)"@es,
+        "Kirja Medium Octavo (165 x 235 mm)"@fi,
+        "Livre Medium Octavo (165 x 235 mm)"@fr,
+        "पुस्तक Medium Octavo (165 x 235 mm)"@hi,
+        "Bók Medium Octavo (165 x 235 mm)"@is,
+        "書籍 Medium Octavo (165 x 235 mm)"@ja,
+        "Bok Medium Octavo (165 x 235 mm)"@nb,
+        "Boek Medium Octavo (165 x 235 mm)"@nl,
+        "Książka Medium Octavo (165 x 235 mm)"@pl,
+        "Livro Medium Octavo (165 x 235 mm)"@pt,
+        "Bok Medium Octavo (165 x 235 mm)"@sv,
+        "图书 Medium Octavo (165 x 235 mm)"@zh-Hans ;
+    ptpge:elementType "value" ;
+    ptpge:group "configurations" ;
+    ptpge:hasProperty [ ptpge:area 38775.0 ;
+            ptpge:aspectRatio 1.4242 ;
+            ptpge:height 235.0 ;
+            ptpge:standard "convention" ;
+            ptpge:unit "mm" ;
+            ptpge:width 165.0 ] ;
+    ptpge:level "element" ;
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§ 7.3 LayoutIntent/FinishedDimensions" ;
+            ptpge:sourceElement "LayoutIntent",
+                "Media" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ] ;
+    ptpge:status "proposed" ;
+    ptpge:version "2026-12-14" .
+

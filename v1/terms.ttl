@@ -6215,7 +6215,7 @@
 <https://ptpge.org/v1/ordering/products/books> a skos:Concept ;
     dcterms:created "2026-05-18T12:24:24+00:00"^^xsd:dateTime ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-13T19:32:10+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-13T19:50:01+00:00"^^xsd:dateTime ;
     skos:altLabel "bog"@da,
         "hæftet bog"@da,
         "indbundet bog"@da,
@@ -6494,6 +6494,19 @@
         <https://ptpge.org/v1/printing/configurations/formats/a-series/a4h>,
         <https://ptpge.org/v1/printing/configurations/formats/a-series/a5>,
         <https://ptpge.org/v1/printing/configurations/formats/a-series/a6>,
+        <https://ptpge.org/v1/printing/configurations/formats/book-formats/a-format>,
+        <https://ptpge.org/v1/printing/configurations/formats/book-formats/b-format>,
+        <https://ptpge.org/v1/printing/configurations/formats/book-formats/book-125x190>,
+        <https://ptpge.org/v1/printing/configurations/formats/book-formats/book-155x230>,
+        <https://ptpge.org/v1/printing/configurations/formats/book-formats/book-170x240>,
+        <https://ptpge.org/v1/printing/configurations/formats/book-formats/c-format>,
+        <https://ptpge.org/v1/printing/configurations/formats/book-formats/crown-octavo>,
+        <https://ptpge.org/v1/printing/configurations/formats/book-formats/imperial-octavo>,
+        <https://ptpge.org/v1/printing/configurations/formats/book-formats/medium-octavo>,
+        <https://ptpge.org/v1/printing/configurations/formats/book-formats/octavo>,
+        <https://ptpge.org/v1/printing/configurations/formats/book-formats/quarto>,
+        <https://ptpge.org/v1/printing/configurations/formats/book-formats/royal-octavo>,
+        <https://ptpge.org/v1/printing/configurations/formats/book-formats/super-octavo>,
         <https://ptpge.org/v1/printing/configurations/formats/customized>,
         <https://ptpge.org/v1/printing/configurations/formats/us/government-legal>,
         <https://ptpge.org/v1/printing/configurations/formats/us/government-letter>,
@@ -19851,14 +19864,7 @@
     ptpge:elementType "value" ;
     ptpge:group "configurations" ;
     ptpge:level "element" ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
-                "Table 4.28 · p.76–77" ;
-            ptpge:mappingRow "FoldCatalog" ;
-            ptpge:matchDegree "partial" ;
-            ptpge:sourceElement "FoldingIntent" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "§4.7 · p.75",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.7 · p.75",
                 "§5.6.15 · p.120",
                 "§6.36 · p.202",
                 "§8.21 · p.349" ;
@@ -19868,6 +19874,13 @@
                 "Folding",
                 "FoldingIntent",
                 "FoldingParams" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
+                "Table 4.28 · p.76–77" ;
+            ptpge:mappingRow "FoldCatalog" ;
+            ptpge:matchDegree "partial" ;
+            ptpge:sourceElement "FoldingIntent" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
@@ -19914,7 +19927,14 @@
     ptpge:elementType "value" ;
     ptpge:group "configurations" ;
     ptpge:level "element" ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.7 · p.75",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
+                "Table 4.28 · p.76–77" ;
+            ptpge:mappingRow "FoldCatalog" ;
+            ptpge:matchDegree "partial" ;
+            ptpge:sourceElement "FoldingIntent" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "§4.7 · p.75",
                 "§5.6.15 · p.120",
                 "§6.36 · p.202",
                 "§8.21 · p.349" ;
@@ -19924,13 +19944,6 @@
                 "Folding",
                 "FoldingIntent",
                 "FoldingParams" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
-                "Table 4.28 · p.76–77" ;
-            ptpge:mappingRow "FoldCatalog" ;
-            ptpge:matchDegree "partial" ;
-            ptpge:sourceElement "FoldingIntent" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
@@ -19989,15 +20002,7 @@
     ptpge:elementType "value" ;
     ptpge:group "configurations" ;
     ptpge:level "element" ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
-                "Table 4.28 · p.76–77" ;
-            ptpge:mappingRow "FoldCatalog" ;
-            ptpge:matchDegree "partial" ;
-            ptpge:sourceElement "FoldCatalog F8-4 (Gate fold)",
-                "FoldingIntent" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "§4.7 · p.75",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.7 · p.75",
                 "§5.6.15 · p.120",
                 "§6.36 · p.202",
                 "§8.21 · p.349" ;
@@ -20007,6 +20012,14 @@
                 "Folding",
                 "FoldingIntent",
                 "FoldingParams" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
+                "Table 4.28 · p.76–77" ;
+            ptpge:mappingRow "FoldCatalog" ;
+            ptpge:matchDegree "partial" ;
+            ptpge:sourceElement "FoldCatalog F8-4 (Gate fold)",
+                "FoldingIntent" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
@@ -20067,7 +20080,15 @@
     ptpge:group "configurations" ;
     ptpge:level "element" ;
     ptpge:panelProportions ( "1/4" "1/4" "1/4" "1/4" ) ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.7 · p.75",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
+                "Table 4.28 · p.76–77" ;
+            ptpge:mappingRow "FoldCatalog" ;
+            ptpge:matchDegree "exact" ;
+            ptpge:sourceElement "FoldCatalog F8-2 (Parallel fold)",
+                "FoldingIntent" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "§4.7 · p.75",
                 "§5.6.15 · p.120",
                 "§6.36 · p.202",
                 "§8.21 · p.349" ;
@@ -20077,14 +20098,6 @@
                 "Folding",
                 "FoldingIntent",
                 "FoldingParams" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
-                "Table 4.28 · p.76–77" ;
-            ptpge:mappingRow "FoldCatalog" ;
-            ptpge:matchDegree "exact" ;
-            ptpge:sourceElement "FoldCatalog F8-2 (Parallel fold)",
-                "FoldingIntent" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
@@ -20223,15 +20236,7 @@
     ptpge:group "configurations" ;
     ptpge:level "element" ;
     ptpge:panelProportions ( "1/4" "1/2" "1/4" ) ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
-                "Table 4.28 · p.76–77" ;
-            ptpge:mappingRow "FoldCatalog" ;
-            ptpge:matchDegree "partial" ;
-            ptpge:sourceElement "FoldCatalog F6-3 (Altar fold)",
-                "FoldingIntent" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "§4.7 · p.75",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.7 · p.75",
                 "§5.6.15 · p.120",
                 "§6.36 · p.202",
                 "§8.21 · p.349" ;
@@ -20241,6 +20246,14 @@
                 "Folding",
                 "FoldingIntent",
                 "FoldingParams" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
+                "Table 4.28 · p.76–77" ;
+            ptpge:mappingRow "FoldCatalog" ;
+            ptpge:matchDegree "partial" ;
+            ptpge:sourceElement "FoldCatalog F6-3 (Altar fold)",
+                "FoldingIntent" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
@@ -20410,7 +20423,15 @@
     ptpge:group "configurations" ;
     ptpge:level "element" ;
     ptpge:panelProportions ( "1/2" "1/2" ) ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.7 · p.75",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
+                "Table 4.28 · p.76–77" ;
+            ptpge:mappingRow "FoldCatalog" ;
+            ptpge:matchDegree "exact" ;
+            ptpge:sourceElement "FoldCatalog F4-1 (Single fold)",
+                "FoldingIntent" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "§4.7 · p.75",
                 "§5.6.15 · p.120",
                 "§6.36 · p.202",
                 "§8.21 · p.349" ;
@@ -20420,14 +20441,6 @@
                 "Folding",
                 "FoldingIntent",
                 "FoldingParams" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
-                "Table 4.28 · p.76–77" ;
-            ptpge:mappingRow "FoldCatalog" ;
-            ptpge:matchDegree "exact" ;
-            ptpge:sourceElement "FoldCatalog F4-1 (Single fold)",
-                "FoldingIntent" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
@@ -20575,14 +20588,7 @@
     ptpge:elementType "value" ;
     ptpge:group "configurations" ;
     ptpge:level "element" ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
-                "Table 4.28 · p.76–77" ;
-            ptpge:mappingRow "FoldCatalog" ;
-            ptpge:matchDegree "partial" ;
-            ptpge:sourceElement "FoldingIntent" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "§4.7 · p.75",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.7 · p.75",
                 "§5.6.15 · p.120",
                 "§6.36 · p.202",
                 "§8.21 · p.349" ;
@@ -20592,6 +20598,13 @@
                 "Folding",
                 "FoldingIntent",
                 "FoldingParams" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
+                "Table 4.28 · p.76–77" ;
+            ptpge:mappingRow "FoldCatalog" ;
+            ptpge:matchDegree "partial" ;
+            ptpge:sourceElement "FoldingIntent" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
@@ -20657,7 +20670,15 @@
     ptpge:group "configurations" ;
     ptpge:level "element" ;
     ptpge:panelProportions ( "1/3" "1/3" "1/3" ) ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.7 · p.75",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
+                "Table 4.28 · p.76–77" ;
+            ptpge:mappingRow "FoldCatalog" ;
+            ptpge:matchDegree "exact" ;
+            ptpge:sourceElement "FoldCatalog F6-1 (Zigzag fold)",
+                "FoldingIntent" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "§4.7 · p.75",
                 "§5.6.15 · p.120",
                 "§6.36 · p.202",
                 "§8.21 · p.349" ;
@@ -20667,14 +20688,6 @@
                 "Folding",
                 "FoldingIntent",
                 "FoldingParams" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
-                "Table 4.28 · p.76–77" ;
-            ptpge:mappingRow "FoldCatalog" ;
-            ptpge:matchDegree "exact" ;
-            ptpge:sourceElement "FoldCatalog F6-1 (Zigzag fold)",
-                "FoldingIntent" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
@@ -21346,7 +21359,13 @@
     ptpge:group "features" ;
     ptpge:hasProperty [ ] ;
     ptpge:level "element" ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.6 · p.74",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.6 · p.74" ;
+            ptpge:mappingRow "crosswalk row 25" ;
+            ptpge:matchDegree "exact" ;
+            ptpge:sourceElement "EmbossingIntent" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "§4.6 · p.74",
                 "§5.6.12 · p.118",
                 "§6.32 · p.197" ;
             ptpge:mappingRow "crosswalk row 27" ;
@@ -21354,12 +21373,6 @@
             ptpge:sourceElement "Embossing",
                 "EmbossingIntent",
                 "EmbossingParams" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "§4.6 · p.74" ;
-            ptpge:mappingRow "crosswalk row 25" ;
-            ptpge:matchDegree "exact" ;
-            ptpge:sourceElement "EmbossingIntent" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
@@ -27950,18 +27963,18 @@
     ptpge:elementType "value" ;
     ptpge:group "substrates" ;
     ptpge:level "element" ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.11 · p.79",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§6.57 · p.229" ;
+            ptpge:mappingRow "crosswalk row 36" ;
+            ptpge:matchDegree "exact" ;
+            ptpge:sourceElement "Media" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "§4.11 · p.79",
                 "§6.57 · p.229" ;
             ptpge:mappingRow "crosswalk row 29" ;
             ptpge:matchDegree "exact" ;
             ptpge:sourceElement "Media",
                 "MediaIntent" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "§6.57 · p.229" ;
-            ptpge:mappingRow "crosswalk row 36" ;
-            ptpge:matchDegree "exact" ;
-            ptpge:sourceElement "Media" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
@@ -28017,18 +28030,18 @@
     ptpge:elementType "value" ;
     ptpge:group "substrates" ;
     ptpge:level "element" ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.11 · p.79",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§6.57 · p.229" ;
+            ptpge:mappingRow "crosswalk row 36" ;
+            ptpge:matchDegree "exact" ;
+            ptpge:sourceElement "Media" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "§4.11 · p.79",
                 "§6.57 · p.229" ;
             ptpge:mappingRow "crosswalk row 29" ;
             ptpge:matchDegree "exact" ;
             ptpge:sourceElement "Media",
                 "MediaIntent" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "§6.57 · p.229" ;
-            ptpge:mappingRow "crosswalk row 36" ;
-            ptpge:matchDegree "exact" ;
-            ptpge:sourceElement "Media" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
@@ -28261,18 +28274,18 @@
     ptpge:elementType "value" ;
     ptpge:group "substrates" ;
     ptpge:level "element" ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "§6.57 · p.229" ;
-            ptpge:mappingRow "crosswalk row 36" ;
-            ptpge:matchDegree "exact" ;
-            ptpge:sourceElement "Media" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "§4.11 · p.79",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.11 · p.79",
                 "§6.57 · p.229" ;
             ptpge:mappingRow "crosswalk row 29" ;
             ptpge:matchDegree "exact" ;
             ptpge:sourceElement "Media",
                 "MediaIntent" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "§6.57 · p.229" ;
+            ptpge:mappingRow "crosswalk row 36" ;
+            ptpge:matchDegree "exact" ;
+            ptpge:sourceElement "Media" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
@@ -34268,6 +34281,782 @@
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
     ptpge:version "2026-06-05" .
+
+<https://ptpge.org/v1/printing/configurations/formats/book-formats/a-format> a skos:Concept ;
+    dcterms:created "2026-12-13T19:50:01+00:00"^^xsd:dateTime ;
+    dcterms:creator "https://ptpge.org/contributors/ptpge" ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-13T19:50:01+00:00"^^xsd:dateTime ;
+    skos:altLabel "110 x 178 mm"@en,
+        "110x178"@en,
+        "A Format"@en,
+        "A format paperback"@en,
+        "A-format"@en,
+        "Mass-market paperback size"@en ;
+    skos:broader <https://ptpge.org/v1/printing/configurations/formats/book-formats> ;
+    skos:definition "110 × 178 mm (4.33 × 7.01 in), den lukkede bog, stående — det bogformat, som den britiske og amerikanske branche kalder «A Format»."@da,
+        "110 × 178 mm (4.33 × 7.01 in), das geschlossene Buch, Hochformat — das Buchformat, das die britische und amerikanische Branche «A Format» nennt."@de,
+        "110 × 178 mm (4.33 × 7.01 in), the closed book, portrait — the book trim size the British and American trade calls «A Format»."@en,
+        "110 × 178 mm (4.33 × 7.01 in), el libro cerrado, vertical — el formato de libro que el sector británico y estadounidense llama «A Format»."@es,
+        "110 × 178 mm (4.33 × 7.01 in), suljettu kirja, pysty — kirjakoko, jota brittiläinen ja amerikkalainen ala kutsuu nimellä «A Format»."@fi,
+        "110 × 178 mm (4.33 × 7.01 in), le livre fermé, portrait — le format de livre que la profession britannique et américaine appelle «A Format»."@fr,
+        "110 × 178 mm (4.33 × 7.01 इंच), बंद किताब, खड़ा — किताब का वह आकार जिसे ब्रिटिश और अमेरिकी उद्योग «A Format» कहता है।"@hi,
+        "110 × 178 mm (4.33 × 7.01 in), lokuð bók, skammsnið — bókastærðin sem breska og bandaríska greinin kallar «A Format»."@is,
+        "110 × 178 mm（4.33 × 7.01 インチ）、閉じた状態の本、縦長 — 英国および米国の業界で「A Format」と呼ばれる書籍の仕上がり寸法。"@ja,
+        "110 × 178 mm (4.33 × 7.01 in), den lukkede boken, stående — bokformatet britisk og amerikansk bransje kaller «A Format»."@nb,
+        "110 × 178 mm (4.33 × 7.01 in), het gesloten boek, staand — het boekformaat dat de Britse en Amerikaanse branche «A Format» noemt."@nl,
+        "110 × 178 mm (4.33 × 7.01 in), zamknięta książka, pionowo — format książki, który branża brytyjska i amerykańska nazywa «A Format»."@pl,
+        "110 × 178 mm (4.33 × 7.01 in), o livro fechado, vertical — o formato de livro que o setor britânico e norte-americano chama de «A Format»."@pt,
+        "110 × 178 mm (4.33 × 7.01 in), den stängda boken, stående — bokformatet som brittisk och amerikansk bransch kallar «A Format»."@sv,
+        "110 × 178 mm（4.33 × 7.01 英寸），合上的书，竖版 — 英国和美国行业称为“A Format”的图书成品尺寸。"@zh-Hans ;
+    skos:inScheme <https://ptpge.org/v1/scheme> ;
+    skos:notation "P:CF§BOOK-A-FORMAT" ;
+    skos:prefLabel "Bog A Format (110 x 178 mm)"@da,
+        "Buch A Format (110 x 178 mm)"@de,
+        "Book A Format (110 x 178 mm)"@en,
+        "Libro A Format (110 x 178 mm)"@es,
+        "Kirja A Format (110 x 178 mm)"@fi,
+        "Livre A Format (110 x 178 mm)"@fr,
+        "पुस्तक A Format (110 x 178 mm)"@hi,
+        "Bók A Format (110 x 178 mm)"@is,
+        "書籍 A Format (110 x 178 mm)"@ja,
+        "Bok A Format (110 x 178 mm)"@nb,
+        "Boek A Format (110 x 178 mm)"@nl,
+        "Książka A Format (110 x 178 mm)"@pl,
+        "Livro A Format (110 x 178 mm)"@pt,
+        "Bok A Format (110 x 178 mm)"@sv,
+        "图书 A Format (110 x 178 mm)"@zh-Hans ;
+    ptpge:elementType "value" ;
+    ptpge:group "configurations" ;
+    ptpge:hasProperty [ ptpge:area 19580.0 ;
+            ptpge:aspectRatio 1.6182 ;
+            ptpge:height 178.0 ;
+            ptpge:standard "convention" ;
+            ptpge:unit "mm" ;
+            ptpge:width 110.0 ] ;
+    ptpge:level "element" ;
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§ 7.3 LayoutIntent/FinishedDimensions" ;
+            ptpge:sourceElement "LayoutIntent",
+                "Media" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ] ;
+    ptpge:status "proposed" ;
+    ptpge:version "2026-12-14" .
+
+<https://ptpge.org/v1/printing/configurations/formats/book-formats/b-format> a skos:Concept ;
+    dcterms:created "2026-12-13T19:50:01+00:00"^^xsd:dateTime ;
+    dcterms:creator "https://ptpge.org/contributors/ptpge" ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-13T19:50:01+00:00"^^xsd:dateTime ;
+    skos:altLabel "129 x 198 mm"@en,
+        "129x198"@en,
+        "B Format"@en,
+        "B format paperback"@en,
+        "B-format"@en ;
+    skos:broader <https://ptpge.org/v1/printing/configurations/formats/book-formats> ;
+    skos:definition "129 × 198 mm (5.08 × 7.8 in), den lukkede bog, stående — det bogformat, som den britiske og amerikanske branche kalder «B Format»."@da,
+        "129 × 198 mm (5.08 × 7.8 in), das geschlossene Buch, Hochformat — das Buchformat, das die britische und amerikanische Branche «B Format» nennt."@de,
+        "129 × 198 mm (5.08 × 7.8 in), the closed book, portrait — the book trim size the British and American trade calls «B Format»."@en,
+        "129 × 198 mm (5.08 × 7.8 in), el libro cerrado, vertical — el formato de libro que el sector británico y estadounidense llama «B Format»."@es,
+        "129 × 198 mm (5.08 × 7.8 in), suljettu kirja, pysty — kirjakoko, jota brittiläinen ja amerikkalainen ala kutsuu nimellä «B Format»."@fi,
+        "129 × 198 mm (5.08 × 7.8 in), le livre fermé, portrait — le format de livre que la profession britannique et américaine appelle «B Format»."@fr,
+        "129 × 198 mm (5.08 × 7.8 इंच), बंद किताब, खड़ा — किताब का वह आकार जिसे ब्रिटिश और अमेरिकी उद्योग «B Format» कहता है।"@hi,
+        "129 × 198 mm (5.08 × 7.8 in), lokuð bók, skammsnið — bókastærðin sem breska og bandaríska greinin kallar «B Format»."@is,
+        "129 × 198 mm（5.08 × 7.8 インチ）、閉じた状態の本、縦長 — 英国および米国の業界で「B Format」と呼ばれる書籍の仕上がり寸法。"@ja,
+        "129 × 198 mm (5.08 × 7.8 in), den lukkede boken, stående — bokformatet britisk og amerikansk bransje kaller «B Format»."@nb,
+        "129 × 198 mm (5.08 × 7.8 in), het gesloten boek, staand — het boekformaat dat de Britse en Amerikaanse branche «B Format» noemt."@nl,
+        "129 × 198 mm (5.08 × 7.8 in), zamknięta książka, pionowo — format książki, który branża brytyjska i amerykańska nazywa «B Format»."@pl,
+        "129 × 198 mm (5.08 × 7.8 in), o livro fechado, vertical — o formato de livro que o setor britânico e norte-americano chama de «B Format»."@pt,
+        "129 × 198 mm (5.08 × 7.8 in), den stängda boken, stående — bokformatet som brittisk och amerikansk bransch kallar «B Format»."@sv,
+        "129 × 198 mm（5.08 × 7.8 英寸），合上的书，竖版 — 英国和美国行业称为“B Format”的图书成品尺寸。"@zh-Hans ;
+    skos:inScheme <https://ptpge.org/v1/scheme> ;
+    skos:notation "P:CF§BOOK-B-FORMAT" ;
+    skos:prefLabel "Bog B Format (129 x 198 mm)"@da,
+        "Buch B Format (129 x 198 mm)"@de,
+        "Book B Format (129 x 198 mm)"@en,
+        "Libro B Format (129 x 198 mm)"@es,
+        "Kirja B Format (129 x 198 mm)"@fi,
+        "Livre B Format (129 x 198 mm)"@fr,
+        "पुस्तक B Format (129 x 198 mm)"@hi,
+        "Bók B Format (129 x 198 mm)"@is,
+        "書籍 B Format (129 x 198 mm)"@ja,
+        "Bok B Format (129 x 198 mm)"@nb,
+        "Boek B Format (129 x 198 mm)"@nl,
+        "Książka B Format (129 x 198 mm)"@pl,
+        "Livro B Format (129 x 198 mm)"@pt,
+        "Bok B Format (129 x 198 mm)"@sv,
+        "图书 B Format (129 x 198 mm)"@zh-Hans ;
+    ptpge:elementType "value" ;
+    ptpge:group "configurations" ;
+    ptpge:hasProperty [ ptpge:area 25542.0 ;
+            ptpge:aspectRatio 1.5349 ;
+            ptpge:height 198.0 ;
+            ptpge:standard "convention" ;
+            ptpge:unit "mm" ;
+            ptpge:width 129.0 ] ;
+    ptpge:level "element" ;
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§ 7.3 LayoutIntent/FinishedDimensions" ;
+            ptpge:sourceElement "LayoutIntent",
+                "Media" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ] ;
+    ptpge:status "proposed" ;
+    ptpge:version "2026-12-14" .
+
+<https://ptpge.org/v1/printing/configurations/formats/book-formats/book-125x190> a skos:Concept ;
+    dcterms:created "2026-12-13T19:50:01+00:00"^^xsd:dateTime ;
+    dcterms:creator "https://ptpge.org/contributors/ptpge" ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-13T19:50:01+00:00"^^xsd:dateTime ;
+    skos:altLabel "12.5 x 19 cm"@en,
+        "125 x 190"@en,
+        "125 × 190 mm"@en,
+        "125x190"@en ;
+    skos:broader <https://ptpge.org/v1/printing/configurations/formats/book-formats> ;
+    skos:definition "125 × 190 mm, den lukkede bog, stående — et bogformat, der er almindeligt på det europæiske kontinent. Det har ikke noget fast branchenavn og er navngivet efter sit mål."@da,
+        "125 × 190 mm, das geschlossene Buch, Hochformat — ein in Kontinentaleuropa verbreitetes Buchformat. Es hat keinen festen Branchennamen und ist nach seinem Maß benannt."@de,
+        "125 × 190 mm, the closed book, portrait — a book trim size common in continental Europe. It has no settled trade name and is named by its measure."@en,
+        "125 × 190 mm, el libro cerrado, vertical — un formato de libro habitual en la Europa continental. No tiene un nombre comercial asentado y se nombra por su medida."@es,
+        "125 × 190 mm, suljettu kirja, pysty — Manner-Euroopassa yleinen kirjakoko. Sillä ei ole vakiintunutta alan nimeä, ja se on nimetty mittansa mukaan."@fi,
+        "125 × 190 mm, le livre fermé, portrait — un format de livre courant en Europe continentale. Il n'a pas de nom professionnel établi et est désigné par ses dimensions."@fr,
+        "125 × 190 mm, बंद किताब, खड़ा — महाद्वीपीय यूरोप में प्रचलित किताब का आकार। इसका कोई स्थापित व्यापारिक नाम नहीं है और इसे इसके माप से पुकारा जाता है।"@hi,
+        "125 × 190 mm, lokuð bók, skammsnið — bókastærð sem er algeng á meginlandi Evrópu. Hún á sér ekkert fast heiti í greininni og er nefnd eftir máli sínu."@is,
+        "125 × 190 mm、閉じた状態の本、縦長 — 欧州大陸で一般的な書籍の仕上がり寸法。定着した呼び名がなく、寸法で呼ばれる。"@ja,
+        "125 × 190 mm, den lukkede boken, stående — et bokformat som er vanlig på det europeiske kontinentet. Det har ikke noe fast bransjenavn og er navngitt etter målet."@nb,
+        "125 × 190 mm, het gesloten boek, staand — een boekformaat dat gangbaar is op het Europese vasteland. Het heeft geen vaste vaknaam en is naar zijn maat genoemd."@nl,
+        "125 × 190 mm, zamknięta książka, pionowo — format książki powszechny w Europie kontynentalnej. Nie ma ustalonej nazwy branżowej i nosi nazwę od swojego wymiaru."@pl,
+        "125 × 190 mm, o livro fechado, vertical — um formato de livro comum na Europa continental. Não tem um nome comercial estabelecido e é nomeado pela sua medida."@pt,
+        "125 × 190 mm, den stängda boken, stående — ett bokformat som är vanligt på den europeiska kontinenten. Det har inget fast branschnamn och benämns efter sitt mått."@sv,
+        "125 × 190 mm，合上的书，竖版 — 欧洲大陆常见的图书成品尺寸。没有固定的行业名称，以尺寸命名。"@zh-Hans ;
+    skos:inScheme <https://ptpge.org/v1/scheme> ;
+    skos:notation "P:CF§BOOK-125X190" ;
+    skos:prefLabel "Bog 125 x 190 mm"@da,
+        "Buch 125 x 190 mm"@de,
+        "Book 125 x 190 mm"@en,
+        "Libro 125 x 190 mm"@es,
+        "Kirja 125 x 190 mm"@fi,
+        "Livre 125 x 190 mm"@fr,
+        "पुस्तक 125 x 190 mm"@hi,
+        "Bók 125 x 190 mm"@is,
+        "書籍 125 x 190 mm"@ja,
+        "Bok 125 x 190 mm"@nb,
+        "Boek 125 x 190 mm"@nl,
+        "Książka 125 x 190 mm"@pl,
+        "Livro 125 x 190 mm"@pt,
+        "Bok 125 x 190 mm"@sv,
+        "图书 125 x 190 mm"@zh-Hans ;
+    ptpge:elementType "value" ;
+    ptpge:group "configurations" ;
+    ptpge:hasProperty [ ptpge:area 23750.0 ;
+            ptpge:aspectRatio 1.52 ;
+            ptpge:height 190.0 ;
+            ptpge:standard "convention" ;
+            ptpge:unit "mm" ;
+            ptpge:width 125.0 ] ;
+    ptpge:level "element" ;
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§ 7.3 LayoutIntent/FinishedDimensions" ;
+            ptpge:sourceElement "LayoutIntent",
+                "Media" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ] ;
+    ptpge:status "proposed" ;
+    ptpge:version "2026-12-14" .
+
+<https://ptpge.org/v1/printing/configurations/formats/book-formats/book-155x230> a skos:Concept ;
+    dcterms:created "2026-12-13T19:50:01+00:00"^^xsd:dateTime ;
+    dcterms:creator "https://ptpge.org/contributors/ptpge" ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-13T19:50:01+00:00"^^xsd:dateTime ;
+    skos:altLabel "15.5 x 23 cm"@en,
+        "155 x 230"@en,
+        "155 × 230 mm"@en,
+        "155x230"@en ;
+    skos:broader <https://ptpge.org/v1/printing/configurations/formats/book-formats> ;
+    skos:definition "155 × 230 mm, den lukkede bog, stående — et bogformat, der er almindeligt på det europæiske kontinent. Det har ikke noget fast branchenavn og er navngivet efter sit mål."@da,
+        "155 × 230 mm, das geschlossene Buch, Hochformat — ein in Kontinentaleuropa verbreitetes Buchformat. Es hat keinen festen Branchennamen und ist nach seinem Maß benannt."@de,
+        "155 × 230 mm, the closed book, portrait — a book trim size common in continental Europe. It has no settled trade name and is named by its measure."@en,
+        "155 × 230 mm, el libro cerrado, vertical — un formato de libro habitual en la Europa continental. No tiene un nombre comercial asentado y se nombra por su medida."@es,
+        "155 × 230 mm, suljettu kirja, pysty — Manner-Euroopassa yleinen kirjakoko. Sillä ei ole vakiintunutta alan nimeä, ja se on nimetty mittansa mukaan."@fi,
+        "155 × 230 mm, le livre fermé, portrait — un format de livre courant en Europe continentale. Il n'a pas de nom professionnel établi et est désigné par ses dimensions."@fr,
+        "155 × 230 mm, बंद किताब, खड़ा — महाद्वीपीय यूरोप में प्रचलित किताब का आकार। इसका कोई स्थापित व्यापारिक नाम नहीं है और इसे इसके माप से पुकारा जाता है।"@hi,
+        "155 × 230 mm, lokuð bók, skammsnið — bókastærð sem er algeng á meginlandi Evrópu. Hún á sér ekkert fast heiti í greininni og er nefnd eftir máli sínu."@is,
+        "155 × 230 mm、閉じた状態の本、縦長 — 欧州大陸で一般的な書籍の仕上がり寸法。定着した呼び名がなく、寸法で呼ばれる。"@ja,
+        "155 × 230 mm, den lukkede boken, stående — et bokformat som er vanlig på det europeiske kontinentet. Det har ikke noe fast bransjenavn og er navngitt etter målet."@nb,
+        "155 × 230 mm, het gesloten boek, staand — een boekformaat dat gangbaar is op het Europese vasteland. Het heeft geen vaste vaknaam en is naar zijn maat genoemd."@nl,
+        "155 × 230 mm, zamknięta książka, pionowo — format książki powszechny w Europie kontynentalnej. Nie ma ustalonej nazwy branżowej i nosi nazwę od swojego wymiaru."@pl,
+        "155 × 230 mm, o livro fechado, vertical — um formato de livro comum na Europa continental. Não tem um nome comercial estabelecido e é nomeado pela sua medida."@pt,
+        "155 × 230 mm, den stängda boken, stående — ett bokformat som är vanligt på den europeiska kontinenten. Det har inget fast branschnamn och benämns efter sitt mått."@sv,
+        "155 × 230 mm，合上的书，竖版 — 欧洲大陆常见的图书成品尺寸。没有固定的行业名称，以尺寸命名。"@zh-Hans ;
+    skos:inScheme <https://ptpge.org/v1/scheme> ;
+    skos:notation "P:CF§BOOK-155X230" ;
+    skos:prefLabel "Bog 155 x 230 mm"@da,
+        "Buch 155 x 230 mm"@de,
+        "Book 155 x 230 mm"@en,
+        "Libro 155 x 230 mm"@es,
+        "Kirja 155 x 230 mm"@fi,
+        "Livre 155 x 230 mm"@fr,
+        "पुस्तक 155 x 230 mm"@hi,
+        "Bók 155 x 230 mm"@is,
+        "書籍 155 x 230 mm"@ja,
+        "Bok 155 x 230 mm"@nb,
+        "Boek 155 x 230 mm"@nl,
+        "Książka 155 x 230 mm"@pl,
+        "Livro 155 x 230 mm"@pt,
+        "Bok 155 x 230 mm"@sv,
+        "图书 155 x 230 mm"@zh-Hans ;
+    ptpge:elementType "value" ;
+    ptpge:group "configurations" ;
+    ptpge:hasProperty [ ptpge:area 35650.0 ;
+            ptpge:aspectRatio 1.4839 ;
+            ptpge:height 230.0 ;
+            ptpge:standard "convention" ;
+            ptpge:unit "mm" ;
+            ptpge:width 155.0 ] ;
+    ptpge:level "element" ;
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§ 7.3 LayoutIntent/FinishedDimensions" ;
+            ptpge:sourceElement "LayoutIntent",
+                "Media" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ] ;
+    ptpge:status "proposed" ;
+    ptpge:version "2026-12-14" .
+
+<https://ptpge.org/v1/printing/configurations/formats/book-formats/book-170x240> a skos:Concept ;
+    dcterms:created "2026-12-13T19:50:01+00:00"^^xsd:dateTime ;
+    dcterms:creator "https://ptpge.org/contributors/ptpge" ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-13T19:50:01+00:00"^^xsd:dateTime ;
+    skos:altLabel "17 x 24 cm"@en,
+        "170 x 240"@en,
+        "170 × 240 mm"@en,
+        "170x240"@en,
+        "17x24"@en ;
+    skos:broader <https://ptpge.org/v1/printing/configurations/formats/book-formats> ;
+    skos:definition "170 × 240 mm, den lukkede bog, stående — et bogformat, der er almindeligt på det europæiske kontinent. Det har ikke noget fast branchenavn og er navngivet efter sit mål."@da,
+        "170 × 240 mm, das geschlossene Buch, Hochformat — ein in Kontinentaleuropa verbreitetes Buchformat. Es hat keinen festen Branchennamen und ist nach seinem Maß benannt."@de,
+        "170 × 240 mm, the closed book, portrait — a book trim size common in continental Europe. It has no settled trade name and is named by its measure."@en,
+        "170 × 240 mm, el libro cerrado, vertical — un formato de libro habitual en la Europa continental. No tiene un nombre comercial asentado y se nombra por su medida."@es,
+        "170 × 240 mm, suljettu kirja, pysty — Manner-Euroopassa yleinen kirjakoko. Sillä ei ole vakiintunutta alan nimeä, ja se on nimetty mittansa mukaan."@fi,
+        "170 × 240 mm, le livre fermé, portrait — un format de livre courant en Europe continentale. Il n'a pas de nom professionnel établi et est désigné par ses dimensions."@fr,
+        "170 × 240 mm, बंद किताब, खड़ा — महाद्वीपीय यूरोप में प्रचलित किताब का आकार। इसका कोई स्थापित व्यापारिक नाम नहीं है और इसे इसके माप से पुकारा जाता है।"@hi,
+        "170 × 240 mm, lokuð bók, skammsnið — bókastærð sem er algeng á meginlandi Evrópu. Hún á sér ekkert fast heiti í greininni og er nefnd eftir máli sínu."@is,
+        "170 × 240 mm、閉じた状態の本、縦長 — 欧州大陸で一般的な書籍の仕上がり寸法。定着した呼び名がなく、寸法で呼ばれる。"@ja,
+        "170 × 240 mm, den lukkede boken, stående — et bokformat som er vanlig på det europeiske kontinentet. Det har ikke noe fast bransjenavn og er navngitt etter målet."@nb,
+        "170 × 240 mm, het gesloten boek, staand — een boekformaat dat gangbaar is op het Europese vasteland. Het heeft geen vaste vaknaam en is naar zijn maat genoemd."@nl,
+        "170 × 240 mm, zamknięta książka, pionowo — format książki powszechny w Europie kontynentalnej. Nie ma ustalonej nazwy branżowej i nosi nazwę od swojego wymiaru."@pl,
+        "170 × 240 mm, o livro fechado, vertical — um formato de livro comum na Europa continental. Não tem um nome comercial estabelecido e é nomeado pela sua medida."@pt,
+        "170 × 240 mm, den stängda boken, stående — ett bokformat som är vanligt på den europeiska kontinenten. Det har inget fast branschnamn och benämns efter sitt mått."@sv,
+        "170 × 240 mm，合上的书，竖版 — 欧洲大陆常见的图书成品尺寸。没有固定的行业名称，以尺寸命名。"@zh-Hans ;
+    skos:inScheme <https://ptpge.org/v1/scheme> ;
+    skos:notation "P:CF§BOOK-170X240" ;
+    skos:prefLabel "Bog 170 x 240 mm"@da,
+        "Buch 170 x 240 mm"@de,
+        "Book 170 x 240 mm"@en,
+        "Libro 170 x 240 mm"@es,
+        "Kirja 170 x 240 mm"@fi,
+        "Livre 170 x 240 mm"@fr,
+        "पुस्तक 170 x 240 mm"@hi,
+        "Bók 170 x 240 mm"@is,
+        "書籍 170 x 240 mm"@ja,
+        "Bok 170 x 240 mm"@nb,
+        "Boek 170 x 240 mm"@nl,
+        "Książka 170 x 240 mm"@pl,
+        "Livro 170 x 240 mm"@pt,
+        "Bok 170 x 240 mm"@sv,
+        "图书 170 x 240 mm"@zh-Hans ;
+    ptpge:elementType "value" ;
+    ptpge:group "configurations" ;
+    ptpge:hasProperty [ ptpge:area 40800.0 ;
+            ptpge:aspectRatio 1.4118 ;
+            ptpge:height 240.0 ;
+            ptpge:standard "convention" ;
+            ptpge:unit "mm" ;
+            ptpge:width 170.0 ] ;
+    ptpge:level "element" ;
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§ 7.3 LayoutIntent/FinishedDimensions" ;
+            ptpge:sourceElement "LayoutIntent",
+                "Media" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ] ;
+    ptpge:status "proposed" ;
+    ptpge:version "2026-12-14" .
+
+<https://ptpge.org/v1/printing/configurations/formats/book-formats/c-format> a skos:Concept ;
+    dcterms:created "2026-12-13T19:50:01+00:00"^^xsd:dateTime ;
+    dcterms:creator "https://ptpge.org/contributors/ptpge" ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-13T19:50:01+00:00"^^xsd:dateTime ;
+    skos:altLabel "135 x 216 mm"@en,
+        "135x216"@en,
+        "C Format"@en,
+        "C format paperback"@en,
+        "C-format"@en ;
+    skos:broader <https://ptpge.org/v1/printing/configurations/formats/book-formats> ;
+    skos:definition "135 × 216 mm (5.31 × 8.5 in), den lukkede bog, stående — det bogformat, som den britiske og amerikanske branche kalder «C Format»."@da,
+        "135 × 216 mm (5.31 × 8.5 in), das geschlossene Buch, Hochformat — das Buchformat, das die britische und amerikanische Branche «C Format» nennt."@de,
+        "135 × 216 mm (5.31 × 8.5 in), the closed book, portrait — the book trim size the British and American trade calls «C Format»."@en,
+        "135 × 216 mm (5.31 × 8.5 in), el libro cerrado, vertical — el formato de libro que el sector británico y estadounidense llama «C Format»."@es,
+        "135 × 216 mm (5.31 × 8.5 in), suljettu kirja, pysty — kirjakoko, jota brittiläinen ja amerikkalainen ala kutsuu nimellä «C Format»."@fi,
+        "135 × 216 mm (5.31 × 8.5 in), le livre fermé, portrait — le format de livre que la profession britannique et américaine appelle «C Format»."@fr,
+        "135 × 216 mm (5.31 × 8.5 इंच), बंद किताब, खड़ा — किताब का वह आकार जिसे ब्रिटिश और अमेरिकी उद्योग «C Format» कहता है।"@hi,
+        "135 × 216 mm (5.31 × 8.5 in), lokuð bók, skammsnið — bókastærðin sem breska og bandaríska greinin kallar «C Format»."@is,
+        "135 × 216 mm（5.31 × 8.5 インチ）、閉じた状態の本、縦長 — 英国および米国の業界で「C Format」と呼ばれる書籍の仕上がり寸法。"@ja,
+        "135 × 216 mm (5.31 × 8.5 in), den lukkede boken, stående — bokformatet britisk og amerikansk bransje kaller «C Format»."@nb,
+        "135 × 216 mm (5.31 × 8.5 in), het gesloten boek, staand — het boekformaat dat de Britse en Amerikaanse branche «C Format» noemt."@nl,
+        "135 × 216 mm (5.31 × 8.5 in), zamknięta książka, pionowo — format książki, który branża brytyjska i amerykańska nazywa «C Format»."@pl,
+        "135 × 216 mm (5.31 × 8.5 in), o livro fechado, vertical — o formato de livro que o setor britânico e norte-americano chama de «C Format»."@pt,
+        "135 × 216 mm (5.31 × 8.5 in), den stängda boken, stående — bokformatet som brittisk och amerikansk bransch kallar «C Format»."@sv,
+        "135 × 216 mm（5.31 × 8.5 英寸），合上的书，竖版 — 英国和美国行业称为“C Format”的图书成品尺寸。"@zh-Hans ;
+    skos:inScheme <https://ptpge.org/v1/scheme> ;
+    skos:notation "P:CF§BOOK-C-FORMAT" ;
+    skos:prefLabel "Bog C Format (135 x 216 mm)"@da,
+        "Buch C Format (135 x 216 mm)"@de,
+        "Book C Format (135 x 216 mm)"@en,
+        "Libro C Format (135 x 216 mm)"@es,
+        "Kirja C Format (135 x 216 mm)"@fi,
+        "Livre C Format (135 x 216 mm)"@fr,
+        "पुस्तक C Format (135 x 216 mm)"@hi,
+        "Bók C Format (135 x 216 mm)"@is,
+        "書籍 C Format (135 x 216 mm)"@ja,
+        "Bok C Format (135 x 216 mm)"@nb,
+        "Boek C Format (135 x 216 mm)"@nl,
+        "Książka C Format (135 x 216 mm)"@pl,
+        "Livro C Format (135 x 216 mm)"@pt,
+        "Bok C Format (135 x 216 mm)"@sv,
+        "图书 C Format (135 x 216 mm)"@zh-Hans ;
+    ptpge:elementType "value" ;
+    ptpge:group "configurations" ;
+    ptpge:hasProperty [ ptpge:area 29160.0 ;
+            ptpge:aspectRatio 1.6 ;
+            ptpge:height 216.0 ;
+            ptpge:standard "convention" ;
+            ptpge:unit "mm" ;
+            ptpge:width 135.0 ] ;
+    ptpge:level "element" ;
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§ 7.3 LayoutIntent/FinishedDimensions" ;
+            ptpge:sourceElement "LayoutIntent",
+                "Media" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ] ;
+    ptpge:status "proposed" ;
+    ptpge:version "2026-12-14" .
+
+<https://ptpge.org/v1/printing/configurations/formats/book-formats/crown-octavo> a skos:Concept ;
+    dcterms:created "2026-12-13T19:50:01+00:00"^^xsd:dateTime ;
+    dcterms:creator "https://ptpge.org/contributors/ptpge" ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-13T19:50:01+00:00"^^xsd:dateTime ;
+    skos:altLabel "137 x 203 mm"@en,
+        "137x203"@en,
+        "Crown 8vo"@en,
+        "Crown Octavo"@en ;
+    skos:broader <https://ptpge.org/v1/printing/configurations/formats/book-formats> ;
+    skos:definition "137 × 203 mm (5.38 × 8 in), den lukkede bog, stående — det bogformat, som den britiske og amerikanske branche kalder «Crown Octavo»."@da,
+        "137 × 203 mm (5.38 × 8 in), das geschlossene Buch, Hochformat — das Buchformat, das die britische und amerikanische Branche «Crown Octavo» nennt."@de,
+        "137 × 203 mm (5.38 × 8 in), the closed book, portrait — the book trim size the British and American trade calls «Crown Octavo»."@en,
+        "137 × 203 mm (5.38 × 8 in), el libro cerrado, vertical — el formato de libro que el sector británico y estadounidense llama «Crown Octavo»."@es,
+        "137 × 203 mm (5.38 × 8 in), suljettu kirja, pysty — kirjakoko, jota brittiläinen ja amerikkalainen ala kutsuu nimellä «Crown Octavo»."@fi,
+        "137 × 203 mm (5.38 × 8 in), le livre fermé, portrait — le format de livre que la profession britannique et américaine appelle «Crown Octavo»."@fr,
+        "137 × 203 mm (5.38 × 8 इंच), बंद किताब, खड़ा — किताब का वह आकार जिसे ब्रिटिश और अमेरिकी उद्योग «Crown Octavo» कहता है।"@hi,
+        "137 × 203 mm (5.38 × 8 in), lokuð bók, skammsnið — bókastærðin sem breska og bandaríska greinin kallar «Crown Octavo»."@is,
+        "137 × 203 mm（5.38 × 8 インチ）、閉じた状態の本、縦長 — 英国および米国の業界で「Crown Octavo」と呼ばれる書籍の仕上がり寸法。"@ja,
+        "137 × 203 mm (5.38 × 8 in), den lukkede boken, stående — bokformatet britisk og amerikansk bransje kaller «Crown Octavo»."@nb,
+        "137 × 203 mm (5.38 × 8 in), het gesloten boek, staand — het boekformaat dat de Britse en Amerikaanse branche «Crown Octavo» noemt."@nl,
+        "137 × 203 mm (5.38 × 8 in), zamknięta książka, pionowo — format książki, który branża brytyjska i amerykańska nazywa «Crown Octavo»."@pl,
+        "137 × 203 mm (5.38 × 8 in), o livro fechado, vertical — o formato de livro que o setor britânico e norte-americano chama de «Crown Octavo»."@pt,
+        "137 × 203 mm (5.38 × 8 in), den stängda boken, stående — bokformatet som brittisk och amerikansk bransch kallar «Crown Octavo»."@sv,
+        "137 × 203 mm（5.38 × 8 英寸），合上的书，竖版 — 英国和美国行业称为“Crown Octavo”的图书成品尺寸。"@zh-Hans ;
+    skos:inScheme <https://ptpge.org/v1/scheme> ;
+    skos:notation "P:CF§BOOK-CROWN-OCTAVO" ;
+    skos:prefLabel "Bog Crown Octavo (137 x 203 mm)"@da,
+        "Buch Crown Octavo (137 x 203 mm)"@de,
+        "Book Crown Octavo (137 x 203 mm)"@en,
+        "Libro Crown Octavo (137 x 203 mm)"@es,
+        "Kirja Crown Octavo (137 x 203 mm)"@fi,
+        "Livre Crown Octavo (137 x 203 mm)"@fr,
+        "पुस्तक Crown Octavo (137 x 203 mm)"@hi,
+        "Bók Crown Octavo (137 x 203 mm)"@is,
+        "書籍 Crown Octavo (137 x 203 mm)"@ja,
+        "Bok Crown Octavo (137 x 203 mm)"@nb,
+        "Boek Crown Octavo (137 x 203 mm)"@nl,
+        "Książka Crown Octavo (137 x 203 mm)"@pl,
+        "Livro Crown Octavo (137 x 203 mm)"@pt,
+        "Bok Crown Octavo (137 x 203 mm)"@sv,
+        "图书 Crown Octavo (137 x 203 mm)"@zh-Hans ;
+    ptpge:elementType "value" ;
+    ptpge:group "configurations" ;
+    ptpge:hasProperty [ ptpge:area 27811.0 ;
+            ptpge:aspectRatio 1.4818 ;
+            ptpge:height 203.0 ;
+            ptpge:standard "convention" ;
+            ptpge:unit "mm" ;
+            ptpge:width 137.0 ] ;
+    ptpge:level "element" ;
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§ 7.3 LayoutIntent/FinishedDimensions" ;
+            ptpge:sourceElement "LayoutIntent",
+                "Media" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ] ;
+    ptpge:status "proposed" ;
+    ptpge:version "2026-12-14" .
+
+<https://ptpge.org/v1/printing/configurations/formats/book-formats/imperial-octavo> a skos:Concept ;
+    dcterms:created "2026-12-13T19:50:01+00:00"^^xsd:dateTime ;
+    dcterms:creator "https://ptpge.org/contributors/ptpge" ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-13T19:50:01+00:00"^^xsd:dateTime ;
+    skos:altLabel "210 x 292 mm"@en,
+        "210x292"@en,
+        "Imperial 8vo"@en,
+        "Imperial Octavo"@en ;
+    skos:broader <https://ptpge.org/v1/printing/configurations/formats/book-formats> ;
+    skos:definition "210 × 292 mm (8.25 × 11.5 in), den lukkede bog, stående — det bogformat, som den britiske og amerikanske branche kalder «Imperial Octavo»."@da,
+        "210 × 292 mm (8.25 × 11.5 in), das geschlossene Buch, Hochformat — das Buchformat, das die britische und amerikanische Branche «Imperial Octavo» nennt."@de,
+        "210 × 292 mm (8.25 × 11.5 in), the closed book, portrait — the book trim size the British and American trade calls «Imperial Octavo»."@en,
+        "210 × 292 mm (8.25 × 11.5 in), el libro cerrado, vertical — el formato de libro que el sector británico y estadounidense llama «Imperial Octavo»."@es,
+        "210 × 292 mm (8.25 × 11.5 in), suljettu kirja, pysty — kirjakoko, jota brittiläinen ja amerikkalainen ala kutsuu nimellä «Imperial Octavo»."@fi,
+        "210 × 292 mm (8.25 × 11.5 in), le livre fermé, portrait — le format de livre que la profession britannique et américaine appelle «Imperial Octavo»."@fr,
+        "210 × 292 mm (8.25 × 11.5 इंच), बंद किताब, खड़ा — किताब का वह आकार जिसे ब्रिटिश और अमेरिकी उद्योग «Imperial Octavo» कहता है।"@hi,
+        "210 × 292 mm (8.25 × 11.5 in), lokuð bók, skammsnið — bókastærðin sem breska og bandaríska greinin kallar «Imperial Octavo»."@is,
+        "210 × 292 mm（8.25 × 11.5 インチ）、閉じた状態の本、縦長 — 英国および米国の業界で「Imperial Octavo」と呼ばれる書籍の仕上がり寸法。"@ja,
+        "210 × 292 mm (8.25 × 11.5 in), den lukkede boken, stående — bokformatet britisk og amerikansk bransje kaller «Imperial Octavo»."@nb,
+        "210 × 292 mm (8.25 × 11.5 in), het gesloten boek, staand — het boekformaat dat de Britse en Amerikaanse branche «Imperial Octavo» noemt."@nl,
+        "210 × 292 mm (8.25 × 11.5 in), zamknięta książka, pionowo — format książki, który branża brytyjska i amerykańska nazywa «Imperial Octavo»."@pl,
+        "210 × 292 mm (8.25 × 11.5 in), o livro fechado, vertical — o formato de livro que o setor britânico e norte-americano chama de «Imperial Octavo»."@pt,
+        "210 × 292 mm (8.25 × 11.5 in), den stängda boken, stående — bokformatet som brittisk och amerikansk bransch kallar «Imperial Octavo»."@sv,
+        "210 × 292 mm（8.25 × 11.5 英寸），合上的书，竖版 — 英国和美国行业称为“Imperial Octavo”的图书成品尺寸。"@zh-Hans ;
+    skos:inScheme <https://ptpge.org/v1/scheme> ;
+    skos:notation "P:CF§BOOK-IMPERIAL-OCTAVO" ;
+    skos:prefLabel "Bog Imperial Octavo (210 x 292 mm)"@da,
+        "Buch Imperial Octavo (210 x 292 mm)"@de,
+        "Book Imperial Octavo (210 x 292 mm)"@en,
+        "Libro Imperial Octavo (210 x 292 mm)"@es,
+        "Kirja Imperial Octavo (210 x 292 mm)"@fi,
+        "Livre Imperial Octavo (210 x 292 mm)"@fr,
+        "पुस्तक Imperial Octavo (210 x 292 mm)"@hi,
+        "Bók Imperial Octavo (210 x 292 mm)"@is,
+        "書籍 Imperial Octavo (210 x 292 mm)"@ja,
+        "Bok Imperial Octavo (210 x 292 mm)"@nb,
+        "Boek Imperial Octavo (210 x 292 mm)"@nl,
+        "Książka Imperial Octavo (210 x 292 mm)"@pl,
+        "Livro Imperial Octavo (210 x 292 mm)"@pt,
+        "Bok Imperial Octavo (210 x 292 mm)"@sv,
+        "图书 Imperial Octavo (210 x 292 mm)"@zh-Hans ;
+    ptpge:elementType "value" ;
+    ptpge:group "configurations" ;
+    ptpge:hasProperty [ ptpge:area 61320.0 ;
+            ptpge:aspectRatio 1.3905 ;
+            ptpge:height 292.0 ;
+            ptpge:standard "convention" ;
+            ptpge:unit "mm" ;
+            ptpge:width 210.0 ] ;
+    ptpge:level "element" ;
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§ 7.3 LayoutIntent/FinishedDimensions" ;
+            ptpge:sourceElement "LayoutIntent",
+                "Media" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ] ;
+    ptpge:status "proposed" ;
+    ptpge:version "2026-12-14" .
+
+<https://ptpge.org/v1/printing/configurations/formats/book-formats/medium-octavo> a skos:Concept ;
+    dcterms:created "2026-12-13T19:50:01+00:00"^^xsd:dateTime ;
+    dcterms:creator "https://ptpge.org/contributors/ptpge" ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-13T19:50:01+00:00"^^xsd:dateTime ;
+    skos:altLabel "165 x 235 mm"@en,
+        "165x235"@en,
+        "Medium 8vo"@en,
+        "Medium Octavo"@en ;
+    skos:broader <https://ptpge.org/v1/printing/configurations/formats/book-formats> ;
+    skos:definition "165 × 235 mm (6.5 × 9.25 in), den lukkede bog, stående — det bogformat, som den britiske og amerikanske branche kalder «Medium Octavo»."@da,
+        "165 × 235 mm (6.5 × 9.25 in), das geschlossene Buch, Hochformat — das Buchformat, das die britische und amerikanische Branche «Medium Octavo» nennt."@de,
+        "165 × 235 mm (6.5 × 9.25 in), the closed book, portrait — the book trim size the British and American trade calls «Medium Octavo»."@en,
+        "165 × 235 mm (6.5 × 9.25 in), el libro cerrado, vertical — el formato de libro que el sector británico y estadounidense llama «Medium Octavo»."@es,
+        "165 × 235 mm (6.5 × 9.25 in), suljettu kirja, pysty — kirjakoko, jota brittiläinen ja amerikkalainen ala kutsuu nimellä «Medium Octavo»."@fi,
+        "165 × 235 mm (6.5 × 9.25 in), le livre fermé, portrait — le format de livre que la profession britannique et américaine appelle «Medium Octavo»."@fr,
+        "165 × 235 mm (6.5 × 9.25 इंच), बंद किताब, खड़ा — किताब का वह आकार जिसे ब्रिटिश और अमेरिकी उद्योग «Medium Octavo» कहता है।"@hi,
+        "165 × 235 mm (6.5 × 9.25 in), lokuð bók, skammsnið — bókastærðin sem breska og bandaríska greinin kallar «Medium Octavo»."@is,
+        "165 × 235 mm（6.5 × 9.25 インチ）、閉じた状態の本、縦長 — 英国および米国の業界で「Medium Octavo」と呼ばれる書籍の仕上がり寸法。"@ja,
+        "165 × 235 mm (6.5 × 9.25 in), den lukkede boken, stående — bokformatet britisk og amerikansk bransje kaller «Medium Octavo»."@nb,
+        "165 × 235 mm (6.5 × 9.25 in), het gesloten boek, staand — het boekformaat dat de Britse en Amerikaanse branche «Medium Octavo» noemt."@nl,
+        "165 × 235 mm (6.5 × 9.25 in), zamknięta książka, pionowo — format książki, który branża brytyjska i amerykańska nazywa «Medium Octavo»."@pl,
+        "165 × 235 mm (6.5 × 9.25 in), o livro fechado, vertical — o formato de livro que o setor britânico e norte-americano chama de «Medium Octavo»."@pt,
+        "165 × 235 mm (6.5 × 9.25 in), den stängda boken, stående — bokformatet som brittisk och amerikansk bransch kallar «Medium Octavo»."@sv,
+        "165 × 235 mm（6.5 × 9.25 英寸），合上的书，竖版 — 英国和美国行业称为“Medium Octavo”的图书成品尺寸。"@zh-Hans ;
+    skos:inScheme <https://ptpge.org/v1/scheme> ;
+    skos:notation "P:CF§BOOK-MEDIUM-OCTAVO" ;
+    skos:prefLabel "Bog Medium Octavo (165 x 235 mm)"@da,
+        "Buch Medium Octavo (165 x 235 mm)"@de,
+        "Book Medium Octavo (165 x 235 mm)"@en,
+        "Libro Medium Octavo (165 x 235 mm)"@es,
+        "Kirja Medium Octavo (165 x 235 mm)"@fi,
+        "Livre Medium Octavo (165 x 235 mm)"@fr,
+        "पुस्तक Medium Octavo (165 x 235 mm)"@hi,
+        "Bók Medium Octavo (165 x 235 mm)"@is,
+        "書籍 Medium Octavo (165 x 235 mm)"@ja,
+        "Bok Medium Octavo (165 x 235 mm)"@nb,
+        "Boek Medium Octavo (165 x 235 mm)"@nl,
+        "Książka Medium Octavo (165 x 235 mm)"@pl,
+        "Livro Medium Octavo (165 x 235 mm)"@pt,
+        "Bok Medium Octavo (165 x 235 mm)"@sv,
+        "图书 Medium Octavo (165 x 235 mm)"@zh-Hans ;
+    ptpge:elementType "value" ;
+    ptpge:group "configurations" ;
+    ptpge:hasProperty [ ptpge:area 38775.0 ;
+            ptpge:aspectRatio 1.4242 ;
+            ptpge:height 235.0 ;
+            ptpge:standard "convention" ;
+            ptpge:unit "mm" ;
+            ptpge:width 165.0 ] ;
+    ptpge:level "element" ;
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§ 7.3 LayoutIntent/FinishedDimensions" ;
+            ptpge:sourceElement "LayoutIntent",
+                "Media" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ] ;
+    ptpge:status "proposed" ;
+    ptpge:version "2026-12-14" .
+
+<https://ptpge.org/v1/printing/configurations/formats/book-formats/octavo> a skos:Concept ;
+    dcterms:created "2026-12-13T19:50:01+00:00"^^xsd:dateTime ;
+    dcterms:creator "https://ptpge.org/contributors/ptpge" ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-13T19:50:01+00:00"^^xsd:dateTime ;
+    skos:altLabel "152 x 229 mm"@en,
+        "152x229"@en,
+        "6 x 9 book"@en,
+        "6 x 9 in"@en,
+        "6x9"@en,
+        "8vo"@en,
+        "Octavo"@en ;
+    skos:broader <https://ptpge.org/v1/printing/configurations/formats/book-formats> ;
+    skos:definition "152 × 229 mm (6 × 9 in), den lukkede bog, stående — det bogformat, som den britiske og amerikanske branche kalder «Octavo»."@da,
+        "152 × 229 mm (6 × 9 in), das geschlossene Buch, Hochformat — das Buchformat, das die britische und amerikanische Branche «Octavo» nennt."@de,
+        "152 × 229 mm (6 × 9 in), the closed book, portrait — the book trim size the British and American trade calls «Octavo»."@en,
+        "152 × 229 mm (6 × 9 in), el libro cerrado, vertical — el formato de libro que el sector británico y estadounidense llama «Octavo»."@es,
+        "152 × 229 mm (6 × 9 in), suljettu kirja, pysty — kirjakoko, jota brittiläinen ja amerikkalainen ala kutsuu nimellä «Octavo»."@fi,
+        "152 × 229 mm (6 × 9 in), le livre fermé, portrait — le format de livre que la profession britannique et américaine appelle «Octavo»."@fr,
+        "152 × 229 mm (6 × 9 इंच), बंद किताब, खड़ा — किताब का वह आकार जिसे ब्रिटिश और अमेरिकी उद्योग «Octavo» कहता है।"@hi,
+        "152 × 229 mm (6 × 9 in), lokuð bók, skammsnið — bókastærðin sem breska og bandaríska greinin kallar «Octavo»."@is,
+        "152 × 229 mm（6 × 9 インチ）、閉じた状態の本、縦長 — 英国および米国の業界で「Octavo」と呼ばれる書籍の仕上がり寸法。"@ja,
+        "152 × 229 mm (6 × 9 in), den lukkede boken, stående — bokformatet britisk og amerikansk bransje kaller «Octavo»."@nb,
+        "152 × 229 mm (6 × 9 in), het gesloten boek, staand — het boekformaat dat de Britse en Amerikaanse branche «Octavo» noemt."@nl,
+        "152 × 229 mm (6 × 9 in), zamknięta książka, pionowo — format książki, który branża brytyjska i amerykańska nazywa «Octavo»."@pl,
+        "152 × 229 mm (6 × 9 in), o livro fechado, vertical — o formato de livro que o setor britânico e norte-americano chama de «Octavo»."@pt,
+        "152 × 229 mm (6 × 9 in), den stängda boken, stående — bokformatet som brittisk och amerikansk bransch kallar «Octavo»."@sv,
+        "152 × 229 mm（6 × 9 英寸），合上的书，竖版 — 英国和美国行业称为“Octavo”的图书成品尺寸。"@zh-Hans ;
+    skos:inScheme <https://ptpge.org/v1/scheme> ;
+    skos:notation "P:CF§BOOK-OCTAVO" ;
+    skos:prefLabel "Bog Octavo (152 x 229 mm)"@da,
+        "Buch Octavo (152 x 229 mm)"@de,
+        "Book Octavo (152 x 229 mm)"@en,
+        "Libro Octavo (152 x 229 mm)"@es,
+        "Kirja Octavo (152 x 229 mm)"@fi,
+        "Livre Octavo (152 x 229 mm)"@fr,
+        "पुस्तक Octavo (152 x 229 mm)"@hi,
+        "Bók Octavo (152 x 229 mm)"@is,
+        "書籍 Octavo (152 x 229 mm)"@ja,
+        "Bok Octavo (152 x 229 mm)"@nb,
+        "Boek Octavo (152 x 229 mm)"@nl,
+        "Książka Octavo (152 x 229 mm)"@pl,
+        "Livro Octavo (152 x 229 mm)"@pt,
+        "Bok Octavo (152 x 229 mm)"@sv,
+        "图书 Octavo (152 x 229 mm)"@zh-Hans ;
+    ptpge:elementType "value" ;
+    ptpge:group "configurations" ;
+    ptpge:hasProperty [ ptpge:area 34808.0 ;
+            ptpge:aspectRatio 1.5066 ;
+            ptpge:height 229.0 ;
+            ptpge:standard "convention" ;
+            ptpge:unit "mm" ;
+            ptpge:width 152.0 ] ;
+    ptpge:level "element" ;
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§ 7.3 LayoutIntent/FinishedDimensions" ;
+            ptpge:sourceElement "LayoutIntent",
+                "Media" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ] ;
+    ptpge:status "proposed" ;
+    ptpge:version "2026-12-14" .
+
+<https://ptpge.org/v1/printing/configurations/formats/book-formats/quarto> a skos:Concept ;
+    dcterms:created "2026-12-13T19:50:01+00:00"^^xsd:dateTime ;
+    dcterms:creator "https://ptpge.org/contributors/ptpge" ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-13T19:50:01+00:00"^^xsd:dateTime ;
+    skos:altLabel "241 x 305 mm"@en,
+        "241x305"@en,
+        "4to"@en,
+        "Quarto"@en ;
+    skos:broader <https://ptpge.org/v1/printing/configurations/formats/book-formats> ;
+    skos:definition "241 × 305 mm (9.5 × 12 in), den lukkede bog, stående — det bogformat, som den britiske og amerikanske branche kalder «Quarto»."@da,
+        "241 × 305 mm (9.5 × 12 in), das geschlossene Buch, Hochformat — das Buchformat, das die britische und amerikanische Branche «Quarto» nennt."@de,
+        "241 × 305 mm (9.5 × 12 in), the closed book, portrait — the book trim size the British and American trade calls «Quarto»."@en,
+        "241 × 305 mm (9.5 × 12 in), el libro cerrado, vertical — el formato de libro que el sector británico y estadounidense llama «Quarto»."@es,
+        "241 × 305 mm (9.5 × 12 in), suljettu kirja, pysty — kirjakoko, jota brittiläinen ja amerikkalainen ala kutsuu nimellä «Quarto»."@fi,
+        "241 × 305 mm (9.5 × 12 in), le livre fermé, portrait — le format de livre que la profession britannique et américaine appelle «Quarto»."@fr,
+        "241 × 305 mm (9.5 × 12 इंच), बंद किताब, खड़ा — किताब का वह आकार जिसे ब्रिटिश और अमेरिकी उद्योग «Quarto» कहता है।"@hi,
+        "241 × 305 mm (9.5 × 12 in), lokuð bók, skammsnið — bókastærðin sem breska og bandaríska greinin kallar «Quarto»."@is,
+        "241 × 305 mm（9.5 × 12 インチ）、閉じた状態の本、縦長 — 英国および米国の業界で「Quarto」と呼ばれる書籍の仕上がり寸法。"@ja,
+        "241 × 305 mm (9.5 × 12 in), den lukkede boken, stående — bokformatet britisk og amerikansk bransje kaller «Quarto»."@nb,
+        "241 × 305 mm (9.5 × 12 in), het gesloten boek, staand — het boekformaat dat de Britse en Amerikaanse branche «Quarto» noemt."@nl,
+        "241 × 305 mm (9.5 × 12 in), zamknięta książka, pionowo — format książki, który branża brytyjska i amerykańska nazywa «Quarto»."@pl,
+        "241 × 305 mm (9.5 × 12 in), o livro fechado, vertical — o formato de livro que o setor britânico e norte-americano chama de «Quarto»."@pt,
+        "241 × 305 mm (9.5 × 12 in), den stängda boken, stående — bokformatet som brittisk och amerikansk bransch kallar «Quarto»."@sv,
+        "241 × 305 mm（9.5 × 12 英寸），合上的书，竖版 — 英国和美国行业称为“Quarto”的图书成品尺寸。"@zh-Hans ;
+    skos:inScheme <https://ptpge.org/v1/scheme> ;
+    skos:notation "P:CF§BOOK-QUARTO" ;
+    skos:prefLabel "Bog Quarto (241 x 305 mm)"@da,
+        "Buch Quarto (241 x 305 mm)"@de,
+        "Book Quarto (241 x 305 mm)"@en,
+        "Libro Quarto (241 x 305 mm)"@es,
+        "Kirja Quarto (241 x 305 mm)"@fi,
+        "Livre Quarto (241 x 305 mm)"@fr,
+        "पुस्तक Quarto (241 x 305 mm)"@hi,
+        "Bók Quarto (241 x 305 mm)"@is,
+        "書籍 Quarto (241 x 305 mm)"@ja,
+        "Bok Quarto (241 x 305 mm)"@nb,
+        "Boek Quarto (241 x 305 mm)"@nl,
+        "Książka Quarto (241 x 305 mm)"@pl,
+        "Livro Quarto (241 x 305 mm)"@pt,
+        "Bok Quarto (241 x 305 mm)"@sv,
+        "图书 Quarto (241 x 305 mm)"@zh-Hans ;
+    ptpge:elementType "value" ;
+    ptpge:group "configurations" ;
+    ptpge:hasProperty [ ptpge:area 73505.0 ;
+            ptpge:aspectRatio 1.2656 ;
+            ptpge:height 305.0 ;
+            ptpge:standard "convention" ;
+            ptpge:unit "mm" ;
+            ptpge:width 241.0 ] ;
+    ptpge:level "element" ;
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§ 7.3 LayoutIntent/FinishedDimensions" ;
+            ptpge:sourceElement "LayoutIntent",
+                "Media" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ] ;
+    ptpge:status "proposed" ;
+    ptpge:version "2026-12-14" .
+
+<https://ptpge.org/v1/printing/configurations/formats/book-formats/royal-octavo> a skos:Concept ;
+    dcterms:created "2026-12-13T19:50:01+00:00"^^xsd:dateTime ;
+    dcterms:creator "https://ptpge.org/contributors/ptpge" ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-13T19:50:01+00:00"^^xsd:dateTime ;
+    skos:altLabel "165 x 254 mm"@en,
+        "165x254"@en,
+        "Royal 8vo"@en,
+        "Royal Octavo"@en ;
+    skos:broader <https://ptpge.org/v1/printing/configurations/formats/book-formats> ;
+    skos:definition "165 × 254 mm (6.5 × 10 in), den lukkede bog, stående — det bogformat, som den britiske og amerikanske branche kalder «Royal Octavo»."@da,
+        "165 × 254 mm (6.5 × 10 in), das geschlossene Buch, Hochformat — das Buchformat, das die britische und amerikanische Branche «Royal Octavo» nennt."@de,
+        "165 × 254 mm (6.5 × 10 in), the closed book, portrait — the book trim size the British and American trade calls «Royal Octavo»."@en,
+        "165 × 254 mm (6.5 × 10 in), el libro cerrado, vertical — el formato de libro que el sector británico y estadounidense llama «Royal Octavo»."@es,
+        "165 × 254 mm (6.5 × 10 in), suljettu kirja, pysty — kirjakoko, jota brittiläinen ja amerikkalainen ala kutsuu nimellä «Royal Octavo»."@fi,
+        "165 × 254 mm (6.5 × 10 in), le livre fermé, portrait — le format de livre que la profession britannique et américaine appelle «Royal Octavo»."@fr,
+        "165 × 254 mm (6.5 × 10 इंच), बंद किताब, खड़ा — किताब का वह आकार जिसे ब्रिटिश और अमेरिकी उद्योग «Royal Octavo» कहता है।"@hi,
+        "165 × 254 mm (6.5 × 10 in), lokuð bók, skammsnið — bókastærðin sem breska og bandaríska greinin kallar «Royal Octavo»."@is,
+        "165 × 254 mm（6.5 × 10 インチ）、閉じた状態の本、縦長 — 英国および米国の業界で「Royal Octavo」と呼ばれる書籍の仕上がり寸法。"@ja,
+        "165 × 254 mm (6.5 × 10 in), den lukkede boken, stående — bokformatet britisk og amerikansk bransje kaller «Royal Octavo»."@nb,
+        "165 × 254 mm (6.5 × 10 in), het gesloten boek, staand — het boekformaat dat de Britse en Amerikaanse branche «Royal Octavo» noemt."@nl,
+        "165 × 254 mm (6.5 × 10 in), zamknięta książka, pionowo — format książki, który branża brytyjska i amerykańska nazywa «Royal Octavo»."@pl,
+        "165 × 254 mm (6.5 × 10 in), o livro fechado, vertical — o formato de livro que o setor britânico e norte-americano chama de «Royal Octavo»."@pt,
+        "165 × 254 mm (6.5 × 10 in), den stängda boken, stående — bokformatet som brittisk och amerikansk bransch kallar «Royal Octavo»."@sv,
+        "165 × 254 mm（6.5 × 10 英寸），合上的书，竖版 — 英国和美国行业称为“Royal Octavo”的图书成品尺寸。"@zh-Hans ;
+    skos:inScheme <https://ptpge.org/v1/scheme> ;
+    skos:notation "P:CF§BOOK-ROYAL-OCTAVO" ;
+    skos:prefLabel "Bog Royal Octavo (165 x 254 mm)"@da,
+        "Buch Royal Octavo (165 x 254 mm)"@de,
+        "Book Royal Octavo (165 x 254 mm)"@en,
+        "Libro Royal Octavo (165 x 254 mm)"@es,
+        "Kirja Royal Octavo (165 x 254 mm)"@fi,
+        "Livre Royal Octavo (165 x 254 mm)"@fr,
+        "पुस्तक Royal Octavo (165 x 254 mm)"@hi,
+        "Bók Royal Octavo (165 x 254 mm)"@is,
+        "書籍 Royal Octavo (165 x 254 mm)"@ja,
+        "Bok Royal Octavo (165 x 254 mm)"@nb,
+        "Boek Royal Octavo (165 x 254 mm)"@nl,
+        "Książka Royal Octavo (165 x 254 mm)"@pl,
+        "Livro Royal Octavo (165 x 254 mm)"@pt,
+        "Bok Royal Octavo (165 x 254 mm)"@sv,
+        "图书 Royal Octavo (165 x 254 mm)"@zh-Hans ;
+    ptpge:elementType "value" ;
+    ptpge:group "configurations" ;
+    ptpge:hasProperty [ ptpge:area 41910.0 ;
+            ptpge:aspectRatio 1.5394 ;
+            ptpge:height 254.0 ;
+            ptpge:standard "convention" ;
+            ptpge:unit "mm" ;
+            ptpge:width 165.0 ] ;
+    ptpge:level "element" ;
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§ 7.3 LayoutIntent/FinishedDimensions" ;
+            ptpge:sourceElement "LayoutIntent",
+                "Media" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ] ;
+    ptpge:status "proposed" ;
+    ptpge:version "2026-12-14" .
+
+<https://ptpge.org/v1/printing/configurations/formats/book-formats/super-octavo> a skos:Concept ;
+    dcterms:created "2026-12-13T19:50:01+00:00"^^xsd:dateTime ;
+    dcterms:creator "https://ptpge.org/contributors/ptpge" ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-13T19:50:01+00:00"^^xsd:dateTime ;
+    skos:altLabel "178 x 279 mm"@en,
+        "178x279"@en,
+        "7 x 11 in"@en,
+        "Super 8vo"@en,
+        "Super Octavo"@en ;
+    skos:broader <https://ptpge.org/v1/printing/configurations/formats/book-formats> ;
+    skos:definition "178 × 279 mm (7 × 11 in), den lukkede bog, stående — det bogformat, som den britiske og amerikanske branche kalder «Super Octavo»."@da,
+        "178 × 279 mm (7 × 11 in), das geschlossene Buch, Hochformat — das Buchformat, das die britische und amerikanische Branche «Super Octavo» nennt."@de,
+        "178 × 279 mm (7 × 11 in), the closed book, portrait — the book trim size the British and American trade calls «Super Octavo»."@en,
+        "178 × 279 mm (7 × 11 in), el libro cerrado, vertical — el formato de libro que el sector británico y estadounidense llama «Super Octavo»."@es,
+        "178 × 279 mm (7 × 11 in), suljettu kirja, pysty — kirjakoko, jota brittiläinen ja amerikkalainen ala kutsuu nimellä «Super Octavo»."@fi,
+        "178 × 279 mm (7 × 11 in), le livre fermé, portrait — le format de livre que la profession britannique et américaine appelle «Super Octavo»."@fr,
+        "178 × 279 mm (7 × 11 इंच), बंद किताब, खड़ा — किताब का वह आकार जिसे ब्रिटिश और अमेरिकी उद्योग «Super Octavo» कहता है।"@hi,
+        "178 × 279 mm (7 × 11 in), lokuð bók, skammsnið — bókastærðin sem breska og bandaríska greinin kallar «Super Octavo»."@is,
+        "178 × 279 mm（7 × 11 インチ）、閉じた状態の本、縦長 — 英国および米国の業界で「Super Octavo」と呼ばれる書籍の仕上がり寸法。"@ja,
+        "178 × 279 mm (7 × 11 in), den lukkede boken, stående — bokformatet britisk og amerikansk bransje kaller «Super Octavo»."@nb,
+        "178 × 279 mm (7 × 11 in), het gesloten boek, staand — het boekformaat dat de Britse en Amerikaanse branche «Super Octavo» noemt."@nl,
+        "178 × 279 mm (7 × 11 in), zamknięta książka, pionowo — format książki, który branża brytyjska i amerykańska nazywa «Super Octavo»."@pl,
+        "178 × 279 mm (7 × 11 in), o livro fechado, vertical — o formato de livro que o setor britânico e norte-americano chama de «Super Octavo»."@pt,
+        "178 × 279 mm (7 × 11 in), den stängda boken, stående — bokformatet som brittisk och amerikansk bransch kallar «Super Octavo»."@sv,
+        "178 × 279 mm（7 × 11 英寸），合上的书，竖版 — 英国和美国行业称为“Super Octavo”的图书成品尺寸。"@zh-Hans ;
+    skos:inScheme <https://ptpge.org/v1/scheme> ;
+    skos:notation "P:CF§BOOK-SUPER-OCTAVO" ;
+    skos:prefLabel "Bog Super Octavo (178 x 279 mm)"@da,
+        "Buch Super Octavo (178 x 279 mm)"@de,
+        "Book Super Octavo (178 x 279 mm)"@en,
+        "Libro Super Octavo (178 x 279 mm)"@es,
+        "Kirja Super Octavo (178 x 279 mm)"@fi,
+        "Livre Super Octavo (178 x 279 mm)"@fr,
+        "पुस्तक Super Octavo (178 x 279 mm)"@hi,
+        "Bók Super Octavo (178 x 279 mm)"@is,
+        "書籍 Super Octavo (178 x 279 mm)"@ja,
+        "Bok Super Octavo (178 x 279 mm)"@nb,
+        "Boek Super Octavo (178 x 279 mm)"@nl,
+        "Książka Super Octavo (178 x 279 mm)"@pl,
+        "Livro Super Octavo (178 x 279 mm)"@pt,
+        "Bok Super Octavo (178 x 279 mm)"@sv,
+        "图书 Super Octavo (178 x 279 mm)"@zh-Hans ;
+    ptpge:elementType "value" ;
+    ptpge:group "configurations" ;
+    ptpge:hasProperty [ ptpge:area 49662.0 ;
+            ptpge:aspectRatio 1.5674 ;
+            ptpge:height 279.0 ;
+            ptpge:standard "convention" ;
+            ptpge:unit "mm" ;
+            ptpge:width 178.0 ] ;
+    ptpge:level "element" ;
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§ 7.3 LayoutIntent/FinishedDimensions" ;
+            ptpge:sourceElement "LayoutIntent",
+                "Media" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ] ;
+    ptpge:status "proposed" ;
+    ptpge:version "2026-12-14" .
 
 <https://ptpge.org/v1/printing/configurations/formats/business-cards/business-card-china> a skos:Concept ;
     dcterms:created "2026-05-18T12:24:03+00:00"^^xsd:dateTime ;
@@ -56078,6 +56867,62 @@
     ptpge:status "proposed" ;
     ptpge:version "2026-06-05" .
 
+<https://ptpge.org/v1/printing/configurations/formats/book-formats> a skos:Concept ;
+    dcterms:created "2026-12-13T19:50:01+00:00"^^xsd:dateTime ;
+    dcterms:creator "https://ptpge.org/contributors/ptpge" ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-13T19:50:01+00:00"^^xsd:dateTime ;
+    skos:broader <https://ptpge.org/v1/printing/configurations/formats> ;
+    skos:definition "De formater, bøger sælges i: de mål, som den britiske og amerikanske branche har navne for (A, B og C Format, oktavformaterne, Quarto), og metriske mål fra det europæiske kontinent, der er navngivet efter deres mål. Formatet er den lukkede bog, bredde × højde, stående."@da,
+        "Die Formate, in denen Bücher verkauft werden: die Maße, für die die britische und amerikanische Branche Namen hat (A, B und C Format, die Oktavformate, Quarto), und metrische Maße aus Kontinentaleuropa, die nach ihrem Maß benannt sind. Das Format ist das geschlossene Buch, Breite × Höhe, Hochformat."@de,
+        "The trim sizes books are sold in: the sizes the British and American trade has names for (A, B and C Format, the octavos, Quarto), and metric sizes of continental Europe that are named by their measure. The format is the closed book, width × height, portrait."@en,
+        "Los formatos en que se venden los libros: las medidas para las que el sector británico y estadounidense tiene nombres (A, B y C Format, los octavos, Quarto) y medidas métricas de la Europa continental que se nombran por su medida. El formato es el libro cerrado, ancho × alto, vertical."@es,
+        "Koot, joissa kirjoja myydään: mitat, joille brittiläisellä ja amerikkalaisella alalla on nimet (A, B ja C Format, oktaavokoot, Quarto), sekä Manner-Euroopan metriset mitat, jotka on nimetty mittansa mukaan. Formaatti on suljettu kirja, leveys × korkeus, pysty."@fi,
+        "Les formats dans lesquels les livres sont vendus : les dimensions pour lesquelles la profession britannique et américaine a des noms (A, B et C Format, les in-octavo, Quarto) et des dimensions métriques d'Europe continentale désignées par leurs dimensions. Le format est le livre fermé, largeur × hauteur, portrait."@fr,
+        "वे आकार जिनमें किताबें बेची जाती हैं: वे माप जिनके लिए ब्रिटिश और अमेरिकी उद्योग के पास नाम हैं (A, B और C Format, ऑक्टावो आकार, Quarto), और महाद्वीपीय यूरोप के मीट्रिक माप जिन्हें उनके माप से पुकारा जाता है। फ़ॉर्मैट बंद किताब है, चौड़ाई × ऊँचाई, खड़ा।"@hi,
+        "Stærðirnar sem bækur eru seldar í: málin sem breska og bandaríska greinin á heiti yfir (A, B og C Format, oktavóstærðirnar, Quarto) og metramál frá meginlandi Evrópu sem eru nefnd eftir máli sínu. Sniðið er lokuð bók, breidd × hæð, skammsnið."@is,
+        "書籍が販売される仕上がり寸法。英国および米国の業界で呼び名のある寸法（A・B・C Format、各種オクタボ、Quarto）と、寸法で呼ばれる欧州大陸のメートル法の寸法。フォーマットは閉じた状態の本の幅 × 高さ、縦長。"@ja,
+        "Formatene bøker selges i: målene britisk og amerikansk bransje har navn på (A, B og C Format, oktavformatene, Quarto), og metriske mål fra det europeiske kontinentet som er navngitt etter målet. Formatet er den lukkede boken, bredde × høyde, stående."@nb,
+        "De formaten waarin boeken worden verkocht: de maten waarvoor de Britse en Amerikaanse branche namen heeft (A, B en C Format, de octavo's, Quarto) en metrische maten van het Europese vasteland die naar hun maat zijn genoemd. Het formaat is het gesloten boek, breedte × hoogte, staand."@nl,
+        "Formaty, w jakich sprzedaje się książki: wymiary, dla których branża brytyjska i amerykańska ma nazwy (A, B i C Format, formaty ósemkowe, Quarto), oraz metryczne wymiary Europy kontynentalnej nazwane od swojego wymiaru. Format to zamknięta książka, szerokość × wysokość, pionowo."@pl,
+        "Os formatos em que os livros são vendidos: as medidas para as quais o setor britânico e norte-americano tem nomes (A, B e C Format, os oitavos, Quarto) e medidas métricas da Europa continental nomeadas pela sua medida. O formato é o livro fechado, largura × altura, vertical."@pt,
+        "Formaten som böcker säljs i: måtten som brittisk och amerikansk bransch har namn på (A, B och C Format, oktavformaten, Quarto) och metriska mått från den europeiska kontinenten som benämns efter sitt mått. Formatet är den stängda boken, bredd × höjd, stående."@sv,
+        "图书销售所用的成品尺寸：英国和美国行业有名称的尺寸（A、B、C Format，各种八开本，Quarto），以及以尺寸命名的欧洲大陆公制尺寸。格式指合上的书，宽 × 高，竖版。"@zh-Hans ;
+    skos:inScheme <https://ptpge.org/v1/scheme> ;
+    skos:narrower <https://ptpge.org/v1/printing/configurations/formats/book-formats/a-format>,
+        <https://ptpge.org/v1/printing/configurations/formats/book-formats/b-format>,
+        <https://ptpge.org/v1/printing/configurations/formats/book-formats/book-125x190>,
+        <https://ptpge.org/v1/printing/configurations/formats/book-formats/book-155x230>,
+        <https://ptpge.org/v1/printing/configurations/formats/book-formats/book-170x240>,
+        <https://ptpge.org/v1/printing/configurations/formats/book-formats/c-format>,
+        <https://ptpge.org/v1/printing/configurations/formats/book-formats/crown-octavo>,
+        <https://ptpge.org/v1/printing/configurations/formats/book-formats/imperial-octavo>,
+        <https://ptpge.org/v1/printing/configurations/formats/book-formats/medium-octavo>,
+        <https://ptpge.org/v1/printing/configurations/formats/book-formats/octavo>,
+        <https://ptpge.org/v1/printing/configurations/formats/book-formats/quarto>,
+        <https://ptpge.org/v1/printing/configurations/formats/book-formats/royal-octavo>,
+        <https://ptpge.org/v1/printing/configurations/formats/book-formats/super-octavo> ;
+    skos:notation "P:CF-FMT-BOOK" ;
+    skos:prefLabel "Bogformater"@da,
+        "Buchformate"@de,
+        "Book formats"@en,
+        "Formatos de libro"@es,
+        "Kirjakoot"@fi,
+        "Formats de livre"@fr,
+        "पुस्तक आकार"@hi,
+        "Bókastærðir"@is,
+        "書籍の判型"@ja,
+        "Bokformater"@nb,
+        "Boekformaten"@nl,
+        "Formaty książek"@pl,
+        "Formatos de livro"@pt,
+        "Bokformat"@sv,
+        "图书开本"@zh-Hans ;
+    ptpge:group "configurations" ;
+    ptpge:level "sub-category" ;
+    ptpge:status "proposed" ;
+    ptpge:version "2026-12-14" .
+
 <https://ptpge.org/v1/printing/configurations/setup-models/folded-sheet> a skos:Concept ;
     dcterms:created "2026-05-19T13:00:00+00:00"^^xsd:dateTime ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
@@ -57483,87 +58328,6 @@
     ptpge:status "proposed" ;
     ptpge:version "2026-06-05" .
 
-<https://ptpge.org/v1/printing/configurations/formats> a skos:Concept ;
-    dcterms:created "2026-05-18T12:24:03+00:00"^^xsd:dateTime ;
-    dcterms:creator "https://ptpge.org/contributors/ptpge" ;
-    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
-    skos:altLabel "Koot"@fi,
-        "Paperikoot"@fi,
-        "Pappírsstærðir"@is,
-        "Snið"@is ;
-    skos:broader <https://ptpge.org/v1/printing/configurations> ;
-    skos:definition "Standardiserede fysiske størrelser for skårne ark, kuverter og færdige tryksager — de mål, et produkt fremstilles, bestilles eller leveres i."@da,
-        "Standardisierte physische Größen für zugeschnittene Bogen, Briefumschläge und fertige Druckprodukte — die Maße, in denen ein Produkt produziert, bestellt oder ausgeliefert wird."@de,
-        "Standardized physical sizes for cut sheets, envelopes, and finished printed objects — the dimensions a product is produced at, ordered in, or delivered as."@en,
-        "Tamaños físicos estandarizados para hojas cortadas, sobres y objetos impresos terminados — las dimensiones en las que se produce, pide o entrega un producto."@es,
-        "Leikattujen arkkien, kirjekuorten ja valmiiden painotuotteiden standardoidut fyysiset koot — mitat, joissa tuote valmistetaan, tilataan tai toimitetaan."@fi,
-        "Dimensions physiques normalisées des feuilles coupées, des enveloppes et des objets imprimés finis — les dimensions auxquelles un produit est fabriqué, commandé ou livré."@fr,
-        "कटी शीटों, लिफ़ाफ़ों और तैयार मुद्रित वस्तुओं के मानकीकृत भौतिक आकार — वे आयाम जिनमें उत्पाद बनाया, ऑर्डर किया या सुपुर्द किया जाता है।"@hi,
-        "Staðlaðar efnislegar stærðir skorinna arka, umslaga og fullunninna prentgripa — málin sem vara er framleidd í, pöntuð í eða afhent í."@is,
-        "カットシート、封筒、完成印刷物のための標準化された物理寸法 — 製品が生産、発注、納品される寸法。"@ja,
-        "Standardiserte fysiske størrelser for ark, konvolutter og ferdige trykte objekter — dimensjonene et produkt produseres i, bestilles i eller leveres som."@nb,
-        "Gestandaardiseerde fysieke afmetingen voor gesneden vellen, enveloppen en afgewerkte drukwerkproducten — de maten waarin een product wordt geproduceerd, besteld of geleverd."@nl,
-        "Ustandaryzowane wymiary fizyczne arkuszy ciętych, kopert i gotowych obiektów drukowanych — wymiary, w jakich produkt jest wytwarzany, zamawiany lub dostarczany."@pl,
-        "Tamanhos físicos padronizados de folhas cortadas, envelopes e objetos impressos acabados — as dimensões em que um produto é produzido, pedido ou entregue."@pt,
-        "Standardiserade fysiska storlekar för skurna ark, kuvert och färdiga tryckta objekt — de dimensioner en produkt produceras i, beställs i eller levereras som."@sv,
-        "切张、信封和印刷成品的标准化物理尺寸——产品被生产、订购或交付的尺寸。"@zh-Hans ;
-    skos:inScheme <https://ptpge.org/v1/scheme> ;
-    skos:narrower <https://ptpge.org/v1/printing/configurations/formats/a-series>,
-        <https://ptpge.org/v1/printing/configurations/formats/ansi-series>,
-        <https://ptpge.org/v1/printing/configurations/formats/arch-series>,
-        <https://ptpge.org/v1/printing/configurations/formats/b-series>,
-        <https://ptpge.org/v1/printing/configurations/formats/business-cards>,
-        <https://ptpge.org/v1/printing/configurations/formats/c-series>,
-        <https://ptpge.org/v1/printing/configurations/formats/event-tents>,
-        <https://ptpge.org/v1/printing/configurations/formats/folded-sheet-formats>,
-        <https://ptpge.org/v1/printing/configurations/formats/international-envelopes>,
-        <https://ptpge.org/v1/printing/configurations/formats/newspaper-formats>,
-        <https://ptpge.org/v1/printing/configurations/formats/poster-formats>,
-        <https://ptpge.org/v1/printing/configurations/formats/ra-series>,
-        <https://ptpge.org/v1/printing/configurations/formats/rollups>,
-        <https://ptpge.org/v1/printing/configurations/formats/sra-series>,
-        <https://ptpge.org/v1/printing/configurations/formats/us> ;
-    skos:notation "P:CF-FMT" ;
-    skos:prefLabel "Formater"@da,
-        "Formate"@de,
-        "Formats"@en,
-        "Formatos"@es,
-        "Formaatit"@fi,
-        "Formats"@fr,
-        "फ़ॉर्मेट"@hi,
-        "Stærðir"@is,
-        "フォーマット"@ja,
-        "Formater"@nb,
-        "Formaten"@nl,
-        "Formaty"@pl,
-        "Formatos"@pt,
-        "Format"@sv,
-        "开本"@zh-Hans ;
-    skos:scopeNote "Umfasst die ISO-216-A- und -B-Reihe, ISO-269-C-Reihen-Briefumschläge, nordamerikanische ANSI- und Architektenformate, US-Standardformate (Letter, Legal, Tabloid), regionale Visitenkartenformate und gängige Briefumschlagsformate. Die Standards hinter diesen Formaten (ISO 216, ANSI, JIS) werden unter Standards › Papierformat-Standards erfasst."@de,
-        "Includes ISO 216 A and B series, ISO 269 C series envelopes, North American ANSI and Architectural sizes, US standard sizes (Letter, Legal, Tabloid), regional business card sizes, and common envelope formats. The standards behind these formats (ISO 216, ANSI, JIS) are tracked under Standards › Paper Size Standards."@en,
-        "Incluye las series A y B de ISO 216, los sobres serie C de ISO 269, los formatos ANSI y arquitectónicos norteamericanos, los tamaños estándar de EE. UU. (Carta, Oficio, Tabloide), los tamaños regionales de tarjeta de visita y los formatos comunes de sobre."@es,
-        "Sisältää ISO 216 -standardin A- ja B-sarjat, ISO 269 -standardin C-sarjan kirjekuoret, pohjoisamerikkalaiset ANSI- ja Architectural-koot, Yhdysvaltain vakiokoot (Letter, Legal, Tabloid), alueelliset käyntikorttikoot ja yleiset kirjekuorikoot. Näiden formaattien taustalla olevat standardit (ISO 216, ANSI, JIS) löytyvät kohdasta Standardit › Paperikokostandardit."@fi,
-        "Comprend les séries A et B de l'ISO 216, les enveloppes de la série C de l'ISO 269, les formats nord-américains ANSI et Architectural, les formats standard américains (Letter, Legal, Tabloid), les formats régionaux de cartes de visite et les formats d'enveloppes courants. Les normes à l'origine de ces formats (ISO 216, ANSI, JIS) sont répertoriées sous Normes › Normes de formats de papier."@fr,
-        "ISO 216 A और B सीरीज़, ISO 269 C-सीरीज़ लिफ़ाफ़े, उत्तर अमेरिकी ANSI और Arch आकार, US मानक आकार (Letter, Legal, Tabloid), क्षेत्रीय विज़िटिंग कार्ड आकार और आम लिफ़ाफ़ा फ़ॉर्मेट शामिल। इन फ़ॉर्मेटों के पीछे के मानक (ISO 216, ANSI, JIS) मानक › काग़ज़ आकार मानक के अंतर्गत हैं।"@hi,
-        "Nær yfir A- og B-raðir ISO 216, umslög í C-röð ISO 269, norður-amerískar ANSI- og Architectural-stærðir, bandarískar staðalstærðir (Letter, Legal, Tabloid), svæðisbundnar nafnspjaldastærðir og algengar umslagastærðir. Staðlarnir að baki þessum stærðum (ISO 216, ANSI, JIS) eru skráðir undir Staðlar › Staðlar um pappírsstærðir."@is,
-        "ISO 216 AおよびBシリーズ、ISO 269 Cシリーズ封筒、北米ANSIおよびArchitecturalサイズ、米国標準サイズ（Letter、Legal、Tabloid）、地域別の名刺サイズ、一般的な封筒形式を含む。これらの形式の背景にある規格（ISO 216、ANSI、JIS）はStandards › Paper Size Standardsで扱う。"@ja,
-        "Inkluderer ISO 216 A- og B-serien, ISO 269 C-serien-konvolutter, nordamerikanske ANSI- og Architectural-størrelser, US-standardstørrelser (Letter, Legal, Tabloid), regionale visittkortstørrelser og vanlige konvoluttformater. Selve standardene (ISO 216, ANSI, JIS) spores under Standards › Paper Size Standards."@nb,
-        "Inclui as séries A e B da ISO 216, envelopes da série C da ISO 269, tamanhos norte-americanos ANSI e Arch, tamanhos padrão dos EUA (Letter, Legal, Tabloid), tamanhos regionais de cartão de visita e formatos comuns de envelope. As normas por trás desses formatos (ISO 216, ANSI, JIS) estão em Normas › Normas de tamanho de papel."@pt,
-        "包括ISO 216 A和B系列、ISO 269 C系列信封、北美ANSI和建筑系列、美国标准尺寸（Letter、Legal、Tabloid）、地区名片尺寸和常见信封格式。"@zh-Hans ;
-    ptpge:group "configurations" ;
-    ptpge:level "category" ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.10 · p.78",
-                "§6.57 · p.229" ;
-            ptpge:mappingRow "crosswalk row 20" ;
-            ptpge:matchDegree "exact" ;
-            ptpge:sourceElement "LayoutIntent",
-                "Media" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ] ;
-    ptpge:status "proposed" ;
-    ptpge:version "2026-06-05" .
-
 <https://ptpge.org/v1/printing/configurations/formats/a-series/a4h> a skos:Concept ;
     dcterms:created "2026-05-18T12:24:03+00:00"^^xsd:dateTime ;
     dcterms:creator "https://ptpge.org/contributors/ptpge" ;
@@ -57776,6 +58540,88 @@
             ptpge:matchDegree "exact" ;
             ptpge:sourceElement "ConventionalPrinting",
                 "ProductionIntent" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ] ;
+    ptpge:status "proposed" ;
+    ptpge:version "2026-06-05" .
+
+<https://ptpge.org/v1/printing/configurations/formats> a skos:Concept ;
+    dcterms:created "2026-05-18T12:24:03+00:00"^^xsd:dateTime ;
+    dcterms:creator "https://ptpge.org/contributors/ptpge" ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-13T19:50:01+00:00"^^xsd:dateTime ;
+    skos:altLabel "Koot"@fi,
+        "Paperikoot"@fi,
+        "Pappírsstærðir"@is,
+        "Snið"@is ;
+    skos:broader <https://ptpge.org/v1/printing/configurations> ;
+    skos:definition "Standardiserede fysiske størrelser for skårne ark, kuverter og færdige tryksager — de mål, et produkt fremstilles, bestilles eller leveres i."@da,
+        "Standardisierte physische Größen für zugeschnittene Bogen, Briefumschläge und fertige Druckprodukte — die Maße, in denen ein Produkt produziert, bestellt oder ausgeliefert wird."@de,
+        "Standardized physical sizes for cut sheets, envelopes, and finished printed objects — the dimensions a product is produced at, ordered in, or delivered as."@en,
+        "Tamaños físicos estandarizados para hojas cortadas, sobres y objetos impresos terminados — las dimensiones en las que se produce, pide o entrega un producto."@es,
+        "Leikattujen arkkien, kirjekuorten ja valmiiden painotuotteiden standardoidut fyysiset koot — mitat, joissa tuote valmistetaan, tilataan tai toimitetaan."@fi,
+        "Dimensions physiques normalisées des feuilles coupées, des enveloppes et des objets imprimés finis — les dimensions auxquelles un produit est fabriqué, commandé ou livré."@fr,
+        "कटी शीटों, लिफ़ाफ़ों और तैयार मुद्रित वस्तुओं के मानकीकृत भौतिक आकार — वे आयाम जिनमें उत्पाद बनाया, ऑर्डर किया या सुपुर्द किया जाता है।"@hi,
+        "Staðlaðar efnislegar stærðir skorinna arka, umslaga og fullunninna prentgripa — málin sem vara er framleidd í, pöntuð í eða afhent í."@is,
+        "カットシート、封筒、完成印刷物のための標準化された物理寸法 — 製品が生産、発注、納品される寸法。"@ja,
+        "Standardiserte fysiske størrelser for ark, konvolutter og ferdige trykte objekter — dimensjonene et produkt produseres i, bestilles i eller leveres som."@nb,
+        "Gestandaardiseerde fysieke afmetingen voor gesneden vellen, enveloppen en afgewerkte drukwerkproducten — de maten waarin een product wordt geproduceerd, besteld of geleverd."@nl,
+        "Ustandaryzowane wymiary fizyczne arkuszy ciętych, kopert i gotowych obiektów drukowanych — wymiary, w jakich produkt jest wytwarzany, zamawiany lub dostarczany."@pl,
+        "Tamanhos físicos padronizados de folhas cortadas, envelopes e objetos impressos acabados — as dimensões em que um produto é produzido, pedido ou entregue."@pt,
+        "Standardiserade fysiska storlekar för skurna ark, kuvert och färdiga tryckta objekt — de dimensioner en produkt produceras i, beställs i eller levereras som."@sv,
+        "切张、信封和印刷成品的标准化物理尺寸——产品被生产、订购或交付的尺寸。"@zh-Hans ;
+    skos:inScheme <https://ptpge.org/v1/scheme> ;
+    skos:narrower <https://ptpge.org/v1/printing/configurations/formats/a-series>,
+        <https://ptpge.org/v1/printing/configurations/formats/ansi-series>,
+        <https://ptpge.org/v1/printing/configurations/formats/arch-series>,
+        <https://ptpge.org/v1/printing/configurations/formats/b-series>,
+        <https://ptpge.org/v1/printing/configurations/formats/book-formats>,
+        <https://ptpge.org/v1/printing/configurations/formats/business-cards>,
+        <https://ptpge.org/v1/printing/configurations/formats/c-series>,
+        <https://ptpge.org/v1/printing/configurations/formats/event-tents>,
+        <https://ptpge.org/v1/printing/configurations/formats/folded-sheet-formats>,
+        <https://ptpge.org/v1/printing/configurations/formats/international-envelopes>,
+        <https://ptpge.org/v1/printing/configurations/formats/newspaper-formats>,
+        <https://ptpge.org/v1/printing/configurations/formats/poster-formats>,
+        <https://ptpge.org/v1/printing/configurations/formats/ra-series>,
+        <https://ptpge.org/v1/printing/configurations/formats/rollups>,
+        <https://ptpge.org/v1/printing/configurations/formats/sra-series>,
+        <https://ptpge.org/v1/printing/configurations/formats/us> ;
+    skos:notation "P:CF-FMT" ;
+    skos:prefLabel "Formater"@da,
+        "Formate"@de,
+        "Formats"@en,
+        "Formatos"@es,
+        "Formaatit"@fi,
+        "Formats"@fr,
+        "फ़ॉर्मेट"@hi,
+        "Stærðir"@is,
+        "フォーマット"@ja,
+        "Formater"@nb,
+        "Formaten"@nl,
+        "Formaty"@pl,
+        "Formatos"@pt,
+        "Format"@sv,
+        "开本"@zh-Hans ;
+    skos:scopeNote "Umfasst die ISO-216-A- und -B-Reihe, ISO-269-C-Reihen-Briefumschläge, nordamerikanische ANSI- und Architektenformate, US-Standardformate (Letter, Legal, Tabloid), regionale Visitenkartenformate und gängige Briefumschlagsformate. Die Standards hinter diesen Formaten (ISO 216, ANSI, JIS) werden unter Standards › Papierformat-Standards erfasst."@de,
+        "Includes ISO 216 A and B series, ISO 269 C series envelopes, North American ANSI and Architectural sizes, US standard sizes (Letter, Legal, Tabloid), regional business card sizes, and common envelope formats. The standards behind these formats (ISO 216, ANSI, JIS) are tracked under Standards › Paper Size Standards."@en,
+        "Incluye las series A y B de ISO 216, los sobres serie C de ISO 269, los formatos ANSI y arquitectónicos norteamericanos, los tamaños estándar de EE. UU. (Carta, Oficio, Tabloide), los tamaños regionales de tarjeta de visita y los formatos comunes de sobre."@es,
+        "Sisältää ISO 216 -standardin A- ja B-sarjat, ISO 269 -standardin C-sarjan kirjekuoret, pohjoisamerikkalaiset ANSI- ja Architectural-koot, Yhdysvaltain vakiokoot (Letter, Legal, Tabloid), alueelliset käyntikorttikoot ja yleiset kirjekuorikoot. Näiden formaattien taustalla olevat standardit (ISO 216, ANSI, JIS) löytyvät kohdasta Standardit › Paperikokostandardit."@fi,
+        "Comprend les séries A et B de l'ISO 216, les enveloppes de la série C de l'ISO 269, les formats nord-américains ANSI et Architectural, les formats standard américains (Letter, Legal, Tabloid), les formats régionaux de cartes de visite et les formats d'enveloppes courants. Les normes à l'origine de ces formats (ISO 216, ANSI, JIS) sont répertoriées sous Normes › Normes de formats de papier."@fr,
+        "ISO 216 A और B सीरीज़, ISO 269 C-सीरीज़ लिफ़ाफ़े, उत्तर अमेरिकी ANSI और Arch आकार, US मानक आकार (Letter, Legal, Tabloid), क्षेत्रीय विज़िटिंग कार्ड आकार और आम लिफ़ाफ़ा फ़ॉर्मेट शामिल। इन फ़ॉर्मेटों के पीछे के मानक (ISO 216, ANSI, JIS) मानक › काग़ज़ आकार मानक के अंतर्गत हैं।"@hi,
+        "Nær yfir A- og B-raðir ISO 216, umslög í C-röð ISO 269, norður-amerískar ANSI- og Architectural-stærðir, bandarískar staðalstærðir (Letter, Legal, Tabloid), svæðisbundnar nafnspjaldastærðir og algengar umslagastærðir. Staðlarnir að baki þessum stærðum (ISO 216, ANSI, JIS) eru skráðir undir Staðlar › Staðlar um pappírsstærðir."@is,
+        "ISO 216 AおよびBシリーズ、ISO 269 Cシリーズ封筒、北米ANSIおよびArchitecturalサイズ、米国標準サイズ（Letter、Legal、Tabloid）、地域別の名刺サイズ、一般的な封筒形式を含む。これらの形式の背景にある規格（ISO 216、ANSI、JIS）はStandards › Paper Size Standardsで扱う。"@ja,
+        "Inkluderer ISO 216 A- og B-serien, ISO 269 C-serien-konvolutter, nordamerikanske ANSI- og Architectural-størrelser, US-standardstørrelser (Letter, Legal, Tabloid), regionale visittkortstørrelser og vanlige konvoluttformater. Selve standardene (ISO 216, ANSI, JIS) spores under Standards › Paper Size Standards."@nb,
+        "Inclui as séries A e B da ISO 216, envelopes da série C da ISO 269, tamanhos norte-americanos ANSI e Arch, tamanhos padrão dos EUA (Letter, Legal, Tabloid), tamanhos regionais de cartão de visita e formatos comuns de envelope. As normas por trás desses formatos (ISO 216, ANSI, JIS) estão em Normas › Normas de tamanho de papel."@pt,
+        "包括ISO 216 A和B系列、ISO 269 C系列信封、北美ANSI和建筑系列、美国标准尺寸（Letter、Legal、Tabloid）、地区名片尺寸和常见信封格式。"@zh-Hans ;
+    ptpge:group "configurations" ;
+    ptpge:level "category" ;
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.10 · p.78",
+                "§6.57 · p.229" ;
+            ptpge:mappingRow "crosswalk row 20" ;
+            ptpge:matchDegree "exact" ;
+            ptpge:sourceElement "LayoutIntent",
+                "Media" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;

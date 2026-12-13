@@ -1,0 +1,84 @@
+{
+  "@context": "https://ptpge.org/v1/context.jsonld",
+  "id": "https://ptpge.org/v1/printing/configurations/formats/book-formats/super-octavo",
+  "type": "skos:Concept",
+  "version": "2026-12-14",
+  "status": "proposed",
+  "notation": "P:CF§BOOK-SUPER-OCTAVO",
+  "level": "element",
+  "elementType": "value",
+  "label": {
+    "en": "Book Super Octavo (178 x 279 mm)",
+    "nb": "Bok Super Octavo (178 x 279 mm)",
+    "de": "Buch Super Octavo (178 x 279 mm)",
+    "es": "Libro Super Octavo (178 x 279 mm)",
+    "ja": "書籍 Super Octavo (178 x 279 mm)",
+    "zh-Hans": "图书 Super Octavo (178 x 279 mm)",
+    "sv": "Bok Super Octavo (178 x 279 mm)",
+    "da": "Bog Super Octavo (178 x 279 mm)",
+    "nl": "Boek Super Octavo (178 x 279 mm)",
+    "pl": "Książka Super Octavo (178 x 279 mm)",
+    "pt": "Livro Super Octavo (178 x 279 mm)",
+    "hi": "पुस्तक Super Octavo (178 x 279 mm)",
+    "fr": "Livre Super Octavo (178 x 279 mm)",
+    "fi": "Kirja Super Octavo (178 x 279 mm)",
+    "is": "Bók Super Octavo (178 x 279 mm)"
+  },
+  "altLabels": {
+    "en": [
+      "Super Octavo",
+      "Super 8vo",
+      "7 x 11 in",
+      "178 x 279 mm",
+      "178x279"
+    ]
+  },
+  "inScheme": "https://ptpge.org/v1/scheme",
+  "group": "configurations",
+  "broader": "https://ptpge.org/v1/printing/configurations/formats/book-formats",
+  "properties": {
+    "width": 178,
+    "height": 279,
+    "unit": "mm",
+    "aspectRatio": 1.5674,
+    "standard": "convention",
+    "area": 49662
+  },
+  "created": "2026-12-13T19:50:01Z",
+  "modified": "2026-12-13T19:50:01Z",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "semanticSource": [
+    {
+      "standard": "XJDF",
+      "version": "2.2",
+      "elements": [
+        "LayoutIntent",
+        "Media"
+      ],
+      "refs": [
+        "§ 7.3 LayoutIntent/FinishedDimensions"
+      ]
+    }
+  ],
+  "definition": {
+    "en": "178 × 279 mm (7 × 11 in), the closed book, portrait — the book trim size the British and American trade calls «Super Octavo».",
+    "nb": "178 × 279 mm (7 × 11 in), den lukkede boken, stående — bokformatet britisk og amerikansk bransje kaller «Super Octavo».",
+    "de": "178 × 279 mm (7 × 11 in), das geschlossene Buch, Hochformat — das Buchformat, das die britische und amerikanische Branche «Super Octavo» nennt.",
+    "es": "178 × 279 mm (7 × 11 in), el libro cerrado, vertical — el formato de libro que el sector británico y estadounidense llama «Super Octavo».",
+    "ja": "178 × 279 mm（7 × 11 インチ）、閉じた状態の本、縦長 — 英国および米国の業界で「Super Octavo」と呼ばれる書籍の仕上がり寸法。",
+    "zh-Hans": "178 × 279 mm（7 × 11 英寸），合上的书，竖版 — 英国和美国行业称为“Super Octavo”的图书成品尺寸。",
+    "sv": "178 × 279 mm (7 × 11 in), den stängda boken, stående — bokformatet som brittisk och amerikansk bransch kallar «Super Octavo».",
+    "da": "178 × 279 mm (7 × 11 in), den lukkede bog, stående — det bogformat, som den britiske og amerikanske branche kalder «Super Octavo».",
+    "nl": "178 × 279 mm (7 × 11 in), het gesloten boek, staand — het boekformaat dat de Britse en Amerikaanse branche «Super Octavo» noemt.",
+    "pl": "178 × 279 mm (7 × 11 in), zamknięta książka, pionowo — format książki, który branża brytyjska i amerykańska nazywa «Super Octavo».",
+    "pt": "178 × 279 mm (7 × 11 in), o livro fechado, vertical — o formato de livro que o setor britânico e norte-americano chama de «Super Octavo».",
+    "hi": "178 × 279 mm (7 × 11 इंच), बंद किताब, खड़ा — किताब का वह आकार जिसे ब्रिटिश और अमेरिकी उद्योग «Super Octavo» कहता है।",
+    "fr": "178 × 279 mm (7 × 11 in), le livre fermé, portrait — le format de livre que la profession britannique et américaine appelle «Super Octavo».",
+    "fi": "178 × 279 mm (7 × 11 in), suljettu kirja, pysty — kirjakoko, jota brittiläinen ja amerikkalainen ala kutsuu nimellä «Super Octavo».",
+    "is": "178 × 279 mm (7 × 11 in), lokuð bók, skammsnið — bókastærðin sem breska og bandaríska greinin kallar «Super Octavo»."
+  },
+  "creator": "https://ptpge.org/contributors/ptpge",
+  "contributor": [
+    "https://ptpge.org/contributors/patrik-knutsson"
+  ]
+}

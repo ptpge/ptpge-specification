@@ -1,0 +1,83 @@
+{
+  "@context": "https://ptpge.org/v1/context.jsonld",
+  "id": "https://ptpge.org/v1/printing/configurations/formats/book-formats/imperial-octavo",
+  "type": "skos:Concept",
+  "version": "2026-12-14",
+  "status": "proposed",
+  "notation": "P:CF§BOOK-IMPERIAL-OCTAVO",
+  "level": "element",
+  "elementType": "value",
+  "label": {
+    "en": "Book Imperial Octavo (210 x 292 mm)",
+    "nb": "Bok Imperial Octavo (210 x 292 mm)",
+    "de": "Buch Imperial Octavo (210 x 292 mm)",
+    "es": "Libro Imperial Octavo (210 x 292 mm)",
+    "ja": "書籍 Imperial Octavo (210 x 292 mm)",
+    "zh-Hans": "图书 Imperial Octavo (210 x 292 mm)",
+    "sv": "Bok Imperial Octavo (210 x 292 mm)",
+    "da": "Bog Imperial Octavo (210 x 292 mm)",
+    "nl": "Boek Imperial Octavo (210 x 292 mm)",
+    "pl": "Książka Imperial Octavo (210 x 292 mm)",
+    "pt": "Livro Imperial Octavo (210 x 292 mm)",
+    "hi": "पुस्तक Imperial Octavo (210 x 292 mm)",
+    "fr": "Livre Imperial Octavo (210 x 292 mm)",
+    "fi": "Kirja Imperial Octavo (210 x 292 mm)",
+    "is": "Bók Imperial Octavo (210 x 292 mm)"
+  },
+  "altLabels": {
+    "en": [
+      "Imperial Octavo",
+      "Imperial 8vo",
+      "210 x 292 mm",
+      "210x292"
+    ]
+  },
+  "inScheme": "https://ptpge.org/v1/scheme",
+  "group": "configurations",
+  "broader": "https://ptpge.org/v1/printing/configurations/formats/book-formats",
+  "properties": {
+    "width": 210,
+    "height": 292,
+    "unit": "mm",
+    "aspectRatio": 1.3905,
+    "standard": "convention",
+    "area": 61320
+  },
+  "created": "2026-12-13T19:50:01Z",
+  "modified": "2026-12-13T19:50:01Z",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "semanticSource": [
+    {
+      "standard": "XJDF",
+      "version": "2.2",
+      "elements": [
+        "LayoutIntent",
+        "Media"
+      ],
+      "refs": [
+        "§ 7.3 LayoutIntent/FinishedDimensions"
+      ]
+    }
+  ],
+  "definition": {
+    "en": "210 × 292 mm (8.25 × 11.5 in), the closed book, portrait — the book trim size the British and American trade calls «Imperial Octavo».",
+    "nb": "210 × 292 mm (8.25 × 11.5 in), den lukkede boken, stående — bokformatet britisk og amerikansk bransje kaller «Imperial Octavo».",
+    "de": "210 × 292 mm (8.25 × 11.5 in), das geschlossene Buch, Hochformat — das Buchformat, das die britische und amerikanische Branche «Imperial Octavo» nennt.",
+    "es": "210 × 292 mm (8.25 × 11.5 in), el libro cerrado, vertical — el formato de libro que el sector británico y estadounidense llama «Imperial Octavo».",
+    "ja": "210 × 292 mm（8.25 × 11.5 インチ）、閉じた状態の本、縦長 — 英国および米国の業界で「Imperial Octavo」と呼ばれる書籍の仕上がり寸法。",
+    "zh-Hans": "210 × 292 mm（8.25 × 11.5 英寸），合上的书，竖版 — 英国和美国行业称为“Imperial Octavo”的图书成品尺寸。",
+    "sv": "210 × 292 mm (8.25 × 11.5 in), den stängda boken, stående — bokformatet som brittisk och amerikansk bransch kallar «Imperial Octavo».",
+    "da": "210 × 292 mm (8.25 × 11.5 in), den lukkede bog, stående — det bogformat, som den britiske og amerikanske branche kalder «Imperial Octavo».",
+    "nl": "210 × 292 mm (8.25 × 11.5 in), het gesloten boek, staand — het boekformaat dat de Britse en Amerikaanse branche «Imperial Octavo» noemt.",
+    "pl": "210 × 292 mm (8.25 × 11.5 in), zamknięta książka, pionowo — format książki, który branża brytyjska i amerykańska nazywa «Imperial Octavo».",
+    "pt": "210 × 292 mm (8.25 × 11.5 in), o livro fechado, vertical — o formato de livro que o setor britânico e norte-americano chama de «Imperial Octavo».",
+    "hi": "210 × 292 mm (8.25 × 11.5 इंच), बंद किताब, खड़ा — किताब का वह आकार जिसे ब्रिटिश और अमेरिकी उद्योग «Imperial Octavo» कहता है।",
+    "fr": "210 × 292 mm (8.25 × 11.5 in), le livre fermé, portrait — le format de livre que la profession britannique et américaine appelle «Imperial Octavo».",
+    "fi": "210 × 292 mm (8.25 × 11.5 in), suljettu kirja, pysty — kirjakoko, jota brittiläinen ja amerikkalainen ala kutsuu nimellä «Imperial Octavo».",
+    "is": "210 × 292 mm (8.25 × 11.5 in), lokuð bók, skammsnið — bókastærðin sem breska og bandaríska greinin kallar «Imperial Octavo»."
+  },
+  "creator": "https://ptpge.org/contributors/ptpge",
+  "contributor": [
+    "https://ptpge.org/contributors/patrik-knutsson"
+  ]
+}

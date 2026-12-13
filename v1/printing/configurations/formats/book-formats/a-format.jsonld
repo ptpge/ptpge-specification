@@ -1,0 +1,85 @@
+{
+  "@context": "https://ptpge.org/v1/context.jsonld",
+  "id": "https://ptpge.org/v1/printing/configurations/formats/book-formats/a-format",
+  "type": "skos:Concept",
+  "version": "2026-12-14",
+  "status": "proposed",
+  "notation": "P:CF§BOOK-A-FORMAT",
+  "level": "element",
+  "elementType": "value",
+  "label": {
+    "en": "Book A Format (110 x 178 mm)",
+    "nb": "Bok A Format (110 x 178 mm)",
+    "de": "Buch A Format (110 x 178 mm)",
+    "es": "Libro A Format (110 x 178 mm)",
+    "ja": "書籍 A Format (110 x 178 mm)",
+    "zh-Hans": "图书 A Format (110 x 178 mm)",
+    "sv": "Bok A Format (110 x 178 mm)",
+    "da": "Bog A Format (110 x 178 mm)",
+    "nl": "Boek A Format (110 x 178 mm)",
+    "pl": "Książka A Format (110 x 178 mm)",
+    "pt": "Livro A Format (110 x 178 mm)",
+    "hi": "पुस्तक A Format (110 x 178 mm)",
+    "fr": "Livre A Format (110 x 178 mm)",
+    "fi": "Kirja A Format (110 x 178 mm)",
+    "is": "Bók A Format (110 x 178 mm)"
+  },
+  "altLabels": {
+    "en": [
+      "A Format",
+      "A-format",
+      "A format paperback",
+      "Mass-market paperback size",
+      "110 x 178 mm",
+      "110x178"
+    ]
+  },
+  "inScheme": "https://ptpge.org/v1/scheme",
+  "group": "configurations",
+  "broader": "https://ptpge.org/v1/printing/configurations/formats/book-formats",
+  "properties": {
+    "width": 110,
+    "height": 178,
+    "unit": "mm",
+    "aspectRatio": 1.6182,
+    "standard": "convention",
+    "area": 19580
+  },
+  "created": "2026-12-13T19:50:01Z",
+  "modified": "2026-12-13T19:50:01Z",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "semanticSource": [
+    {
+      "standard": "XJDF",
+      "version": "2.2",
+      "elements": [
+        "LayoutIntent",
+        "Media"
+      ],
+      "refs": [
+        "§ 7.3 LayoutIntent/FinishedDimensions"
+      ]
+    }
+  ],
+  "definition": {
+    "en": "110 × 178 mm (4.33 × 7.01 in), the closed book, portrait — the book trim size the British and American trade calls «A Format».",
+    "nb": "110 × 178 mm (4.33 × 7.01 in), den lukkede boken, stående — bokformatet britisk og amerikansk bransje kaller «A Format».",
+    "de": "110 × 178 mm (4.33 × 7.01 in), das geschlossene Buch, Hochformat — das Buchformat, das die britische und amerikanische Branche «A Format» nennt.",
+    "es": "110 × 178 mm (4.33 × 7.01 in), el libro cerrado, vertical — el formato de libro que el sector británico y estadounidense llama «A Format».",
+    "ja": "110 × 178 mm（4.33 × 7.01 インチ）、閉じた状態の本、縦長 — 英国および米国の業界で「A Format」と呼ばれる書籍の仕上がり寸法。",
+    "zh-Hans": "110 × 178 mm（4.33 × 7.01 英寸），合上的书，竖版 — 英国和美国行业称为“A Format”的图书成品尺寸。",
+    "sv": "110 × 178 mm (4.33 × 7.01 in), den stängda boken, stående — bokformatet som brittisk och amerikansk bransch kallar «A Format».",
+    "da": "110 × 178 mm (4.33 × 7.01 in), den lukkede bog, stående — det bogformat, som den britiske og amerikanske branche kalder «A Format».",
+    "nl": "110 × 178 mm (4.33 × 7.01 in), het gesloten boek, staand — het boekformaat dat de Britse en Amerikaanse branche «A Format» noemt.",
+    "pl": "110 × 178 mm (4.33 × 7.01 in), zamknięta książka, pionowo — format książki, który branża brytyjska i amerykańska nazywa «A Format».",
+    "pt": "110 × 178 mm (4.33 × 7.01 in), o livro fechado, vertical — o formato de livro que o setor britânico e norte-americano chama de «A Format».",
+    "hi": "110 × 178 mm (4.33 × 7.01 इंच), बंद किताब, खड़ा — किताब का वह आकार जिसे ब्रिटिश और अमेरिकी उद्योग «A Format» कहता है।",
+    "fr": "110 × 178 mm (4.33 × 7.01 in), le livre fermé, portrait — le format de livre que la profession britannique et américaine appelle «A Format».",
+    "fi": "110 × 178 mm (4.33 × 7.01 in), suljettu kirja, pysty — kirjakoko, jota brittiläinen ja amerikkalainen ala kutsuu nimellä «A Format».",
+    "is": "110 × 178 mm (4.33 × 7.01 in), lokuð bók, skammsnið — bókastærðin sem breska og bandaríska greinin kallar «A Format»."
+  },
+  "creator": "https://ptpge.org/contributors/ptpge",
+  "contributor": [
+    "https://ptpge.org/contributors/patrik-knutsson"
+  ]
+}

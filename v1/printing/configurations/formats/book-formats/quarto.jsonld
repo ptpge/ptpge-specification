@@ -1,0 +1,83 @@
+{
+  "@context": "https://ptpge.org/v1/context.jsonld",
+  "id": "https://ptpge.org/v1/printing/configurations/formats/book-formats/quarto",
+  "type": "skos:Concept",
+  "version": "2026-12-14",
+  "status": "proposed",
+  "notation": "P:CF§BOOK-QUARTO",
+  "level": "element",
+  "elementType": "value",
+  "label": {
+    "en": "Book Quarto (241 x 305 mm)",
+    "nb": "Bok Quarto (241 x 305 mm)",
+    "de": "Buch Quarto (241 x 305 mm)",
+    "es": "Libro Quarto (241 x 305 mm)",
+    "ja": "書籍 Quarto (241 x 305 mm)",
+    "zh-Hans": "图书 Quarto (241 x 305 mm)",
+    "sv": "Bok Quarto (241 x 305 mm)",
+    "da": "Bog Quarto (241 x 305 mm)",
+    "nl": "Boek Quarto (241 x 305 mm)",
+    "pl": "Książka Quarto (241 x 305 mm)",
+    "pt": "Livro Quarto (241 x 305 mm)",
+    "hi": "पुस्तक Quarto (241 x 305 mm)",
+    "fr": "Livre Quarto (241 x 305 mm)",
+    "fi": "Kirja Quarto (241 x 305 mm)",
+    "is": "Bók Quarto (241 x 305 mm)"
+  },
+  "altLabels": {
+    "en": [
+      "Quarto",
+      "4to",
+      "241 x 305 mm",
+      "241x305"
+    ]
+  },
+  "inScheme": "https://ptpge.org/v1/scheme",
+  "group": "configurations",
+  "broader": "https://ptpge.org/v1/printing/configurations/formats/book-formats",
+  "properties": {
+    "width": 241,
+    "height": 305,
+    "unit": "mm",
+    "aspectRatio": 1.2656,
+    "standard": "convention",
+    "area": 73505
+  },
+  "created": "2026-12-13T19:50:01Z",
+  "modified": "2026-12-13T19:50:01Z",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "semanticSource": [
+    {
+      "standard": "XJDF",
+      "version": "2.2",
+      "elements": [
+        "LayoutIntent",
+        "Media"
+      ],
+      "refs": [
+        "§ 7.3 LayoutIntent/FinishedDimensions"
+      ]
+    }
+  ],
+  "definition": {
+    "en": "241 × 305 mm (9.5 × 12 in), the closed book, portrait — the book trim size the British and American trade calls «Quarto».",
+    "nb": "241 × 305 mm (9.5 × 12 in), den lukkede boken, stående — bokformatet britisk og amerikansk bransje kaller «Quarto».",
+    "de": "241 × 305 mm (9.5 × 12 in), das geschlossene Buch, Hochformat — das Buchformat, das die britische und amerikanische Branche «Quarto» nennt.",
+    "es": "241 × 305 mm (9.5 × 12 in), el libro cerrado, vertical — el formato de libro que el sector británico y estadounidense llama «Quarto».",
+    "ja": "241 × 305 mm（9.5 × 12 インチ）、閉じた状態の本、縦長 — 英国および米国の業界で「Quarto」と呼ばれる書籍の仕上がり寸法。",
+    "zh-Hans": "241 × 305 mm（9.5 × 12 英寸），合上的书，竖版 — 英国和美国行业称为“Quarto”的图书成品尺寸。",
+    "sv": "241 × 305 mm (9.5 × 12 in), den stängda boken, stående — bokformatet som brittisk och amerikansk bransch kallar «Quarto».",
+    "da": "241 × 305 mm (9.5 × 12 in), den lukkede bog, stående — det bogformat, som den britiske og amerikanske branche kalder «Quarto».",
+    "nl": "241 × 305 mm (9.5 × 12 in), het gesloten boek, staand — het boekformaat dat de Britse en Amerikaanse branche «Quarto» noemt.",
+    "pl": "241 × 305 mm (9.5 × 12 in), zamknięta książka, pionowo — format książki, który branża brytyjska i amerykańska nazywa «Quarto».",
+    "pt": "241 × 305 mm (9.5 × 12 in), o livro fechado, vertical — o formato de livro que o setor britânico e norte-americano chama de «Quarto».",
+    "hi": "241 × 305 mm (9.5 × 12 इंच), बंद किताब, खड़ा — किताब का वह आकार जिसे ब्रिटिश और अमेरिकी उद्योग «Quarto» कहता है।",
+    "fr": "241 × 305 mm (9.5 × 12 in), le livre fermé, portrait — le format de livre que la profession britannique et américaine appelle «Quarto».",
+    "fi": "241 × 305 mm (9.5 × 12 in), suljettu kirja, pysty — kirjakoko, jota brittiläinen ja amerikkalainen ala kutsuu nimellä «Quarto».",
+    "is": "241 × 305 mm (9.5 × 12 in), lokuð bók, skammsnið — bókastærðin sem breska og bandaríska greinin kallar «Quarto»."
+  },
+  "creator": "https://ptpge.org/contributors/ptpge",
+  "contributor": [
+    "https://ptpge.org/contributors/patrik-knutsson"
+  ]
+}

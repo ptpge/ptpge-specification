@@ -1,0 +1,65 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ptpge: <https://ptpge.org/ns/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ptpge.org/v1/printing/configurations/formats/book-formats/super-octavo> a skos:Concept ;
+    dcterms:created "2026-12-13T19:50:01+00:00"^^xsd:dateTime ;
+    dcterms:creator "https://ptpge.org/contributors/ptpge" ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-13T19:50:01+00:00"^^xsd:dateTime ;
+    skos:altLabel "178 x 279 mm"@en,
+        "178x279"@en,
+        "7 x 11 in"@en,
+        "Super 8vo"@en,
+        "Super Octavo"@en ;
+    skos:broader <https://ptpge.org/v1/printing/configurations/formats/book-formats> ;
+    skos:definition "178 × 279 mm (7 × 11 in), den lukkede bog, stående — det bogformat, som den britiske og amerikanske branche kalder «Super Octavo»."@da,
+        "178 × 279 mm (7 × 11 in), das geschlossene Buch, Hochformat — das Buchformat, das die britische und amerikanische Branche «Super Octavo» nennt."@de,
+        "178 × 279 mm (7 × 11 in), the closed book, portrait — the book trim size the British and American trade calls «Super Octavo»."@en,
+        "178 × 279 mm (7 × 11 in), el libro cerrado, vertical — el formato de libro que el sector británico y estadounidense llama «Super Octavo»."@es,
+        "178 × 279 mm (7 × 11 in), suljettu kirja, pysty — kirjakoko, jota brittiläinen ja amerikkalainen ala kutsuu nimellä «Super Octavo»."@fi,
+        "178 × 279 mm (7 × 11 in), le livre fermé, portrait — le format de livre que la profession britannique et américaine appelle «Super Octavo»."@fr,
+        "178 × 279 mm (7 × 11 इंच), बंद किताब, खड़ा — किताब का वह आकार जिसे ब्रिटिश और अमेरिकी उद्योग «Super Octavo» कहता है।"@hi,
+        "178 × 279 mm (7 × 11 in), lokuð bók, skammsnið — bókastærðin sem breska og bandaríska greinin kallar «Super Octavo»."@is,
+        "178 × 279 mm（7 × 11 インチ）、閉じた状態の本、縦長 — 英国および米国の業界で「Super Octavo」と呼ばれる書籍の仕上がり寸法。"@ja,
+        "178 × 279 mm (7 × 11 in), den lukkede boken, stående — bokformatet britisk og amerikansk bransje kaller «Super Octavo»."@nb,
+        "178 × 279 mm (7 × 11 in), het gesloten boek, staand — het boekformaat dat de Britse en Amerikaanse branche «Super Octavo» noemt."@nl,
+        "178 × 279 mm (7 × 11 in), zamknięta książka, pionowo — format książki, który branża brytyjska i amerykańska nazywa «Super Octavo»."@pl,
+        "178 × 279 mm (7 × 11 in), o livro fechado, vertical — o formato de livro que o setor britânico e norte-americano chama de «Super Octavo»."@pt,
+        "178 × 279 mm (7 × 11 in), den stängda boken, stående — bokformatet som brittisk och amerikansk bransch kallar «Super Octavo»."@sv,
+        "178 × 279 mm（7 × 11 英寸），合上的书，竖版 — 英国和美国行业称为“Super Octavo”的图书成品尺寸。"@zh-Hans ;
+    skos:inScheme <https://ptpge.org/v1/scheme> ;
+    skos:notation "P:CF§BOOK-SUPER-OCTAVO" ;
+    skos:prefLabel "Bog Super Octavo (178 x 279 mm)"@da,
+        "Buch Super Octavo (178 x 279 mm)"@de,
+        "Book Super Octavo (178 x 279 mm)"@en,
+        "Libro Super Octavo (178 x 279 mm)"@es,
+        "Kirja Super Octavo (178 x 279 mm)"@fi,
+        "Livre Super Octavo (178 x 279 mm)"@fr,
+        "पुस्तक Super Octavo (178 x 279 mm)"@hi,
+        "Bók Super Octavo (178 x 279 mm)"@is,
+        "書籍 Super Octavo (178 x 279 mm)"@ja,
+        "Bok Super Octavo (178 x 279 mm)"@nb,
+        "Boek Super Octavo (178 x 279 mm)"@nl,
+        "Książka Super Octavo (178 x 279 mm)"@pl,
+        "Livro Super Octavo (178 x 279 mm)"@pt,
+        "Bok Super Octavo (178 x 279 mm)"@sv,
+        "图书 Super Octavo (178 x 279 mm)"@zh-Hans ;
+    ptpge:elementType "value" ;
+    ptpge:group "configurations" ;
+    ptpge:hasProperty [ ptpge:area 49662.0 ;
+            ptpge:aspectRatio 1.5674 ;
+            ptpge:height 279.0 ;
+            ptpge:standard "convention" ;
+            ptpge:unit "mm" ;
+            ptpge:width 178.0 ] ;
+    ptpge:level "element" ;
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§ 7.3 LayoutIntent/FinishedDimensions" ;
+            ptpge:sourceElement "LayoutIntent",
+                "Media" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ] ;
+    ptpge:status "proposed" ;
+    ptpge:version "2026-12-14" .
+

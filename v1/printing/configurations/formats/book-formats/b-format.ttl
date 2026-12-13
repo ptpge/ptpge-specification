@@ -1,0 +1,65 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ptpge: <https://ptpge.org/ns/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ptpge.org/v1/printing/configurations/formats/book-formats/b-format> a skos:Concept ;
+    dcterms:created "2026-12-13T19:50:01+00:00"^^xsd:dateTime ;
+    dcterms:creator "https://ptpge.org/contributors/ptpge" ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-13T19:50:01+00:00"^^xsd:dateTime ;
+    skos:altLabel "129 x 198 mm"@en,
+        "129x198"@en,
+        "B Format"@en,
+        "B format paperback"@en,
+        "B-format"@en ;
+    skos:broader <https://ptpge.org/v1/printing/configurations/formats/book-formats> ;
+    skos:definition "129 × 198 mm (5.08 × 7.8 in), den lukkede bog, stående — det bogformat, som den britiske og amerikanske branche kalder «B Format»."@da,
+        "129 × 198 mm (5.08 × 7.8 in), das geschlossene Buch, Hochformat — das Buchformat, das die britische und amerikanische Branche «B Format» nennt."@de,
+        "129 × 198 mm (5.08 × 7.8 in), the closed book, portrait — the book trim size the British and American trade calls «B Format»."@en,
+        "129 × 198 mm (5.08 × 7.8 in), el libro cerrado, vertical — el formato de libro que el sector británico y estadounidense llama «B Format»."@es,
+        "129 × 198 mm (5.08 × 7.8 in), suljettu kirja, pysty — kirjakoko, jota brittiläinen ja amerikkalainen ala kutsuu nimellä «B Format»."@fi,
+        "129 × 198 mm (5.08 × 7.8 in), le livre fermé, portrait — le format de livre que la profession britannique et américaine appelle «B Format»."@fr,
+        "129 × 198 mm (5.08 × 7.8 इंच), बंद किताब, खड़ा — किताब का वह आकार जिसे ब्रिटिश और अमेरिकी उद्योग «B Format» कहता है।"@hi,
+        "129 × 198 mm (5.08 × 7.8 in), lokuð bók, skammsnið — bókastærðin sem breska og bandaríska greinin kallar «B Format»."@is,
+        "129 × 198 mm（5.08 × 7.8 インチ）、閉じた状態の本、縦長 — 英国および米国の業界で「B Format」と呼ばれる書籍の仕上がり寸法。"@ja,
+        "129 × 198 mm (5.08 × 7.8 in), den lukkede boken, stående — bokformatet britisk og amerikansk bransje kaller «B Format»."@nb,
+        "129 × 198 mm (5.08 × 7.8 in), het gesloten boek, staand — het boekformaat dat de Britse en Amerikaanse branche «B Format» noemt."@nl,
+        "129 × 198 mm (5.08 × 7.8 in), zamknięta książka, pionowo — format książki, który branża brytyjska i amerykańska nazywa «B Format»."@pl,
+        "129 × 198 mm (5.08 × 7.8 in), o livro fechado, vertical — o formato de livro que o setor britânico e norte-americano chama de «B Format»."@pt,
+        "129 × 198 mm (5.08 × 7.8 in), den stängda boken, stående — bokformatet som brittisk och amerikansk bransch kallar «B Format»."@sv,
+        "129 × 198 mm（5.08 × 7.8 英寸），合上的书，竖版 — 英国和美国行业称为“B Format”的图书成品尺寸。"@zh-Hans ;
+    skos:inScheme <https://ptpge.org/v1/scheme> ;
+    skos:notation "P:CF§BOOK-B-FORMAT" ;
+    skos:prefLabel "Bog B Format (129 x 198 mm)"@da,
+        "Buch B Format (129 x 198 mm)"@de,
+        "Book B Format (129 x 198 mm)"@en,
+        "Libro B Format (129 x 198 mm)"@es,
+        "Kirja B Format (129 x 198 mm)"@fi,
+        "Livre B Format (129 x 198 mm)"@fr,
+        "पुस्तक B Format (129 x 198 mm)"@hi,
+        "Bók B Format (129 x 198 mm)"@is,
+        "書籍 B Format (129 x 198 mm)"@ja,
+        "Bok B Format (129 x 198 mm)"@nb,
+        "Boek B Format (129 x 198 mm)"@nl,
+        "Książka B Format (129 x 198 mm)"@pl,
+        "Livro B Format (129 x 198 mm)"@pt,
+        "Bok B Format (129 x 198 mm)"@sv,
+        "图书 B Format (129 x 198 mm)"@zh-Hans ;
+    ptpge:elementType "value" ;
+    ptpge:group "configurations" ;
+    ptpge:hasProperty [ ptpge:area 25542.0 ;
+            ptpge:aspectRatio 1.5349 ;
+            ptpge:height 198.0 ;
+            ptpge:standard "convention" ;
+            ptpge:unit "mm" ;
+            ptpge:width 129.0 ] ;
+    ptpge:level "element" ;
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§ 7.3 LayoutIntent/FinishedDimensions" ;
+            ptpge:sourceElement "LayoutIntent",
+                "Media" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ] ;
+    ptpge:status "proposed" ;
+    ptpge:version "2026-12-14" .
+

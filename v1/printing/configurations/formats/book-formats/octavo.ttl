@@ -1,0 +1,67 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ptpge: <https://ptpge.org/ns/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ptpge.org/v1/printing/configurations/formats/book-formats/octavo> a skos:Concept ;
+    dcterms:created "2026-12-13T19:50:01+00:00"^^xsd:dateTime ;
+    dcterms:creator "https://ptpge.org/contributors/ptpge" ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-13T19:50:01+00:00"^^xsd:dateTime ;
+    skos:altLabel "152 x 229 mm"@en,
+        "152x229"@en,
+        "6 x 9 book"@en,
+        "6 x 9 in"@en,
+        "6x9"@en,
+        "8vo"@en,
+        "Octavo"@en ;
+    skos:broader <https://ptpge.org/v1/printing/configurations/formats/book-formats> ;
+    skos:definition "152 × 229 mm (6 × 9 in), den lukkede bog, stående — det bogformat, som den britiske og amerikanske branche kalder «Octavo»."@da,
+        "152 × 229 mm (6 × 9 in), das geschlossene Buch, Hochformat — das Buchformat, das die britische und amerikanische Branche «Octavo» nennt."@de,
+        "152 × 229 mm (6 × 9 in), the closed book, portrait — the book trim size the British and American trade calls «Octavo»."@en,
+        "152 × 229 mm (6 × 9 in), el libro cerrado, vertical — el formato de libro que el sector británico y estadounidense llama «Octavo»."@es,
+        "152 × 229 mm (6 × 9 in), suljettu kirja, pysty — kirjakoko, jota brittiläinen ja amerikkalainen ala kutsuu nimellä «Octavo»."@fi,
+        "152 × 229 mm (6 × 9 in), le livre fermé, portrait — le format de livre que la profession britannique et américaine appelle «Octavo»."@fr,
+        "152 × 229 mm (6 × 9 इंच), बंद किताब, खड़ा — किताब का वह आकार जिसे ब्रिटिश और अमेरिकी उद्योग «Octavo» कहता है।"@hi,
+        "152 × 229 mm (6 × 9 in), lokuð bók, skammsnið — bókastærðin sem breska og bandaríska greinin kallar «Octavo»."@is,
+        "152 × 229 mm（6 × 9 インチ）、閉じた状態の本、縦長 — 英国および米国の業界で「Octavo」と呼ばれる書籍の仕上がり寸法。"@ja,
+        "152 × 229 mm (6 × 9 in), den lukkede boken, stående — bokformatet britisk og amerikansk bransje kaller «Octavo»."@nb,
+        "152 × 229 mm (6 × 9 in), het gesloten boek, staand — het boekformaat dat de Britse en Amerikaanse branche «Octavo» noemt."@nl,
+        "152 × 229 mm (6 × 9 in), zamknięta książka, pionowo — format książki, który branża brytyjska i amerykańska nazywa «Octavo»."@pl,
+        "152 × 229 mm (6 × 9 in), o livro fechado, vertical — o formato de livro que o setor britânico e norte-americano chama de «Octavo»."@pt,
+        "152 × 229 mm (6 × 9 in), den stängda boken, stående — bokformatet som brittisk och amerikansk bransch kallar «Octavo»."@sv,
+        "152 × 229 mm（6 × 9 英寸），合上的书，竖版 — 英国和美国行业称为“Octavo”的图书成品尺寸。"@zh-Hans ;
+    skos:inScheme <https://ptpge.org/v1/scheme> ;
+    skos:notation "P:CF§BOOK-OCTAVO" ;
+    skos:prefLabel "Bog Octavo (152 x 229 mm)"@da,
+        "Buch Octavo (152 x 229 mm)"@de,
+        "Book Octavo (152 x 229 mm)"@en,
+        "Libro Octavo (152 x 229 mm)"@es,
+        "Kirja Octavo (152 x 229 mm)"@fi,
+        "Livre Octavo (152 x 229 mm)"@fr,
+        "पुस्तक Octavo (152 x 229 mm)"@hi,
+        "Bók Octavo (152 x 229 mm)"@is,
+        "書籍 Octavo (152 x 229 mm)"@ja,
+        "Bok Octavo (152 x 229 mm)"@nb,
+        "Boek Octavo (152 x 229 mm)"@nl,
+        "Książka Octavo (152 x 229 mm)"@pl,
+        "Livro Octavo (152 x 229 mm)"@pt,
+        "Bok Octavo (152 x 229 mm)"@sv,
+        "图书 Octavo (152 x 229 mm)"@zh-Hans ;
+    ptpge:elementType "value" ;
+    ptpge:group "configurations" ;
+    ptpge:hasProperty [ ptpge:area 34808.0 ;
+            ptpge:aspectRatio 1.5066 ;
+            ptpge:height 229.0 ;
+            ptpge:standard "convention" ;
+            ptpge:unit "mm" ;
+            ptpge:width 152.0 ] ;
+    ptpge:level "element" ;
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§ 7.3 LayoutIntent/FinishedDimensions" ;
+            ptpge:sourceElement "LayoutIntent",
+                "Media" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ] ;
+    ptpge:status "proposed" ;
+    ptpge:version "2026-12-14" .
+

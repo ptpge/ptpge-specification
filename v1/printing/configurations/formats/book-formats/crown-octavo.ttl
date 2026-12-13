@@ -1,0 +1,64 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ptpge: <https://ptpge.org/ns/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ptpge.org/v1/printing/configurations/formats/book-formats/crown-octavo> a skos:Concept ;
+    dcterms:created "2026-12-13T19:50:01+00:00"^^xsd:dateTime ;
+    dcterms:creator "https://ptpge.org/contributors/ptpge" ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-13T19:50:01+00:00"^^xsd:dateTime ;
+    skos:altLabel "137 x 203 mm"@en,
+        "137x203"@en,
+        "Crown 8vo"@en,
+        "Crown Octavo"@en ;
+    skos:broader <https://ptpge.org/v1/printing/configurations/formats/book-formats> ;
+    skos:definition "137 × 203 mm (5.38 × 8 in), den lukkede bog, stående — det bogformat, som den britiske og amerikanske branche kalder «Crown Octavo»."@da,
+        "137 × 203 mm (5.38 × 8 in), das geschlossene Buch, Hochformat — das Buchformat, das die britische und amerikanische Branche «Crown Octavo» nennt."@de,
+        "137 × 203 mm (5.38 × 8 in), the closed book, portrait — the book trim size the British and American trade calls «Crown Octavo»."@en,
+        "137 × 203 mm (5.38 × 8 in), el libro cerrado, vertical — el formato de libro que el sector británico y estadounidense llama «Crown Octavo»."@es,
+        "137 × 203 mm (5.38 × 8 in), suljettu kirja, pysty — kirjakoko, jota brittiläinen ja amerikkalainen ala kutsuu nimellä «Crown Octavo»."@fi,
+        "137 × 203 mm (5.38 × 8 in), le livre fermé, portrait — le format de livre que la profession britannique et américaine appelle «Crown Octavo»."@fr,
+        "137 × 203 mm (5.38 × 8 इंच), बंद किताब, खड़ा — किताब का वह आकार जिसे ब्रिटिश और अमेरिकी उद्योग «Crown Octavo» कहता है।"@hi,
+        "137 × 203 mm (5.38 × 8 in), lokuð bók, skammsnið — bókastærðin sem breska og bandaríska greinin kallar «Crown Octavo»."@is,
+        "137 × 203 mm（5.38 × 8 インチ）、閉じた状態の本、縦長 — 英国および米国の業界で「Crown Octavo」と呼ばれる書籍の仕上がり寸法。"@ja,
+        "137 × 203 mm (5.38 × 8 in), den lukkede boken, stående — bokformatet britisk og amerikansk bransje kaller «Crown Octavo»."@nb,
+        "137 × 203 mm (5.38 × 8 in), het gesloten boek, staand — het boekformaat dat de Britse en Amerikaanse branche «Crown Octavo» noemt."@nl,
+        "137 × 203 mm (5.38 × 8 in), zamknięta książka, pionowo — format książki, który branża brytyjska i amerykańska nazywa «Crown Octavo»."@pl,
+        "137 × 203 mm (5.38 × 8 in), o livro fechado, vertical — o formato de livro que o setor britânico e norte-americano chama de «Crown Octavo»."@pt,
+        "137 × 203 mm (5.38 × 8 in), den stängda boken, stående — bokformatet som brittisk och amerikansk bransch kallar «Crown Octavo»."@sv,
+        "137 × 203 mm（5.38 × 8 英寸），合上的书，竖版 — 英国和美国行业称为“Crown Octavo”的图书成品尺寸。"@zh-Hans ;
+    skos:inScheme <https://ptpge.org/v1/scheme> ;
+    skos:notation "P:CF§BOOK-CROWN-OCTAVO" ;
+    skos:prefLabel "Bog Crown Octavo (137 x 203 mm)"@da,
+        "Buch Crown Octavo (137 x 203 mm)"@de,
+        "Book Crown Octavo (137 x 203 mm)"@en,
+        "Libro Crown Octavo (137 x 203 mm)"@es,
+        "Kirja Crown Octavo (137 x 203 mm)"@fi,
+        "Livre Crown Octavo (137 x 203 mm)"@fr,
+        "पुस्तक Crown Octavo (137 x 203 mm)"@hi,
+        "Bók Crown Octavo (137 x 203 mm)"@is,
+        "書籍 Crown Octavo (137 x 203 mm)"@ja,
+        "Bok Crown Octavo (137 x 203 mm)"@nb,
+        "Boek Crown Octavo (137 x 203 mm)"@nl,
+        "Książka Crown Octavo (137 x 203 mm)"@pl,
+        "Livro Crown Octavo (137 x 203 mm)"@pt,
+        "Bok Crown Octavo (137 x 203 mm)"@sv,
+        "图书 Crown Octavo (137 x 203 mm)"@zh-Hans ;
+    ptpge:elementType "value" ;
+    ptpge:group "configurations" ;
+    ptpge:hasProperty [ ptpge:area 27811.0 ;
+            ptpge:aspectRatio 1.4818 ;
+            ptpge:height 203.0 ;
+            ptpge:standard "convention" ;
+            ptpge:unit "mm" ;
+            ptpge:width 137.0 ] ;
+    ptpge:level "element" ;
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§ 7.3 LayoutIntent/FinishedDimensions" ;
+            ptpge:sourceElement "LayoutIntent",
+                "Media" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ] ;
+    ptpge:status "proposed" ;
+    ptpge:version "2026-12-14" .
+

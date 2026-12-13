@@ -1,0 +1,86 @@
+{
+  "@context": "https://ptpge.org/v1/context.jsonld",
+  "id": "https://ptpge.org/v1/printing/configurations/formats/book-formats/octavo",
+  "type": "skos:Concept",
+  "version": "2026-12-14",
+  "status": "proposed",
+  "notation": "P:CF§BOOK-OCTAVO",
+  "level": "element",
+  "elementType": "value",
+  "label": {
+    "en": "Book Octavo (152 x 229 mm)",
+    "nb": "Bok Octavo (152 x 229 mm)",
+    "de": "Buch Octavo (152 x 229 mm)",
+    "es": "Libro Octavo (152 x 229 mm)",
+    "ja": "書籍 Octavo (152 x 229 mm)",
+    "zh-Hans": "图书 Octavo (152 x 229 mm)",
+    "sv": "Bok Octavo (152 x 229 mm)",
+    "da": "Bog Octavo (152 x 229 mm)",
+    "nl": "Boek Octavo (152 x 229 mm)",
+    "pl": "Książka Octavo (152 x 229 mm)",
+    "pt": "Livro Octavo (152 x 229 mm)",
+    "hi": "पुस्तक Octavo (152 x 229 mm)",
+    "fr": "Livre Octavo (152 x 229 mm)",
+    "fi": "Kirja Octavo (152 x 229 mm)",
+    "is": "Bók Octavo (152 x 229 mm)"
+  },
+  "altLabels": {
+    "en": [
+      "Octavo",
+      "8vo",
+      "6 x 9 in",
+      "6x9",
+      "6 x 9 book",
+      "152 x 229 mm",
+      "152x229"
+    ]
+  },
+  "inScheme": "https://ptpge.org/v1/scheme",
+  "group": "configurations",
+  "broader": "https://ptpge.org/v1/printing/configurations/formats/book-formats",
+  "properties": {
+    "width": 152,
+    "height": 229,
+    "unit": "mm",
+    "aspectRatio": 1.5066,
+    "standard": "convention",
+    "area": 34808
+  },
+  "created": "2026-12-13T19:50:01Z",
+  "modified": "2026-12-13T19:50:01Z",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "semanticSource": [
+    {
+      "standard": "XJDF",
+      "version": "2.2",
+      "elements": [
+        "LayoutIntent",
+        "Media"
+      ],
+      "refs": [
+        "§ 7.3 LayoutIntent/FinishedDimensions"
+      ]
+    }
+  ],
+  "definition": {
+    "en": "152 × 229 mm (6 × 9 in), the closed book, portrait — the book trim size the British and American trade calls «Octavo».",
+    "nb": "152 × 229 mm (6 × 9 in), den lukkede boken, stående — bokformatet britisk og amerikansk bransje kaller «Octavo».",
+    "de": "152 × 229 mm (6 × 9 in), das geschlossene Buch, Hochformat — das Buchformat, das die britische und amerikanische Branche «Octavo» nennt.",
+    "es": "152 × 229 mm (6 × 9 in), el libro cerrado, vertical — el formato de libro que el sector británico y estadounidense llama «Octavo».",
+    "ja": "152 × 229 mm（6 × 9 インチ）、閉じた状態の本、縦長 — 英国および米国の業界で「Octavo」と呼ばれる書籍の仕上がり寸法。",
+    "zh-Hans": "152 × 229 mm（6 × 9 英寸），合上的书，竖版 — 英国和美国行业称为“Octavo”的图书成品尺寸。",
+    "sv": "152 × 229 mm (6 × 9 in), den stängda boken, stående — bokformatet som brittisk och amerikansk bransch kallar «Octavo».",
+    "da": "152 × 229 mm (6 × 9 in), den lukkede bog, stående — det bogformat, som den britiske og amerikanske branche kalder «Octavo».",
+    "nl": "152 × 229 mm (6 × 9 in), het gesloten boek, staand — het boekformaat dat de Britse en Amerikaanse branche «Octavo» noemt.",
+    "pl": "152 × 229 mm (6 × 9 in), zamknięta książka, pionowo — format książki, który branża brytyjska i amerykańska nazywa «Octavo».",
+    "pt": "152 × 229 mm (6 × 9 in), o livro fechado, vertical — o formato de livro que o setor britânico e norte-americano chama de «Octavo».",
+    "hi": "152 × 229 mm (6 × 9 इंच), बंद किताब, खड़ा — किताब का वह आकार जिसे ब्रिटिश और अमेरिकी उद्योग «Octavo» कहता है।",
+    "fr": "152 × 229 mm (6 × 9 in), le livre fermé, portrait — le format de livre que la profession britannique et américaine appelle «Octavo».",
+    "fi": "152 × 229 mm (6 × 9 in), suljettu kirja, pysty — kirjakoko, jota brittiläinen ja amerikkalainen ala kutsuu nimellä «Octavo».",
+    "is": "152 × 229 mm (6 × 9 in), lokuð bók, skammsnið — bókastærðin sem breska og bandaríska greinin kallar «Octavo»."
+  },
+  "creator": "https://ptpge.org/contributors/ptpge",
+  "contributor": [
+    "https://ptpge.org/contributors/patrik-knutsson"
+  ]
+}

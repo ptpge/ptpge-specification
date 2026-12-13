@@ -5,6 +5,13 @@ Data releases are versioned by date; the API contract is `v1`.
 
 ## 2026-12-14
 
+### Formats: Book formats
+
+A new format family, `formats/book-formats`, with thirteen trim sizes for books, and the template Books now takes it. Until now a book could only be an A or a US size, or a customized one.Ten sizes with the names of the trade. A Format (110 × 178 mm), B Format (129 × 198), C Format (135 × 216), Crown Octavo (137 × 203), Octavo (152 × 229, the 6 × 9 in), Medium Octavo (165 × 235), Royal Octavo (165 × 254), Super Octavo (178 × 279), Imperial Octavo (210 × 292) and Quarto (241 × 305). Sizes and names are those listed at papersizes.io/books.Three metric sizes named by their measure: 125 × 190, 155 × 230 and 170 × 240 mm, common in continental Europe, where the trade has no settled name for them. A search for «17 x 24» finds the last one.The format is the closed book, width × height, portrait. Left out for now: the small and historical sizes (12mo to 64mo, Folio), and 135 × 215 mm, which is one millimeter from C Format and stays a customized size until the Product ID subcommittee has looked at it. Labels and definitions are in all fifteen languages, translated from the US English text, and are drafts.Additive. No existing address, notation or fingerprint has changed.
+
+- `https://ptpge.org/v1/printing/configurations/formats/book-formats`
+- `https://ptpge.org/v1/ordering/products/books`
+
 ### Templates: Heavier paper on the covers of books and magazines
 
 The template Books stopped at Medium Paper (179 gsm), so a paperback with a 300 gsm cover was refused as a book and the validator pointed to Booklets instead. Books now takes Heavy Medium, Heavy and Extra Heavy Paper as well (up to 449 gsm). Magazines had the same limit and now takes Heavy Medium and Heavy Paper (up to 309 gsm), as Booklets already did.The weight is bound per part, `cover` or `inside`, as before. A template still has one list for the whole product, so the wider list also admits a heavy inside. Which weight belongs to which part is for the configurator and the print shop to say; separate lists per part are a later step.Trade words. 48 alternative labels on six existing terms, so that the words a buyer writes find the term: perfect binding, case binding, uncoated paper, ivory paper, matte and gloss lamination, in Danish, German, French, Swedish, Dutch, Norwegian and English («Limfræsning», «Broschur», «relié», «Offsetpapier», «Chamois», «Mat kachering» …). They are drafts, as the other translations are.Additive. No address, notation or fingerprint has changed.

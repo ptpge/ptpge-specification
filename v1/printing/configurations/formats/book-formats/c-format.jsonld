@@ -1,0 +1,84 @@
+{
+  "@context": "https://ptpge.org/v1/context.jsonld",
+  "id": "https://ptpge.org/v1/printing/configurations/formats/book-formats/c-format",
+  "type": "skos:Concept",
+  "version": "2026-12-14",
+  "status": "proposed",
+  "notation": "P:CF§BOOK-C-FORMAT",
+  "level": "element",
+  "elementType": "value",
+  "label": {
+    "en": "Book C Format (135 x 216 mm)",
+    "nb": "Bok C Format (135 x 216 mm)",
+    "de": "Buch C Format (135 x 216 mm)",
+    "es": "Libro C Format (135 x 216 mm)",
+    "ja": "書籍 C Format (135 x 216 mm)",
+    "zh-Hans": "图书 C Format (135 x 216 mm)",
+    "sv": "Bok C Format (135 x 216 mm)",
+    "da": "Bog C Format (135 x 216 mm)",
+    "nl": "Boek C Format (135 x 216 mm)",
+    "pl": "Książka C Format (135 x 216 mm)",
+    "pt": "Livro C Format (135 x 216 mm)",
+    "hi": "पुस्तक C Format (135 x 216 mm)",
+    "fr": "Livre C Format (135 x 216 mm)",
+    "fi": "Kirja C Format (135 x 216 mm)",
+    "is": "Bók C Format (135 x 216 mm)"
+  },
+  "altLabels": {
+    "en": [
+      "C Format",
+      "C-format",
+      "C format paperback",
+      "135 x 216 mm",
+      "135x216"
+    ]
+  },
+  "inScheme": "https://ptpge.org/v1/scheme",
+  "group": "configurations",
+  "broader": "https://ptpge.org/v1/printing/configurations/formats/book-formats",
+  "properties": {
+    "width": 135,
+    "height": 216,
+    "unit": "mm",
+    "aspectRatio": 1.6,
+    "standard": "convention",
+    "area": 29160
+  },
+  "created": "2026-12-13T19:50:01Z",
+  "modified": "2026-12-13T19:50:01Z",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "semanticSource": [
+    {
+      "standard": "XJDF",
+      "version": "2.2",
+      "elements": [
+        "LayoutIntent",
+        "Media"
+      ],
+      "refs": [
+        "§ 7.3 LayoutIntent/FinishedDimensions"
+      ]
+    }
+  ],
+  "definition": {
+    "en": "135 × 216 mm (5.31 × 8.5 in), the closed book, portrait — the book trim size the British and American trade calls «C Format».",
+    "nb": "135 × 216 mm (5.31 × 8.5 in), den lukkede boken, stående — bokformatet britisk og amerikansk bransje kaller «C Format».",
+    "de": "135 × 216 mm (5.31 × 8.5 in), das geschlossene Buch, Hochformat — das Buchformat, das die britische und amerikanische Branche «C Format» nennt.",
+    "es": "135 × 216 mm (5.31 × 8.5 in), el libro cerrado, vertical — el formato de libro que el sector británico y estadounidense llama «C Format».",
+    "ja": "135 × 216 mm（5.31 × 8.5 インチ）、閉じた状態の本、縦長 — 英国および米国の業界で「C Format」と呼ばれる書籍の仕上がり寸法。",
+    "zh-Hans": "135 × 216 mm（5.31 × 8.5 英寸），合上的书，竖版 — 英国和美国行业称为“C Format”的图书成品尺寸。",
+    "sv": "135 × 216 mm (5.31 × 8.5 in), den stängda boken, stående — bokformatet som brittisk och amerikansk bransch kallar «C Format».",
+    "da": "135 × 216 mm (5.31 × 8.5 in), den lukkede bog, stående — det bogformat, som den britiske og amerikanske branche kalder «C Format».",
+    "nl": "135 × 216 mm (5.31 × 8.5 in), het gesloten boek, staand — het boekformaat dat de Britse en Amerikaanse branche «C Format» noemt.",
+    "pl": "135 × 216 mm (5.31 × 8.5 in), zamknięta książka, pionowo — format książki, który branża brytyjska i amerykańska nazywa «C Format».",
+    "pt": "135 × 216 mm (5.31 × 8.5 in), o livro fechado, vertical — o formato de livro que o setor britânico e norte-americano chama de «C Format».",
+    "hi": "135 × 216 mm (5.31 × 8.5 इंच), बंद किताब, खड़ा — किताब का वह आकार जिसे ब्रिटिश और अमेरिकी उद्योग «C Format» कहता है।",
+    "fr": "135 × 216 mm (5.31 × 8.5 in), le livre fermé, portrait — le format de livre que la profession britannique et américaine appelle «C Format».",
+    "fi": "135 × 216 mm (5.31 × 8.5 in), suljettu kirja, pysty — kirjakoko, jota brittiläinen ja amerikkalainen ala kutsuu nimellä «C Format».",
+    "is": "135 × 216 mm (5.31 × 8.5 in), lokuð bók, skammsnið — bókastærðin sem breska og bandaríska greinin kallar «C Format»."
+  },
+  "creator": "https://ptpge.org/contributors/ptpge",
+  "contributor": [
+    "https://ptpge.org/contributors/patrik-knutsson"
+  ]
+}

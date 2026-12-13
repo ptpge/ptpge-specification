@@ -1,0 +1,83 @@
+{
+  "@context": "https://ptpge.org/v1/context.jsonld",
+  "id": "https://ptpge.org/v1/printing/configurations/formats/book-formats/medium-octavo",
+  "type": "skos:Concept",
+  "version": "2026-12-14",
+  "status": "proposed",
+  "notation": "P:CF§BOOK-MEDIUM-OCTAVO",
+  "level": "element",
+  "elementType": "value",
+  "label": {
+    "en": "Book Medium Octavo (165 x 235 mm)",
+    "nb": "Bok Medium Octavo (165 x 235 mm)",
+    "de": "Buch Medium Octavo (165 x 235 mm)",
+    "es": "Libro Medium Octavo (165 x 235 mm)",
+    "ja": "書籍 Medium Octavo (165 x 235 mm)",
+    "zh-Hans": "图书 Medium Octavo (165 x 235 mm)",
+    "sv": "Bok Medium Octavo (165 x 235 mm)",
+    "da": "Bog Medium Octavo (165 x 235 mm)",
+    "nl": "Boek Medium Octavo (165 x 235 mm)",
+    "pl": "Książka Medium Octavo (165 x 235 mm)",
+    "pt": "Livro Medium Octavo (165 x 235 mm)",
+    "hi": "पुस्तक Medium Octavo (165 x 235 mm)",
+    "fr": "Livre Medium Octavo (165 x 235 mm)",
+    "fi": "Kirja Medium Octavo (165 x 235 mm)",
+    "is": "Bók Medium Octavo (165 x 235 mm)"
+  },
+  "altLabels": {
+    "en": [
+      "Medium Octavo",
+      "Medium 8vo",
+      "165 x 235 mm",
+      "165x235"
+    ]
+  },
+  "inScheme": "https://ptpge.org/v1/scheme",
+  "group": "configurations",
+  "broader": "https://ptpge.org/v1/printing/configurations/formats/book-formats",
+  "properties": {
+    "width": 165,
+    "height": 235,
+    "unit": "mm",
+    "aspectRatio": 1.4242,
+    "standard": "convention",
+    "area": 38775
+  },
+  "created": "2026-12-13T19:50:01Z",
+  "modified": "2026-12-13T19:50:01Z",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "semanticSource": [
+    {
+      "standard": "XJDF",
+      "version": "2.2",
+      "elements": [
+        "LayoutIntent",
+        "Media"
+      ],
+      "refs": [
+        "§ 7.3 LayoutIntent/FinishedDimensions"
+      ]
+    }
+  ],
+  "definition": {
+    "en": "165 × 235 mm (6.5 × 9.25 in), the closed book, portrait — the book trim size the British and American trade calls «Medium Octavo».",
+    "nb": "165 × 235 mm (6.5 × 9.25 in), den lukkede boken, stående — bokformatet britisk og amerikansk bransje kaller «Medium Octavo».",
+    "de": "165 × 235 mm (6.5 × 9.25 in), das geschlossene Buch, Hochformat — das Buchformat, das die britische und amerikanische Branche «Medium Octavo» nennt.",
+    "es": "165 × 235 mm (6.5 × 9.25 in), el libro cerrado, vertical — el formato de libro que el sector británico y estadounidense llama «Medium Octavo».",
+    "ja": "165 × 235 mm（6.5 × 9.25 インチ）、閉じた状態の本、縦長 — 英国および米国の業界で「Medium Octavo」と呼ばれる書籍の仕上がり寸法。",
+    "zh-Hans": "165 × 235 mm（6.5 × 9.25 英寸），合上的书，竖版 — 英国和美国行业称为“Medium Octavo”的图书成品尺寸。",
+    "sv": "165 × 235 mm (6.5 × 9.25 in), den stängda boken, stående — bokformatet som brittisk och amerikansk bransch kallar «Medium Octavo».",
+    "da": "165 × 235 mm (6.5 × 9.25 in), den lukkede bog, stående — det bogformat, som den britiske og amerikanske branche kalder «Medium Octavo».",
+    "nl": "165 × 235 mm (6.5 × 9.25 in), het gesloten boek, staand — het boekformaat dat de Britse en Amerikaanse branche «Medium Octavo» noemt.",
+    "pl": "165 × 235 mm (6.5 × 9.25 in), zamknięta książka, pionowo — format książki, który branża brytyjska i amerykańska nazywa «Medium Octavo».",
+    "pt": "165 × 235 mm (6.5 × 9.25 in), o livro fechado, vertical — o formato de livro que o setor britânico e norte-americano chama de «Medium Octavo».",
+    "hi": "165 × 235 mm (6.5 × 9.25 इंच), बंद किताब, खड़ा — किताब का वह आकार जिसे ब्रिटिश और अमेरिकी उद्योग «Medium Octavo» कहता है।",
+    "fr": "165 × 235 mm (6.5 × 9.25 in), le livre fermé, portrait — le format de livre que la profession britannique et américaine appelle «Medium Octavo».",
+    "fi": "165 × 235 mm (6.5 × 9.25 in), suljettu kirja, pysty — kirjakoko, jota brittiläinen ja amerikkalainen ala kutsuu nimellä «Medium Octavo».",
+    "is": "165 × 235 mm (6.5 × 9.25 in), lokuð bók, skammsnið — bókastærðin sem breska og bandaríska greinin kallar «Medium Octavo»."
+  },
+  "creator": "https://ptpge.org/contributors/ptpge",
+  "contributor": [
+    "https://ptpge.org/contributors/patrik-knutsson"
+  ]
+}

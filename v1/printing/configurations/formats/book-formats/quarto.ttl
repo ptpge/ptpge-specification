@@ -1,0 +1,64 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ptpge: <https://ptpge.org/ns/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ptpge.org/v1/printing/configurations/formats/book-formats/quarto> a skos:Concept ;
+    dcterms:created "2026-12-13T19:50:01+00:00"^^xsd:dateTime ;
+    dcterms:creator "https://ptpge.org/contributors/ptpge" ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-13T19:50:01+00:00"^^xsd:dateTime ;
+    skos:altLabel "241 x 305 mm"@en,
+        "241x305"@en,
+        "4to"@en,
+        "Quarto"@en ;
+    skos:broader <https://ptpge.org/v1/printing/configurations/formats/book-formats> ;
+    skos:definition "241 × 305 mm (9.5 × 12 in), den lukkede bog, stående — det bogformat, som den britiske og amerikanske branche kalder «Quarto»."@da,
+        "241 × 305 mm (9.5 × 12 in), das geschlossene Buch, Hochformat — das Buchformat, das die britische und amerikanische Branche «Quarto» nennt."@de,
+        "241 × 305 mm (9.5 × 12 in), the closed book, portrait — the book trim size the British and American trade calls «Quarto»."@en,
+        "241 × 305 mm (9.5 × 12 in), el libro cerrado, vertical — el formato de libro que el sector británico y estadounidense llama «Quarto»."@es,
+        "241 × 305 mm (9.5 × 12 in), suljettu kirja, pysty — kirjakoko, jota brittiläinen ja amerikkalainen ala kutsuu nimellä «Quarto»."@fi,
+        "241 × 305 mm (9.5 × 12 in), le livre fermé, portrait — le format de livre que la profession britannique et américaine appelle «Quarto»."@fr,
+        "241 × 305 mm (9.5 × 12 इंच), बंद किताब, खड़ा — किताब का वह आकार जिसे ब्रिटिश और अमेरिकी उद्योग «Quarto» कहता है।"@hi,
+        "241 × 305 mm (9.5 × 12 in), lokuð bók, skammsnið — bókastærðin sem breska og bandaríska greinin kallar «Quarto»."@is,
+        "241 × 305 mm（9.5 × 12 インチ）、閉じた状態の本、縦長 — 英国および米国の業界で「Quarto」と呼ばれる書籍の仕上がり寸法。"@ja,
+        "241 × 305 mm (9.5 × 12 in), den lukkede boken, stående — bokformatet britisk og amerikansk bransje kaller «Quarto»."@nb,
+        "241 × 305 mm (9.5 × 12 in), het gesloten boek, staand — het boekformaat dat de Britse en Amerikaanse branche «Quarto» noemt."@nl,
+        "241 × 305 mm (9.5 × 12 in), zamknięta książka, pionowo — format książki, który branża brytyjska i amerykańska nazywa «Quarto»."@pl,
+        "241 × 305 mm (9.5 × 12 in), o livro fechado, vertical — o formato de livro que o setor britânico e norte-americano chama de «Quarto»."@pt,
+        "241 × 305 mm (9.5 × 12 in), den stängda boken, stående — bokformatet som brittisk och amerikansk bransch kallar «Quarto»."@sv,
+        "241 × 305 mm（9.5 × 12 英寸），合上的书，竖版 — 英国和美国行业称为“Quarto”的图书成品尺寸。"@zh-Hans ;
+    skos:inScheme <https://ptpge.org/v1/scheme> ;
+    skos:notation "P:CF§BOOK-QUARTO" ;
+    skos:prefLabel "Bog Quarto (241 x 305 mm)"@da,
+        "Buch Quarto (241 x 305 mm)"@de,
+        "Book Quarto (241 x 305 mm)"@en,
+        "Libro Quarto (241 x 305 mm)"@es,
+        "Kirja Quarto (241 x 305 mm)"@fi,
+        "Livre Quarto (241 x 305 mm)"@fr,
+        "पुस्तक Quarto (241 x 305 mm)"@hi,
+        "Bók Quarto (241 x 305 mm)"@is,
+        "書籍 Quarto (241 x 305 mm)"@ja,
+        "Bok Quarto (241 x 305 mm)"@nb,
+        "Boek Quarto (241 x 305 mm)"@nl,
+        "Książka Quarto (241 x 305 mm)"@pl,
+        "Livro Quarto (241 x 305 mm)"@pt,
+        "Bok Quarto (241 x 305 mm)"@sv,
+        "图书 Quarto (241 x 305 mm)"@zh-Hans ;
+    ptpge:elementType "value" ;
+    ptpge:group "configurations" ;
+    ptpge:hasProperty [ ptpge:area 73505.0 ;
+            ptpge:aspectRatio 1.2656 ;
+            ptpge:height 305.0 ;
+            ptpge:standard "convention" ;
+            ptpge:unit "mm" ;
+            ptpge:width 241.0 ] ;
+    ptpge:level "element" ;
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§ 7.3 LayoutIntent/FinishedDimensions" ;
+            ptpge:sourceElement "LayoutIntent",
+                "Media" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ] ;
+    ptpge:status "proposed" ;
+    ptpge:version "2026-12-14" .
+

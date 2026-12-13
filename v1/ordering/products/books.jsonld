@@ -28,7 +28,7 @@
   "group": "products",
   "broader": "https://ptpge.org/v1/ordering/products",
   "created": "2026-05-18T12:24:24Z",
-  "modified": "2026-12-13T19:32:10Z",
+  "modified": "2026-12-13T19:50:01Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "definition": {
     "en": "A bound multi-page publication with a cover — paperback or hardcover, for fiction, non-fiction, manuals and reports.",
@@ -280,7 +280,20 @@
     "https://ptpge.org/v1/printing/configurations/formats/us/government-letter",
     "https://ptpge.org/v1/printing/configurations/formats/us/letter",
     "https://ptpge.org/v1/printing/configurations/formats/us/government-legal",
-    "https://ptpge.org/v1/printing/configurations/formats/us/legal"
+    "https://ptpge.org/v1/printing/configurations/formats/us/legal",
+    "https://ptpge.org/v1/printing/configurations/formats/book-formats/a-format",
+    "https://ptpge.org/v1/printing/configurations/formats/book-formats/book-125x190",
+    "https://ptpge.org/v1/printing/configurations/formats/book-formats/b-format",
+    "https://ptpge.org/v1/printing/configurations/formats/book-formats/crown-octavo",
+    "https://ptpge.org/v1/printing/configurations/formats/book-formats/c-format",
+    "https://ptpge.org/v1/printing/configurations/formats/book-formats/octavo",
+    "https://ptpge.org/v1/printing/configurations/formats/book-formats/book-155x230",
+    "https://ptpge.org/v1/printing/configurations/formats/book-formats/medium-octavo",
+    "https://ptpge.org/v1/printing/configurations/formats/book-formats/book-170x240",
+    "https://ptpge.org/v1/printing/configurations/formats/book-formats/royal-octavo",
+    "https://ptpge.org/v1/printing/configurations/formats/book-formats/super-octavo",
+    "https://ptpge.org/v1/printing/configurations/formats/book-formats/imperial-octavo",
+    "https://ptpge.org/v1/printing/configurations/formats/book-formats/quarto"
   ],
   "supportsOrientation": [
     "https://ptpge.org/v1/printing/configurations/orientation/portrait",
@@ -374,7 +387,8 @@
   },
   "supportsFormatFamilies": [
     "https://ptpge.org/v1/printing/configurations/formats/a-series",
-    "https://ptpge.org/v1/printing/configurations/formats/us"
+    "https://ptpge.org/v1/printing/configurations/formats/us",
+    "https://ptpge.org/v1/printing/configurations/formats/book-formats"
   ],
   "supportsSubstrateColor": [
     "https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-color-shades/white-paper",

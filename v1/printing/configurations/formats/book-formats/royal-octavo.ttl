@@ -1,0 +1,64 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ptpge: <https://ptpge.org/ns/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ptpge.org/v1/printing/configurations/formats/book-formats/royal-octavo> a skos:Concept ;
+    dcterms:created "2026-12-13T19:50:01+00:00"^^xsd:dateTime ;
+    dcterms:creator "https://ptpge.org/contributors/ptpge" ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-13T19:50:01+00:00"^^xsd:dateTime ;
+    skos:altLabel "165 x 254 mm"@en,
+        "165x254"@en,
+        "Royal 8vo"@en,
+        "Royal Octavo"@en ;
+    skos:broader <https://ptpge.org/v1/printing/configurations/formats/book-formats> ;
+    skos:definition "165 × 254 mm (6.5 × 10 in), den lukkede bog, stående — det bogformat, som den britiske og amerikanske branche kalder «Royal Octavo»."@da,
+        "165 × 254 mm (6.5 × 10 in), das geschlossene Buch, Hochformat — das Buchformat, das die britische und amerikanische Branche «Royal Octavo» nennt."@de,
+        "165 × 254 mm (6.5 × 10 in), the closed book, portrait — the book trim size the British and American trade calls «Royal Octavo»."@en,
+        "165 × 254 mm (6.5 × 10 in), el libro cerrado, vertical — el formato de libro que el sector británico y estadounidense llama «Royal Octavo»."@es,
+        "165 × 254 mm (6.5 × 10 in), suljettu kirja, pysty — kirjakoko, jota brittiläinen ja amerikkalainen ala kutsuu nimellä «Royal Octavo»."@fi,
+        "165 × 254 mm (6.5 × 10 in), le livre fermé, portrait — le format de livre que la profession britannique et américaine appelle «Royal Octavo»."@fr,
+        "165 × 254 mm (6.5 × 10 इंच), बंद किताब, खड़ा — किताब का वह आकार जिसे ब्रिटिश और अमेरिकी उद्योग «Royal Octavo» कहता है।"@hi,
+        "165 × 254 mm (6.5 × 10 in), lokuð bók, skammsnið — bókastærðin sem breska og bandaríska greinin kallar «Royal Octavo»."@is,
+        "165 × 254 mm（6.5 × 10 インチ）、閉じた状態の本、縦長 — 英国および米国の業界で「Royal Octavo」と呼ばれる書籍の仕上がり寸法。"@ja,
+        "165 × 254 mm (6.5 × 10 in), den lukkede boken, stående — bokformatet britisk og amerikansk bransje kaller «Royal Octavo»."@nb,
+        "165 × 254 mm (6.5 × 10 in), het gesloten boek, staand — het boekformaat dat de Britse en Amerikaanse branche «Royal Octavo» noemt."@nl,
+        "165 × 254 mm (6.5 × 10 in), zamknięta książka, pionowo — format książki, który branża brytyjska i amerykańska nazywa «Royal Octavo»."@pl,
+        "165 × 254 mm (6.5 × 10 in), o livro fechado, vertical — o formato de livro que o setor britânico e norte-americano chama de «Royal Octavo»."@pt,
+        "165 × 254 mm (6.5 × 10 in), den stängda boken, stående — bokformatet som brittisk och amerikansk bransch kallar «Royal Octavo»."@sv,
+        "165 × 254 mm（6.5 × 10 英寸），合上的书，竖版 — 英国和美国行业称为“Royal Octavo”的图书成品尺寸。"@zh-Hans ;
+    skos:inScheme <https://ptpge.org/v1/scheme> ;
+    skos:notation "P:CF§BOOK-ROYAL-OCTAVO" ;
+    skos:prefLabel "Bog Royal Octavo (165 x 254 mm)"@da,
+        "Buch Royal Octavo (165 x 254 mm)"@de,
+        "Book Royal Octavo (165 x 254 mm)"@en,
+        "Libro Royal Octavo (165 x 254 mm)"@es,
+        "Kirja Royal Octavo (165 x 254 mm)"@fi,
+        "Livre Royal Octavo (165 x 254 mm)"@fr,
+        "पुस्तक Royal Octavo (165 x 254 mm)"@hi,
+        "Bók Royal Octavo (165 x 254 mm)"@is,
+        "書籍 Royal Octavo (165 x 254 mm)"@ja,
+        "Bok Royal Octavo (165 x 254 mm)"@nb,
+        "Boek Royal Octavo (165 x 254 mm)"@nl,
+        "Książka Royal Octavo (165 x 254 mm)"@pl,
+        "Livro Royal Octavo (165 x 254 mm)"@pt,
+        "Bok Royal Octavo (165 x 254 mm)"@sv,
+        "图书 Royal Octavo (165 x 254 mm)"@zh-Hans ;
+    ptpge:elementType "value" ;
+    ptpge:group "configurations" ;
+    ptpge:hasProperty [ ptpge:area 41910.0 ;
+            ptpge:aspectRatio 1.5394 ;
+            ptpge:height 254.0 ;
+            ptpge:standard "convention" ;
+            ptpge:unit "mm" ;
+            ptpge:width 165.0 ] ;
+    ptpge:level "element" ;
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§ 7.3 LayoutIntent/FinishedDimensions" ;
+            ptpge:sourceElement "LayoutIntent",
+                "Media" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ] ;
+    ptpge:status "proposed" ;
+    ptpge:version "2026-12-14" .
+

@@ -1,0 +1,83 @@
+{
+  "@context": "https://ptpge.org/v1/context.jsonld",
+  "id": "https://ptpge.org/v1/printing/configurations/formats/book-formats/royal-octavo",
+  "type": "skos:Concept",
+  "version": "2026-12-14",
+  "status": "proposed",
+  "notation": "P:CF§BOOK-ROYAL-OCTAVO",
+  "level": "element",
+  "elementType": "value",
+  "label": {
+    "en": "Book Royal Octavo (165 x 254 mm)",
+    "nb": "Bok Royal Octavo (165 x 254 mm)",
+    "de": "Buch Royal Octavo (165 x 254 mm)",
+    "es": "Libro Royal Octavo (165 x 254 mm)",
+    "ja": "書籍 Royal Octavo (165 x 254 mm)",
+    "zh-Hans": "图书 Royal Octavo (165 x 254 mm)",
+    "sv": "Bok Royal Octavo (165 x 254 mm)",
+    "da": "Bog Royal Octavo (165 x 254 mm)",
+    "nl": "Boek Royal Octavo (165 x 254 mm)",
+    "pl": "Książka Royal Octavo (165 x 254 mm)",
+    "pt": "Livro Royal Octavo (165 x 254 mm)",
+    "hi": "पुस्तक Royal Octavo (165 x 254 mm)",
+    "fr": "Livre Royal Octavo (165 x 254 mm)",
+    "fi": "Kirja Royal Octavo (165 x 254 mm)",
+    "is": "Bók Royal Octavo (165 x 254 mm)"
+  },
+  "altLabels": {
+    "en": [
+      "Royal Octavo",
+      "Royal 8vo",
+      "165 x 254 mm",
+      "165x254"
+    ]
+  },
+  "inScheme": "https://ptpge.org/v1/scheme",
+  "group": "configurations",
+  "broader": "https://ptpge.org/v1/printing/configurations/formats/book-formats",
+  "properties": {
+    "width": 165,
+    "height": 254,
+    "unit": "mm",
+    "aspectRatio": 1.5394,
+    "standard": "convention",
+    "area": 41910
+  },
+  "created": "2026-12-13T19:50:01Z",
+  "modified": "2026-12-13T19:50:01Z",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "semanticSource": [
+    {
+      "standard": "XJDF",
+      "version": "2.2",
+      "elements": [
+        "LayoutIntent",
+        "Media"
+      ],
+      "refs": [
+        "§ 7.3 LayoutIntent/FinishedDimensions"
+      ]
+    }
+  ],
+  "definition": {
+    "en": "165 × 254 mm (6.5 × 10 in), the closed book, portrait — the book trim size the British and American trade calls «Royal Octavo».",
+    "nb": "165 × 254 mm (6.5 × 10 in), den lukkede boken, stående — bokformatet britisk og amerikansk bransje kaller «Royal Octavo».",
+    "de": "165 × 254 mm (6.5 × 10 in), das geschlossene Buch, Hochformat — das Buchformat, das die britische und amerikanische Branche «Royal Octavo» nennt.",
+    "es": "165 × 254 mm (6.5 × 10 in), el libro cerrado, vertical — el formato de libro que el sector británico y estadounidense llama «Royal Octavo».",
+    "ja": "165 × 254 mm（6.5 × 10 インチ）、閉じた状態の本、縦長 — 英国および米国の業界で「Royal Octavo」と呼ばれる書籍の仕上がり寸法。",
+    "zh-Hans": "165 × 254 mm（6.5 × 10 英寸），合上的书，竖版 — 英国和美国行业称为“Royal Octavo”的图书成品尺寸。",
+    "sv": "165 × 254 mm (6.5 × 10 in), den stängda boken, stående — bokformatet som brittisk och amerikansk bransch kallar «Royal Octavo».",
+    "da": "165 × 254 mm (6.5 × 10 in), den lukkede bog, stående — det bogformat, som den britiske og amerikanske branche kalder «Royal Octavo».",
+    "nl": "165 × 254 mm (6.5 × 10 in), het gesloten boek, staand — het boekformaat dat de Britse en Amerikaanse branche «Royal Octavo» noemt.",
+    "pl": "165 × 254 mm (6.5 × 10 in), zamknięta książka, pionowo — format książki, który branża brytyjska i amerykańska nazywa «Royal Octavo».",
+    "pt": "165 × 254 mm (6.5 × 10 in), o livro fechado, vertical — o formato de livro que o setor britânico e norte-americano chama de «Royal Octavo».",
+    "hi": "165 × 254 mm (6.5 × 10 इंच), बंद किताब, खड़ा — किताब का वह आकार जिसे ब्रिटिश और अमेरिकी उद्योग «Royal Octavo» कहता है।",
+    "fr": "165 × 254 mm (6.5 × 10 in), le livre fermé, portrait — le format de livre que la profession britannique et américaine appelle «Royal Octavo».",
+    "fi": "165 × 254 mm (6.5 × 10 in), suljettu kirja, pysty — kirjakoko, jota brittiläinen ja amerikkalainen ala kutsuu nimellä «Royal Octavo».",
+    "is": "165 × 254 mm (6.5 × 10 in), lokuð bók, skammsnið — bókastærðin sem breska og bandaríska greinin kallar «Royal Octavo»."
+  },
+  "creator": "https://ptpge.org/contributors/ptpge",
+  "contributor": [
+    "https://ptpge.org/contributors/patrik-knutsson"
+  ]
+}
