@@ -3,6 +3,16 @@
 What changed in each data release, newest first. Mirrors https://ptpge.org/changelog/.
 Data releases are versioned by date; the API contract is `v1`.
 
+## 2026-12-16
+
+### Data: The register entry carries the last check, and the tool the document was written with
+
+Every document in the registers is fetched and validated again once a week. The result has been public all along at `https://ptpge.org/adopt/status.json`, and the page of an entry reads it in the browser. The entry itself, the JSON-LD a program reads, did not: it kept the validation from the day of the claim. A reader pointed it out.From this release every build writes the latest check into the entry. `document.validated` and `document.valid` are those of the latest check, `document.reason` says why when a document is flagged, and `document.status` is the address of the record. On 14 December six print shops were checked and one was flagged: the document of `vendors/moderna-printing` could not be reached. The entry now says so. A flagged entry stays in the register; a document that validates again clears the flag at the next check.The entry also repeats `generatedBy` from the document: the tool, and its version when the document gives one. It is the document's own statement. The register repeats it so that nobody has to open the document to see whether a shop wrote its declaration with its own software or with someone else's.
+
+- `https://ptpge.org/v1/vendors/moderna-printing`
+- `https://ptpge.org/v1/vendors/bittebesonders`
+- `https://ptpge.org/v1/vendors/daigendo`
+
 ## 2026-12-15
 
 ### Data: Every print shop in the register says what its claim rests on
