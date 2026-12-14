@@ -14,7 +14,8 @@ permanent already. See [GOVERNANCE.md](GOVERNANCE.md) for what moves a term to a
 
 ## Getting started
 
-Download one release, complete, as a single file. Every data release is tagged with its date:
+Download one release, complete, as a single file. Every data release is tagged with its version, the date it was released (a second release on the same day
+has `.2` after the date):
 
 ```
 curl -L https://github.com/ptpge/ptpge-specification/archive/refs/tags/v2026-12-16.zip -o ptpge-v2026-12-16.zip
