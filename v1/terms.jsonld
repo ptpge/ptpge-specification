@@ -93997,10 +93997,11 @@
       "inScheme": "https://ptpge.org/v1/scheme",
       "topConceptOf": "https://ptpge.org/v1/scheme",
       "created": "2026-10-06T19:16:59Z",
-      "modified": "2026-12-13T19:09:57Z",
+      "modified": "2026-12-14T08:14:24Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "narrower": [
         "https://ptpge.org/v1/vendors/bittebesonders",
+        "https://ptpge.org/v1/vendors/daigendo",
         "https://ptpge.org/v1/vendors/hampden-press",
         "https://ptpge.org/v1/vendors/it-grafisk",
         "https://ptpge.org/v1/vendors/moderna-printing",
@@ -94047,6 +94048,35 @@
       },
       "created": "2026-12-11T06:00:06Z",
       "modified": "2026-12-13T18:58:32Z",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "@context": "https://ptpge.org/v1/context.jsonld",
+      "id": "https://ptpge.org/v1/vendors/daigendo",
+      "type": "ptpge:Vendor",
+      "version": "2026-12-14",
+      "label": {
+        "en": "Daigendo"
+      },
+      "inScheme": "https://ptpge.org/v1/scheme",
+      "broader": "https://ptpge.org/v1/vendors",
+      "domain": "daigendo.co.jp",
+      "website": "https://daigendo.co.jp",
+      "country": "JP",
+      "identityClaimed": true,
+      "claimedOn": "2026-12-14",
+      "claimBasis": "document-on-domain",
+      "review": "approved",
+      "reviewedOn": "2026-12-14",
+      "document": {
+        "url": "https://daigendo.co.jp/.well-known/ptpge/declaration.json",
+        "schema": "vendor-declaration/1",
+        "hosted": false,
+        "validated": "2026-12-14T00:04:46Z",
+        "valid": true
+      },
+      "created": "2026-12-14T00:04:50Z",
+      "modified": "2026-12-14T08:11:23Z",
       "license": "https://creativecommons.org/licenses/by/4.0/"
     },
     {

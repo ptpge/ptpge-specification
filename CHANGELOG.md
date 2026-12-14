@@ -5,6 +5,12 @@ Data releases are versioned by date; the API contract is `v1`.
 
 ## 2026-12-14
 
+### Data: A sixth print shop in the register, the first in Japan
+
+The register of print shops has a new entry, `vendors/daigendo` (Japan). The claim rests on `document-on-domain`: the shop published its vendor declaration on its own domain and claimed the identity at [ptpge.org/adopt](/adopt/). The steward reviewed and approved it on 14 December.As with the entry of 13 December, the declaration names the shop's own generator and was not written with the form on this site. It states one production line, operated by the shop itself, and two offerings, one of them business cards in the Japanese size (91 × 55 mm). Every term address in it resolves.No term, template, schema or fingerprint has changed with this entry.
+
+- `https://ptpge.org/v1/vendors/daigendo`
+
 ### Formats: Book formats
 
 A new format family, `formats/book-formats`, with thirteen trim sizes for books, and the template Books now takes it. Until now a book could only be an A or a US size, or a customized one.Ten sizes with the names of the trade. A Format (110 × 178 mm), B Format (129 × 198), C Format (135 × 216), Crown Octavo (137 × 203), Octavo (152 × 229, the 6 × 9 in), Medium Octavo (165 × 235), Royal Octavo (165 × 254), Super Octavo (178 × 279), Imperial Octavo (210 × 292) and Quarto (241 × 305). Sizes and names are those listed at papersizes.io/books.Three metric sizes named by their measure: 125 × 190, 155 × 230 and 170 × 240 mm, common in continental Europe, where the trade has no settled name for them. A search for «17 x 24» finds the last one.The format is the closed book, width × height, portrait. Left out for now: the small and historical sizes (12mo to 64mo, Folio), and 135 × 215 mm, which is one millimeter from C Format and stays a customized size until the Product ID subcommittee has looked at it. Labels and definitions are in all fifteen languages, translated from the US English text, and are drafts.Additive. No existing address, notation or fingerprint has changed.

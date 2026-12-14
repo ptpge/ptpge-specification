@@ -1,0 +1,21 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ptpge: <https://ptpge.org/ns/> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ptpge.org/v1/vendors/daigendo> a ptpge:Vendor ;
+    dcterms:created "2026-12-14T00:04:50+00:00"^^xsd:dateTime ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-14T08:11:23+00:00"^^xsd:dateTime ;
+    skos:broader <https://ptpge.org/v1/vendors> ;
+    skos:inScheme <https://ptpge.org/v1/scheme> ;
+    skos:prefLabel "Daigendo"@en ;
+    ptpge:claimBasis "document-on-domain" ;
+    ptpge:identityClaimed true ;
+    ptpge:review "approved" ;
+    ptpge:reviewedOn "2026-12-14"^^xsd:date ;
+    ptpge:version "2026-12-14" ;
+    schema:addressCountry "JP" ;
+    schema:url <https://daigendo.co.jp> .
+
