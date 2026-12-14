@@ -14,7 +14,7 @@ Open a GitHub issue in this repository (or write to terms@ptpge.org — see http
 - **Optional**: synonyms / alternative labels; equivalents in ISO, FOGRA, GS1, Schema.org, eCl@ss, XJDF or
   Wikidata (`exactMatch` / `closeMatch`); references.
 
-You do not need to assign a notation — maintainers do that on adoption.
+You do not need to assign a notation. That is done on adoption.
 
 ## What is and is not a term
 
@@ -27,20 +27,22 @@ You do not need to assign a notation — maintainers do that on adoption.
 
 ## Process
 
-Proposals are reviewed by the maintainers, decided by the maintainers (every adopted change gets a numbered decision record), and published in the
-next data release. Every release is tagged here (`vYYYY-MM-DD`) and described in `CHANGELOG.md`. Term URIs never
+A proposal is reviewed in the open, changes to meaning go to the Product ID subcommittee of the Ghent Workgroup
+for a recommendation, and the Editor of PTPGE Association decides, with the reason stated. See `GOVERNANCE.md`.
+An adopted change is published in the next data release. Every release is tagged here (`vYYYY-MM-DD`) and described in `CHANGELOG.md`. Term URIs never
 break: a retired term stays resolvable, marked `deprecated`, with a pointer to its successor where one exists.
 
 ## Pull requests
 
-The files under `v1/` are generated from the maintainers' build and regenerated on every release, so pull
+The files under `v1/` are generated from the association's build and regenerated on every release, so pull
 requests that edit them directly cannot be merged today. That is a limitation of the beta, not a principle:
 the intention is to publish the source term files so that a correction is a pull request like anywhere else.
-Until then, open an issue per change (or send a batch to terms@ptpge.org) and a maintainer applies it and
-credits you in the decision record. Pull requests against `README.md`, `CONTRIBUTING.md` and the documentation are welcome now.
+Until then, open an issue per change (or send a batch to terms@ptpge.org); the change is applied for you and
+you are credited in the changelog. Pull requests against `README.md`, `CONTRIBUTING.md` and the documentation are welcome now.
 
 ## Licence of contributions
 
 The specification is CC BY 4.0, and contributions are accepted under the same licence, inbound as outbound:
 by proposing a term or a correction you agree that it may be published as part of the specification under
-CC BY 4.0. Contributors are credited in the decision record.
+CC BY 4.0. You keep your own copyright. Contributors are credited in the changelog. See `GOVERNANCE.md` for the
+patent commitment that follows a contribution.

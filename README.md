@@ -5,8 +5,21 @@ with permanent URIs, product templates that say which choices apply to a product
 an identity — a complete configuration resolves to one fingerprint (`ptpge-cfs/1`) and one mark.
 
 This repository is the **published data**, exactly as served by the API at `https://ptpge.org/v1/`. It is
-regenerated from the maintainers' build on every release and tagged with the data version. Clone it, diff
+regenerated from the association's build on every release and tagged with the data version. Clone it, diff
 releases, open issues against terms. Licence: **CC BY 4.0**.
+
+## Getting started
+
+Download one release, complete, as a single file. Every data release is tagged with its date:
+
+```
+curl -L https://github.com/ptpge/ptpge-specification/archive/refs/tags/v2026-12-14.zip -o ptpge-v2026-12-14.zip
+```
+
+The tag is the version. The file holds every term, template and schema of that release under `v1/`, and
+`v1/version.json` says which release it is. A downloaded release is a dated copy for reproducible builds; the
+source is `https://ptpge.org/v1/`, where every term answers at its own address. To follow the specification
+instead of pinning a release, clone the repository and read `CHANGELOG.md`.
 
 - Specification site: https://ptpge.org
 - Developers: https://ptpge.org/developers/ · API: https://ptpge.org/v1/ · OpenAPI: `v1/openapi.json`
@@ -50,11 +63,12 @@ vocabulary agree on the fingerprint. See https://ptpge.org/developers/ for the i
 ## Contributing
 
 Proposals for new or changed terms are welcome as GitHub issues — see `CONTRIBUTING.md`. Terms are adopted
-through the PTPGE decision process and published in the next data release; this repository is not edited
-directly (pull requests against `v1/` will be closed, since the files are regenerated).
+through the process in `GOVERNANCE.md` and published in the next data release; the files under `v1/` are not
+edited directly (pull requests against them will be closed, since the files are regenerated). Everyone taking
+part follows `CODE_OF_CONDUCT.md`.
 
 ## Licence and attribution
 
 Creative Commons Attribution 4.0 International (CC BY 4.0) — see `LICENSE`. Attribute as
-«PTPGE — the open specification of print, https://ptpge.org, CC BY 4.0». PTPGE is held by PTPGE, a
-non-profit association (being formed).
+«PTPGE — the open specification of print, https://ptpge.org, CC BY 4.0». The specification is held by
+PTPGE Association, a non-profit association founded in Sweden on 7 December 2026 — see `GOVERNANCE.md`.
