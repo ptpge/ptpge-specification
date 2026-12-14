@@ -8,6 +8,10 @@ This repository is the **published data**, exactly as served by the API at `http
 regenerated from the association's build on every release and tagged with the data version. Clone it, diff
 releases, open issues against terms. Licence: **CC BY 4.0**.
 
+**Status: Public Beta.** Every current term, template and schema is published and usable, and carries the status
+`proposed`: none has yet been through the review of the Product ID subcommittee at the Ghent Workgroup. URIs are
+permanent already. See [GOVERNANCE.md](GOVERNANCE.md) for what moves a term to an approved status.
+
 ## Getting started
 
 Download one release, complete, as a single file. Every data release is tagged with its date:
