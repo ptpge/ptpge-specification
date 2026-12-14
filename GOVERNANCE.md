@@ -16,6 +16,11 @@ specification, the founders' own companies included, has no rights beyond those 
 
 ## Who does what
 
+The statutes, which were adopted when the association was founded, say that the content of the specification is
+decided by an Editor appointed by the board, in a written, public process, and that the board does not decide on
+individual terms. The working rules below fill that in. They are proposed bylaws: the association has not adopted
+them yet, and this is how the work is done in practice.
+
 | | Discussed in | Recommends to | Decided by |
 |---|---|---|---|
 | The content of the specification | The Product ID subcommittee of the Ghent Workgroup | The Editor | The Editor |
@@ -41,6 +46,8 @@ ISO, GS1 …), and how a configuration is written canonically and hashed. It doe
 business terms, or how any implementation looks or behaves.
 
 ## How a proposal becomes part of the specification
+
+This is the process in the proposed bylaws, and the one that is followed:
 
 proposal → open review → recommendation → numbered decision → dated release
 
@@ -78,14 +85,15 @@ prepared. Until it is there, a decision is public through its changelog entry.
 
 ## Other organisations, and copies
 
-Other organisations refer to the specification by release and version instead of publishing a copy of it. A copy
-or an extract, which the licence allows, states which release it is taken from. It is not a source, and it carries
-the name PTPGE only if it is unchanged. This repository and its tagged releases are such copies of what is served
+The association asks other organisations to refer to the specification by release and version instead of
+publishing a copy of it. The licence allows a copy or an extract. One that is published should state which release
+it is taken from; it is not a source, and it carries the name PTPGE only if it is unchanged. This repository and its tagged releases are such copies of what is served
 at `https://ptpge.org/v1/`, which is the source.
 
 ## Contributions, licence and patents
 
-Contributions are made under the same licence as the specification, CC BY 4.0, inbound as outbound. The contributor
+This part is in the statutes. Contributions are made under the same licence as the specification, CC BY 4.0,
+inbound as outbound. The contributor
 keeps its own copyright and gives the association the right to take the contribution into the specification.
 Whoever contributes does not assert, against anyone, a patent claim that is necessarily infringed by use of that
 party's own contribution as published. The board adopts an IPR policy that sets out the details; whether it takes
@@ -97,5 +105,7 @@ Everyone taking part follows `CODE_OF_CONDUCT.md` (Contributor Covenant 3.0).
 
 ## Changing this document
 
-This document describes the process that the association's statutes and bylaws set out. Where the two differ, the
-statutes and the bylaws govern. Corrections are welcome as issues or pull requests.
+This document describes how the specification is governed today. The statutes are adopted, and where this
+document and the statutes differ, the statutes govern. The bylaws, which set out the working rules in detail, are
+a proposal; this document is brought in line with them when they are adopted. Corrections are welcome as issues or
+pull requests.
