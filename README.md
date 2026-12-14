@@ -13,7 +13,7 @@ releases, open issues against terms. Licence: **CC BY 4.0**.
 Download one release, complete, as a single file. Every data release is tagged with its date:
 
 ```
-curl -L https://github.com/ptpge/ptpge-specification/archive/refs/tags/v2026-12-14.zip -o ptpge-v2026-12-14.zip
+curl -L https://github.com/ptpge/ptpge-specification/archive/refs/tags/v2026-12-15.zip -o ptpge-v2026-12-15.zip
 ```
 
 The tag is the version. The file holds every term, template and schema of that release under `v1/`, and

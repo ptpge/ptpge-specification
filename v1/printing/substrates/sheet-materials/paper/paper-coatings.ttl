@@ -6,7 +6,7 @@
 <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-coatings> a skos:Concept ;
     dcterms:created "2026-08-22T00:00:00+00:00"^^xsd:dateTime ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-14T19:32:35+00:00"^^xsd:dateTime ;
     skos:altLabel "powłoka papieru"@pl ;
     skos:broader <https://ptpge.org/v1/printing/substrates/sheet-materials/paper> ;
     skos:definition "Om basispapiret bærer mineralsk bestrygning (bestrøget) eller viser sin naturlige fiberoverflade (ubestrøget) — fagets primære papirskel. Valgfri præcisering i konfigurationer: ubundet betyder uspecificeret (SD-0069)."@da,
@@ -21,7 +21,7 @@
         "Om råpapiret bærer mineralsk bestrykning (bestrøket) eller viser sin naturlige fiberoverflate (ubestrøket) — fagets primære papirskille. Valgfri presisjon i konfigurasjoner: ubundet betyr uspesifisert (SD-0069)."@nb,
         "Of het basispapier een minerale strijklaag draagt (gestreken) of zijn natuurlijke vezeloppervlak toont (ongestreken) — hét primaire papieronderscheid van het vak. Optionele verfijning in configuraties: ongebonden betekent niet gespecificeerd (SD-0069)."@nl,
         "Czy papier bazowy ma powłokę mineralną (powlekany), czy pokazuje naturalną powierzchnię włókien (niepowlekany) — podstawowe rozróżnienie papieru w branży. Opcjonalne uściślenie w konfiguracjach: brak wartości oznacza nieokreślone (SD-0069)."@pl,
-        "Se o papel base tem revestimento mineral (couché/revestido) ou mostra sua superfície natural de fibra (não revestido/offset) — a distinção primária de papel do ofício. Refinamento opcional nas configurações: não vinculado significa não especificado (SD-0069)."@pt,
+        "Se o papel base tem revestimento mineral (couché/revestido) ou mostra sua superfície natural de fibra (não revestido/offset) — a principal distinção de papel no setor gráfico. Refinamento opcional nas configurações: não vinculado significa não especificado (SD-0069)."@pt,
         "Om baspappret bär mineralbestrykning (bestruket) eller visar sin naturliga fiberyta (obestruket) — branschens primära pappersskiljelinje. Valfri precisering i konfigurationer: obundet betyder ospecificerat (SD-0069)."@sv,
         "原纸是否带有矿物涂层（涂布）或呈现自然纤维表面（非涂布）——行业对纸张的首要区分。配置中为可选精化：未绑定即未指定（SD-0069）。"@zh-Hans ;
     skos:inScheme <https://ptpge.org/v1/scheme> ;
@@ -45,16 +45,16 @@
         "涂布"@zh-Hans ;
     ptpge:group "substrates" ;
     ptpge:level "sub-category" ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.11 · p.79",
-                "§6.57 · p.229" ;
-            ptpge:mappingRow "crosswalk row 29" ;
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§6.57 · p.229 · §4.11 · p.79" ;
+            ptpge:mappingRow "crosswalk row 35" ;
             ptpge:matchDegree "exact" ;
             ptpge:sourceElement "Media",
                 "MediaIntent" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "§6.57 · p.229 · §4.11 · p.79" ;
-            ptpge:mappingRow "crosswalk row 35" ;
+        [ dcterms:bibliographicCitation "§4.11 · p.79",
+                "§6.57 · p.229" ;
+            ptpge:mappingRow "crosswalk row 29" ;
             ptpge:matchDegree "exact" ;
             ptpge:sourceElement "Media",
                 "MediaIntent" ;

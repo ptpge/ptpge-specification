@@ -7,7 +7,7 @@
     dcterms:created "2026-05-18T12:24:03+00:00"^^xsd:dateTime ;
     dcterms:creator "https://ptpge.org/contributors/ptpge" ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-13T19:32:10+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-14T19:32:35+00:00"^^xsd:dateTime ;
     skos:altLabel "Creme papir"@da,
         "Cremefarvet papir"@da,
         "Chamois"@de,
@@ -54,7 +54,7 @@
         "Råhvitt papir med et lett gulhvitt skjær og CIE-hvithetsindeks mellom 80 og 90 — varm og tradisjonell, brukt til brevpapir, klassisk boktrykk og elegante invitasjoner."@nb,
         "Gebroken wit papier met een lichte geel-crème zweem en CIE-witheidsindex tussen 80 en 90 — warm en traditioneel, gebruikt voor briefpapier, klassiek boekdrukwerk en elegante uitnodigingen."@nl,
         "Papier złamany biały o lekkim żółto-kremowym odcieniu i wskaźniku białości CIE między 80 a 90 — ciepły i tradycyjny, używany do papeterii, klasycznego druku książek i eleganckich zaproszeń."@pl,
-        "Papel branco-sujo com leve tom amarelo-creme e índice de brancura CIE entre 80 e 90 — quente e tradicional, usado em papelaria, impressão clássica de livros e convites elegantes."@pt,
+        "Papel off-white com leve tom amarelo-creme e índice de brancura CIE entre 80 e 90 — quente e tradicional, usado em papelaria, impressão clássica de livros e convites elegantes."@pt,
         "Off-white-papper med lätt gulkrämig ton och CIE-vithetsindex mellan 80 och 90 — varmt och traditionellt, används för kontorsmateriel, klassiskt boktryck och eleganta inbjudningar."@sv,
         "奶油或象牙色调纸 —— 暖而柔，常见于平装书、小说和高级文具。"@zh-Hans ;
     skos:inScheme <https://ptpge.org/v1/scheme> ;
@@ -77,18 +77,18 @@
     ptpge:elementType "value" ;
     ptpge:group "substrates" ;
     ptpge:level "element" ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "§6.57 · p.229" ;
-            ptpge:mappingRow "crosswalk row 36" ;
-            ptpge:matchDegree "exact" ;
-            ptpge:sourceElement "Media" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "§4.11 · p.79",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.11 · p.79",
                 "§6.57 · p.229" ;
             ptpge:mappingRow "crosswalk row 29" ;
             ptpge:matchDegree "exact" ;
             ptpge:sourceElement "Media",
                 "MediaIntent" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "§6.57 · p.229" ;
+            ptpge:mappingRow "crosswalk row 36" ;
+            ptpge:matchDegree "exact" ;
+            ptpge:sourceElement "Media" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;

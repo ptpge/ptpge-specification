@@ -6,13 +6,15 @@
 <https://ptpge.org/v1/variables/configuration/winding-direction> a skos:Concept ;
     dcterms:created "2026-09-05T00:00:00+00:00"^^xsd:dateTime ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-14T19:32:35+00:00"^^xsd:dateTime ;
     skos:altLabel "Aukikelaussuunta"@fi,
         "Rullaussuunta"@fi,
         "Sens de bobinage"@fr,
         "Sens de sortie"@fr,
         "Rúllustefna"@is,
-        "pozycja nawoju FINAT"@pl ;
+        "pozycja nawoju FINAT"@pl,
+        "sentido de rebobinamento"@pt,
+        "sentido de saída da etiqueta"@pt ;
     skos:broader <https://ptpge.org/v1/variables/configuration> ;
     skos:definition "Hvilken af de otte FINAT-rullepositioner de færdige etiketter har på rullen — trykside ud eller ind, og hvilken kant der går først (top, bund, højre, venstre). Bindbar, fordi en applikator accepterer præcis én retning. Overtaget fra XJDF Component/@WindingResult, der henviser til FINAT-nummereringen. Kun rulleprodukter; ubundet betyder uspecificeret."@da,
         "Welche der acht FINAT-Wickelpositionen die fertigen Etiketten auf der Rolle einnehmen — Druckseite außen oder innen, und welche Kante vorausläuft (oben, unten, rechts, links). Bindbar, weil ein Etikettenspender genau eine Richtung akzeptiert. Übernommen aus XJDF Component/@WindingResult, das auf die FINAT-Nummerierung verweist. Nur für Rollenprodukte; ungebunden bedeutet nicht spezifiziert."@de,
@@ -26,7 +28,7 @@
         "Hvilken av de åtte FINAT-viklingsposisjonene de ferdige etikettene eller stickerne har på rullen — trykkside ut eller inn, og hvilken kant som går først (topp, bunn, høyre, venstre). Bindbar fordi en etikettapplikator tar imot nøyaktig én retning. Adoptert fra XJDF Component/@WindingResult, som refererer FINAT-nummereringen. Gjelder bare produkter levert på rull; ubundet betyr uspesifisert."@nb,
         "Welke van de acht FINAT-wikkelposities de afgewerkte etiketten op de rol innemen — beeld buiten of binnen, en welke rand voorop gaat (boven, onder, rechts, links). Bindbaar omdat een applicator precies één richting accepteert. Overgenomen uit XJDF Component/@WindingResult, dat naar de FINAT-nummering verwijst. Alleen voor rolproducten; ongebonden betekent niet gespecificeerd."@nl,
         "Która z ośmiu pozycji nawoju FINAT przyjmują gotowe etykiety lub naklejki na roli — stroną zadrukowaną na zewnątrz lub do wewnątrz i którą krawędzią do przodu (górą, dołem, prawą, lewą). Wiązalna, ponieważ aplikator etykiet przyjmuje dokładnie jeden kierunek. Przyjęta z XJDF Component/@WindingResult, która odwołuje się do numeracji FINAT. Dotyczy tylko produktów dostarczanych w roli; brak wartości oznacza nieokreślone."@pl,
-        "Qual das oito posições de enrolamento FINAT as etiquetas ou adesivos acabados assumem no rolo — face impressa para fora ou para dentro, e qual borda lidera (superior, inferior, direita, esquerda). Vinculável porque um aplicador de etiquetas aceita exatamente um sentido. Adotado de XJDF Component/@WindingResult, que referencia a numeração FINAT. Aplica-se apenas a produtos fornecidos em rolo; não vinculado significa não especificado."@pt,
+        "Qual das oito posições de enrolamento FINAT as etiquetas ou adesivos acabados assumem no rolo — face impressa para fora ou para dentro, e qual borda sai primeiro (superior, inferior, direita, esquerda). Vinculável porque um aplicador de etiquetas aceita exatamente um sentido. Adotado de XJDF Component/@WindingResult, que referencia a numeração FINAT. Aplica-se apenas a produtos fornecidos em rolo; não vinculado significa não especificado."@pt,
         "Vilket av de åtta FINAT-rullägena de färdiga etiketterna har på rullen — tryck utåt eller inåt, och vilken kant som går först (topp, botten, höger, vänster). Bindbar eftersom en applikator tar exakt en riktning. Hämtad från XJDF Component/@WindingResult, som hänvisar till FINAT-numreringen. Endast rullprodukter; obunden betyder ospecificerad."@sv,
         "成品标签或贴纸在卷上采用八个 FINAT 卷绕位置中的哪一个——印刷面朝外或朝内，以及哪一边先出（上、下、右、左）。可绑定，因为贴标机只接受一种方向。采用自引用 FINAT 编号的 XJDF Component/@WindingResult。仅适用于卷装产品；未绑定即未指定。"@zh-Hans ;
     skos:inScheme <https://ptpge.org/v1/scheme> ;

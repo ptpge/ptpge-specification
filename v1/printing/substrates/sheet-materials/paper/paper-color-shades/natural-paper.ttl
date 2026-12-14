@@ -7,7 +7,7 @@
     dcterms:created "2026-05-18T12:24:03+00:00"^^xsd:dateTime ;
     dcterms:creator "https://ptpge.org/contributors/ptpge" ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-14T19:32:35+00:00"^^xsd:dateTime ;
     skos:altLabel "Natural White"@en,
         "Off-White"@en,
         "Luonnonvalkoinen"@fi,
@@ -39,7 +39,7 @@
         "Råhvitt papir med en myk naturlig tone, CIE-hvithet 80–90. Mindre skarp enn klart hvitt, brukt til premium-boktrykk, brevpapir og designbevisste trykkprodukter."@nb,
         "Gebroken wit papier met een zachte natuurlijke toon, CIE-witheid 80–90. Minder fel dan helder wit, gebruikt voor exclusief boekdrukwerk, briefpapier en designbewust drukwerk."@nl,
         "Papier złamany biały o łagodnym naturalnym odcieniu, białość CIE 80–90. Mniej ostry niż jasna biel, używany do druku książek premium, papeterii i produktów drukowanych o wysokich wymaganiach projektowych."@pl,
-        "Papel branco-sujo com tom natural suave, brancura CIE 80–90. Menos duro que o branco brilhante, usado em impressão de livros premium, papelaria e impressos orientados por design."@pt,
+        "Papel off-white com tom natural suave, brancura CIE 80–90. Menos duro que o branco brilhante, usado em impressão de livros premium, papelaria e impressos orientados por design."@pt,
         "Off-white-papper med mjuk naturlig ton, CIE-vithet 80–90. Mindre skarpt än klarvitt, används för påkostat boktryck, kontorsmateriel och designmedvetna trycksaker."@sv,
         "未强烈漂白的纸 —— 略带黄色调，被认为更可持续且对眼睛更柔和。"@zh-Hans ;
     skos:inScheme <https://ptpge.org/v1/scheme> ;
@@ -62,18 +62,18 @@
     ptpge:elementType "value" ;
     ptpge:group "substrates" ;
     ptpge:level "element" ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.11 · p.79",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§6.57 · p.229" ;
+            ptpge:mappingRow "crosswalk row 36" ;
+            ptpge:matchDegree "exact" ;
+            ptpge:sourceElement "Media" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "§4.11 · p.79",
                 "§6.57 · p.229" ;
             ptpge:mappingRow "crosswalk row 29" ;
             ptpge:matchDegree "exact" ;
             ptpge:sourceElement "Media",
                 "MediaIntent" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "§6.57 · p.229" ;
-            ptpge:mappingRow "crosswalk row 36" ;
-            ptpge:matchDegree "exact" ;
-            ptpge:sourceElement "Media" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;

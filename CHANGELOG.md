@@ -3,6 +3,20 @@
 What changed in each data release, newest first. Mirrors https://ptpge.org/changelog/.
 Data releases are versioned by date; the API contract is `v1`.
 
+## 2026-12-15
+
+### Data: Every print shop in the register says what its claim rests on
+
+Three of the six entries in the register of print shops carried no `claimBasis`: `vendors/it-grafisk`, `vendors/moderna-printing` and `vendors/hampden-press`. They were admitted by the steward in November and on 1 December, before admission by rule began on 4 December and before the field existed. A reader pointed it out.They now say so: `claimBasis: steward-admission`, with `review: approved` and the date of the admission. It is a third value beside `document-on-domain` and `mailbox-on-domain`, and it is used only for these three. Their declarations are hosted, not published on the shop's own domain, and the entries have said that all along (`hosted: true`). A shop that publishes its declaration on its own domain and claims again gets `document-on-domain` like any other.
+
+- `https://ptpge.org/v1/vendors/it-grafisk`
+- `https://ptpge.org/v1/vendors/moderna-printing`
+- `https://ptpge.org/v1/vendors/hampden-press`
+
+### Data: Portuguese is Brazilian Portuguese
+
+The Portuguese of the specification mixed European and Brazilian usage. From this release Portuguese means Brazilian Portuguese. The language code is still `pt`, and no address, notation or fingerprint has changed.What was done. All 890 terms with a Portuguese label were read against the US English text, which is the source for every language. 13 labels, 146 definitions and 29 scope notes were changed: where the text was European Portuguese, where it said something else than the English, or where a Brazilian print shop uses another word. Sheet-fed offset is now «Offset plana», web offset «Offset rotativa», welding «Solda», booklets «Livretos» and brochures «Folders». The old labels are kept as alternative labels.European Portuguese is found as before. Where the European word differs from the Brazilian one, it is an alternative label («póster», «plastificação», «agrafado», «ficheiros»), so a search finds the term either way. Alternative labels changed on 188 terms. «Brochura» now belongs to perfect binding alone, as the Brazilian trade uses it, and is no longer an alternative label of books and brochures.The texts are drafts, as in the other languages: they have not been read by a printer in Brazil. Corrections are welcome at [ptpge.org/contribute](/contribute/).
+
 ## 2026-12-14
 
 ### Data: A sixth print shop in the register, the first in Japan

@@ -6,7 +6,7 @@
 <https://ptpge.org/v1/variables/configuration/page-count> a skos:Concept ;
     dcterms:created "2026-06-04T00:00:00+00:00"^^xsd:dateTime ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-14T19:32:35+00:00"^^xsd:dateTime ;
     skos:altLabel "Number of Pages"@en,
         "Pages"@en,
         "Panel Count"@en,
@@ -43,7 +43,7 @@
         "Konfigurerbar akse: Sidetall. Et trykkprodukt konfigureres langs denne variabelen (numeric, single valg, i sider). For flersidige produkter telles sider; for falsede ark telles paneler (de side-ekvivalente flatene falsingen skaper). Numerisk verdi — ingen opptalt domene. Gyldighetsregler (f.eks. delelig på 4 for saddle-stitched, partall paneler for accordion) er implementasjonsregler (konfigurator), ikke vokabular."@nb,
         "Configureerbare as: Paginatal. Een drukproduct wordt langs deze variabele geconfigureerd (numeriek, enkelvoudig, in pagina's). Bij meerpaginaproducten telt de waarde pagina's; bij gevouwen vellen telt zij panelen."@nl,
         "Oś konfigurowalna: Liczba stron. Produkt drukowany jest konfigurowany wzdłuż tej zmiennej (numeryczna, wybór pojedynczy, w stronach). Dla produktów wielostronicowych wartość liczy strony; dla produktów ze składanego arkusza liczy panele (odpowiedniki stron powstałe przez złożenie). Literał liczbowy — brak dziedziny wyliczeniowej. Ograniczenia poprawności (np. wielokrotność 4 dla oprawy zeszytowej, parzysta liczba paneli dla składania harmonijkowego) to reguły implementacji (konfigurator), nie słownictwo."@pl,
-        "Eixo configurável: Número de Páginas. Um impresso é configurado ao longo desta variável (numérico, seleção única, em páginas). Em produtos multipágina o valor conta páginas; em produtos de folha dobrada conta painéis (as faces equivalentes a páginas produzidas pela dobra). Literal numérico — sem domínio enumerado. Restrições de validade (p. ex. múltiplos de 4 para encadernação canoa/grampo, número par de painéis para dobra sanfona) são regras da Camada 2 (Configurador), não vocabulário."@pt,
+        "Eixo configurável: Número de Páginas. Um impresso é configurado ao longo desta variável (numérico, seleção única, em páginas). Em produtos multipágina o valor conta páginas; em produtos de folha dobrada conta painéis (as faces equivalentes a páginas produzidas pela dobra). Literal numérico — sem domínio enumerado. Restrições de validade (p. ex. múltiplos de 4 para grampo canoa, número par de painéis para dobra sanfona) são regras de uma implementação (um configurador), não do vocabulário."@pt,
         "Konfigurerbar axel: Sidantal. En trycksak konfigureras längs denna variabel (numerisk, enkelval, i sidor). För flersidiga produkter räknar värdet sidor; för falsade ark räknar det paneler (de sidekvivalenta ytor falsningen ger). En numerisk literal — ingen uppräknad domän. Giltighetsvillkor (t.ex. multiplar av 4 för klammerhäftning, jämna panelantal för dragspelsfals) är implementationsregler (konfiguratorn), inte vokabulär."@sv,
         "可配置轴：页数。印刷品沿此变量进行配置（数值，单选，以页计）。多页产品按页计数；折页单张产品按面板计数（折页产生的等同于页面的面）。数值字面量——无枚举定义域。有效性约束（如骑马钉须为4的倍数、风琴折须为偶数面板）属于实现（配置器）规则，不属于词汇。"@zh-Hans ;
     skos:inScheme <https://ptpge.org/v1/scheme> ;

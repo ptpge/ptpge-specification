@@ -6,7 +6,7 @@
 <https://ptpge.org/v1/variables/substrate/substrate-thickness> a skos:Concept ;
     dcterms:created "2026-08-22T00:00:00+00:00"^^xsd:dateTime ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-14T19:32:35+00:00"^^xsd:dateTime ;
     skos:altLabel "Dicke"@de,
         "Materialdicke"@de,
         "Plattenstärke"@de,
@@ -57,7 +57,11 @@
         "espessura da chapa"@pt,
         "espessura do material"@pt,
         "espessura do painel"@pt,
-        "mícron"@pt ;
+        "gauge"@pt,
+        "mil"@pt,
+        "mícron"@pt,
+        "mícron (µm)"@pt,
+        "ponto (pt)"@pt ;
     skos:broader <https://ptpge.org/v1/variables/substrate> ;
     skos:definition "Konfigurerbar akse: Substrattykkelse. Et trykt produkt konfigureres langs denne variabel (numerisk, enkeltvalg, i mm; decimaler tilladt). Kanonisk enhed er millimeter; andre brancheenheder konverterer eksakt — tommer (3/16 in = 4,76 mm), amerikanske caliper-punkter (14 pt = 0,356 mm), mil (1 mil = 0,0254 mm), mikron (75 µm = 0,075 mm) og filmgauge (100 gauge = 1 mil)."@da,
         "Konfigurierbare Achse: Materialstärke. Ein Druckprodukt wird entlang dieser Variablen konfiguriert (numerisch, Einfachauswahl, in mm; Dezimalstellen erlaubt). Kanonische Einheit ist Millimeter; andere Handelseinheiten konvertieren exakt — Zoll (3/16 in = 4,76 mm), US-Caliper-Punkte (14 pt = 0,356 mm), mil (1 mil = 0,0254 mm), Mikrometer (75 µm = 0,075 mm) und Film-Gauge (100 gauge = 1 mil)."@de,
@@ -71,7 +75,7 @@
         "Konfigurerbar akse: Substrattykkelse. Et trykkprodukt konfigureres langs denne variabelen (numerisk, enkeltvalg, i mm; desimaler tillatt). Kanonisk enhet er millimeter; andre bransjeenheter konverterer eksakt — tommer (3/16 in = 4,76 mm), amerikanske caliper-punkter (14 pt = 0,356 mm), mil (1 mil = 0,0254 mm), mikron (75 µm = 0,075 mm) og film-gauge (100 gauge = 1 mil). Typiske verdier: skumplate 3–10 mm, aluminiumskompositt 2–4 mm, akryl 2–10 mm, kryssfiner 3–18 mm, magnetfolie 0,3–1 mm."@nb,
         "Configureerbare as: Substraatdikte. Een drukproduct wordt langs deze variabele geconfigureerd (numeriek, enkelvoudig, in mm; decimalen toegestaan). Canonieke eenheid is millimeter; andere handelseenheden converteren exact — inch (3/16 in = 4,76 mm), Amerikaanse caliper-punten (14 pt = 0,356 mm), mil (1 mil = 0,0254 mm), micron (75 µm = 0,075 mm) en filmgauge (100 gauge = 1 mil)."@nl,
         "Oś konfigurowalna: Grubość podłoża. Produkt drukowany jest konfigurowany wzdłuż tej zmiennej (numeryczna, wybór pojedynczy, w mm; dozwolone ułamki dziesiętne). Jednostka kanoniczna to milimetry; inne jednostki branżowe przeliczają się dokładnie — cale (3/16 in = 4,76 mm), amerykańskie punkty grubości (14 pt = 0,014 in = 0,356 mm), mil (1 mil = 0,0254 mm), mikrony (75 µm = 0,075 mm) i gauge folii (100 gauge = 1 mil). Typowe wartości: płyta piankowa 3–10 mm, aluminium kompozytowe 2–4 mm, akryl 2–10 mm, sklejka 3–18 mm, folia magnetyczna 0,3–1 mm."@pl,
-        "Eixo configurável: Espessura do Substrato. Um impresso é configurado ao longo desta variável (numérico, seleção única, em mm; decimais permitidos). A unidade canônica é o milímetro; outras unidades do ofício convertem-se exatamente — polegadas (3/16 in = 4,76 mm), pontos de calibre norte-americanos (14 pt = 0,014 in = 0,356 mm), mil (1 mil = 0,0254 mm), mícrons (75 µm = 0,075 mm) e gauge de filme (100 gauge = 1 mil). Valores típicos: foam board 3–10 mm, ACM 2–4 mm, acrílico 2–10 mm, compensado 3–18 mm, manta magnética 0,3–1 mm."@pt,
+        "Eixo configurável: Espessura do Substrato. Um impresso é configurado ao longo desta variável (numérico, seleção única, em mm; decimais permitidos). A unidade canônica é o milímetro; outras unidades do setor são convertidas com exatidão — polegadas (3/16 in = 4,76 mm), pontos de calibre norte-americanos (14 pt = 0,014 in = 0,356 mm), mil (1 mil = 0,0254 mm), mícrons (75 µm = 0,075 mm) e gauge de filme (100 gauge = 1 mil). Valores típicos: foam board 3–10 mm, ACM 2–4 mm, acrílico 2–10 mm, compensado 3–18 mm, manta magnética 0,3–1 mm."@pt,
         "Konfigurerbar axel: Substrattjocklek. En trycksak konfigureras längs denna variabel (numerisk, enkelval, i mm; decimaler tillåtna). Kanonisk enhet är millimeter; andra branschenheter konverterar exakt — tum (3/16 in = 4,76 mm), amerikanska caliper-punkter (14 pt = 0,356 mm), mil (1 mil = 0,0254 mm), mikron (75 µm = 0,075 mm) och filmgauge (100 gauge = 1 mil)."@sv,
         "可配置轴：基材厚度。印刷品沿此变量进行配置（数值，单选，以毫米计；允许小数）。规范单位为毫米；其他行业单位可精确换算——英寸（3/16 in = 4.76 mm）、美制卡尺点（14 pt = 0.356 mm）、密耳（1 mil = 0.0254 mm）、微米（75 µm = 0.075 mm）和薄膜规格（100 gauge = 1 mil）。"@zh-Hans ;
     skos:inScheme <https://ptpge.org/v1/scheme> ;

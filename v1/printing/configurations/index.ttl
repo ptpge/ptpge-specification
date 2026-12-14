@@ -6,7 +6,7 @@
 <https://ptpge.org/v1/printing/configurations> a skos:Concept ;
     dcterms:created "2026-05-18T12:24:03+00:00"^^xsd:dateTime ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-14T19:32:35+00:00"^^xsd:dateTime ;
     skos:broader <https://ptpge.org/v1/printing> ;
     skos:definition "En tryksags strukturelle opbygning: dens format (A4, Letter, visitkort, special), dens orientering eller form (stående, liggende, kvadratisk, ellipse, friform) og dens opsætningsmodel (fladt ark, falset ark, flersidet). Konfigurationen er det, en køber vælger, og det, en producent bygger."@da,
         "Der strukturelle Aufbau eines Druckerzeugnisses: sein Format (A4, Letter, Visitenkarte, individuell), seine Orientierung oder Form (Hochformat, Querformat, quadratisch, elliptisch, organisch) und sein Setup Model (Flachbogen, gefalzter Bogen, mehrseitig). Configurations ist das, was ein Käufer typischerweise zuerst angibt, wenn er einen Auftrag beschreibt — alle weiteren Facetten hängen davon ab."@de,
@@ -20,7 +20,7 @@
         "Den strukturelle oppsettingen av et trykt produkt: formatet (A4, Letter, visittkort, tilpasset), orientering eller form (portrett, landskap, kvadrat, ellipse, organisk), og Setup Model (flat ark, folded sheet, multi-page). Configurations er det en kjøper typisk spesifiserer først når en jobb beskrives — alle andre fasetters valg er betinget av dette."@nb,
         "De structurele opbouw van drukwerk: het formaat (A4, Letter, visitekaartje, maatwerk), de oriëntatie of vorm (staand, liggend, vierkant, ellips, vrije vorm) en het opbouwmodel (vlak vel, gevouwen vel, meerpagina). De configuratie is wat een koper kiest en wat een producent bouwt."@nl,
         "Strukturalne ustawienie produktu drukowanego: jego format (A4, Letter, wizytówka, niestandardowy), orientacja lub kształt (pionowy, poziomy, kwadrat, elipsa, organiczny) oraz model konfiguracji (arkusz płaski, arkusz złożony, wielostronicowy). Konfiguracje to zwykle pierwsze, co nabywca podaje, opisując zlecenie — wybory we wszystkich pozostałych aspektach są od nich zależne."@pl,
-        "Como um impresso é montado e dimensionado: formatos, orientação, forma, modelos de montagem (folha plana, folha dobrada, multipágina …), orientação do verso e sentido de enrolamento — as decisões de geometria e estrutura que precedem substrato e acabamento."@pt,
+        "A estrutura de um impresso: seu formato (A4, Letter, cartão de visita, personalizado), sua orientação ou forma (retrato, paisagem, quadrado, elipse, orgânica) e seu Modelo de montagem (folha plana, folha dobrada, multipágina). Configurações é o que o comprador normalmente especifica primeiro ao descrever um trabalho — as escolhas de todas as outras facetas dependem dela."@pt,
         "En trycksaks strukturella uppbyggnad: dess format (A4, Letter, visitkort, anpassat), dess orientering eller form (stående, liggande, kvadratisk, ellips, friform) och dess uppbyggnadsmodell (plant ark, falsat ark, flersidig). Konfigurationen är det en köpare vanligtvis anger först när ett jobb beskrivs — alla andra facetters val är villkorade av den."@sv,
         "印刷品的结构性设置：开本（A4、Letter、名片、定制）、方向或形状（纵向、横向、方形、椭圆、有机形状）、以及 Setup Model（平板、折叠、多页）。配置通常是买方描述作业时首先指定的——其他分面的选择都从这里推导。"@zh-Hans ;
     skos:inScheme <https://ptpge.org/v1/scheme> ;
@@ -54,6 +54,7 @@
         "Útfærslur ná yfir mál, stefnu, lögun og uppbyggingarlíkön (flöt örk, brotin örk, margra síðna). Brotaraðir, skurðarmynstur og binding sem breyta útfærðri örk í fullunnið stykki tilheyra Frágangi; efnið sem prentað er á tilheyrir Prentefnum."@is,
         "Configurations はサイズ、向き、形状、および構造的 Setup Model（flat sheet、folded sheet、multi-page）を扱う。折り順序、断裁パターン、製本など、構成されたシートを完成品に変えるものは Completions に、印刷される基材は Substrates に属する。"@ja,
         "Configurations dekker dimensjoner, orientering, form og strukturelle Setup Models (flat ark, folded sheet, multi-page). Foldesekvenser, kutte-mønstre og innbinding som forvandler det konfigurerte arket til et ferdig produkt hører til Completions; substratet det trykkes på hører til Substrates."@nb,
+        "Configurações abrange dimensões, orientação, forma e os Modelos de montagem estruturais (folha plana, folha dobrada, multipágina). As sequências de dobra, os padrões de corte e a encadernação que transformam uma folha configurada em peça acabada pertencem a Acabamentos; o substrato em que é impressa pertence a Substratos."@pt,
         "配置涵盖尺寸、方向、形状以及结构性 Setup Models（平板、折叠、多页）。将配置好的纸张转化为成品的折页顺序、裁切图案和装订属于印后加工；所用承印物属于承印物分组。"@zh-Hans ;
     ptpge:group "configurations" ;
     ptpge:level "group" ;

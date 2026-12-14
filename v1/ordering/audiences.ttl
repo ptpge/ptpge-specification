@@ -6,7 +6,9 @@
 <https://ptpge.org/v1/ordering/audiences> a skos:Concept ;
     dcterms:created "2026-05-20T10:00:00+00:00"^^xsd:dateTime ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-14T19:32:35+00:00"^^xsd:dateTime ;
+    skos:altLabel "público-alvo"@pt,
+        "públicos-alvo"@pt ;
     skos:broader <https://ptpge.org/v1/ordering> ;
     skos:definition "Kontrolleret vokabular, der beskriver typiske målgrupper for trykte produkter. Refereres af produktskabeloner via `ptpge:typicalAudience`, som er en liste af URI-referencer ind i denne kategori. Giver standardiseret købersprog til søgning, filtrering og produktmatchning."@da,
         "Kontrolliertes Vokabular zur Beschreibung typischer Zielgruppen für Druckprodukte. Wird von Product Templates über `ptpge:typicalAudience` referenziert."@de,

@@ -7,7 +7,7 @@
 <https://ptpge.org/v1/printing/configurations/setup-models/folded-sheet/single-fold> a skos:Concept ;
     dcterms:created "2026-05-19T13:00:00+00:00"^^xsd:dateTime ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-14T19:32:35+00:00"^^xsd:dateTime ;
     skos:altLabel "F4-1"@en,
         "FoldCatalog F4-1"@en,
         "F4-1"@fi,
@@ -38,7 +38,7 @@
         "Ett ark brettet én gang for å lage 4 visuelle paneler organisert i 2 surfaces: Outside (én side av substratet, synlig når leaflet er lukket — venstre, høyre paneler) og Inside (den andre siden, synlig når åpnet — venstre, høyre paneler). Hver surface konfigureres uavhengig med sin egen trykklags-stack (Color Layer → Embellishment → Surface Finish). Bretten kan gå vertikalt (portrait-leaflet) eller horisontalt. Brukes for leaflets, enkle brosjyrer, restaurantmenyer og arrangement-programmer."@nb,
         "Een gevouwen-vel-opbouw met één vouw, die 4 panelen in 2 vlakken geeft — de klassieke gevouwen kaart en de eenvoudigste folder. De vouw kan verticaal of horizontaal liggen."@nl,
         "Jeden arkusz złożony raz, tworzący 4 wizualne skrzydła zorganizowane w 2 powierzchnie: Zewnętrzna (jedna strona podłoża, widoczna po zamknięciu — skrzydła lewe i prawe) i Wewnętrzna (druga strona, widoczna po otwarciu — skrzydła lewe i prawe). Każda powierzchnia jest konfigurowana niezależnie z własnym stosem warstw druku (warstwa barwna → uszlachetnienie → wykończenie powierzchni). Złam może biec pionowo (ulotka pionowa) lub poziomo. Używana do ulotek, prostych folderów, kart menu i programów wydarzeń."@pl,
-        "Uma única folha dobrada uma vez, criando 4 painéis visuais em 2 faces: Exterior (um lado do substrato, visível com o folheto fechado — painéis esquerdo e direito) e Interior (o outro lado, visível quando aberto — painéis esquerdo e direito). Cada face é configurável de forma independente com sua própria pilha de camadas de impressão (Camada de cor → Enobrecimento → Acabamento de superfície). A dobra pode ser vertical (folheto retrato) ou horizontal. Usada em folhetos, brochuras simples, cardápios e programas de evento."@pt,
+        "Uma única folha dobrada uma vez, criando 4 painéis visuais em 2 faces: Exterior (um lado do substrato, visível com o folheto fechado — painéis esquerdo e direito) e Interior (o outro lado, visível quando aberto — painéis esquerdo e direito). Cada face é configurável de forma independente com sua própria pilha de camadas de impressão (Camada de cor → Enobrecimento → Acabamento de superfície). A dobra pode ser vertical (folheto retrato) ou horizontal. Usada em folhetos, folders simples, cardápios e programas de evento."@pt,
         "Ett enda ark vikt en gång så att 4 visuella paneler skapas, organiserade i 2 ytor: utsida (en sida av substratet, synlig när foldern är stängd — vänster och höger panel) och insida (den andra sidan, synlig när den öppnas — vänster och höger panel). Varje yta konfigureras oberoende med sin egen tryckskiktstack (färgskikt → dekor → ytbehandling). Falsen kan gå vertikalt (stående folder) eller horisontellt. Används för foldrar, enkla broschyrer, restaurangmenyer och evenemangsprogram."@sv,
         "单张纸折叠一次形成4个视觉面板，分为2个表面：Outside（承印材料的一面，合拢时可见 — 左、右面板）与 Inside（另一面，打开时可见 — 左、右面板）。每个表面可用自己的 Print Layer Stack（色彩层 → 装饰工艺 → 表面处理）独立配置。折线可为竖向（竖版折页）或横向。用于对折页、简易手册、餐厅菜单与活动节目单。"@zh-Hans ;
     skos:inScheme <https://ptpge.org/v1/scheme> ;
@@ -69,15 +69,7 @@
     ptpge:group "configurations" ;
     ptpge:level "element" ;
     ptpge:panelProportions ( "1/2" "1/2" ) ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
-                "Table 4.28 · p.76–77" ;
-            ptpge:mappingRow "FoldCatalog" ;
-            ptpge:matchDegree "exact" ;
-            ptpge:sourceElement "FoldCatalog F4-1 (Single fold)",
-                "FoldingIntent" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "§4.7 · p.75",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.7 · p.75",
                 "§5.6.15 · p.120",
                 "§6.36 · p.202",
                 "§8.21 · p.349" ;
@@ -87,6 +79,14 @@
                 "Folding",
                 "FoldingIntent",
                 "FoldingParams" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
+                "Table 4.28 · p.76–77" ;
+            ptpge:mappingRow "FoldCatalog" ;
+            ptpge:matchDegree "exact" ;
+            ptpge:sourceElement "FoldCatalog F4-1 (Single fold)",
+                "FoldingIntent" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;

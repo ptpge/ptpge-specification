@@ -7,7 +7,7 @@
     dcterms:created "2026-08-23T00:00:00+00:00"^^xsd:dateTime ;
     dcterms:creator "https://ptpge.org/contributors/ptpge" ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-14T19:32:35+00:00"^^xsd:dateTime ;
     skos:altLabel "Falconboard"@de,
         "Re-board"@de,
         "Falconboard"@en,
@@ -42,10 +42,12 @@
         "płyta plaster miodu"@pl,
         "tektura komórkowa"@pl,
         "Falconboard"@pt,
+        "Placa favo de mel"@pt,
         "Re-board"@pt,
         "X-Board"@pt,
         "colmeia de papel"@pt,
-        "painel colmeia"@pt ;
+        "painel colmeia"@pt,
+        "papelão colmeia"@pt ;
     skos:broader <https://ptpge.org/v1/printing/substrates/board-materials/cardboard> ;
     skos:definition "Let, stiv plade med honeycomb-kerne af papir mellem trykbare dæklag (typisk 10–16 mm) — materialet bag Re-board, Falconboard og X-Board. Til fritstående displays, messevægge og store stive grafikker; fuldt papirgenanvendelig."@da,
         "Leichte, steife Platte mit Papier-Wabenkern zwischen bedruckbaren Deckschichten (typisch 10–16 mm) — das Material hinter Re-board, Falconboard und X-Board. Für freistehende Displays, Messewände und große starre Grafiken; vollständig papierrecycelbar."@de,
@@ -83,13 +85,13 @@
     ptpge:group "substrates" ;
     ptpge:level "element" ;
     ptpge:semanticSource [ dcterms:bibliographicCitation "§6.57 · p.229" ;
-            ptpge:mappingRow "crosswalk row 32" ;
+            ptpge:mappingRow "crosswalk row 37" ;
             ptpge:matchDegree "partial" ;
             ptpge:sourceElement "Media" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ],
         [ dcterms:bibliographicCitation "§6.57 · p.229" ;
-            ptpge:mappingRow "crosswalk row 37" ;
+            ptpge:mappingRow "crosswalk row 32" ;
             ptpge:matchDegree "partial" ;
             ptpge:sourceElement "Media" ;
             ptpge:sourceStandard "XJDF" ;
