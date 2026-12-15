@@ -67,8 +67,9 @@ vocabulary agree on the fingerprint. See https://ptpge.org/developers/ for the i
 
 ## Contributing
 
-Proposals for new or changed terms are welcome as GitHub issues — see `CONTRIBUTING.md`. Terms are adopted
-through the process in `GOVERNANCE.md` and published in the next data release; the files under `v1/` are not
+A new term, a product template that refuses a real product, a missing format, a better translation or an error:
+all are welcome as GitHub issues — see `CONTRIBUTING.md`. A change is adopted through the process in
+`GOVERNANCE.md` and published in the next data release; the files under `v1/` are not
 edited directly (pull requests against them will be closed, since the files are regenerated). Everyone taking
 part follows `CODE_OF_CONDUCT.md`.
 

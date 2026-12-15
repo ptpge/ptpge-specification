@@ -1,11 +1,22 @@
 # Contributing to the PTPGE specification
 
 PTPGE is built openly. Anyone in the printing industry — printers, suppliers, software vendors, buyers,
-agents' authors — is welcome to propose, refine and challenge terms.
+agents' authors — is welcome to propose a term, correct one, or say what does not fit.
+
+## What you can propose
+
+- A new term, or a better label, definition or place for an existing one.
+- A translation, or the word your trade uses for the same thing. The specification is in fifteen languages, and
+  most of them are drafts that no printer has read in their mother tongue. A list of corrections is as welcome
+  as a single word.
+- A product template that refuses a real product, or a format that is missing.
+- A field you needed in one of the document schemas and did not find.
+- An error.
 
 ## How to propose a term or a change
 
-Open a GitHub issue in this repository (or write to terms@ptpge.org — see https://ptpge.org/contribute/). Please include:
+Open a GitHub issue in this repository (or write to terms@ptpge.org — see https://ptpge.org/contribute/). For
+anything other than a new term, say what you met and what you expected. For a new term, please include:
 
 - **Label** in English (other languages welcome).
 - **Definition** in plain language, written so a non-expert can understand it.
@@ -29,7 +40,7 @@ You do not need to assign a notation. That is done on adoption.
 
 A proposal is reviewed in the open, changes to meaning go to the Product ID subcommittee of the Ghent Workgroup
 for a recommendation, and the Editor of PTPGE Association decides, with the reason stated. See `GOVERNANCE.md`.
-An adopted change is published in the next data release. Every release is tagged here (`vYYYY-MM-DD`) and described in `CHANGELOG.md`. Term URIs never
+An adopted change is published in the next data release. Every release is tagged here (`vYYYY-MM-DD`, with `.2` for a second release on the same day) and described in `CHANGELOG.md`. Term URIs never
 break: a retired term stays resolvable, marked `deprecated`, with a pointer to its successor where one exists.
 
 ## Pull requests
