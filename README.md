@@ -75,6 +75,7 @@ part follows `CODE_OF_CONDUCT.md`.
 
 ## Licence and attribution
 
-Creative Commons Attribution 4.0 International (CC BY 4.0) — see `LICENSE`. Attribute as
+Creative Commons Attribution 4.0 International (CC BY 4.0) — see `LICENSE` for the licence and `NOTICE` for the
+copyright notice. Attribute as
 «PTPGE — the open specification of print, https://ptpge.org, CC BY 4.0». The specification is held by
 PTPGE Association, a non-profit association founded in Sweden on 7 December 2026 — see `GOVERNANCE.md`.
