@@ -7,7 +7,9 @@
     dcterms:created "2026-05-19T13:00:00+00:00"^^xsd:dateTime ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
     dcterms:modified "2026-12-14T19:32:35+00:00"^^xsd:dateTime ;
-    skos:altLabel "Unfolded Sheet"@en,
+    skos:altLabel "F2-1"@en,
+        "FoldCatalog F2-1"@en,
+        "Unfolded Sheet"@en,
         "Taittamaton arkki"@fi,
         "Feuille non pliée"@fr,
         "बिना मुड़ी शीट"@hi,
@@ -56,6 +58,14 @@
     ptpge:elementType "value" ;
     ptpge:group "configurations" ;
     ptpge:level "element" ;
+    ptpge:semanticSource [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
+                "Table 4.28 · p.76–77" ;
+            ptpge:mappingRow "FoldCatalog" ;
+            ptpge:matchDegree "exact" ;
+            ptpge:sourceElement "FoldCatalog F2-1 (No fold)",
+                "FoldingIntent" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
     ptpge:version "2026-06-05" .
 

@@ -3,6 +3,24 @@
 What changed in each data release, newest first. Mirrors https://ptpge.org/changelog/.
 Data releases are versioned by date; the API contract is `v1`.
 
+## 2026-12-16
+
+### Data: A fold setup states its XJDF fold catalogue code in one place
+
+A folded-sheet setup gave its code in the XJDF 2.2 fold catalogue in three places: the field `foldCatalog`, a row in `semanticSource`, and the code as an alternative name. They had drifted apart, and for five setups the field was the one that was wrong. It had been chosen by the name of the catalogue row and not by its drawing.Read against the drawings in Table 4.28 of XJDF 2.2: the fold with two gates folded in to the centre, two folds and six pages, is `F6-3`, which XJDF names «Altar fold». That is the gate fold, open or closed. The row XJDF names «Gate fold», `F8-4`, is the same folded once more on the centre, three folds and eight pages: the double closed gate fold. Three panels with two folds in alternating directions is `F6-1`, «Zigzag fold»: the Z fold of this vocabulary. The field said `F8-4` for the three gate folds, nothing for the double closed gate fold, and `F6-7` for the Z fold.The field is corrected, and it is now the one place. The row and the names are written from it, and a build in which they differ stops. XJDF has one row for the two-gate fold, so the open and the closed gate fold are close matches to it and the gate fold the exact one. The roll fold is a close match to the barrel fold (`F8-5`). The cross tri-fold and the tri-fold stand have no code, since the catalogue names no such fold. No address, label or fingerprint changes.Data version `2026-12-16.2`, released 16 December 2026.
+
+- `https://ptpge.org/v1/printing/configurations/setup-models/folded-sheet/open-gate-fold`
+- `https://ptpge.org/v1/printing/configurations/setup-models/folded-sheet/closed-gate-fold`
+- `https://ptpge.org/v1/printing/configurations/setup-models/folded-sheet/gate-fold`
+- `https://ptpge.org/v1/printing/configurations/setup-models/folded-sheet/z-fold`
+- `https://ptpge.org/v1/printing/configurations/setup-models/folded-sheet/double-closed-gate-fold`
+
+### Policy: The scheme and the deprecation policy name the association
+
+Two documents that a program reads still described the time before the association. The definition of the concept scheme (`/v1/scheme`, and with it the bundles `terms.jsonld` and `terms.ttl`) said «a non-profit association (being formed)», in ten languages. It now says that the specification is held by PTPGE Association, a non-profit association founded in Sweden on 7 December 2026.The deprecation policy (`/v1/deprecation-policy`) is version 0.9.1, an editorial revision: no commitment changes. It names the Editor of PTPGE Association as lead Maintainer, says that the association holds the specification and operates the API, and sends reports to the repository that exists, `ptpge/ptpge-specification`. The page of the periodic table said «twelve languages»; the specification has fifteen.Data version `2026-12-16.2`, released 16 December 2026. It is the first version with a number after the date: the second release that carries this date.
+
+- `https://ptpge.org/v1/scheme`
+
 ## 2026-12-14
 
 ### Policy: The data version is the date of the release

@@ -9,16 +9,7 @@
     dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
     skos:altLabel "F8-4"@en,
         "FoldCatalog F8-4"@en,
-        "F8-4"@fi,
-        "F8-4"@fr,
-        "Pli portefeuille"@fr,
-        "F8-4"@hi,
-        "FoldCatalog F8-4"@hi,
-        "F8-4"@is,
-        "F8-4"@pl,
-        "FoldCatalog F8-4"@pl,
-        "F8-4"@pt,
-        "FoldCatalog F8-4"@pt ;
+        "Pli portefeuille"@fr ;
     skos:broader <https://ptpge.org/v1/printing/configurations/setup-models/folded-sheet> ;
     skos:definition "En portfalsvariant, hvor portene først foldes ind mod midten og opslaget derefter foldes på midten — giver 8 paneler i 2 flader. Kompakt lukket format, der åbnes i to trin."@da,
         "Eine geschlossene Altarfalz, erneut entlang der vertikalen Mittellinie zur Hälfte gefaltet."@de,
@@ -71,7 +62,7 @@
         [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
                 "Table 4.28 · p.76–77" ;
             ptpge:mappingRow "FoldCatalog" ;
-            ptpge:matchDegree "partial" ;
+            ptpge:matchDegree "exact" ;
             ptpge:sourceElement "FoldCatalog F8-4 (Gate fold)",
                 "FoldingIntent" ;
             ptpge:sourceStandard "XJDF" ;

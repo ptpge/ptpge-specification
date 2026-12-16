@@ -9,6 +9,8 @@
     dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
     skos:altLabel "Accordion Brochure"@en,
         "Concertina Setup"@en,
+        "F8-1"@en,
+        "FoldCatalog F8-1"@en,
         "Haitaritaitto"@fi,
         "Leporello"@fi,
         "Leporello"@fr,
@@ -80,11 +82,11 @@
                 "FoldingParams" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
-                "Table 4.28 · p.76–77" ;
+        [ dcterms:bibliographicCitation "Appendix A · Fold catalog" ;
             ptpge:mappingRow "FoldCatalog" ;
             ptpge:matchDegree "partial" ;
-            ptpge:sourceElement "FoldingIntent" ;
+            ptpge:sourceElement "FoldCatalog F8-1",
+                "FoldingIntent" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;

@@ -16514,7 +16514,15 @@
     ptpge:elementType "value" ;
     ptpge:group "completions" ;
     ptpge:level "element" ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "§5.6.25 · p.126",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§5.6.33 · p.132",
+                "§5.6.4 · p.114" ;
+            ptpge:mappingRow "crosswalk row 46" ;
+            ptpge:matchDegree "partial" ;
+            ptpge:sourceElement "Bundling",
+                "Strapping" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "§5.6.25 · p.126",
                 "§5.6.28 · p.128",
                 "§5.6.3 · p.113",
                 "§5.6.39 · p.135",
@@ -16526,14 +16534,6 @@
                 "Palletizing",
                 "Shrinking",
                 "Wrapping" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "§5.6.33 · p.132",
-                "§5.6.4 · p.114" ;
-            ptpge:mappingRow "crosswalk row 46" ;
-            ptpge:matchDegree "partial" ;
-            ptpge:sourceElement "Bundling",
-                "Strapping" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
@@ -19688,7 +19688,9 @@
     dcterms:created "2026-05-19T13:00:00+00:00"^^xsd:dateTime ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
     dcterms:modified "2026-12-14T19:32:35+00:00"^^xsd:dateTime ;
-    skos:altLabel "Unfolded Sheet"@en,
+    skos:altLabel "F2-1"@en,
+        "FoldCatalog F2-1"@en,
+        "Unfolded Sheet"@en,
         "Taittamaton arkki"@fi,
         "Feuille non pliée"@fr,
         "बिना मुड़ी शीट"@hi,
@@ -19737,6 +19739,14 @@
     ptpge:elementType "value" ;
     ptpge:group "configurations" ;
     ptpge:level "element" ;
+    ptpge:semanticSource [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
+                "Table 4.28 · p.76–77" ;
+            ptpge:mappingRow "FoldCatalog" ;
+            ptpge:matchDegree "exact" ;
+            ptpge:sourceElement "FoldCatalog F2-1 (No fold)",
+                "FoldingIntent" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
     ptpge:version "2026-06-05" .
 
@@ -19746,6 +19756,8 @@
     dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
     skos:altLabel "Accordion Brochure"@en,
         "Concertina Setup"@en,
+        "F8-1"@en,
+        "FoldCatalog F8-1"@en,
         "Haitaritaitto"@fi,
         "Leporello"@fi,
         "Leporello"@fr,
@@ -19817,11 +19829,11 @@
                 "FoldingParams" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
-                "Table 4.28 · p.76–77" ;
+        [ dcterms:bibliographicCitation "Appendix A · Fold catalog" ;
             ptpge:mappingRow "FoldCatalog" ;
             ptpge:matchDegree "partial" ;
-            ptpge:sourceElement "FoldingIntent" ;
+            ptpge:sourceElement "FoldCatalog F8-1",
+                "FoldingIntent" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
@@ -19880,7 +19892,15 @@
     ptpge:group "configurations" ;
     ptpge:level "element" ;
     ptpge:panelProportions ( "1/4" "1/2" "1/4" ) ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.7 · p.75",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
+                "Table 4.28 · p.76–77" ;
+            ptpge:mappingRow "FoldCatalog" ;
+            ptpge:matchDegree "partial" ;
+            ptpge:sourceElement "FoldCatalog F6-3 (Altar fold)",
+                "FoldingIntent" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "§4.7 · p.75",
                 "§5.6.15 · p.120",
                 "§6.36 · p.202",
                 "§8.21 · p.349" ;
@@ -19891,14 +19911,6 @@
                 "FoldingIntent",
                 "FoldingParams" ;
             ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
-                "Table 4.28 · p.76–77" ;
-            ptpge:mappingRow "FoldCatalog" ;
-            ptpge:matchDegree "exact" ;
-            ptpge:sourceElement "FoldCatalog F6-3 (Altar fold)",
-                "FoldingIntent" ;
-            ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
     ptpge:version "2026-06-05" .
@@ -19907,6 +19919,8 @@
     dcterms:created "2026-05-20T10:00:00+00:00"^^xsd:dateTime ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
     dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
+    skos:altLabel "F8-7"@en,
+        "FoldCatalog F8-7"@en ;
     skos:broader <https://ptpge.org/v1/printing/configurations/setup-models/folded-sheet> ;
     skos:definition "En falset ark-opbygning med to false vinkelret på hinanden (én lodret, én vandret), der giver 8 paneler i 2 flader. Almindelig til kort, programmer og kompakte foldere fra større ark."@da,
         "Ein Falzbogen-Setup mit einer horizontalen und einer vertikalen Falzung (senkrecht zueinander), das 8 Paneele in einem 2×2-Raster erzeugt."@de,
@@ -19956,11 +19970,11 @@
                 "FoldingParams" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
-                "Table 4.28 · p.76–77" ;
+        [ dcterms:bibliographicCitation "Appendix A · Fold catalog" ;
             ptpge:mappingRow "FoldCatalog" ;
             ptpge:matchDegree "partial" ;
-            ptpge:sourceElement "FoldingIntent" ;
+            ptpge:sourceElement "FoldCatalog F8-7",
+                "FoldingIntent" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
@@ -20018,13 +20032,6 @@
                 "FoldingIntent",
                 "FoldingParams" ;
             ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
-                "Table 4.28 · p.76–77" ;
-            ptpge:mappingRow "FoldCatalog" ;
-            ptpge:matchDegree "partial" ;
-            ptpge:sourceElement "FoldingIntent" ;
-            ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
     ptpge:version "2026-06-05" .
@@ -20035,16 +20042,7 @@
     dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
     skos:altLabel "F8-4"@en,
         "FoldCatalog F8-4"@en,
-        "F8-4"@fi,
-        "F8-4"@fr,
-        "Pli portefeuille"@fr,
-        "F8-4"@hi,
-        "FoldCatalog F8-4"@hi,
-        "F8-4"@is,
-        "F8-4"@pl,
-        "FoldCatalog F8-4"@pl,
-        "F8-4"@pt,
-        "FoldCatalog F8-4"@pt ;
+        "Pli portefeuille"@fr ;
     skos:broader <https://ptpge.org/v1/printing/configurations/setup-models/folded-sheet> ;
     skos:definition "En portfalsvariant, hvor portene først foldes ind mod midten og opslaget derefter foldes på midten — giver 8 paneler i 2 flader. Kompakt lukket format, der åbnes i to trin."@da,
         "Eine geschlossene Altarfalz, erneut entlang der vertikalen Mittellinie zur Hälfte gefaltet."@de,
@@ -20082,7 +20080,15 @@
     ptpge:elementType "value" ;
     ptpge:group "configurations" ;
     ptpge:level "element" ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.7 · p.75",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
+                "Table 4.28 · p.76–77" ;
+            ptpge:mappingRow "FoldCatalog" ;
+            ptpge:matchDegree "exact" ;
+            ptpge:sourceElement "FoldCatalog F8-4 (Gate fold)",
+                "FoldingIntent" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "§4.7 · p.75",
                 "§5.6.15 · p.120",
                 "§6.36 · p.202",
                 "§8.21 · p.349" ;
@@ -20092,14 +20098,6 @@
                 "Folding",
                 "FoldingIntent",
                 "FoldingParams" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
-                "Table 4.28 · p.76–77" ;
-            ptpge:mappingRow "FoldCatalog" ;
-            ptpge:matchDegree "partial" ;
-            ptpge:sourceElement "FoldCatalog F8-4 (Gate fold)",
-                "FoldingIntent" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
@@ -20417,7 +20415,15 @@
     ptpge:elementType "value" ;
     ptpge:group "configurations" ;
     ptpge:level "element" ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.7 · p.75",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
+                "Table 4.28 · p.76–77" ;
+            ptpge:mappingRow "FoldCatalog" ;
+            ptpge:matchDegree "partial" ;
+            ptpge:sourceElement "FoldCatalog F8-5 (Barrel fold)",
+                "FoldingIntent" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "§4.7 · p.75",
                 "§5.6.15 · p.120",
                 "§6.36 · p.202",
                 "§8.21 · p.349" ;
@@ -20427,14 +20433,6 @@
                 "Folding",
                 "FoldingIntent",
                 "FoldingParams" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
-                "Table 4.28 · p.76–77" ;
-            ptpge:mappingRow "FoldCatalog" ;
-            ptpge:matchDegree "exact" ;
-            ptpge:sourceElement "FoldCatalog F8-5 (Barrel fold)",
-                "FoldingIntent" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
@@ -20681,13 +20679,6 @@
                 "FoldingIntent",
                 "FoldingParams" ;
             ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
-                "Table 4.28 · p.76–77" ;
-            ptpge:mappingRow "FoldCatalog" ;
-            ptpge:matchDegree "partial" ;
-            ptpge:sourceElement "FoldingIntent" ;
-            ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
     ptpge:version "2026-06-05" .
@@ -20752,15 +20743,7 @@
     ptpge:group "configurations" ;
     ptpge:level "element" ;
     ptpge:panelProportions ( "1/3" "1/3" "1/3" ) ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
-                "Table 4.28 · p.76–77" ;
-            ptpge:mappingRow "FoldCatalog" ;
-            ptpge:matchDegree "exact" ;
-            ptpge:sourceElement "FoldCatalog F6-1 (Zigzag fold)",
-                "FoldingIntent" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "§4.7 · p.75",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.7 · p.75",
                 "§5.6.15 · p.120",
                 "§6.36 · p.202",
                 "§8.21 · p.349" ;
@@ -20770,6 +20753,14 @@
                 "Folding",
                 "FoldingIntent",
                 "FoldingParams" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
+                "Table 4.28 · p.76–77" ;
+            ptpge:mappingRow "FoldCatalog" ;
+            ptpge:matchDegree "exact" ;
+            ptpge:sourceElement "FoldCatalog F6-1 (Zigzag fold)",
+                "FoldingIntent" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
@@ -28116,18 +28107,18 @@
     ptpge:elementType "value" ;
     ptpge:group "substrates" ;
     ptpge:level "element" ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "§6.57 · p.229" ;
-            ptpge:mappingRow "crosswalk row 36" ;
-            ptpge:matchDegree "exact" ;
-            ptpge:sourceElement "Media" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "§4.11 · p.79",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.11 · p.79",
                 "§6.57 · p.229" ;
             ptpge:mappingRow "crosswalk row 29" ;
             ptpge:matchDegree "exact" ;
             ptpge:sourceElement "Media",
                 "MediaIntent" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "§6.57 · p.229" ;
+            ptpge:mappingRow "crosswalk row 36" ;
+            ptpge:matchDegree "exact" ;
+            ptpge:sourceElement "Media" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
@@ -28207,18 +28198,18 @@
     ptpge:elementType "value" ;
     ptpge:group "substrates" ;
     ptpge:level "element" ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.11 · p.79",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§6.57 · p.229" ;
+            ptpge:mappingRow "crosswalk row 36" ;
+            ptpge:matchDegree "exact" ;
+            ptpge:sourceElement "Media" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "§4.11 · p.79",
                 "§6.57 · p.229" ;
             ptpge:mappingRow "crosswalk row 29" ;
             ptpge:matchDegree "exact" ;
             ptpge:sourceElement "Media",
                 "MediaIntent" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "§6.57 · p.229" ;
-            ptpge:mappingRow "crosswalk row 36" ;
-            ptpge:matchDegree "exact" ;
-            ptpge:sourceElement "Media" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
@@ -28284,18 +28275,18 @@
     ptpge:elementType "value" ;
     ptpge:group "substrates" ;
     ptpge:level "element" ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "§6.57 · p.229" ;
-            ptpge:mappingRow "crosswalk row 36" ;
-            ptpge:matchDegree "exact" ;
-            ptpge:sourceElement "Media" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "§4.11 · p.79",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.11 · p.79",
                 "§6.57 · p.229" ;
             ptpge:mappingRow "crosswalk row 29" ;
             ptpge:matchDegree "exact" ;
             ptpge:sourceElement "Media",
                 "MediaIntent" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "§6.57 · p.229" ;
+            ptpge:mappingRow "crosswalk row 36" ;
+            ptpge:matchDegree "exact" ;
+            ptpge:sourceElement "Media" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
@@ -28360,18 +28351,18 @@
     ptpge:elementType "value" ;
     ptpge:group "substrates" ;
     ptpge:level "element" ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.11 · p.79",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§6.57 · p.229" ;
+            ptpge:mappingRow "crosswalk row 36" ;
+            ptpge:matchDegree "exact" ;
+            ptpge:sourceElement "Media" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "§4.11 · p.79",
                 "§6.57 · p.229" ;
             ptpge:mappingRow "crosswalk row 29" ;
             ptpge:matchDegree "exact" ;
             ptpge:sourceElement "Media",
                 "MediaIntent" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "§6.57 · p.229" ;
-            ptpge:mappingRow "crosswalk row 36" ;
-            ptpge:matchDegree "exact" ;
-            ptpge:sourceElement "Media" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
@@ -28432,18 +28423,18 @@
     ptpge:elementType "value" ;
     ptpge:group "substrates" ;
     ptpge:level "element" ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.11 · p.79",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§6.57 · p.229" ;
+            ptpge:mappingRow "crosswalk row 36" ;
+            ptpge:matchDegree "exact" ;
+            ptpge:sourceElement "Media" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "§4.11 · p.79",
                 "§6.57 · p.229" ;
             ptpge:mappingRow "crosswalk row 29" ;
             ptpge:matchDegree "exact" ;
             ptpge:sourceElement "Media",
                 "MediaIntent" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "§6.57 · p.229" ;
-            ptpge:mappingRow "crosswalk row 36" ;
-            ptpge:matchDegree "exact" ;
-            ptpge:sourceElement "Media" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
@@ -48116,16 +48107,16 @@
         "涂布"@zh-Hans ;
     ptpge:group "substrates" ;
     ptpge:level "sub-category" ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.11 · p.79",
-                "§6.57 · p.229" ;
-            ptpge:mappingRow "crosswalk row 29" ;
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§6.57 · p.229 · §4.11 · p.79" ;
+            ptpge:mappingRow "crosswalk row 35" ;
             ptpge:matchDegree "exact" ;
             ptpge:sourceElement "Media",
                 "MediaIntent" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "§6.57 · p.229 · §4.11 · p.79" ;
-            ptpge:mappingRow "crosswalk row 35" ;
+        [ dcterms:bibliographicCitation "§4.11 · p.79",
+                "§6.57 · p.229" ;
+            ptpge:mappingRow "crosswalk row 29" ;
             ptpge:matchDegree "exact" ;
             ptpge:sourceElement "Media",
                 "MediaIntent" ;
@@ -49575,13 +49566,13 @@
     ptpge:group "substrates" ;
     ptpge:level "sub-category" ;
     ptpge:semanticSource [ dcterms:bibliographicCitation "§6.57 · p.229" ;
-            ptpge:mappingRow "crosswalk row 37" ;
+            ptpge:mappingRow "crosswalk row 32" ;
             ptpge:matchDegree "partial" ;
             ptpge:sourceElement "Media" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ],
         [ dcterms:bibliographicCitation "§6.57 · p.229" ;
-            ptpge:mappingRow "crosswalk row 32" ;
+            ptpge:mappingRow "crosswalk row 37" ;
             ptpge:matchDegree "partial" ;
             ptpge:sourceElement "Media" ;
             ptpge:sourceStandard "XJDF" ;
@@ -64766,17 +64757,17 @@
     dcterms:created "2025-09-01T00:00:00+00:00"^^xsd:dateTime ;
     dcterms:creator "https://ptpge.org/contributors/ptpge" ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-10-10T20:40:00+00:00"^^xsd:dateTime ;
-    skos:definition "Den åbne specifikation for tryk: et vokabular, der dækker hvordan tryksager produceres (Printing Process), hvordan de bestilles (Ordering Process) og de konfigurerbare akser, der forbinder de to (Variables), med produktskabeloner og én identitet pr. konfigureret produkt. Hver term har en permanent URI. Varetages af PTPGE, en almennyttig forening (under stiftelse); CC BY 4.0."@da,
-        "Die offene Spezifikation des Drucks: ein Vokabular, das beschreibt, wie Druckerzeugnisse hergestellt (Printing Process) und wie sie bestellt werden (Ordering Process), sowie die konfigurierbaren Achsen, die beides verbinden (Variables) — mit Produktvorlagen und einer Identität je konfiguriertem Produkt. Jeder Begriff hat eine permanente URI. Getragen von PTPGE, einem gemeinnützigen Verein (in Gründung); CC BY 4.0."@de,
-        "The open specification of print: a vocabulary covering how printed things are produced (Printing Process), how they are ordered (Ordering Process), and the configurable axes that connect the two (Variables), with product templates and one identity per configured product. Every term has a permanent URI. Held by PTPGE, a non-profit association (being formed); CC BY 4.0."@en,
-        "La especificación abierta de la impresión: un vocabulario que cubre cómo se producen los productos impresos (Printing Process), cómo se piden (Ordering Process) y los ejes configurables que conectan ambos (Variables), con plantillas de producto y una identidad por producto configurado. Cada término tiene una URI permanente. Custodiada por PTPGE, asociación sin ánimo de lucro (en constitución); CC BY 4.0."@es,
-        "印刷のオープン仕様。印刷物がどのように製造されるか（Printing Process）、どのように発注されるか（Ordering Process）、そして両者を結ぶ設定可能な軸（Variables）を扱う語彙で、製品テンプレートと、構成された製品ごとに一つの識別子を備える。すべての用語は恒久的なURIを持つ。非営利団体PTPGE（設立準備中）が保持。CC BY 4.0。"@ja,
-        "Den åpne spesifikasjonen for trykk: et vokabular som dekker hvordan trykte ting produseres (Printing Process), hvordan de bestilles (Ordering Process) og de konfigurerbare aksene som binder de to sammen (Variables), med produktmaler og én identitet per konfigurert produkt. Hver term har en permanent URI. Forvaltes av PTPGE, en ideell forening (under stiftelse); CC BY 4.0."@nb,
-        "De open specificatie van drukwerk: een vocabulaire dat beschrijft hoe drukwerk wordt geproduceerd (Printing Process), hoe het wordt besteld (Ordering Process) en de configureerbare assen die beide verbinden (Variables), met productsjablonen en één identiteit per geconfigureerd product. Elke term heeft een permanente URI. Beheerd door PTPGE, een vereniging zonder winstoogmerk (in oprichting); CC BY 4.0."@nl,
-        "Otwarta specyfikacja druku: słownictwo opisujące, jak powstają produkty drukowane (Printing Process), jak są zamawiane (Ordering Process) oraz konfigurowalne osie łączące oba obszary (Variables), wraz z szablonami produktów i jedną tożsamością dla każdego skonfigurowanego produktu. Każdy termin ma trwały URI. Prowadzona przez PTPGE, stowarzyszenie non-profit (w organizacji); CC BY 4.0."@pl,
-        "Den öppna specifikationen för tryck: ett vokabulär som täcker hur trycksaker produceras (Printing Process), hur de beställs (Ordering Process) och de konfigurerbara axlar som binder samman de två (Variables), med produktmallar och en identitet per konfigurerad produkt. Varje term har en permanent URI. Förvaltas av PTPGE, en ideell förening (under bildande); CC BY 4.0."@sv,
-        "印刷的开放规范：一套词汇，涵盖印刷品如何生产（Printing Process）、如何订购（Ordering Process），以及连接两者的可配置轴（Variables），并提供产品模板和每个已配置产品的唯一身份。每个术语都有永久 URI。由非营利协会 PTPGE（筹建中）持有；CC BY 4.0。"@zh-Hans ;
+    dcterms:modified "2026-12-16T12:00:00+00:00"^^xsd:dateTime ;
+    skos:definition "Den åbne specifikation for tryk: et vokabular, der dækker hvordan tryksager produceres (Printing Process), hvordan de bestilles (Ordering Process) og de konfigurerbare akser, der forbinder de to (Variables), med produktskabeloner og én identitet pr. konfigureret produkt. Hver term har en permanent URI. Varetages af PTPGE Association, en almennyttig forening stiftet i Sverige den 7. december 2026; CC BY 4.0."@da,
+        "Die offene Spezifikation des Drucks: ein Vokabular, das beschreibt, wie Druckerzeugnisse hergestellt (Printing Process) und wie sie bestellt werden (Ordering Process), sowie die konfigurierbaren Achsen, die beides verbinden (Variables) — mit Produktvorlagen und einer Identität je konfiguriertem Produkt. Jeder Begriff hat eine permanente URI. Getragen von PTPGE Association, einem gemeinnützigen Verein, gegründet in Schweden am 7. Dezember 2026; CC BY 4.0."@de,
+        "The open specification of print: a vocabulary covering how printed things are produced (Printing Process), how they are ordered (Ordering Process), and the configurable axes that connect the two (Variables), with product templates and one identity per configured product. Every term has a permanent URI. Held by PTPGE Association, a non-profit association founded in Sweden on 7 December 2026; CC BY 4.0."@en,
+        "La especificación abierta de la impresión: un vocabulario que cubre cómo se producen los productos impresos (Printing Process), cómo se piden (Ordering Process) y los ejes configurables que conectan ambos (Variables), con plantillas de producto y una identidad por producto configurado. Cada término tiene una URI permanente. Custodiada por PTPGE Association, asociación sin ánimo de lucro constituida en Suecia el 7 de diciembre de 2026; CC BY 4.0."@es,
+        "印刷のオープン仕様。印刷物がどのように製造されるか（Printing Process）、どのように発注されるか（Ordering Process）、そして両者を結ぶ設定可能な軸（Variables）を扱う語彙で、製品テンプレートと、構成された製品ごとに一つの識別子を備える。すべての用語は恒久的なURIを持つ。非営利団体PTPGE Association（2026年12月7日、スウェーデンで設立）が保持。CC BY 4.0。"@ja,
+        "Den åpne spesifikasjonen for trykk: et vokabular som dekker hvordan trykte ting produseres (Printing Process), hvordan de bestilles (Ordering Process) og de konfigurerbare aksene som binder de to sammen (Variables), med produktmaler og én identitet per konfigurert produkt. Hver term har en permanent URI. Forvaltes av PTPGE Association, en ideell forening stiftet i Sverige 7. desember 2026; CC BY 4.0."@nb,
+        "De open specificatie van drukwerk: een vocabulaire dat beschrijft hoe drukwerk wordt geproduceerd (Printing Process), hoe het wordt besteld (Ordering Process) en de configureerbare assen die beide verbinden (Variables), met productsjablonen en één identiteit per geconfigureerd product. Elke term heeft een permanente URI. Beheerd door PTPGE Association, een vereniging zonder winstoogmerk, opgericht in Zweden op 7 december 2026; CC BY 4.0."@nl,
+        "Otwarta specyfikacja druku: słownictwo opisujące, jak powstają produkty drukowane (Printing Process), jak są zamawiane (Ordering Process) oraz konfigurowalne osie łączące oba obszary (Variables), wraz z szablonami produktów i jedną tożsamością dla każdego skonfigurowanego produktu. Każdy termin ma trwały URI. Prowadzona przez PTPGE Association, stowarzyszenie non-profit założone w Szwecji 7 grudnia 2026 r.; CC BY 4.0."@pl,
+        "Den öppna specifikationen för tryck: ett vokabulär som täcker hur trycksaker produceras (Printing Process), hur de beställs (Ordering Process) och de konfigurerbara axlar som binder samman de två (Variables), med produktmallar och en identitet per konfigurerad produkt. Varje term har en permanent URI. Förvaltas av PTPGE Association, en ideell förening bildad i Sverige den 7 december 2026; CC BY 4.0."@sv,
+        "印刷的开放规范：一套词汇，涵盖印刷品如何生产（Printing Process）、如何订购（Ordering Process），以及连接两者的可配置轴（Variables），并提供产品模板和每个已配置产品的唯一身份。每个术语都有永久 URI。由非营利协会 PTPGE Association（2026年12月7日在瑞典成立）持有；CC BY 4.0。"@zh-Hans ;
     skos:hasTopConcept <https://ptpge.org/v1/ordering>,
         <https://ptpge.org/v1/printing>,
         <https://ptpge.org/v1/variables> ;
