@@ -295,7 +295,7 @@
       }
     },
     "substrate": {
-      "description": "A substrate the line prints on: either a vocabulary term (a class — coated paper, foam board …) or an item in a supplier's catalogue (a series or grade), optionally with the grammages and shades stocked.",
+      "description": "A substrate the line prints on, in one of two forms. (1) A plain string: the address of a vocabulary term, a class such as paper or foam board — \"https://ptpge.org/v1/printing/substrates/sheet-materials/paper\". This is the usual form. (2) An object, only for an item in a supplier's catalogue (a series or grade): `supplier` and `item` are required, and `class`, `grammages`, `thicknessMm` and `shades` may follow. A vocabulary term is never wrapped in an object: {\"term\": …} and {\"uri\": …} are not valid. The grammage range a line runs is stated on the line, in `substrateWeightGsm`.",
       "oneOf": [
         {
           "$ref": "#/$defs/substrateUri"
@@ -495,7 +495,7 @@
           "items": {
             "$ref": "#/$defs/substrate"
           },
-          "description": "What the line prints on: vocabulary classes (coated paper, foam board …) and/or catalogue items from a supplier's catalogue, with grammages and shades stocked."
+          "description": "What the line prints on. Each entry is either a plain string with the address of a vocabulary term (a class — coated paper, foam board …) or an object for an item in a supplier's catalogue, with `supplier` and `item` and, if wanted, the grammages and shades stocked. The two forms may be mixed in one list."
         },
         "substrateWeightGsm": {
           "$ref": "#/$defs/range",
