@@ -3,6 +3,14 @@
 What changed in each data release, newest first. Mirrors https://ptpge.org/changelog/.
 Data releases are versioned by date; the API contract is `v1`.
 
+## 2026-12-17
+
+### Policy: Two lines in the decisions register corrected: the fourth identity is not settled
+
+The register of decisions published on 16 December said, in [F-35](https://ptpge.org/decisions/#F-35), that there are four identities, that the fourth is called «job», and that a request, an offer and a job are to be registered as a fingerprint and a time. It said in [F-38](https://ptpge.org/decisions/#F-38) that all four are looked up at ptpge.org/f. Both lines stated as decided what is not.What holds. Three identities are specified: the product (`spec`), the request and the offer, each containing the one before. A fourth, the offer with the artwork to be printed, is planned. What it is called, and whether anything but the product is registered, are questions before the Product ID subcommittee of the Ghent Workgroup. Only the product is registered today.Why it was wrong. The two lines were written from a decision of October 2026. A later note by the Editor, of November, proposes that the fourth step be called «order» and recommends against a public register for anything but the product. The summary of 16 December did not take that note into account. The two lines are corrected in place and carry the date of the correction. No term, schema or fingerprint is affected.
+
+- `https://ptpge.org/decisions/`
+
 ## 2026-12-16
 
 ### Policy: The decisions behind the specification, in one place
