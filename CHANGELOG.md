@@ -3,6 +3,14 @@
 What changed in each data release, newest first. Mirrors https://ptpge.org/changelog/.
 Data releases are versioned by date; the API contract is `v1`.
 
+## 2026-12-18
+
+### Data: B0+: the height in inches was wrong
+
+The definition of the format [B0+](https://ptpge.org/v1/printing/configurations/formats/b-series/b0-plus) (1118 × 1580 mm) gave the size in inches as 44.02 × 46.46. 1580 mm is 62.20 in. The figure is corrected to 44.02 × 62.20 in, in the twelve languages that carried it; the Swedish text was already right.The size in millimetres, the address and the notation are unchanged, so no identity changes. Every other format that states its size in both millimetres and inches was checked by calculation: 699 definitions, and this was the only one that did not agree. Reported by a software maker who had read the definitions against its own data.
+
+- `https://ptpge.org/v1/printing/configurations/formats/b-series/b0-plus`
+
 ## 2026-12-17
 
 ### Policy: Two lines in the decisions register corrected: the fourth identity is not settled
