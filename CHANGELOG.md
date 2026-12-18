@@ -5,6 +5,14 @@ Data releases are versioned by date; the API contract is `v1`.
 
 ## 2026-12-18
 
+### Data: Three references to ISO standards say «close match», not «exact match»
+
+Three terms stated an ISO standard as an exact match: the format [A4](https://ptpge.org/v1/printing/configurations/formats/a-series/a4) and the [A series](https://ptpge.org/v1/printing/configurations/formats/a-series) (ISO 216), and the [Portable Document Format](https://ptpge.org/v1/printing/standards/graphic-file-formats/hybrid-graphics/portable-document-format) (ISO 32000-2). A standard is where such a term is defined; it is not the same thing as the term. The three now say close match, as PDF/X already did. The matches to Wikidata, which are to the same concept, are unchanged.No address, notation or definition changes, and no identity. This came out of a question in the Product ID subcommittee about how the specification refers to ISO. For the record: more than 500 terms refer to XJDF 2.2, and five refer to an ISO standard. Comparing the definitions with ISO's, term by term, has not been done yet.
+
+- `https://ptpge.org/v1/printing/configurations/formats/a-series/a4`
+- `https://ptpge.org/v1/printing/configurations/formats/a-series`
+- `https://ptpge.org/v1/printing/standards/graphic-file-formats/hybrid-graphics/portable-document-format`
+
 ### Data: B0+: the height in inches was wrong
 
 The definition of the format [B0+](https://ptpge.org/v1/printing/configurations/formats/b-series/b0-plus) (1118 × 1580 mm) gave the size in inches as 44.02 × 46.46. 1580 mm is 62.20 in. The figure is corrected to 44.02 × 62.20 in, in the twelve languages that carried it; the Swedish text was already right.The size in millimetres, the address and the notation are unchanged, so no identity changes. Every other format that states its size in both millimetres and inches was checked by calculation: 699 definitions, and this was the only one that did not agree. Reported by a software maker who had read the definitions against its own data.

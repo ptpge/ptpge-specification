@@ -7,7 +7,7 @@
     dcterms:created "2026-05-18T12:24:03+00:00"^^xsd:dateTime ;
     dcterms:creator "https://ptpge.org/contributors/ptpge" ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-18T13:05:00+00:00"^^xsd:dateTime ;
     skos:altLabel "21 x 29.7 cm"@en,
         "210 x 297 mm"@en,
         "210x297"@en,
@@ -30,6 +30,7 @@
         "A4-størrelse"@nb,
         "format A4"@pl ;
     skos:broader <https://ptpge.org/v1/printing/configurations/formats/a-series> ;
+    skos:closeMatch <https://www.iso.org/standard/36631.html> ;
     skos:definition "210 × 297 mm (8,27 × 11,69 in). Standardpapirformatet til kontor og privat brug i næsten alle lande undtagen USA og Canada. Del af A-serien i ISO 216, hvor hvert format har det halve areal af det næste: A4 er halvdelen af A3 og det dobbelte af A5."@da,
         "210 × 297 mm (8,27 × 11,69 in). Das Standardpapierformat für Büro und Privatgebrauch in nahezu allen Ländern außer den Vereinigten Staaten und Kanada. Teil der ISO-216-A-Reihe, in der jedes Format halb so groß wie das nächstgrößere ist: A4 ist die Hälfte von A3 und die doppelte Fläche von A5."@de,
         "210 × 297 mm (8.27 × 11.69 in). The default office and consumer paper size in nearly every country except the United States and Canada. Part of the ISO 216 A series, where each size is half the area of the next: A4 is half of A3, twice the area of A5."@en,
@@ -45,8 +46,7 @@
         "210 × 297 mm (8.27 × 11.69 in). O tamanho de papel padrão de escritório e consumo em quase todos os países, exceto Estados Unidos e Canadá. Faz parte da série A da ISO 216, em que cada tamanho tem metade da área do seguinte: A4 é metade de A3 e o dobro de A5."@pt,
         "210 × 297 mm (8.27 × 11.69 tum). Standardformatet för kontor och konsumenter i nästan alla länder utom USA och Kanada. Del av A-serien i ISO 216, där varje format är halva arean av det närmast större: A4 är hälften av A3 och dubbla arean av A5."@sv,
         "ISO 216 A系列A4开本，尺寸210 × 297 mm。比例1:√2 —— 对折后得到下一个A尺寸。"@zh-Hans ;
-    skos:exactMatch <https://www.iso.org/standard/36631.html>,
-        <https://www.wikidata.org/wiki/Q280184> ;
+    skos:exactMatch <https://www.wikidata.org/wiki/Q280184> ;
     skos:inScheme <https://ptpge.org/v1/scheme> ;
     skos:notation "P:CF§A4" ;
     skos:prefLabel "A4 (210 x 297 mm)"@da,

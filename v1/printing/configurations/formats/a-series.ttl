@@ -7,7 +7,7 @@
     dcterms:created "2026-05-18T12:24:03+00:00"^^xsd:dateTime ;
     dcterms:creator "https://ptpge.org/contributors/ptpge" ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-14T19:32:35+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-18T13:05:00+00:00"^^xsd:dateTime ;
     skos:altLabel "A Sizes"@en,
         "DIN A"@en,
         "A-koot"@fi,
@@ -19,6 +19,7 @@
         "DIN A"@pl,
         "formaty A"@pl ;
     skos:broader <https://ptpge.org/v1/printing/configurations/formats> ;
+    skos:closeMatch <https://www.iso.org/standard/36631.html> ;
     skos:definition "Papirformater i A-serien i ISO 216, baseret på sideforholdet 1:√2, som bevarer proportionerne, når ark halveres eller fordobles. Bruges over hele verden uden for Nordamerika."@da,
         "ISO-216-A-Reihe-Papierformate, basierend auf einem Seitenverhältnis von 1:√2, das die Proportionen beim Halbieren oder Verdoppeln der Bogen bewahrt. Weltweit außerhalb Nordamerikas in Verwendung."@de,
         "ISO 216 A-series paper sizes, based on a 1:√2 aspect ratio that preserves proportions when sheets are halved or doubled. Used worldwide outside North America."@en,
@@ -34,7 +35,6 @@
         "Tamanhos de papel da série A da ISO 216, baseados na proporção 1:√2, que preserva as proporções quando a folha é dividida ao meio ou duplicada. Usados no mundo todo fora da América do Norte."@pt,
         "Pappersformat i A-serien enligt ISO 216, baserade på proportionen 1:√2 som bevarar formatet när ark halveras eller dubbleras. Används världen över utanför Nordamerika."@sv,
         "ISO 216 A系列纸张尺寸，基于1:√2的宽高比，对折或对倍时保持比例。在北美以外全球使用。"@zh-Hans ;
-    skos:exactMatch <https://www.iso.org/standard/36631.html> ;
     skos:inScheme <https://ptpge.org/v1/scheme> ;
     skos:narrower <https://ptpge.org/v1/printing/configurations/formats/a-series/2a0>,
         <https://ptpge.org/v1/printing/configurations/formats/a-series/4a0>,
