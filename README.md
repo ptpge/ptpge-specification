@@ -18,7 +18,7 @@ Download one release, complete, as a single file. Every data release is tagged w
 has `.2` after the date):
 
 ```
-curl -L https://github.com/ptpge/ptpge-specification/archive/refs/tags/v2026-12-18.2.zip -o ptpge-v2026-12-18.2.zip
+curl -L https://github.com/ptpge/ptpge-specification/archive/refs/tags/v2026-12-22.zip -o ptpge-v2026-12-22.zip
 ```
 
 Earlier releases are listed at https://github.com/ptpge/ptpge-specification/tags, each under its own tag.
@@ -46,6 +46,8 @@ v1/
   variables/              the configurable axes (format, colour mode, fold, …) that bridge the two
   schemas/                document schemas: product-description/1 (the product object), request/1, quote/1, order/1,
                           order-status/1, vendor-declaration/1, supplier-catalogue/1, organization/1, ucp-manifest/1
+    product-description/1-strict/   the strict schema for the product object, one file for each release since
+                          2026-12-22: which templates, variables and values that release holds (index.json lists them)
   suppliers/  vendors/  organizations/   the thin registers (see the schemas of the same names)
   mappings/               crosswalks to other vocabularies
   openapi.json            the read-only API, OpenAPI 3

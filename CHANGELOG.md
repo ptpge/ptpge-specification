@@ -3,11 +3,22 @@
 What changed in each data release, newest first. Mirrors https://ptpge.org/changelog/.
 Data releases are versioned by date; the API contract is `v1`.
 
+## 2026-12-22
+
+### Data: A strict schema for the product object with each release, and three templates corrected
+
+The schema [product-description/1](https://ptpge.org/v1/schemas/product-description/1) checks the form of a product object. It does not know which terms exist, so a file that describes a product that is not in the specification, in addresses under ptpge.org/v1, passes it. From this release there is a second file beside it, generated from the release: a strict schema that says which product templates the release holds, which variables each one takes and which values each variable may have. A receiver that validates against it rejects an invented product, an invented variable and an invented value, without asking anything.There is one file for each release, and it is not changed afterwards: [1-strict/2026-12-22.schema.json](https://ptpge.org/v1/schemas/product-description/1-strict/2026-12-22.schema.json). [index.json](https://ptpge.org/v1/schemas/product-description/1-strict/index.json) lists the releases that have one, with the SHA-256 of each file. There is no address for «the latest»: a receiver names the release it validates against. product-description/1 remains the definition and is unchanged; the strict schema is derived from the release and is not a tenth schema.What it does not check, and a receiver still does: that the fingerprint matches the configuration (recompute it with ptpge-cfs/1), which faces belong to the setup model chosen, and what may stand together.Three product templates required the colour mode but did not say which colour modes a face may take, so no configuration of them could be validated: [mailer boxes](https://ptpge.org/v1/ordering/products/mailer-boxes), [NCR pads](https://ptpge.org/v1/ordering/products/ncr-pads) and [paper bags](https://ptpge.org/v1/ordering/products/paper-bags). Each now states it, by the same rule as the other templates: the colour modes the template supports, and «none» for a face without print. No address, notation or definition changes, and no identity.
+
+- `https://ptpge.org/v1/schemas/product-description/1`
+- `https://ptpge.org/v1/ordering/products/mailer-boxes`
+- `https://ptpge.org/v1/ordering/products/ncr-pads`
+- `https://ptpge.org/v1/ordering/products/paper-bags`
+
 ## 2026-12-18
 
 ### Data: Three references to ISO standards say «close match», not «exact match»
 
-Three terms stated an ISO standard as an exact match: the format [A4](https://ptpge.org/v1/printing/configurations/formats/a-series/a4) and the [A series](https://ptpge.org/v1/printing/configurations/formats/a-series) (ISO 216), and the [Portable Document Format](https://ptpge.org/v1/printing/standards/graphic-file-formats/hybrid-graphics/portable-document-format) (ISO 32000-2). A standard is where such a term is defined; it is not the same thing as the term. The three now say close match, as PDF/X already did. The matches to Wikidata, which are to the same concept, are unchanged.No address, notation or definition changes, and no identity. This came out of a question in the Product ID subcommittee about how the specification refers to ISO. For the record: more than 500 terms refer to XJDF 2.2, and five refer to an ISO standard. Comparing the definitions with ISO's, term by term, has not been done yet.
+Three terms stated an ISO standard as an exact match: the format [A4](https://ptpge.org/v1/printing/configurations/formats/a-series/a4) and the [A series](https://ptpge.org/v1/printing/configurations/formats/a-series) (ISO 216), and the [Portable Document Format](https://ptpge.org/v1/printing/standards/graphic-file-formats/hybrid-graphics/portable-document-format) (ISO 32000-2). A standard is where such a term is defined; it is not the same thing as the term. The three now say close match, as PDF/X already did. The matches to Wikidata, which are to the same concept, are unchanged.No address, notation or definition changes, and no identity. This came out of a question in the Product ID subcommittee about how the specification refers to ISO. For the record: 495 current terms refer to XJDF 2.2, and five refer to an ISO standard. Comparing the definitions with ISO's, term by term, has not been done yet.
 
 - `https://ptpge.org/v1/printing/configurations/formats/a-series/a4`
 - `https://ptpge.org/v1/printing/configurations/formats/a-series`

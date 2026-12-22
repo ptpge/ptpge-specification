@@ -2,7 +2,7 @@
   "openapi": "3.1.0",
   "info": {
     "title": "PTPGE API",
-    "version": "2026-12-18.2",
+    "version": "2026-12-22",
     "summary": "The open, semantic vocabulary for print — 954 terms with permanent URIs.",
     "description": "REST surface of the PTPGE specification (Periodic Table of Print & Graphic Elements). Every term is a permanent, dereferenceable URI returning JSON-LD/SKOS; the same vocabulary backs the MCP server for AI agents (mcp.ptpge.org) and the ptpge-cfs/1 Configuration Fingerprint.\n\nContent negotiation: extensionless URLs return `application/ld+json` by default, `text/turtle` when the Accept header asks for it, and an HTML page in browsers. Append `?format=json` to receive the identical bytes with `Content-Type: application/json` (for clients that choke on ld+json). All endpoints are read-only (GET).",
     "license": {
@@ -158,6 +158,54 @@
             "description": "schemas index (JSON-LD)",
             "content": {
               "application/ld+json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/schemas/product-description/1-strict/index.json": {
+      "get": {
+        "summary": "The strict schemas for the product object: which releases have one",
+        "description": "For each release since 2026-12-22, a JSON Schema that says which product templates that release holds, which variables each one takes and which values each variable may have. One file per release, not changed afterwards; there is no address for the latest. product-description/1 remains the definition.",
+        "operationId": "getStrictSchemaIndex",
+        "responses": {
+          "200": {
+            "description": "release, address, SHA-256 and size of each file",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/schemas/product-description/1-strict/{release}.schema.json": {
+      "get": {
+        "summary": "The strict schema for the product object, for one release",
+        "operationId": "getStrictSchema",
+        "parameters": [
+          {
+            "name": "release",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "example": "2026-12-22"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "JSON Schema (draft 2020-12)",
+            "content": {
+              "application/json": {
                 "schema": {
                   "type": "object"
                 }
