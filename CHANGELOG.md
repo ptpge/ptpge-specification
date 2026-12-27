@@ -3,6 +3,14 @@
 What changed in each data release, newest first. Mirrors https://ptpge.org/changelog/.
 Data releases are versioned by date; the API contract is `v1`.
 
+## 2026-12-27
+
+### Data: The pictures of a format are drawn from the size it states
+
+Every format term states its size. From this release its page draws two pictures from that size: the format at scale on a grid, with its origin, its size and its axes, and the format among the others of its series. The page of a series shows its formats together, from one origin. A format stated in inches is drawn and measured in inches. Nothing is stored for these pictures: a size that is corrected, or a format that is added, has its pictures with the next release.One term is changed. [A4](https://ptpge.org/v1/printing/configurations/formats/a-series/a4) was the only format with pictures, drawn by hand and named in the term (visual.symbols). That block is removed from the term, and the two files it named are no longer published. No size, label or definition is changed, and no template.On the term pages, the line that says who edited a term now reads «Editor», and the specification's own line carries no role.The strict schema of this release is [1-strict/2026-12-27.schema.json](https://ptpge.org/v1/schemas/product-description/1-strict/2026-12-27.schema.json). It allows what the schema of 2026-12-22 allows; the release it names is the only difference.
+
+- `https://ptpge.org/v1/printing/configurations/formats/a-series/a4`
+
 ## 2026-12-22
 
 ### Data: A strict schema for the product object with each release, and three templates corrected
