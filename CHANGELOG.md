@@ -3,6 +3,14 @@
 What changed in each data release, newest first. Mirrors https://ptpge.org/changelog/.
 Data releases are versioned by date; the API contract is `v1`.
 
+## 2026-12-29.2
+
+### Data: A seventh print shop in the register: a packaging printer
+
+The register of print shops has a new entry, `vendors/czamara` (Poland). The claim rests on `document-on-domain`: the shop published its vendor declaration on its own domain and claimed the identity at [ptpge.org/adopt](/adopt/). It was admitted by rule and reviewed on 29 December.It is the first packaging printer in the register: sheet-fed offset, flexo and screen printing at one site.No term, template, schema or fingerprint has changed in this release. The strict schema of this release is [1-strict/2026-12-29.2.schema.json](https://ptpge.org/v1/schemas/product-description/1-strict/2026-12-29.2.schema.json); it allows what the schema of 2026-12-29 allows.
+
+- `https://ptpge.org/v1/vendors/czamara`
+
 ## 2026-12-29
 
 ### Data: The back of a gate fold, and three definitions in the A series corrected
