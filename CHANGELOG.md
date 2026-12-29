@@ -3,6 +3,19 @@
 What changed in each data release, newest first. Mirrors https://ptpge.org/changelog/.
 Data releases are versioned by date; the API contract is `v1`.
 
+## 2026-12-29
+
+### Data: The back of a gate fold, and three definitions in the A series corrected
+
+A sheet folded as a gate fold has three panels on each side: two gates and a middle panel. The setup models listed the two gates on the outside and left out the back of the middle panel, which is always there, printed or not. [Closed Gate-Fold Setup](https://ptpge.org/v1/printing/configurations/setup-models/folded-sheet/closed-gate-fold) and [Gate-Fold Setup](https://ptpge.org/v1/printing/configurations/setup-models/folded-sheet/gate-fold) now list a third panel on the outside, «outside-middle», and their definitions say so. [Open Gate-Fold Setup](https://ptpge.org/v1/printing/configurations/setup-models/folded-sheet/open-gate-fold) already listed three panels on the outside; its definition described the one in the center, «outside-center», as the strip seen between the closed gates. That strip is part of the inside. The definition now says that the panel in the center of the outside is the back of the middle panel. No panel is removed or renamed.Three definitions in the A series said more than is true. [A4](https://ptpge.org/v1/printing/configurations/formats/a-series/a4) said that each size is half the area of the next; each size is the one before it cut in half, with the sides rounded down to whole millimeters, so the area is a little less than half. [A0](https://ptpge.org/v1/printing/configurations/formats/a-series/a0) said its area is exactly one square meter; 841 × 1189 mm is 0.999949 m². [A4H](https://ptpge.org/v1/printing/configurations/formats/a-series/a4h) (105 × 297 mm) said it has the aspect ratio 1:√2, which it does not; it is half an A4, cut lengthwise. No size is changed.The definitions are corrected in the languages where they said the same. Both errors were pointed out by a member of the Product ID subcommittee of the Ghent Workgroup. Other definitions in the A series still say «half the area of»; they are part of a review of the definitions that is being prepared.The strict schema of this release is [1-strict/2026-12-29.schema.json](https://ptpge.org/v1/schemas/product-description/1-strict/2026-12-29.schema.json). It allows what the schema of 2026-12-27 allows; the release it names is the only difference. The one template that takes a gate fold, Brochures, already took «outside-middle» as a surface, from its other folds. No description that was valid before is invalid now, and no fingerprint changes.
+
+- `https://ptpge.org/v1/printing/configurations/setup-models/folded-sheet/closed-gate-fold`
+- `https://ptpge.org/v1/printing/configurations/setup-models/folded-sheet/gate-fold`
+- `https://ptpge.org/v1/printing/configurations/setup-models/folded-sheet/open-gate-fold`
+- `https://ptpge.org/v1/printing/configurations/formats/a-series/a4`
+- `https://ptpge.org/v1/printing/configurations/formats/a-series/a0`
+- `https://ptpge.org/v1/printing/configurations/formats/a-series/a4h`
+
 ## 2026-12-27
 
 ### Data: The pictures of a format are drawn from the size it states
