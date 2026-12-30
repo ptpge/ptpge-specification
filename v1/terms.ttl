@@ -8484,7 +8484,7 @@
     dcterms:created "2026-06-22T00:00:00+00:00"^^xsd:dateTime ;
     dcterms:creator "https://ptpge.org/contributors/ptpge" ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-14T19:32:35+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-30T13:10:00+00:00"^^xsd:dateTime ;
     skos:altLabel "C4-kuvert"@da,
         "C5-kuvert"@da,
         "kuvert"@da,
@@ -8661,6 +8661,7 @@
     ptpge:supportsSubstrateFinish <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-surfaces/matte-paper> ;
     ptpge:supportsSubstrateWeight <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights/heavy-medium-paper>,
         <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights/light-medium-paper>,
+        <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights/light-paper>,
         <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights/medium-paper> ;
     ptpge:supportsTechnology <https://ptpge.org/v1/printing/technologies/printing-technologies/analog/flexo>,
         <https://ptpge.org/v1/printing/technologies/printing-technologies/analog/offset>,
@@ -10418,7 +10419,7 @@
 <https://ptpge.org/v1/ordering/products/loose-sheets> a skos:Concept ;
     dcterms:created "2026-05-18T12:24:24+00:00"^^xsd:dateTime ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-30T13:10:00+00:00"^^xsd:dateTime ;
     skos:altLabel "blanket"@da,
         "blanketter"@da,
         "formularer"@da,
@@ -10591,6 +10592,7 @@
         <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-fibre/recycled-fibre> ;
     ptpge:supportsSubstrateFinish <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-surfaces/matte-paper> ;
     ptpge:supportsSubstrateWeight <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights/light-medium-paper>,
+        <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights/light-paper>,
         <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights/medium-paper> ;
     ptpge:supportsTechnology <https://ptpge.org/v1/printing/technologies/printing-technologies/analog/offset>,
         <https://ptpge.org/v1/printing/technologies/printing-technologies/digital/inkjet>,
@@ -11265,7 +11267,7 @@
     dcterms:created "2026-06-22T00:00:00+00:00"^^xsd:dateTime ;
     dcterms:creator "https://ptpge.org/contributors/ptpge" ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-22T10:30:00+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-30T13:10:00+00:00"^^xsd:dateTime ;
     skos:altLabel "NCR-blok"@da,
         "dublet-blok"@da,
         "gennemslagspapir"@da,
@@ -11450,7 +11452,8 @@
     ptpge:supportsSubstrateFibre <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-fibre/fresh-fibre>,
         <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-fibre/recycled-fibre> ;
     ptpge:supportsSubstrateFinish <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-surfaces/matte-paper> ;
-    ptpge:supportsSubstrateWeight <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights/light-medium-paper>,
+    ptpge:supportsSubstrateWeight <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights/extra-light-paper>,
+        <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights/light-medium-paper>,
         <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights/light-paper> ;
     ptpge:supportsTechnology <https://ptpge.org/v1/printing/technologies/printing-technologies/analog/offset>,
         <https://ptpge.org/v1/printing/technologies/printing-technologies/digital/laser>,
@@ -11633,7 +11636,7 @@
     dcterms:created "2026-06-22T00:00:00+00:00"^^xsd:dateTime ;
     dcterms:creator "https://ptpge.org/contributors/ptpge" ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-14T19:32:35+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-30T13:10:00+00:00"^^xsd:dateTime ;
     skos:altLabel "dagbog"@da,
         "journal"@da,
         "notesbog"@da,
@@ -11834,6 +11837,7 @@
         <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-fibre/recycled-fibre> ;
     ptpge:supportsSubstrateFinish <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-surfaces/matte-paper> ;
     ptpge:supportsSubstrateWeight <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights/light-medium-paper>,
+        <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights/light-paper>,
         <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights/medium-paper> ;
     ptpge:supportsTechnology <https://ptpge.org/v1/printing/technologies/printing-technologies/analog/offset>,
         <https://ptpge.org/v1/printing/technologies/printing-technologies/digital/inkjet>,
@@ -11844,7 +11848,7 @@
 <https://ptpge.org/v1/ordering/products/notepads> a skos:Concept ;
     dcterms:created "2026-05-18T12:24:24+00:00"^^xsd:dateTime ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-30T13:10:00+00:00"^^xsd:dateTime ;
     skos:altLabel "blok"@da,
         "notesblok"@da,
         "reklameblok"@da,
@@ -12015,6 +12019,7 @@
         <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-fibre/recycled-fibre> ;
     ptpge:supportsSubstrateFinish <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-surfaces/matte-paper> ;
     ptpge:supportsSubstrateWeight <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights/light-medium-paper>,
+        <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights/light-paper>,
         <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights/medium-paper> ;
     ptpge:supportsTechnology <https://ptpge.org/v1/printing/technologies/printing-technologies/analog/offset>,
         <https://ptpge.org/v1/printing/technologies/printing-technologies/digital/inkjet>,
@@ -14205,7 +14210,7 @@
 <https://ptpge.org/v1/ordering/products/tear-off-pads> a skos:Concept ;
     dcterms:created "2026-05-18T12:24:24+00:00"^^xsd:dateTime ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-30T13:10:00+00:00"^^xsd:dateTime ;
     skos:altLabel "afrivningsblok"@da,
         "afrivningsplakat"@da,
         "kuponblok"@da,
@@ -14361,6 +14366,7 @@
         <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-fibre/recycled-fibre> ;
     ptpge:supportsSubstrateFinish <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-surfaces/matte-paper> ;
     ptpge:supportsSubstrateWeight <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights/light-medium-paper>,
+        <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights/light-paper>,
         <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights/medium-paper> ;
     ptpge:supportsTechnology <https://ptpge.org/v1/printing/technologies/printing-technologies/analog/offset>,
         <https://ptpge.org/v1/printing/technologies/printing-technologies/digital/inkjet>,
@@ -19825,14 +19831,7 @@
     ptpge:level "element" ;
     ptpge:pageCountConstraint "even" ;
     ptpge:pageCountRange [ ] ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "Appendix A · Fold catalog" ;
-            ptpge:mappingRow "FoldCatalog" ;
-            ptpge:matchDegree "partial" ;
-            ptpge:sourceElement "FoldCatalog F8-1",
-                "FoldingIntent" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "§4.7 · p.75",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.7 · p.75",
                 "§5.6.15 · p.120",
                 "§6.36 · p.202",
                 "§8.21 · p.349" ;
@@ -19842,6 +19841,13 @@
                 "Folding",
                 "FoldingIntent",
                 "FoldingParams" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "Appendix A · Fold catalog" ;
+            ptpge:mappingRow "FoldCatalog" ;
+            ptpge:matchDegree "partial" ;
+            ptpge:sourceElement "FoldCatalog F8-1",
+                "FoldingIntent" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
@@ -20088,15 +20094,7 @@
     ptpge:elementType "value" ;
     ptpge:group "configurations" ;
     ptpge:level "element" ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
-                "Table 4.28 · p.76–77" ;
-            ptpge:mappingRow "FoldCatalog" ;
-            ptpge:matchDegree "exact" ;
-            ptpge:sourceElement "FoldCatalog F8-4 (Gate fold)",
-                "FoldingIntent" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "§4.7 · p.75",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.7 · p.75",
                 "§5.6.15 · p.120",
                 "§6.36 · p.202",
                 "§8.21 · p.349" ;
@@ -20106,6 +20104,14 @@
                 "Folding",
                 "FoldingIntent",
                 "FoldingParams" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
+                "Table 4.28 · p.76–77" ;
+            ptpge:mappingRow "FoldCatalog" ;
+            ptpge:matchDegree "exact" ;
+            ptpge:sourceElement "FoldCatalog F8-4 (Gate fold)",
+                "FoldingIntent" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
@@ -20322,15 +20328,7 @@
     ptpge:group "configurations" ;
     ptpge:level "element" ;
     ptpge:panelProportions ( "1/4" "1/2" "1/4" ) ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
-                "Table 4.28 · p.76–77" ;
-            ptpge:mappingRow "FoldCatalog" ;
-            ptpge:matchDegree "partial" ;
-            ptpge:sourceElement "FoldCatalog F6-3 (Altar fold)",
-                "FoldingIntent" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "§4.7 · p.75",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.7 · p.75",
                 "§5.6.15 · p.120",
                 "§6.36 · p.202",
                 "§8.21 · p.349" ;
@@ -20340,6 +20338,14 @@
                 "Folding",
                 "FoldingIntent",
                 "FoldingParams" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
+                "Table 4.28 · p.76–77" ;
+            ptpge:mappingRow "FoldCatalog" ;
+            ptpge:matchDegree "partial" ;
+            ptpge:sourceElement "FoldCatalog F6-3 (Altar fold)",
+                "FoldingIntent" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
@@ -20511,15 +20517,7 @@
     ptpge:group "configurations" ;
     ptpge:level "element" ;
     ptpge:panelProportions ( "1/2" "1/2" ) ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
-                "Table 4.28 · p.76–77" ;
-            ptpge:mappingRow "FoldCatalog" ;
-            ptpge:matchDegree "exact" ;
-            ptpge:sourceElement "FoldCatalog F4-1 (Single fold)",
-                "FoldingIntent" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "§4.7 · p.75",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.7 · p.75",
                 "§5.6.15 · p.120",
                 "§6.36 · p.202",
                 "§8.21 · p.349" ;
@@ -20529,6 +20527,14 @@
                 "Folding",
                 "FoldingIntent",
                 "FoldingParams" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
+                "Table 4.28 · p.76–77" ;
+            ptpge:mappingRow "FoldCatalog" ;
+            ptpge:matchDegree "exact" ;
+            ptpge:sourceElement "FoldCatalog F4-1 (Single fold)",
+                "FoldingIntent" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
@@ -20606,15 +20612,7 @@
     ptpge:group "configurations" ;
     ptpge:level "element" ;
     ptpge:panelProportions ( "1/3" "1/3" "1/3" ) ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
-                "Table 4.28 · p.76–77" ;
-            ptpge:mappingRow "FoldCatalog" ;
-            ptpge:matchDegree "exact" ;
-            ptpge:sourceElement "FoldCatalog F6-4 (Tri-fold)",
-                "FoldingIntent" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "§4.7 · p.75",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.7 · p.75",
                 "§5.6.15 · p.120",
                 "§6.36 · p.202",
                 "§8.21 · p.349" ;
@@ -20624,6 +20622,14 @@
                 "Folding",
                 "FoldingIntent",
                 "FoldingParams" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
+                "Table 4.28 · p.76–77" ;
+            ptpge:mappingRow "FoldCatalog" ;
+            ptpge:matchDegree "exact" ;
+            ptpge:sourceElement "FoldCatalog F6-4 (Tri-fold)",
+                "FoldingIntent" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
@@ -20751,7 +20757,15 @@
     ptpge:group "configurations" ;
     ptpge:level "element" ;
     ptpge:panelProportions ( "1/3" "1/3" "1/3" ) ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.7 · p.75",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
+                "Table 4.28 · p.76–77" ;
+            ptpge:mappingRow "FoldCatalog" ;
+            ptpge:matchDegree "exact" ;
+            ptpge:sourceElement "FoldCatalog F6-1 (Zigzag fold)",
+                "FoldingIntent" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "§4.7 · p.75",
                 "§5.6.15 · p.120",
                 "§6.36 · p.202",
                 "§8.21 · p.349" ;
@@ -20761,14 +20775,6 @@
                 "Folding",
                 "FoldingIntent",
                 "FoldingParams" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
-                "Table 4.28 · p.76–77" ;
-            ptpge:mappingRow "FoldCatalog" ;
-            ptpge:matchDegree "exact" ;
-            ptpge:sourceElement "FoldCatalog F6-1 (Zigzag fold)",
-                "FoldingIntent" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
@@ -21442,13 +21448,7 @@
     ptpge:group "features" ;
     ptpge:hasProperty [ ] ;
     ptpge:level "element" ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.6 · p.74" ;
-            ptpge:mappingRow "crosswalk row 25" ;
-            ptpge:matchDegree "exact" ;
-            ptpge:sourceElement "EmbossingIntent" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "§4.6 · p.74",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.6 · p.74",
                 "§5.6.12 · p.118",
                 "§6.32 · p.197" ;
             ptpge:mappingRow "crosswalk row 27" ;
@@ -21456,6 +21456,12 @@
             ptpge:sourceElement "Embossing",
                 "EmbossingIntent",
                 "EmbossingParams" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "§4.6 · p.74" ;
+            ptpge:mappingRow "crosswalk row 25" ;
+            ptpge:matchDegree "exact" ;
+            ptpge:sourceElement "EmbossingIntent" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
@@ -28283,18 +28289,18 @@
     ptpge:elementType "value" ;
     ptpge:group "substrates" ;
     ptpge:level "element" ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "§6.57 · p.229" ;
-            ptpge:mappingRow "crosswalk row 36" ;
-            ptpge:matchDegree "exact" ;
-            ptpge:sourceElement "Media" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "§4.11 · p.79",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.11 · p.79",
                 "§6.57 · p.229" ;
             ptpge:mappingRow "crosswalk row 29" ;
             ptpge:matchDegree "exact" ;
             ptpge:sourceElement "Media",
                 "MediaIntent" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "§6.57 · p.229" ;
+            ptpge:mappingRow "crosswalk row 36" ;
+            ptpge:matchDegree "exact" ;
+            ptpge:sourceElement "Media" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
@@ -45006,75 +45012,6 @@
     ptpge:status "proposed" ;
     ptpge:version "2026-09-23" .
 
-<https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights/extra-light-paper> a skos:Concept ;
-    dcterms:created "2026-05-18T12:24:03+00:00"^^xsd:dateTime ;
-    dcterms:creator "https://ptpge.org/contributors/ptpge" ;
-    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
-    skos:altLabel "Newsprint Weight"@en,
-        "Thin Paper"@en,
-        "Ohut paperi"@fi,
-        "Ohutpaperi"@fi,
-        "Papier fin"@fr,
-        "Papier mince"@fr,
-        "न्यूज़प्रिंट वज़न"@hi,
-        "पतला काग़ज़"@hi,
-        "हल्का काग़ज़"@hi,
-        "Þunnur pappír"@is,
-        "Tynt papir"@nb,
-        "gramatura gazetowa"@pl,
-        "papier cienki"@pl,
-        "gramatura de jornal"@pt,
-        "papel fino"@pt,
-        "papel leve"@pt ;
-    skos:broader <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights> ;
-    skos:definition "Papir i området 40–79 g/m² — avispapir, lette publikationspapirer og økonomisk kontorpapir. Så gennemsigtigt, at dobbeltsidet tryk kan skinne igennem."@da,
-        "Papier im Bereich 40–79 g/m² — Zeitungspapier, leichte Publikationspapiere und wirtschaftliches Bürodruckpapier. Lichtdurchlässig genug, dass beidseitiger Druck durchscheinen kann."@de,
-        "Paper in the 40–79 gsm range — newsprint, lightweight publication papers, and economical office paper. Translucent enough that double-sided printing may show through."@en,
-        "Papel de gramaje extra ligero, 40–79 gsm — papel de prensa, publicaciones ligeras y revistas económicas."@es,
-        "Paperi, jonka neliöpaino on 40–79 g/m² — sanomalehtipaperi, kevyet julkaisupaperit ja edullinen toimistopaperi. Niin läpikuultava, että kaksipuolinen painatus voi näkyä läpi."@fi,
-        "Papier de 40 à 79 g/m² — papier journal, papiers d'édition légers et papier de bureau économique. Suffisamment translucide pour que l'impression recto verso puisse transparaître."@fr,
-        "40–79 GSM रेंज का काग़ज़ — न्यूज़प्रिंट, हल्के प्रकाशन काग़ज़ और किफ़ायती ऑफ़िस काग़ज़। इतना पारभासी कि दो-तरफ़ा छपाई आर-पार दिख सकती है।"@hi,
-        "Pappír á bilinu 40–79 g/m² — dagblaðapappír, léttur útgáfupappír og hagkvæmur skrifstofupappír. Nógu gegnsær til að prentun báðum megin geti sést í gegn."@is,
-        "40〜79gsmの坪量範囲の紙 — 新聞用紙、軽量出版用紙、経済的なオフィス用紙。両面印刷で透けて見える可能性があるほど薄い。"@ja,
-        "Papir i området 40–79 gsm — avispapir, lette publikasjonspapirer og økonomiske kontorpapirer. Tilstrekkelig gjennomskinnelig til at tosidig trykk kan synes gjennom."@nb,
-        "Papier in het bereik 40–79 g/m² — krantenpapier, lichte publicatiepapieren en economisch kantoorpapier. Zo doorschijnend dat dubbelzijdig drukwerk kan doorschemeren."@nl,
-        "Papier w zakresie 40–79 g/m² — papier gazetowy, lekkie papiery publikacyjne i ekonomiczny papier biurowy. Na tyle prześwitujący, że druk dwustronny może przebijać."@pl,
-        "Papel na faixa de 40–79 g/m² — papel jornal, papéis leves de publicação e papel de escritório econômico. Translúcido o bastante para que a impressão frente e verso possa transparecer."@pt,
-        "Papper i intervallet 40–79 g/m² — tidningspapper, lätta publikationspapper och ekonomiskt kontorspapper. Så genomskinligt att dubbelsidigt tryck kan lysa igenom."@sv,
-        "超轻克重纸，40–79克 —— 新闻纸、轻量出版物和经济杂志。"@zh-Hans ;
-    skos:inScheme <https://ptpge.org/v1/scheme> ;
-    skos:notation "P:SB§EXTRA-LIGHT-PAPER" ;
-    skos:prefLabel "Ekstra let papir (40–79 g/m²)"@da,
-        "Extra leichtes Papier (40–79 g/m²)"@de,
-        "Extra Light Paper (40–79 gsm)"@en,
-        "Papel Extra Ligero (40–79 gsm)"@es,
-        "Erittäin kevyt paperi (40–79 g/m²)"@fi,
-        "Papier très léger (40–79 g/m²)"@fr,
-        "एक्स्ट्रा लाइट काग़ज़ (40–79 GSM)"@hi,
-        "Mjög léttur pappír (40–79 g/m²)"@is,
-        "超軽量紙（40〜79 gsm）"@ja,
-        "Ekstra lett papir (40–79 g/m²)"@nb,
-        "Extra licht papier (40–79 g/m²)"@nl,
-        "Papier bardzo lekki (40–79 g/m²)"@pl,
-        "Papel extra leve (40–79 g/m²)"@pt,
-        "Extra lätt papper (40–79 g/m²)"@sv,
-        "超轻纸 (40–79克)"@zh-Hans ;
-    ptpge:elementType "value" ;
-    ptpge:group "substrates" ;
-    ptpge:hasProperty [ ptpge:unit "gsm" ] ;
-    ptpge:level "element" ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.11 · p.79",
-                "§6.57 · p.229" ;
-            ptpge:mappingRow "crosswalk row 29" ;
-            ptpge:matchDegree "exact" ;
-            ptpge:sourceElement "Media",
-                "MediaIntent" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ] ;
-    ptpge:status "proposed" ;
-    ptpge:version "2026-08-12" .
-
 <https://ptpge.org/v1/printing/technologies> a skos:Concept ;
     dcterms:created "2026-05-18T12:24:03+00:00"^^xsd:dateTime ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
@@ -47722,13 +47659,13 @@
     ptpge:group "substrates" ;
     ptpge:level "element" ;
     ptpge:semanticSource [ dcterms:bibliographicCitation "§6.57 · p.229" ;
-            ptpge:mappingRow "crosswalk row 37" ;
+            ptpge:mappingRow "crosswalk row 32" ;
             ptpge:matchDegree "partial" ;
             ptpge:sourceElement "Media" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ],
         [ dcterms:bibliographicCitation "§6.57 · p.229" ;
-            ptpge:mappingRow "crosswalk row 32" ;
+            ptpge:mappingRow "crosswalk row 37" ;
             ptpge:matchDegree "partial" ;
             ptpge:sourceElement "Media" ;
             ptpge:sourceStandard "XJDF" ;
@@ -48196,6 +48133,75 @@
     ptpge:level "sub-category" ;
     ptpge:status "proposed" ;
     ptpge:version "2026-09-23" .
+
+<https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights/extra-light-paper> a skos:Concept ;
+    dcterms:created "2026-05-18T12:24:03+00:00"^^xsd:dateTime ;
+    dcterms:creator "https://ptpge.org/contributors/ptpge" ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
+    skos:altLabel "Newsprint Weight"@en,
+        "Thin Paper"@en,
+        "Ohut paperi"@fi,
+        "Ohutpaperi"@fi,
+        "Papier fin"@fr,
+        "Papier mince"@fr,
+        "न्यूज़प्रिंट वज़न"@hi,
+        "पतला काग़ज़"@hi,
+        "हल्का काग़ज़"@hi,
+        "Þunnur pappír"@is,
+        "Tynt papir"@nb,
+        "gramatura gazetowa"@pl,
+        "papier cienki"@pl,
+        "gramatura de jornal"@pt,
+        "papel fino"@pt,
+        "papel leve"@pt ;
+    skos:broader <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights> ;
+    skos:definition "Papir i området 40–79 g/m² — avispapir, lette publikationspapirer og økonomisk kontorpapir. Så gennemsigtigt, at dobbeltsidet tryk kan skinne igennem."@da,
+        "Papier im Bereich 40–79 g/m² — Zeitungspapier, leichte Publikationspapiere und wirtschaftliches Bürodruckpapier. Lichtdurchlässig genug, dass beidseitiger Druck durchscheinen kann."@de,
+        "Paper in the 40–79 gsm range — newsprint, lightweight publication papers, and economical office paper. Translucent enough that double-sided printing may show through."@en,
+        "Papel de gramaje extra ligero, 40–79 gsm — papel de prensa, publicaciones ligeras y revistas económicas."@es,
+        "Paperi, jonka neliöpaino on 40–79 g/m² — sanomalehtipaperi, kevyet julkaisupaperit ja edullinen toimistopaperi. Niin läpikuultava, että kaksipuolinen painatus voi näkyä läpi."@fi,
+        "Papier de 40 à 79 g/m² — papier journal, papiers d'édition légers et papier de bureau économique. Suffisamment translucide pour que l'impression recto verso puisse transparaître."@fr,
+        "40–79 GSM रेंज का काग़ज़ — न्यूज़प्रिंट, हल्के प्रकाशन काग़ज़ और किफ़ायती ऑफ़िस काग़ज़। इतना पारभासी कि दो-तरफ़ा छपाई आर-पार दिख सकती है।"@hi,
+        "Pappír á bilinu 40–79 g/m² — dagblaðapappír, léttur útgáfupappír og hagkvæmur skrifstofupappír. Nógu gegnsær til að prentun báðum megin geti sést í gegn."@is,
+        "40〜79gsmの坪量範囲の紙 — 新聞用紙、軽量出版用紙、経済的なオフィス用紙。両面印刷で透けて見える可能性があるほど薄い。"@ja,
+        "Papir i området 40–79 gsm — avispapir, lette publikasjonspapirer og økonomiske kontorpapirer. Tilstrekkelig gjennomskinnelig til at tosidig trykk kan synes gjennom."@nb,
+        "Papier in het bereik 40–79 g/m² — krantenpapier, lichte publicatiepapieren en economisch kantoorpapier. Zo doorschijnend dat dubbelzijdig drukwerk kan doorschemeren."@nl,
+        "Papier w zakresie 40–79 g/m² — papier gazetowy, lekkie papiery publikacyjne i ekonomiczny papier biurowy. Na tyle prześwitujący, że druk dwustronny może przebijać."@pl,
+        "Papel na faixa de 40–79 g/m² — papel jornal, papéis leves de publicação e papel de escritório econômico. Translúcido o bastante para que a impressão frente e verso possa transparecer."@pt,
+        "Papper i intervallet 40–79 g/m² — tidningspapper, lätta publikationspapper och ekonomiskt kontorspapper. Så genomskinligt att dubbelsidigt tryck kan lysa igenom."@sv,
+        "超轻克重纸，40–79克 —— 新闻纸、轻量出版物和经济杂志。"@zh-Hans ;
+    skos:inScheme <https://ptpge.org/v1/scheme> ;
+    skos:notation "P:SB§EXTRA-LIGHT-PAPER" ;
+    skos:prefLabel "Ekstra let papir (40–79 g/m²)"@da,
+        "Extra leichtes Papier (40–79 g/m²)"@de,
+        "Extra Light Paper (40–79 gsm)"@en,
+        "Papel Extra Ligero (40–79 gsm)"@es,
+        "Erittäin kevyt paperi (40–79 g/m²)"@fi,
+        "Papier très léger (40–79 g/m²)"@fr,
+        "एक्स्ट्रा लाइट काग़ज़ (40–79 GSM)"@hi,
+        "Mjög léttur pappír (40–79 g/m²)"@is,
+        "超軽量紙（40〜79 gsm）"@ja,
+        "Ekstra lett papir (40–79 g/m²)"@nb,
+        "Extra licht papier (40–79 g/m²)"@nl,
+        "Papier bardzo lekki (40–79 g/m²)"@pl,
+        "Papel extra leve (40–79 g/m²)"@pt,
+        "Extra lätt papper (40–79 g/m²)"@sv,
+        "超轻纸 (40–79克)"@zh-Hans ;
+    ptpge:elementType "value" ;
+    ptpge:group "substrates" ;
+    ptpge:hasProperty [ ptpge:unit "gsm" ] ;
+    ptpge:level "element" ;
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.11 · p.79",
+                "§6.57 · p.229" ;
+            ptpge:mappingRow "crosswalk row 29" ;
+            ptpge:matchDegree "exact" ;
+            ptpge:sourceElement "Media",
+                "MediaIntent" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ] ;
+    ptpge:status "proposed" ;
+    ptpge:version "2026-08-12" .
 
 <https://ptpge.org/v1/printing/technologies/printing-finishing-equipment> a skos:Concept ;
     dcterms:created "2026-05-18T12:24:03+00:00"^^xsd:dateTime ;
@@ -49589,13 +49595,13 @@
     ptpge:group "substrates" ;
     ptpge:level "sub-category" ;
     ptpge:semanticSource [ dcterms:bibliographicCitation "§6.57 · p.229" ;
-            ptpge:mappingRow "crosswalk row 32" ;
+            ptpge:mappingRow "crosswalk row 37" ;
             ptpge:matchDegree "partial" ;
             ptpge:sourceElement "Media" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ],
         [ dcterms:bibliographicCitation "§6.57 · p.229" ;
-            ptpge:mappingRow "crosswalk row 37" ;
+            ptpge:mappingRow "crosswalk row 32" ;
             ptpge:matchDegree "partial" ;
             ptpge:sourceElement "Media" ;
             ptpge:sourceStandard "XJDF" ;
@@ -49836,16 +49842,16 @@
     ptpge:elementType "value" ;
     ptpge:group "substrates" ;
     ptpge:level "element" ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.11 · p.79",
-                "§6.57 · p.229" ;
-            ptpge:mappingRow "crosswalk row 29" ;
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§6.57 · p.229 · §4.11 · p.79" ;
+            ptpge:mappingRow "crosswalk row 35" ;
             ptpge:matchDegree "exact" ;
             ptpge:sourceElement "Media",
                 "MediaIntent" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "§6.57 · p.229 · §4.11 · p.79" ;
-            ptpge:mappingRow "crosswalk row 35" ;
+        [ dcterms:bibliographicCitation "§4.11 · p.79",
+                "§6.57 · p.229" ;
+            ptpge:mappingRow "crosswalk row 29" ;
             ptpge:matchDegree "exact" ;
             ptpge:sourceElement "Media",
                 "MediaIntent" ;
@@ -51171,18 +51177,18 @@
         "包括Antalis（欧洲分销商）、Hahnemühle（德国特种纸）、Holmen（北欧出版用纸）、Lessebo（瑞典优质和设计用纸）和Sappi（全球商业用纸）。其他地区供应商按记录时跟踪。"@zh-Hans ;
     ptpge:group "substrates" ;
     ptpge:level "sub-category" ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.11 · p.79",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§6.57 · p.229" ;
+            ptpge:mappingRow "crosswalk row 30" ;
+            ptpge:matchDegree "concept" ;
+            ptpge:sourceElement "Media" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "§4.11 · p.79",
                 "§6.57 · p.229" ;
             ptpge:mappingRow "crosswalk row 29" ;
             ptpge:matchDegree "exact" ;
             ptpge:sourceElement "Media",
                 "MediaIntent" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "§6.57 · p.229" ;
-            ptpge:mappingRow "crosswalk row 30" ;
-            ptpge:matchDegree "concept" ;
-            ptpge:sourceElement "Media" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
@@ -56481,73 +56487,6 @@
     ptpge:status "proposed" ;
     ptpge:version "2026-06-05" .
 
-<https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights/light-paper> a skos:Concept ;
-    dcterms:created "2026-05-18T12:24:03+00:00"^^xsd:dateTime ;
-    dcterms:creator "https://ptpge.org/contributors/ptpge" ;
-    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
-    skos:altLabel "Copy Paper Weight"@en,
-        "Standard Paper"@en,
-        "Kopiopaperi"@fi,
-        "Papier standard"@fr,
-        "कॉपी पेपर वज़न"@hi,
-        "मानक काग़ज़"@hi,
-        "साधारण काग़ज़"@hi,
-        "Kopipapirvekt"@nb,
-        "Vanlig papir"@nb,
-        "gramatura kserograficzna"@pl,
-        "papier standardowy"@pl,
-        "gramatura de sulfite"@pt,
-        "papel padrão"@pt,
-        "papel sulfite"@pt ;
-    skos:broader <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights> ;
-    skos:definition "Papir i området 80–109 g/m² — standard kontor- og bogpapir. Standardvægten til brevpapir, interne dokumenter og de fleste bogindmader."@da,
-        "Papier im Bereich 80–109 g/m² — Standard-Büro- und Buchpapier. Standardgrammatur für Briefbögen, interne Dokumente und die meisten Buchinhalte."@de,
-        "Paper in the 80–109 gsm range — standard office and book paper. The default weight for letterhead, internal documents, and most book interiors."@en,
-        "Papel de gramaje ligero, 70–90 gsm — habitual para libros, papelería de oficina y documentos."@es,
-        "Paperi, jonka neliöpaino on 80–109 g/m² — tavallinen toimisto- ja kirjapaperi. Oletuspaino kirjelomakkeille, sisäisille asiakirjoille ja useimpien kirjojen sisäsivuille."@fi,
-        "Papier de 80 à 109 g/m² — papier standard de bureau et d'édition. Grammage par défaut pour le papier à en-tête, les documents internes et la plupart des intérieurs de livres."@fr,
-        "80–109 GSM रेंज का काग़ज़ — मानक ऑफ़िस और पुस्तक काग़ज़। लेटरहेड, आंतरिक दस्तावेज़ों और अधिकांश किताबों की इनर के लिए डिफ़ॉल्ट वज़न।"@hi,
-        "Pappír á bilinu 80–109 g/m² — venjulegur skrifstofu- og bókapappír. Sjálfgefin þyngd fyrir bréfsefni, innanhússskjöl og flestar innsíður bóka."@is,
-        "80〜109gsmの坪量範囲の紙 — 標準的なオフィス用および書籍用紙。便箋、社内文書、大半の書籍本文の標準坪量。"@ja,
-        "Papir i området 80–109 gsm — standard kontor- og bokpapir. Standardvekt for brevpapir, interne dokumenter og de fleste bokinteriør."@nb,
-        "Papier in het bereik 80–109 g/m² — standaard kantoor- en boekpapier. Het standaardgewicht voor briefpapier, interne documenten en de meeste boekbinnenwerken."@nl,
-        "Papier w zakresie 80–109 g/m² — standardowy papier biurowy i książkowy. Domyślna gramatura papieru firmowego, dokumentów wewnętrznych i większości wnętrz książek."@pl,
-        "Papel na faixa de 80–109 g/m² — papel padrão de escritório e de livro. A gramatura padrão para papel timbrado, documentos internos e a maioria dos miolos de livro."@pt,
-        "Papper i intervallet 80–109 g/m² — standardpapper för kontor och böcker. Standardvikten för brevpapper, interna dokument och de flesta bokinlagor."@sv,
-        "轻克重纸，70–90克 —— 常用于书籍、办公文具和文件。"@zh-Hans ;
-    skos:inScheme <https://ptpge.org/v1/scheme> ;
-    skos:notation "P:SB§LIGHT-PAPER" ;
-    skos:prefLabel "Let papir (80–109 g/m²)"@da,
-        "Leichtes Papier (80–109 g/m²)"@de,
-        "Light Paper (80–109 gsm)"@en,
-        "Papel Ligero (80–109 gsm)"@es,
-        "Kevyt paperi (80–109 g/m²)"@fi,
-        "Papier léger (80–109 g/m²)"@fr,
-        "लाइट काग़ज़ (80–109 GSM)"@hi,
-        "Léttur pappír (80–109 g/m²)"@is,
-        "軽量紙（80〜109 gsm）"@ja,
-        "Lett papir (80–109 g/m²)"@nb,
-        "Licht papier (80–109 g/m²)"@nl,
-        "Papier lekki (80–109 g/m²)"@pl,
-        "Papel leve (80–109 g/m²)"@pt,
-        "Lätt papper (80–109 g/m²)"@sv,
-        "轻纸 (80–109克)"@zh-Hans ;
-    ptpge:elementType "value" ;
-    ptpge:group "substrates" ;
-    ptpge:hasProperty [ ptpge:unit "gsm" ] ;
-    ptpge:level "element" ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.11 · p.79",
-                "§6.57 · p.229" ;
-            ptpge:mappingRow "crosswalk row 29" ;
-            ptpge:matchDegree "exact" ;
-            ptpge:sourceElement "Media",
-                "MediaIntent" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ] ;
-    ptpge:status "proposed" ;
-    ptpge:version "2026-06-05" .
-
 <https://ptpge.org/v1/variables/configuration/page-count> a skos:Concept ;
     dcterms:created "2026-06-04T00:00:00+00:00"^^xsd:dateTime ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
@@ -58088,6 +58027,73 @@
         "主要供应商系统包括Heidelberg Prinect（以胶印为中心）、Kodak Prinergy（印前和色彩管理工作流）、Agfa Apogee（印前自动化）、EFI Fiery（数码印刷前端）、Esko Automation Engine（面向包装）和Enfocus Switch（独立于供应商的编排）。"@zh-Hans ;
     ptpge:group "management" ;
     ptpge:level "sub-category" ;
+    ptpge:status "proposed" ;
+    ptpge:version "2026-06-05" .
+
+<https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights/light-paper> a skos:Concept ;
+    dcterms:created "2026-05-18T12:24:03+00:00"^^xsd:dateTime ;
+    dcterms:creator "https://ptpge.org/contributors/ptpge" ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
+    skos:altLabel "Copy Paper Weight"@en,
+        "Standard Paper"@en,
+        "Kopiopaperi"@fi,
+        "Papier standard"@fr,
+        "कॉपी पेपर वज़न"@hi,
+        "मानक काग़ज़"@hi,
+        "साधारण काग़ज़"@hi,
+        "Kopipapirvekt"@nb,
+        "Vanlig papir"@nb,
+        "gramatura kserograficzna"@pl,
+        "papier standardowy"@pl,
+        "gramatura de sulfite"@pt,
+        "papel padrão"@pt,
+        "papel sulfite"@pt ;
+    skos:broader <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights> ;
+    skos:definition "Papir i området 80–109 g/m² — standard kontor- og bogpapir. Standardvægten til brevpapir, interne dokumenter og de fleste bogindmader."@da,
+        "Papier im Bereich 80–109 g/m² — Standard-Büro- und Buchpapier. Standardgrammatur für Briefbögen, interne Dokumente und die meisten Buchinhalte."@de,
+        "Paper in the 80–109 gsm range — standard office and book paper. The default weight for letterhead, internal documents, and most book interiors."@en,
+        "Papel de gramaje ligero, 70–90 gsm — habitual para libros, papelería de oficina y documentos."@es,
+        "Paperi, jonka neliöpaino on 80–109 g/m² — tavallinen toimisto- ja kirjapaperi. Oletuspaino kirjelomakkeille, sisäisille asiakirjoille ja useimpien kirjojen sisäsivuille."@fi,
+        "Papier de 80 à 109 g/m² — papier standard de bureau et d'édition. Grammage par défaut pour le papier à en-tête, les documents internes et la plupart des intérieurs de livres."@fr,
+        "80–109 GSM रेंज का काग़ज़ — मानक ऑफ़िस और पुस्तक काग़ज़। लेटरहेड, आंतरिक दस्तावेज़ों और अधिकांश किताबों की इनर के लिए डिफ़ॉल्ट वज़न।"@hi,
+        "Pappír á bilinu 80–109 g/m² — venjulegur skrifstofu- og bókapappír. Sjálfgefin þyngd fyrir bréfsefni, innanhússskjöl og flestar innsíður bóka."@is,
+        "80〜109gsmの坪量範囲の紙 — 標準的なオフィス用および書籍用紙。便箋、社内文書、大半の書籍本文の標準坪量。"@ja,
+        "Papir i området 80–109 gsm — standard kontor- og bokpapir. Standardvekt for brevpapir, interne dokumenter og de fleste bokinteriør."@nb,
+        "Papier in het bereik 80–109 g/m² — standaard kantoor- en boekpapier. Het standaardgewicht voor briefpapier, interne documenten en de meeste boekbinnenwerken."@nl,
+        "Papier w zakresie 80–109 g/m² — standardowy papier biurowy i książkowy. Domyślna gramatura papieru firmowego, dokumentów wewnętrznych i większości wnętrz książek."@pl,
+        "Papel na faixa de 80–109 g/m² — papel padrão de escritório e de livro. A gramatura padrão para papel timbrado, documentos internos e a maioria dos miolos de livro."@pt,
+        "Papper i intervallet 80–109 g/m² — standardpapper för kontor och böcker. Standardvikten för brevpapper, interna dokument och de flesta bokinlagor."@sv,
+        "轻克重纸，70–90克 —— 常用于书籍、办公文具和文件。"@zh-Hans ;
+    skos:inScheme <https://ptpge.org/v1/scheme> ;
+    skos:notation "P:SB§LIGHT-PAPER" ;
+    skos:prefLabel "Let papir (80–109 g/m²)"@da,
+        "Leichtes Papier (80–109 g/m²)"@de,
+        "Light Paper (80–109 gsm)"@en,
+        "Papel Ligero (80–109 gsm)"@es,
+        "Kevyt paperi (80–109 g/m²)"@fi,
+        "Papier léger (80–109 g/m²)"@fr,
+        "लाइट काग़ज़ (80–109 GSM)"@hi,
+        "Léttur pappír (80–109 g/m²)"@is,
+        "軽量紙（80〜109 gsm）"@ja,
+        "Lett papir (80–109 g/m²)"@nb,
+        "Licht papier (80–109 g/m²)"@nl,
+        "Papier lekki (80–109 g/m²)"@pl,
+        "Papel leve (80–109 g/m²)"@pt,
+        "Lätt papper (80–109 g/m²)"@sv,
+        "轻纸 (80–109克)"@zh-Hans ;
+    ptpge:elementType "value" ;
+    ptpge:group "substrates" ;
+    ptpge:hasProperty [ ptpge:unit "gsm" ] ;
+    ptpge:level "element" ;
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.11 · p.79",
+                "§6.57 · p.229" ;
+            ptpge:mappingRow "crosswalk row 29" ;
+            ptpge:matchDegree "exact" ;
+            ptpge:sourceElement "Media",
+                "MediaIntent" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
     ptpge:version "2026-06-05" .
 

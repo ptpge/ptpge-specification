@@ -3,6 +3,25 @@
 What changed in each data release, newest first. Mirrors https://ptpge.org/changelog/.
 Data releases are versioned by date; the API contract is `v1`.
 
+## 2026-12-30
+
+### Data: Six templates take the light papers they are usually printed on
+
+Choosing a typical example for each product template showed that six of them did not allow the paper such a product is most often printed on. [Loose Sheets](https://ptpge.org/v1/ordering/products/loose-sheets), [Notepads](https://ptpge.org/v1/ordering/products/notepads), [Notebooks](https://ptpge.org/v1/ordering/products/notebooks), [Tear-off Pads](https://ptpge.org/v1/ordering/products/tear-off-pads) and [Envelopes](https://ptpge.org/v1/ordering/products/envelopes) began at 110 g/m²; they now also take Light Paper, 80–109 g/m². [NCR Pads](https://ptpge.org/v1/ordering/products/ncr-pads) began at 80 g/m²; it now also takes Extra Light Paper, 40–79 g/m², where carbonless papers lie.Each template allows more than before and nothing less. No description that was valid is invalid now, and no fingerprint changes. The strict schema of this release is [1-strict/2026-12-30.schema.json](https://ptpge.org/v1/schemas/product-description/1-strict/2026-12-30.schema.json).Two other gaps were seen in the same work and are not closed here, because they need more than a value added: paper on rolls has no surface and no weight of its own, so a label on glossy 80 g paper cannot be described, and the two box templates have a width and a height and no depth. Both are registered as requests.
+
+- `https://ptpge.org/v1/ordering/products/loose-sheets`
+- `https://ptpge.org/v1/ordering/products/notepads`
+- `https://ptpge.org/v1/ordering/products/notebooks`
+- `https://ptpge.org/v1/ordering/products/tear-off-pads`
+- `https://ptpge.org/v1/ordering/products/envelopes`
+- `https://ptpge.org/v1/ordering/products/ncr-pads`
+
+### Templates: The examples on the product templates page are complete configurations
+
+The [product templates](/templates/) page shows one example for each template, with its mark and its fingerprint. Those examples were made by a rule from September: the first allowed value of five variables. The templates have since been given required variables — orientation for most, page count and binding for the bound ones — and the colour is stated per face. The examples had not followed. They were not complete configurations, and for 52 of the 56 the validator would not have issued an identity. A booklet's example named no binding.Each template now has an example chosen by hand: a format, an orientation, a colour for every face, a material, and a binding and a page count where the template asks for them. Every example is checked against the validator with each release, and its fingerprint is the one the validator issues. The drawings are made from the description, so a stitched booklet, a paperback and a wire-bound notebook are drawn as such, and bound products can be turned in 3D.The fingerprints on the 56 cards, and on the examples inside them, are therefore new. The earlier ones stay in the register and still resolve to what was hashed; a fingerprint is never retired.The page had also been built from a list of the templates' options made on 2 November. It is now made anew with each build, and shows what the templates allow today: Books, for example, with its thirteen book formats.No term, template, schema or published identity method has changed. Data release 2026-12-29.2 stands.
+
+- `https://ptpge.org/templates/`
+
 ## 2026-12-29.2
 
 ### Data: A seventh print shop in the register: a packaging printer
