@@ -146,7 +146,7 @@
   "group": "products",
   "broader": "https://ptpge.org/v1/ordering/products",
   "created": "2026-05-18T12:24:24Z",
-  "modified": "2026-12-07T10:18:59Z",
+  "modified": "2026-12-31T10:26:12Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "definition": {
     "en": "A printed calendar for wall, desk or pocket — dated month grids, often with images, for promotion and personal use.",
@@ -189,7 +189,8 @@
   ],
   "supportsOrientation": [
     "https://ptpge.org/v1/printing/configurations/orientation/portrait",
-    "https://ptpge.org/v1/printing/configurations/orientation/landscape"
+    "https://ptpge.org/v1/printing/configurations/orientation/landscape",
+    "https://ptpge.org/v1/printing/configurations/orientation/square"
   ],
   "supportsShape": [
     "https://ptpge.org/v1/printing/configurations/shape/rectangle"
@@ -210,10 +211,13 @@
   ],
   "supportsSubstrateFinish": [
     "https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-surfaces/matte-paper",
+    "https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-surfaces/glossy-paper",
     "https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-surfaces/silk-paper"
   ],
   "supportsColorMode": [
-    "https://ptpge.org/v1/printing/features/colors/cmyk"
+    "https://ptpge.org/v1/printing/features/colors/cmyk",
+    "https://ptpge.org/v1/printing/features/colors/black",
+    "https://ptpge.org/v1/printing/features/colors/spot-color"
   ],
   "supportsBinding": [
     "https://ptpge.org/v1/printing/completions/binding/wire-o-binding",
@@ -231,6 +235,8 @@
   ],
   "perSurfaceSupportsColorMode": [
     "https://ptpge.org/v1/printing/features/colors/cmyk",
+    "https://ptpge.org/v1/printing/features/colors/black",
+    "https://ptpge.org/v1/printing/features/colors/spot-color",
     "https://ptpge.org/v1/printing/features/colors/none"
   ],
   "langStatus": {
@@ -254,7 +260,8 @@
     "https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-color-shades/white-paper"
   ],
   "supportsFoldDirection": [
-    "https://ptpge.org/v1/printing/completions/fold-binding-edge/top"
+    "https://ptpge.org/v1/printing/completions/fold-binding-edge/top",
+    "https://ptpge.org/v1/printing/completions/fold-binding-edge/left"
   ],
   "supportsSubstrateCoating": [
     "https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-coatings/coated",

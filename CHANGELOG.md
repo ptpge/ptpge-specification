@@ -3,6 +3,19 @@
 What changed in each data release, newest first. Mirrors https://ptpge.org/changelog/.
 Data releases are versioned by date; the API contract is `v1`.
 
+## 2026-12-31
+
+### Data: Calendars takes more choices
+
+The [Calendars](https://ptpge.org/v1/ordering/products/calendars) template was narrower than the calendars that are printed. It now also takes a square orientation, glossy paper, the colour modes Black and Spot Color, and a binding edge on the left beside the one at the top, for a calendar bound like a booklet.The template allows more than before and nothing less. No description that was valid is invalid now, and no fingerprint changes. The strict schema of this release is [1-strict/2026-12-31.schema.json](https://ptpge.org/v1/schemas/product-description/1-strict/2026-12-31.schema.json).The [Brochures](https://ptpge.org/v1/ordering/products/brochures) template no longer carries a mockup symbol. The symbol was an illustration; nothing in the description of a brochure depended on it.
+
+- `https://ptpge.org/v1/ordering/products/calendars`
+- `https://ptpge.org/v1/ordering/products/brochures`
+
+### Templates: One example for each product template
+
+The [product templates](/templates/) page showed one example on each card and, behind a button, one more for every other setup model the template allows. Only the first of them was chosen; the rest were made by rule. Each template now has one example, and the button is gone. The same example is shown on the template's own page.An example is an illustration of what the template can describe: one complete configuration, chosen to be typical. It is not a default, and it is not a list of the products that exist. The examples that are no longer shown stay in the public register, where an entry is never removed, and their fingerprints resolve as before.
+
 ## 2026-12-30
 
 ### Data: Six templates take the light papers they are usually printed on

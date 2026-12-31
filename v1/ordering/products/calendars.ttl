@@ -6,7 +6,7 @@
 <https://ptpge.org/v1/ordering/products/calendars> a skos:Concept ;
     dcterms:created "2026-05-18T12:24:24+00:00"^^xsd:dateTime ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-31T10:26:12+00:00"^^xsd:dateTime ;
     skos:altLabel "almanak"@da,
         "bordkalender"@da,
         "kalender"@da,
@@ -129,8 +129,10 @@
     ptpge:elementType "product" ;
     ptpge:group "products" ;
     ptpge:level "element" ;
-    ptpge:perSurfaceSupportsColorMode <https://ptpge.org/v1/printing/features/colors/cmyk>,
-        <https://ptpge.org/v1/printing/features/colors/none> ;
+    ptpge:perSurfaceSupportsColorMode <https://ptpge.org/v1/printing/features/colors/black>,
+        <https://ptpge.org/v1/printing/features/colors/cmyk>,
+        <https://ptpge.org/v1/printing/features/colors/none>,
+        <https://ptpge.org/v1/printing/features/colors/spot-color> ;
     ptpge:recommendedVariables <https://ptpge.org/v1/variables/compliance/certification>,
         <https://ptpge.org/v1/variables/compliance/print-standard>,
         <https://ptpge.org/v1/variables/configuration/back-orientation>,
@@ -160,8 +162,11 @@
         <https://ptpge.org/v1/printing/standards/certifications/environmental/fsc>,
         <https://ptpge.org/v1/printing/standards/certifications/environmental/nordic-swan-ecolabel>,
         <https://ptpge.org/v1/printing/standards/certifications/environmental/pefctm> ;
-    ptpge:supportsColorMode <https://ptpge.org/v1/printing/features/colors/cmyk> ;
-    ptpge:supportsFoldDirection <https://ptpge.org/v1/printing/completions/fold-binding-edge/top> ;
+    ptpge:supportsColorMode <https://ptpge.org/v1/printing/features/colors/black>,
+        <https://ptpge.org/v1/printing/features/colors/cmyk>,
+        <https://ptpge.org/v1/printing/features/colors/spot-color> ;
+    ptpge:supportsFoldDirection <https://ptpge.org/v1/printing/completions/fold-binding-edge/left>,
+        <https://ptpge.org/v1/printing/completions/fold-binding-edge/top> ;
     ptpge:supportsFormat <https://ptpge.org/v1/printing/configurations/formats/a-series/a2>,
         <https://ptpge.org/v1/printing/configurations/formats/a-series/a3>,
         <https://ptpge.org/v1/printing/configurations/formats/a-series/a3-plus>,
@@ -179,7 +184,8 @@
         <https://ptpge.org/v1/printing/configurations/formats/us/letter>,
         <https://ptpge.org/v1/printing/configurations/formats/us/tabloid> ;
     ptpge:supportsOrientation <https://ptpge.org/v1/printing/configurations/orientation/landscape>,
-        <https://ptpge.org/v1/printing/configurations/orientation/portrait> ;
+        <https://ptpge.org/v1/printing/configurations/orientation/portrait>,
+        <https://ptpge.org/v1/printing/configurations/orientation/square> ;
     ptpge:supportsPrintStandard <https://ptpge.org/v1/printing/standards/print-standards/crpc1>,
         <https://ptpge.org/v1/printing/standards/print-standards/crpc2>,
         <https://ptpge.org/v1/printing/standards/print-standards/crpc3>,
@@ -204,7 +210,8 @@
         <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-classes/ps5-wood-free-uncoated> ;
     ptpge:supportsSubstrateFibre <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-fibre/fresh-fibre>,
         <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-fibre/recycled-fibre> ;
-    ptpge:supportsSubstrateFinish <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-surfaces/matte-paper>,
+    ptpge:supportsSubstrateFinish <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-surfaces/glossy-paper>,
+        <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-surfaces/matte-paper>,
         <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-surfaces/silk-paper> ;
     ptpge:supportsSubstrateWeight <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights/heavy-medium-paper>,
         <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights/heavy-paper>,

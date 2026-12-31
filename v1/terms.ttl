@@ -6611,7 +6611,7 @@
     dcterms:created "2026-06-04T00:00:00+00:00"^^xsd:dateTime ;
     dcterms:creator "https://ptpge.org/contributors/ptpge" ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-14T19:32:35+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-31T14:20:02+00:00"^^xsd:dateTime ;
     skos:altLabel "falset folder"@da,
         "folder"@da,
         "foldere"@da,
@@ -6866,8 +6866,7 @@
         <https://ptpge.org/v1/ordering/use-cases/instructional>,
         <https://ptpge.org/v1/ordering/use-cases/marketing>,
         <https://ptpge.org/v1/ordering/use-cases/wayfinding> ;
-    ptpge:version "2026-12-04" ;
-    ptpge:visual [ ] .
+    ptpge:version "2026-12-04" .
 
 <https://ptpge.org/v1/ordering/products/business-cards> a skos:Concept ;
     dcterms:created "2026-05-18T12:24:24+00:00"^^xsd:dateTime ;
@@ -7083,7 +7082,7 @@
 <https://ptpge.org/v1/ordering/products/calendars> a skos:Concept ;
     dcterms:created "2026-05-18T12:24:24+00:00"^^xsd:dateTime ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-31T10:26:12+00:00"^^xsd:dateTime ;
     skos:altLabel "almanak"@da,
         "bordkalender"@da,
         "kalender"@da,
@@ -7206,8 +7205,10 @@
     ptpge:elementType "product" ;
     ptpge:group "products" ;
     ptpge:level "element" ;
-    ptpge:perSurfaceSupportsColorMode <https://ptpge.org/v1/printing/features/colors/cmyk>,
-        <https://ptpge.org/v1/printing/features/colors/none> ;
+    ptpge:perSurfaceSupportsColorMode <https://ptpge.org/v1/printing/features/colors/black>,
+        <https://ptpge.org/v1/printing/features/colors/cmyk>,
+        <https://ptpge.org/v1/printing/features/colors/none>,
+        <https://ptpge.org/v1/printing/features/colors/spot-color> ;
     ptpge:recommendedVariables <https://ptpge.org/v1/variables/compliance/certification>,
         <https://ptpge.org/v1/variables/compliance/print-standard>,
         <https://ptpge.org/v1/variables/configuration/back-orientation>,
@@ -7237,8 +7238,11 @@
         <https://ptpge.org/v1/printing/standards/certifications/environmental/fsc>,
         <https://ptpge.org/v1/printing/standards/certifications/environmental/nordic-swan-ecolabel>,
         <https://ptpge.org/v1/printing/standards/certifications/environmental/pefctm> ;
-    ptpge:supportsColorMode <https://ptpge.org/v1/printing/features/colors/cmyk> ;
-    ptpge:supportsFoldDirection <https://ptpge.org/v1/printing/completions/fold-binding-edge/top> ;
+    ptpge:supportsColorMode <https://ptpge.org/v1/printing/features/colors/black>,
+        <https://ptpge.org/v1/printing/features/colors/cmyk>,
+        <https://ptpge.org/v1/printing/features/colors/spot-color> ;
+    ptpge:supportsFoldDirection <https://ptpge.org/v1/printing/completions/fold-binding-edge/left>,
+        <https://ptpge.org/v1/printing/completions/fold-binding-edge/top> ;
     ptpge:supportsFormat <https://ptpge.org/v1/printing/configurations/formats/a-series/a2>,
         <https://ptpge.org/v1/printing/configurations/formats/a-series/a3>,
         <https://ptpge.org/v1/printing/configurations/formats/a-series/a3-plus>,
@@ -7256,7 +7260,8 @@
         <https://ptpge.org/v1/printing/configurations/formats/us/letter>,
         <https://ptpge.org/v1/printing/configurations/formats/us/tabloid> ;
     ptpge:supportsOrientation <https://ptpge.org/v1/printing/configurations/orientation/landscape>,
-        <https://ptpge.org/v1/printing/configurations/orientation/portrait> ;
+        <https://ptpge.org/v1/printing/configurations/orientation/portrait>,
+        <https://ptpge.org/v1/printing/configurations/orientation/square> ;
     ptpge:supportsPrintStandard <https://ptpge.org/v1/printing/standards/print-standards/crpc1>,
         <https://ptpge.org/v1/printing/standards/print-standards/crpc2>,
         <https://ptpge.org/v1/printing/standards/print-standards/crpc3>,
@@ -7281,7 +7286,8 @@
         <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-classes/ps5-wood-free-uncoated> ;
     ptpge:supportsSubstrateFibre <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-fibre/fresh-fibre>,
         <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-fibre/recycled-fibre> ;
-    ptpge:supportsSubstrateFinish <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-surfaces/matte-paper>,
+    ptpge:supportsSubstrateFinish <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-surfaces/glossy-paper>,
+        <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-surfaces/matte-paper>,
         <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-surfaces/silk-paper> ;
     ptpge:supportsSubstrateWeight <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights/heavy-medium-paper>,
         <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights/heavy-paper>,
@@ -19906,15 +19912,7 @@
     ptpge:group "configurations" ;
     ptpge:level "element" ;
     ptpge:panelProportions ( "1/4" "1/2" "1/4" ) ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
-                "Table 4.28 · p.76–77" ;
-            ptpge:mappingRow "FoldCatalog" ;
-            ptpge:matchDegree "partial" ;
-            ptpge:sourceElement "FoldCatalog F6-3 (Altar fold)",
-                "FoldingIntent" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "§4.7 · p.75",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.7 · p.75",
                 "§5.6.15 · p.120",
                 "§6.36 · p.202",
                 "§8.21 · p.349" ;
@@ -19924,6 +19922,14 @@
                 "Folding",
                 "FoldingIntent",
                 "FoldingParams" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
+                "Table 4.28 · p.76–77" ;
+            ptpge:mappingRow "FoldCatalog" ;
+            ptpge:matchDegree "partial" ;
+            ptpge:sourceElement "FoldCatalog F6-3 (Altar fold)",
+                "FoldingIntent" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
@@ -20172,15 +20178,7 @@
     ptpge:group "configurations" ;
     ptpge:level "element" ;
     ptpge:panelProportions ( "1/4" "1/4" "1/4" "1/4" ) ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
-                "Table 4.28 · p.76–77" ;
-            ptpge:mappingRow "FoldCatalog" ;
-            ptpge:matchDegree "exact" ;
-            ptpge:sourceElement "FoldCatalog F8-2 (Parallel fold)",
-                "FoldingIntent" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "§4.7 · p.75",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.7 · p.75",
                 "§5.6.15 · p.120",
                 "§6.36 · p.202",
                 "§8.21 · p.349" ;
@@ -20190,6 +20188,14 @@
                 "Folding",
                 "FoldingIntent",
                 "FoldingParams" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
+                "Table 4.28 · p.76–77" ;
+            ptpge:mappingRow "FoldCatalog" ;
+            ptpge:matchDegree "exact" ;
+            ptpge:sourceElement "FoldCatalog F8-2 (Parallel fold)",
+                "FoldingIntent" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
@@ -20328,7 +20334,15 @@
     ptpge:group "configurations" ;
     ptpge:level "element" ;
     ptpge:panelProportions ( "1/4" "1/2" "1/4" ) ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.7 · p.75",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
+                "Table 4.28 · p.76–77" ;
+            ptpge:mappingRow "FoldCatalog" ;
+            ptpge:matchDegree "partial" ;
+            ptpge:sourceElement "FoldCatalog F6-3 (Altar fold)",
+                "FoldingIntent" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "§4.7 · p.75",
                 "§5.6.15 · p.120",
                 "§6.36 · p.202",
                 "§8.21 · p.349" ;
@@ -20338,14 +20352,6 @@
                 "Folding",
                 "FoldingIntent",
                 "FoldingParams" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
-                "Table 4.28 · p.76–77" ;
-            ptpge:mappingRow "FoldCatalog" ;
-            ptpge:matchDegree "partial" ;
-            ptpge:sourceElement "FoldCatalog F6-3 (Altar fold)",
-                "FoldingIntent" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
@@ -20429,7 +20435,15 @@
     ptpge:elementType "value" ;
     ptpge:group "configurations" ;
     ptpge:level "element" ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.7 · p.75",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
+                "Table 4.28 · p.76–77" ;
+            ptpge:mappingRow "FoldCatalog" ;
+            ptpge:matchDegree "partial" ;
+            ptpge:sourceElement "FoldCatalog F8-5 (Barrel fold)",
+                "FoldingIntent" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "§4.7 · p.75",
                 "§5.6.15 · p.120",
                 "§6.36 · p.202",
                 "§8.21 · p.349" ;
@@ -20439,14 +20453,6 @@
                 "Folding",
                 "FoldingIntent",
                 "FoldingParams" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
-                "Table 4.28 · p.76–77" ;
-            ptpge:mappingRow "FoldCatalog" ;
-            ptpge:matchDegree "partial" ;
-            ptpge:sourceElement "FoldCatalog F8-5 (Barrel fold)",
-                "FoldingIntent" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
@@ -28054,18 +28060,18 @@
     ptpge:elementType "value" ;
     ptpge:group "substrates" ;
     ptpge:level "element" ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "§6.57 · p.229" ;
-            ptpge:mappingRow "crosswalk row 36" ;
-            ptpge:matchDegree "exact" ;
-            ptpge:sourceElement "Media" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "§4.11 · p.79",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.11 · p.79",
                 "§6.57 · p.229" ;
             ptpge:mappingRow "crosswalk row 29" ;
             ptpge:matchDegree "exact" ;
             ptpge:sourceElement "Media",
                 "MediaIntent" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "§6.57 · p.229" ;
+            ptpge:mappingRow "crosswalk row 36" ;
+            ptpge:matchDegree "exact" ;
+            ptpge:sourceElement "Media" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
@@ -28121,18 +28127,18 @@
     ptpge:elementType "value" ;
     ptpge:group "substrates" ;
     ptpge:level "element" ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "§6.57 · p.229" ;
-            ptpge:mappingRow "crosswalk row 36" ;
-            ptpge:matchDegree "exact" ;
-            ptpge:sourceElement "Media" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "§4.11 · p.79",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.11 · p.79",
                 "§6.57 · p.229" ;
             ptpge:mappingRow "crosswalk row 29" ;
             ptpge:matchDegree "exact" ;
             ptpge:sourceElement "Media",
                 "MediaIntent" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "§6.57 · p.229" ;
+            ptpge:mappingRow "crosswalk row 36" ;
+            ptpge:matchDegree "exact" ;
+            ptpge:sourceElement "Media" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
@@ -28289,18 +28295,18 @@
     ptpge:elementType "value" ;
     ptpge:group "substrates" ;
     ptpge:level "element" ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.11 · p.79",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§6.57 · p.229" ;
+            ptpge:mappingRow "crosswalk row 36" ;
+            ptpge:matchDegree "exact" ;
+            ptpge:sourceElement "Media" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "§4.11 · p.79",
                 "§6.57 · p.229" ;
             ptpge:mappingRow "crosswalk row 29" ;
             ptpge:matchDegree "exact" ;
             ptpge:sourceElement "Media",
                 "MediaIntent" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "§6.57 · p.229" ;
-            ptpge:mappingRow "crosswalk row 36" ;
-            ptpge:matchDegree "exact" ;
-            ptpge:sourceElement "Media" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
@@ -28437,18 +28443,18 @@
     ptpge:elementType "value" ;
     ptpge:group "substrates" ;
     ptpge:level "element" ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.11 · p.79",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§6.57 · p.229" ;
+            ptpge:mappingRow "crosswalk row 36" ;
+            ptpge:matchDegree "exact" ;
+            ptpge:sourceElement "Media" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "§4.11 · p.79",
                 "§6.57 · p.229" ;
             ptpge:mappingRow "crosswalk row 29" ;
             ptpge:matchDegree "exact" ;
             ptpge:sourceElement "Media",
                 "MediaIntent" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "§6.57 · p.229" ;
-            ptpge:mappingRow "crosswalk row 36" ;
-            ptpge:matchDegree "exact" ;
-            ptpge:sourceElement "Media" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
@@ -47659,13 +47665,13 @@
     ptpge:group "substrates" ;
     ptpge:level "element" ;
     ptpge:semanticSource [ dcterms:bibliographicCitation "§6.57 · p.229" ;
-            ptpge:mappingRow "crosswalk row 32" ;
+            ptpge:mappingRow "crosswalk row 37" ;
             ptpge:matchDegree "partial" ;
             ptpge:sourceElement "Media" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ],
         [ dcterms:bibliographicCitation "§6.57 · p.229" ;
-            ptpge:mappingRow "crosswalk row 37" ;
+            ptpge:mappingRow "crosswalk row 32" ;
             ptpge:matchDegree "partial" ;
             ptpge:sourceElement "Media" ;
             ptpge:sourceStandard "XJDF" ;
@@ -48067,16 +48073,16 @@
         "涂布"@zh-Hans ;
     ptpge:group "substrates" ;
     ptpge:level "sub-category" ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.11 · p.79",
-                "§6.57 · p.229" ;
-            ptpge:mappingRow "crosswalk row 29" ;
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§6.57 · p.229 · §4.11 · p.79" ;
+            ptpge:mappingRow "crosswalk row 35" ;
             ptpge:matchDegree "exact" ;
             ptpge:sourceElement "Media",
                 "MediaIntent" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "§6.57 · p.229 · §4.11 · p.79" ;
-            ptpge:mappingRow "crosswalk row 35" ;
+        [ dcterms:bibliographicCitation "§4.11 · p.79",
+                "§6.57 · p.229" ;
+            ptpge:mappingRow "crosswalk row 29" ;
             ptpge:matchDegree "exact" ;
             ptpge:sourceElement "Media",
                 "MediaIntent" ;
@@ -49595,13 +49601,13 @@
     ptpge:group "substrates" ;
     ptpge:level "sub-category" ;
     ptpge:semanticSource [ dcterms:bibliographicCitation "§6.57 · p.229" ;
-            ptpge:mappingRow "crosswalk row 37" ;
+            ptpge:mappingRow "crosswalk row 32" ;
             ptpge:matchDegree "partial" ;
             ptpge:sourceElement "Media" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ],
         [ dcterms:bibliographicCitation "§6.57 · p.229" ;
-            ptpge:mappingRow "crosswalk row 32" ;
+            ptpge:mappingRow "crosswalk row 37" ;
             ptpge:matchDegree "partial" ;
             ptpge:sourceElement "Media" ;
             ptpge:sourceStandard "XJDF" ;
@@ -49756,16 +49762,16 @@
     ptpge:elementType "value" ;
     ptpge:group "substrates" ;
     ptpge:level "element" ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "§6.57 · p.229 · §4.11 · p.79" ;
-            ptpge:mappingRow "crosswalk row 35" ;
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.11 · p.79",
+                "§6.57 · p.229" ;
+            ptpge:mappingRow "crosswalk row 29" ;
             ptpge:matchDegree "exact" ;
             ptpge:sourceElement "Media",
                 "MediaIntent" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "§4.11 · p.79",
-                "§6.57 · p.229" ;
-            ptpge:mappingRow "crosswalk row 29" ;
+        [ dcterms:bibliographicCitation "§6.57 · p.229 · §4.11 · p.79" ;
+            ptpge:mappingRow "crosswalk row 35" ;
             ptpge:matchDegree "exact" ;
             ptpge:sourceElement "Media",
                 "MediaIntent" ;
@@ -49842,16 +49848,16 @@
     ptpge:elementType "value" ;
     ptpge:group "substrates" ;
     ptpge:level "element" ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "§6.57 · p.229 · §4.11 · p.79" ;
-            ptpge:mappingRow "crosswalk row 35" ;
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.11 · p.79",
+                "§6.57 · p.229" ;
+            ptpge:mappingRow "crosswalk row 29" ;
             ptpge:matchDegree "exact" ;
             ptpge:sourceElement "Media",
                 "MediaIntent" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "§4.11 · p.79",
-                "§6.57 · p.229" ;
-            ptpge:mappingRow "crosswalk row 29" ;
+        [ dcterms:bibliographicCitation "§6.57 · p.229 · §4.11 · p.79" ;
+            ptpge:mappingRow "crosswalk row 35" ;
             ptpge:matchDegree "exact" ;
             ptpge:sourceElement "Media",
                 "MediaIntent" ;
@@ -53142,76 +53148,6 @@
     ptpge:status "proposed" ;
     ptpge:version "2026-06-05" .
 
-<https://ptpge.org/v1/printing/configurations/orientation/square> a skos:Concept ;
-    dcterms:created "2026-05-18T12:24:03+00:00"^^xsd:dateTime ;
-    dcterms:creator "https://ptpge.org/contributors/ptpge" ;
-    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
-    skos:altLabel "1:1"@en,
-        "Equal sides"@en,
-        "Square orientation"@en,
-        "1:1"@fi,
-        "Neliömalli"@fi,
-        "1:1"@fr,
-        "Format carré"@fr,
-        "1:1"@hi,
-        "चौकोर"@hi,
-        "बराबर भुजाएँ"@hi,
-        "स्क्वेयर"@hi,
-        "1:1"@is,
-        "Ferningslaga"@is,
-        "Kvadratisk"@nb,
-        "1:1"@pl,
-        "kwadrat"@pl,
-        "orientacja kwadratowa"@pl,
-        "1:1"@pt,
-        "lados iguais"@pt,
-        "orientação quadrada"@pt ;
-    skos:broader <https://ptpge.org/v1/printing/configurations/orientation> ;
-    skos:definition "Det færdige produkt er lige så bredt, som det er højt. Bruges til kunsttryk, invitationer, ølbrikker og visse bøger og foldere."@da,
-        "Das fertige Produkt ist so breit wie hoch. Verwendet für Kunstdrucke, Einladungen, Bierdeckel sowie manche Bücher und Faltblätter."@de,
-        "The finished product is as wide as it is tall. Used for art prints, invitations, coasters and some books and brochures."@en,
-        "El producto acabado es tan ancho como alto. Se usa en láminas artísticas, invitaciones, posavasos y algunos libros y folletos."@es,
-        "Valmis tuote on yhtä leveä kuin korkea. Käytetään taidevedoksiin, kutsuihin, lasinalusiin sekä joihinkin kirjoihin ja esitteisiin."@fi,
-        "Le produit fini est aussi large que haut. Utilisé pour les tirages d'art, les invitations, les sous-verres et certains livres et brochures."@fr,
-        "तैयार उत्पाद की चौड़ाई और ऊँचाई बराबर होती है। आर्ट प्रिंट, निमंत्रण-पत्र, कोस्टर तथा कुछ पुस्तकों और ब्रोशर में प्रयुक्त।"@hi,
-        "Fullunnin vara er jafnbreið og hún er há. Notað fyrir listprent, boðskort, glasamottur og sumar bækur og bæklinga."@is,
-        "仕上がりの縦と横が同じ長さの向き。アートプリント、招待状、コースター、一部の書籍やパンフレットに使用される。"@ja,
-        "Det ferdige produktet er like bredt som det er høyt. Brukt for kunsttrykk, invitasjoner, ølbrikker og enkelte bøker og brosjyrer."@nb,
-        "Het eindproduct is even breed als hoog. Gebruikt voor kunstdrukken, uitnodigingen, onderzetters en sommige boeken en folders."@nl,
-        "Gotowy produkt ma równą szerokość i wysokość. Stosowana w reprodukcjach, zaproszeniach, podkładkach pod napoje oraz w niektórych książkach i folderach."@pl,
-        "O produto acabado é tão largo quanto alto. Usado em impressões artísticas, convites, porta-copos e alguns livros e folhetos."@pt,
-        "Den färdiga produkten är lika bred som den är hög. Används för konsttryck, inbjudningar, glasunderlägg och vissa böcker och foldrar."@sv,
-        "成品的宽度与高度相等。用于艺术印刷品、请柬、杯垫以及部分书籍和宣传册。"@zh-Hans ;
-    skos:inScheme <https://ptpge.org/v1/scheme> ;
-    skos:notation "P:CF§SQUARE" ;
-    skos:prefLabel "Kvadratisk"@da,
-        "Quadrat"@de,
-        "Square"@en,
-        "Cuadrado"@es,
-        "Neliö"@fi,
-        "Carré"@fr,
-        "वर्गाकार"@hi,
-        "Ferningur"@is,
-        "正方形"@ja,
-        "Kvadrat"@nb,
-        "Vierkant"@nl,
-        "Kwadratowa"@pl,
-        "Quadrado"@pt,
-        "Kvadratisk"@sv,
-        "方形"@zh-Hans ;
-    ptpge:elementType "value" ;
-    ptpge:group "configurations" ;
-    ptpge:level "element" ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.10 · p.78" ;
-            ptpge:mappingRow "crosswalk row 21" ;
-            ptpge:matchDegree "exact" ;
-            ptpge:sourceElement "LayoutIntent" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ] ;
-    ptpge:status "proposed" ;
-    ptpge:version "2026-06-05" .
-
 <https://ptpge.org/v1/printing/features/embellishments/embossing> a skos:Concept ;
     dcterms:created "2026-05-19T20:00:00+00:00"^^xsd:dateTime ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
@@ -54595,6 +54531,76 @@
             ptpge:matchDegree "exact" ;
             ptpge:sourceElement "LayoutIntent",
                 "Media" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ] ;
+    ptpge:status "proposed" ;
+    ptpge:version "2026-06-05" .
+
+<https://ptpge.org/v1/printing/configurations/orientation/square> a skos:Concept ;
+    dcterms:created "2026-05-18T12:24:03+00:00"^^xsd:dateTime ;
+    dcterms:creator "https://ptpge.org/contributors/ptpge" ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
+    skos:altLabel "1:1"@en,
+        "Equal sides"@en,
+        "Square orientation"@en,
+        "1:1"@fi,
+        "Neliömalli"@fi,
+        "1:1"@fr,
+        "Format carré"@fr,
+        "1:1"@hi,
+        "चौकोर"@hi,
+        "बराबर भुजाएँ"@hi,
+        "स्क्वेयर"@hi,
+        "1:1"@is,
+        "Ferningslaga"@is,
+        "Kvadratisk"@nb,
+        "1:1"@pl,
+        "kwadrat"@pl,
+        "orientacja kwadratowa"@pl,
+        "1:1"@pt,
+        "lados iguais"@pt,
+        "orientação quadrada"@pt ;
+    skos:broader <https://ptpge.org/v1/printing/configurations/orientation> ;
+    skos:definition "Det færdige produkt er lige så bredt, som det er højt. Bruges til kunsttryk, invitationer, ølbrikker og visse bøger og foldere."@da,
+        "Das fertige Produkt ist so breit wie hoch. Verwendet für Kunstdrucke, Einladungen, Bierdeckel sowie manche Bücher und Faltblätter."@de,
+        "The finished product is as wide as it is tall. Used for art prints, invitations, coasters and some books and brochures."@en,
+        "El producto acabado es tan ancho como alto. Se usa en láminas artísticas, invitaciones, posavasos y algunos libros y folletos."@es,
+        "Valmis tuote on yhtä leveä kuin korkea. Käytetään taidevedoksiin, kutsuihin, lasinalusiin sekä joihinkin kirjoihin ja esitteisiin."@fi,
+        "Le produit fini est aussi large que haut. Utilisé pour les tirages d'art, les invitations, les sous-verres et certains livres et brochures."@fr,
+        "तैयार उत्पाद की चौड़ाई और ऊँचाई बराबर होती है। आर्ट प्रिंट, निमंत्रण-पत्र, कोस्टर तथा कुछ पुस्तकों और ब्रोशर में प्रयुक्त।"@hi,
+        "Fullunnin vara er jafnbreið og hún er há. Notað fyrir listprent, boðskort, glasamottur og sumar bækur og bæklinga."@is,
+        "仕上がりの縦と横が同じ長さの向き。アートプリント、招待状、コースター、一部の書籍やパンフレットに使用される。"@ja,
+        "Det ferdige produktet er like bredt som det er høyt. Brukt for kunsttrykk, invitasjoner, ølbrikker og enkelte bøker og brosjyrer."@nb,
+        "Het eindproduct is even breed als hoog. Gebruikt voor kunstdrukken, uitnodigingen, onderzetters en sommige boeken en folders."@nl,
+        "Gotowy produkt ma równą szerokość i wysokość. Stosowana w reprodukcjach, zaproszeniach, podkładkach pod napoje oraz w niektórych książkach i folderach."@pl,
+        "O produto acabado é tão largo quanto alto. Usado em impressões artísticas, convites, porta-copos e alguns livros e folhetos."@pt,
+        "Den färdiga produkten är lika bred som den är hög. Används för konsttryck, inbjudningar, glasunderlägg och vissa böcker och foldrar."@sv,
+        "成品的宽度与高度相等。用于艺术印刷品、请柬、杯垫以及部分书籍和宣传册。"@zh-Hans ;
+    skos:inScheme <https://ptpge.org/v1/scheme> ;
+    skos:notation "P:CF§SQUARE" ;
+    skos:prefLabel "Kvadratisk"@da,
+        "Quadrat"@de,
+        "Square"@en,
+        "Cuadrado"@es,
+        "Neliö"@fi,
+        "Carré"@fr,
+        "वर्गाकार"@hi,
+        "Ferningur"@is,
+        "正方形"@ja,
+        "Kvadrat"@nb,
+        "Vierkant"@nl,
+        "Kwadratowa"@pl,
+        "Quadrado"@pt,
+        "Kvadratisk"@sv,
+        "方形"@zh-Hans ;
+    ptpge:elementType "value" ;
+    ptpge:group "configurations" ;
+    ptpge:level "element" ;
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.10 · p.78" ;
+            ptpge:mappingRow "crosswalk row 21" ;
+            ptpge:matchDegree "exact" ;
+            ptpge:sourceElement "LayoutIntent" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
@@ -56192,84 +56198,6 @@
     ptpge:status "proposed" ;
     ptpge:version "2026-06-05" .
 
-<https://ptpge.org/v1/printing/completions/fold-binding-edge/left> a skos:Concept ;
-    dcterms:created "2026-05-18T12:24:03+00:00"^^xsd:dateTime ;
-    dcterms:creator "https://ptpge.org/contributors/ptpge" ;
-    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
-    skos:altLabel "Bound on the left"@en,
-        "Left edge"@en,
-        "Left fold"@en,
-        "Left-edge binding"@en,
-        "Left-hand binding"@en,
-        "sidonta vasemmassa reunassa"@fi,
-        "taitto vasemmassa reunassa"@fi,
-        "vasen"@fi,
-        "bord gauche"@fr,
-        "pli à gauche"@fr,
-        "reliure à gauche"@fr,
-        "relié à gauche"@fr,
-        "बाईं बाइंडिंग"@hi,
-        "बायाँ किनारा"@hi,
-        "बायाँ फ़ोल्ड"@hi,
-        "लेफ़्ट बाइंडिंग"@hi,
-        "bundið vinstra megin"@is,
-        "vinstri brún"@is,
-        "Venstre fals"@nb,
-        "Venstre kant"@nb,
-        "Venstrebundet"@nb,
-        "krawędź lewa"@pl,
-        "oprawa lewostronna"@pl,
-        "złam lewy"@pl,
-        "borda esquerda"@pt,
-        "dobra à esquerda"@pt,
-        "encadernado à esquerda"@pt,
-        "encadernação à esquerda"@pt ;
-    skos:broader <https://ptpge.org/v1/printing/completions/fold-binding-edge> ;
-    skos:definition "Fals- eller indbindingskant placeret på produktets venstre side — standarden for vestlige bøger, rapporter, magasiner og de fleste trykte udgivelser. Læseren åbner omslaget fra højre mod venstre."@da,
-        "Falz- oder Bindungskante an der linken Seite des Produkts — Standard für Bücher, Berichte, Magazine und die meisten gedruckten Publikationen in westlichen Sprachen. Der Leser öffnet das Cover von rechts nach links."@de,
-        "Fold or binding edge placed on the left side of the product — the default for Western-language books, reports, magazines, and most printed publications. Reader opens the cover from right to left."@en,
-        "Pliegue o encuadernación por el lado izquierdo — orientación predeterminada para libros e informes en lenguas occidentales."@es,
-        "Taitto- tai sidontareuna tuotteen vasemmalla puolella — oletus länsimaisilla kielillä julkaistavissa kirjoissa, raporteissa ja lehdissä sekä useimmissa painetuissa julkaisuissa. Lukija avaa kannen oikealta vasemmalle."@fi,
-        "Bord de pli ou de reliure placé sur le côté gauche du produit — la valeur par défaut pour les livres, rapports et magazines en langues occidentales et la plupart des publications imprimées. Le lecteur ouvre la couverture de droite à gauche."@fr,
-        "उत्पाद के बाएँ किनारे पर फ़ोल्ड या बाइंडिंग — पश्चिमी भाषाओं की किताबों, रिपोर्टों, पत्रिकाओं और अधिकांश प्रकाशनों (हिंदी सहित) का डिफ़ॉल्ट। पाठक कवर दाएँ से बाएँ खोलता है।"@hi,
-        "Brot- eða bindikantur á vinstri hlið vörunnar — sjálfgefið fyrir bækur, skýrslur og tímarit á vestrænum tungumálum og flest prentuð rit. Lesandinn opnar kápuna frá hægri til vinstri."@is,
-        "折りまたは綴じの辺が印刷物の左側に配置される — 西欧語の書籍、報告書、雑誌、大半の印刷出版物の標準。読者は表紙を右から左に開く。"@ja,
-        "Folde- eller bindingskant plassert på venstre side av produktet — standard for vestlig-språklige bøker, rapporter, magasiner og de fleste trykte publikasjoner. Leseren åpner omslaget fra høyre til venstre."@nb,
-        "Vouw- of bindzijde aan de linkerkant van het product — de standaard voor westerse boeken, rapporten, magazines en de meeste gedrukte publicaties. De lezer opent het omslag van rechts naar links."@nl,
-        "Krawędź złamu lub oprawy umieszczona po lewej stronie produktu — domyślna dla książek, raportów, czasopism i większości publikacji w językach zachodnich. Czytelnik otwiera okładkę od prawej do lewej."@pl,
-        "Dobra ou encadernação no lado esquerdo do produto — o padrão para livros, relatórios, revistas e a maioria das publicações em línguas ocidentais. O leitor abre a capa da direita para a esquerda."@pt,
-        "Fals eller bindningskant placerad på produktens vänstra sida — standard för böcker, rapporter, tidskrifter och de flesta trycksaker på västerländska språk. Läsaren öppnar omslaget från höger till vänster."@sv,
-        "左侧折页或装订 —— 西方语言书籍和报告的默认方向。"@zh-Hans ;
-    skos:inScheme <https://ptpge.org/v1/scheme> ;
-    skos:notation "P:CP§LEFT" ;
-    skos:prefLabel "Venstre"@da,
-        "Links"@de,
-        "Left"@en,
-        "Izquierda"@es,
-        "Vasen reuna"@fi,
-        "Gauche"@fr,
-        "बाएँ"@hi,
-        "Vinstri"@is,
-        "左"@ja,
-        "Venstre"@nb,
-        "Links"@nl,
-        "Lewa"@pl,
-        "Esquerda"@pt,
-        "Vänster"@sv,
-        "左"@zh-Hans ;
-    ptpge:elementType "value" ;
-    ptpge:group "completions" ;
-    ptpge:level "element" ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.3 · p.64" ;
-            ptpge:mappingRow "crosswalk row 47" ;
-            ptpge:matchDegree "exact" ;
-            ptpge:sourceElement "BindingIntent" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ] ;
-    ptpge:status "proposed" ;
-    ptpge:version "2026-06-05" .
-
 <https://ptpge.org/v1/printing/completions/fold-binding-edge/top> a skos:Concept ;
     dcterms:created "2026-05-18T12:24:03+00:00"^^xsd:dateTime ;
     dcterms:creator "https://ptpge.org/contributors/ptpge" ;
@@ -56683,6 +56611,84 @@
         "指南"@zh-Hans ;
     ptpge:group "knowledge" ;
     ptpge:level "category" ;
+    ptpge:status "proposed" ;
+    ptpge:version "2026-06-05" .
+
+<https://ptpge.org/v1/printing/completions/fold-binding-edge/left> a skos:Concept ;
+    dcterms:created "2026-05-18T12:24:03+00:00"^^xsd:dateTime ;
+    dcterms:creator "https://ptpge.org/contributors/ptpge" ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
+    skos:altLabel "Bound on the left"@en,
+        "Left edge"@en,
+        "Left fold"@en,
+        "Left-edge binding"@en,
+        "Left-hand binding"@en,
+        "sidonta vasemmassa reunassa"@fi,
+        "taitto vasemmassa reunassa"@fi,
+        "vasen"@fi,
+        "bord gauche"@fr,
+        "pli à gauche"@fr,
+        "reliure à gauche"@fr,
+        "relié à gauche"@fr,
+        "बाईं बाइंडिंग"@hi,
+        "बायाँ किनारा"@hi,
+        "बायाँ फ़ोल्ड"@hi,
+        "लेफ़्ट बाइंडिंग"@hi,
+        "bundið vinstra megin"@is,
+        "vinstri brún"@is,
+        "Venstre fals"@nb,
+        "Venstre kant"@nb,
+        "Venstrebundet"@nb,
+        "krawędź lewa"@pl,
+        "oprawa lewostronna"@pl,
+        "złam lewy"@pl,
+        "borda esquerda"@pt,
+        "dobra à esquerda"@pt,
+        "encadernado à esquerda"@pt,
+        "encadernação à esquerda"@pt ;
+    skos:broader <https://ptpge.org/v1/printing/completions/fold-binding-edge> ;
+    skos:definition "Fals- eller indbindingskant placeret på produktets venstre side — standarden for vestlige bøger, rapporter, magasiner og de fleste trykte udgivelser. Læseren åbner omslaget fra højre mod venstre."@da,
+        "Falz- oder Bindungskante an der linken Seite des Produkts — Standard für Bücher, Berichte, Magazine und die meisten gedruckten Publikationen in westlichen Sprachen. Der Leser öffnet das Cover von rechts nach links."@de,
+        "Fold or binding edge placed on the left side of the product — the default for Western-language books, reports, magazines, and most printed publications. Reader opens the cover from right to left."@en,
+        "Pliegue o encuadernación por el lado izquierdo — orientación predeterminada para libros e informes en lenguas occidentales."@es,
+        "Taitto- tai sidontareuna tuotteen vasemmalla puolella — oletus länsimaisilla kielillä julkaistavissa kirjoissa, raporteissa ja lehdissä sekä useimmissa painetuissa julkaisuissa. Lukija avaa kannen oikealta vasemmalle."@fi,
+        "Bord de pli ou de reliure placé sur le côté gauche du produit — la valeur par défaut pour les livres, rapports et magazines en langues occidentales et la plupart des publications imprimées. Le lecteur ouvre la couverture de droite à gauche."@fr,
+        "उत्पाद के बाएँ किनारे पर फ़ोल्ड या बाइंडिंग — पश्चिमी भाषाओं की किताबों, रिपोर्टों, पत्रिकाओं और अधिकांश प्रकाशनों (हिंदी सहित) का डिफ़ॉल्ट। पाठक कवर दाएँ से बाएँ खोलता है।"@hi,
+        "Brot- eða bindikantur á vinstri hlið vörunnar — sjálfgefið fyrir bækur, skýrslur og tímarit á vestrænum tungumálum og flest prentuð rit. Lesandinn opnar kápuna frá hægri til vinstri."@is,
+        "折りまたは綴じの辺が印刷物の左側に配置される — 西欧語の書籍、報告書、雑誌、大半の印刷出版物の標準。読者は表紙を右から左に開く。"@ja,
+        "Folde- eller bindingskant plassert på venstre side av produktet — standard for vestlig-språklige bøker, rapporter, magasiner og de fleste trykte publikasjoner. Leseren åpner omslaget fra høyre til venstre."@nb,
+        "Vouw- of bindzijde aan de linkerkant van het product — de standaard voor westerse boeken, rapporten, magazines en de meeste gedrukte publicaties. De lezer opent het omslag van rechts naar links."@nl,
+        "Krawędź złamu lub oprawy umieszczona po lewej stronie produktu — domyślna dla książek, raportów, czasopism i większości publikacji w językach zachodnich. Czytelnik otwiera okładkę od prawej do lewej."@pl,
+        "Dobra ou encadernação no lado esquerdo do produto — o padrão para livros, relatórios, revistas e a maioria das publicações em línguas ocidentais. O leitor abre a capa da direita para a esquerda."@pt,
+        "Fals eller bindningskant placerad på produktens vänstra sida — standard för böcker, rapporter, tidskrifter och de flesta trycksaker på västerländska språk. Läsaren öppnar omslaget från höger till vänster."@sv,
+        "左侧折页或装订 —— 西方语言书籍和报告的默认方向。"@zh-Hans ;
+    skos:inScheme <https://ptpge.org/v1/scheme> ;
+    skos:notation "P:CP§LEFT" ;
+    skos:prefLabel "Venstre"@da,
+        "Links"@de,
+        "Left"@en,
+        "Izquierda"@es,
+        "Vasen reuna"@fi,
+        "Gauche"@fr,
+        "बाएँ"@hi,
+        "Vinstri"@is,
+        "左"@ja,
+        "Venstre"@nb,
+        "Links"@nl,
+        "Lewa"@pl,
+        "Esquerda"@pt,
+        "Vänster"@sv,
+        "左"@zh-Hans ;
+    ptpge:elementType "value" ;
+    ptpge:group "completions" ;
+    ptpge:level "element" ;
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.3 · p.64" ;
+            ptpge:mappingRow "crosswalk row 47" ;
+            ptpge:matchDegree "exact" ;
+            ptpge:sourceElement "BindingIntent" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
     ptpge:version "2026-06-05" .
 
@@ -59895,85 +59901,6 @@
     ptpge:status "proposed" ;
     ptpge:version "2026-06-05" .
 
-<https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-surfaces/glossy-paper> a skos:Concept ;
-    dcterms:created "2026-05-18T12:24:03+00:00"^^xsd:dateTime ;
-    dcterms:creator "https://ptpge.org/contributors/ptpge" ;
-    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
-    skos:altLabel "Glittet papir (bestrøget)"@da,
-        "Glänzendes Papier (gestrichen)"@de,
-        "Gloss Coated"@en,
-        "Glossy Paper (Coated)"@en,
-        "Gloss"@fi,
-        "Kiiltopaperi"@fi,
-        "Kiiltävä päällystetty"@fi,
-        "Couché brillant"@fr,
-        "Papier glacé"@fr,
-        "ग्लॉस कोटेड"@hi,
-        "ग्लॉसी आर्ट पेपर"@hi,
-        "चमकीला काग़ज़"@hi,
-        "Glanshúðaður pappír"@is,
-        "Gljápappír"@is,
-        "Blankt papir"@nb,
-        "Blankt papir (bestrøket)"@nb,
-        "Glanset papir"@nb,
-        "Glanzend machinegestreken (MC)"@nl,
-        "Glanzend papier (gestreken)"@nl,
-        "Maco glanzend"@nl,
-        "kreda błysk"@pl,
-        "kreda błyszcząca"@pl,
-        "papier błyszczący (powlekany)"@pl,
-        "couché brilhante"@pt,
-        "couché brilho"@pt,
-        "papel brilho"@pt,
-        "Glättat papper (bestruket)"@sv ;
-    skos:broader <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-surfaces> ;
-    skos:definition "Bestrøget papir med højglans reflekterende overflade — giver livlig, mættet farvegengivelse. Bruges til fotobøger, magasinomslag og eksklusive produktbrochurer."@da,
-        "Gestrichenes Papier mit hochglänzender, reflektierender Oberfläche — erzeugt lebendige, satte Farbreproduktion. Eingesetzt für Fotobücher, Magazintitelseiten und hochwertige Produktbroschüren."@de,
-        "Coated paper with a high-shine reflective surface — produces vivid, saturated color reproduction. Used for photo books, magazine covers, and high-end product brochures."@en,
-        "Papel estucado brillante — superficie altamente reflectante que satura los colores y produce contraste alto. Habitual para fotografías, catálogos y publicidad."@es,
-        "Päällystetty paperi, jossa on voimakkaasti kiiltävä, heijastava pinta — tuottaa eloisan, kylläisen värintoiston. Käytetään kuvakirjoihin, aikakauslehtien kansiin ja korkealuokkaisiin tuote-esitteisiin."@fi,
-        "Papier couché à surface réfléchissante très brillante — donne une reproduction des couleurs vive et saturée. Utilisé pour les livres photo, les couvertures de magazines et les brochures produits haut de gamme."@fr,
-        "उच्च-चमक परावर्तक सतह वाला कोटेड काग़ज़ — जीवंत, संतृप्त रंग पुनरुत्पादन। फ़ोटो बुक, पत्रिका के कवर और हाई-एंड उत्पाद ब्रोशर में।"@hi,
-        "Húðaður pappír með háglansandi, endurkastandi yfirborði — gefur líflega og mettaða litendurgjöf. Notaður í ljósmyndabækur, tímaritakápur og vandaða vörubæklinga."@is,
-        "光沢のある反射面を持つ塗工紙 — 鮮やかで彩度の高い色再現を生み出す。写真集、雑誌の表紙、高級製品ブローシュアに使用される。"@ja,
-        "Belagt papir med høyglans reflekterende overflate — gir levende, mettet fargegjengivelse. Brukt til fotobøker, magasinforsider og eksklusive produktbrosjyrer."@nb,
-        "Gestreken papier met een hoogglanzend reflecterend oppervlak — geeft levendige, verzadigde kleurweergave. Gebruikt voor fotoboeken, magazineomslagen en exclusieve productbrochures."@nl,
-        "Papier powlekany o silnie połyskliwej, odbijającej powierzchni — daje żywą, nasyconą reprodukcję barw. Używany do fotoksiążek, okładek czasopism i ekskluzywnych broszur produktowych."@pl,
-        "Papel couché com superfície reflexiva de alto brilho — produz reprodução de cor viva e saturada. Usado em fotolivros, capas de revista e folhetos de produto de alto padrão."@pt,
-        "Bestruket papper med högblank reflekterande yta — ger livfull, mättad färgåtergivning. Används för fotoböcker, tidskriftsomslag och påkostade produktbroschyrer."@sv,
-        "光泽涂布纸 —— 高反射表面，使颜色饱和并产生高对比度。常用于照片、目录和广告。"@zh-Hans ;
-    skos:inScheme <https://ptpge.org/v1/scheme> ;
-    skos:notation "P:SB§GLOSSY-PAPER" ;
-    skos:prefLabel "Glittet papir"@da,
-        "Glänzendes Papier"@de,
-        "Glossy Paper"@en,
-        "Papel Brillante"@es,
-        "Kiiltävä paperi"@fi,
-        "Papier brillant"@fr,
-        "ग्लॉसी काग़ज़"@hi,
-        "Glanspappír"@is,
-        "光沢紙（コート）"@ja,
-        "Blankt papir"@nb,
-        "Glanzend papier"@nl,
-        "Papier błyszczący"@pl,
-        "Papel brilhante"@pt,
-        "Glättat papper"@sv,
-        "光面纸"@zh-Hans ;
-    ptpge:elementType "value" ;
-    ptpge:group "substrates" ;
-    ptpge:level "element" ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.11 · p.79",
-                "§6.57 · p.229" ;
-            ptpge:mappingRow "crosswalk row 29" ;
-            ptpge:matchDegree "exact" ;
-            ptpge:sourceElement "Media",
-                "MediaIntent" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ] ;
-    ptpge:status "proposed" ;
-    ptpge:version "2026-06-05" .
-
 <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-weights/heavy-medium-paper> a skos:Concept ;
     dcterms:created "2026-05-18T12:24:03+00:00"^^xsd:dateTime ;
     dcterms:creator "https://ptpge.org/contributors/ptpge" ;
@@ -60182,6 +60109,85 @@
     ptpge:status "proposed" ;
     ptpge:valueDomain <https://ptpge.org/v1/printing/features/surface-finish> ;
     ptpge:version "2026-09-20" .
+
+<https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-surfaces/glossy-paper> a skos:Concept ;
+    dcterms:created "2026-05-18T12:24:03+00:00"^^xsd:dateTime ;
+    dcterms:creator "https://ptpge.org/contributors/ptpge" ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-07T10:18:59+00:00"^^xsd:dateTime ;
+    skos:altLabel "Glittet papir (bestrøget)"@da,
+        "Glänzendes Papier (gestrichen)"@de,
+        "Gloss Coated"@en,
+        "Glossy Paper (Coated)"@en,
+        "Gloss"@fi,
+        "Kiiltopaperi"@fi,
+        "Kiiltävä päällystetty"@fi,
+        "Couché brillant"@fr,
+        "Papier glacé"@fr,
+        "ग्लॉस कोटेड"@hi,
+        "ग्लॉसी आर्ट पेपर"@hi,
+        "चमकीला काग़ज़"@hi,
+        "Glanshúðaður pappír"@is,
+        "Gljápappír"@is,
+        "Blankt papir"@nb,
+        "Blankt papir (bestrøket)"@nb,
+        "Glanset papir"@nb,
+        "Glanzend machinegestreken (MC)"@nl,
+        "Glanzend papier (gestreken)"@nl,
+        "Maco glanzend"@nl,
+        "kreda błysk"@pl,
+        "kreda błyszcząca"@pl,
+        "papier błyszczący (powlekany)"@pl,
+        "couché brilhante"@pt,
+        "couché brilho"@pt,
+        "papel brilho"@pt,
+        "Glättat papper (bestruket)"@sv ;
+    skos:broader <https://ptpge.org/v1/printing/substrates/sheet-materials/paper/paper-surfaces> ;
+    skos:definition "Bestrøget papir med højglans reflekterende overflade — giver livlig, mættet farvegengivelse. Bruges til fotobøger, magasinomslag og eksklusive produktbrochurer."@da,
+        "Gestrichenes Papier mit hochglänzender, reflektierender Oberfläche — erzeugt lebendige, satte Farbreproduktion. Eingesetzt für Fotobücher, Magazintitelseiten und hochwertige Produktbroschüren."@de,
+        "Coated paper with a high-shine reflective surface — produces vivid, saturated color reproduction. Used for photo books, magazine covers, and high-end product brochures."@en,
+        "Papel estucado brillante — superficie altamente reflectante que satura los colores y produce contraste alto. Habitual para fotografías, catálogos y publicidad."@es,
+        "Päällystetty paperi, jossa on voimakkaasti kiiltävä, heijastava pinta — tuottaa eloisan, kylläisen värintoiston. Käytetään kuvakirjoihin, aikakauslehtien kansiin ja korkealuokkaisiin tuote-esitteisiin."@fi,
+        "Papier couché à surface réfléchissante très brillante — donne une reproduction des couleurs vive et saturée. Utilisé pour les livres photo, les couvertures de magazines et les brochures produits haut de gamme."@fr,
+        "उच्च-चमक परावर्तक सतह वाला कोटेड काग़ज़ — जीवंत, संतृप्त रंग पुनरुत्पादन। फ़ोटो बुक, पत्रिका के कवर और हाई-एंड उत्पाद ब्रोशर में।"@hi,
+        "Húðaður pappír með háglansandi, endurkastandi yfirborði — gefur líflega og mettaða litendurgjöf. Notaður í ljósmyndabækur, tímaritakápur og vandaða vörubæklinga."@is,
+        "光沢のある反射面を持つ塗工紙 — 鮮やかで彩度の高い色再現を生み出す。写真集、雑誌の表紙、高級製品ブローシュアに使用される。"@ja,
+        "Belagt papir med høyglans reflekterende overflate — gir levende, mettet fargegjengivelse. Brukt til fotobøker, magasinforsider og eksklusive produktbrosjyrer."@nb,
+        "Gestreken papier met een hoogglanzend reflecterend oppervlak — geeft levendige, verzadigde kleurweergave. Gebruikt voor fotoboeken, magazineomslagen en exclusieve productbrochures."@nl,
+        "Papier powlekany o silnie połyskliwej, odbijającej powierzchni — daje żywą, nasyconą reprodukcję barw. Używany do fotoksiążek, okładek czasopism i ekskluzywnych broszur produktowych."@pl,
+        "Papel couché com superfície reflexiva de alto brilho — produz reprodução de cor viva e saturada. Usado em fotolivros, capas de revista e folhetos de produto de alto padrão."@pt,
+        "Bestruket papper med högblank reflekterande yta — ger livfull, mättad färgåtergivning. Används för fotoböcker, tidskriftsomslag och påkostade produktbroschyrer."@sv,
+        "光泽涂布纸 —— 高反射表面，使颜色饱和并产生高对比度。常用于照片、目录和广告。"@zh-Hans ;
+    skos:inScheme <https://ptpge.org/v1/scheme> ;
+    skos:notation "P:SB§GLOSSY-PAPER" ;
+    skos:prefLabel "Glittet papir"@da,
+        "Glänzendes Papier"@de,
+        "Glossy Paper"@en,
+        "Papel Brillante"@es,
+        "Kiiltävä paperi"@fi,
+        "Papier brillant"@fr,
+        "ग्लॉसी काग़ज़"@hi,
+        "Glanspappír"@is,
+        "光沢紙（コート）"@ja,
+        "Blankt papir"@nb,
+        "Glanzend papier"@nl,
+        "Papier błyszczący"@pl,
+        "Papel brilhante"@pt,
+        "Glättat papper"@sv,
+        "光面纸"@zh-Hans ;
+    ptpge:elementType "value" ;
+    ptpge:group "substrates" ;
+    ptpge:level "element" ;
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.11 · p.79",
+                "§6.57 · p.229" ;
+            ptpge:mappingRow "crosswalk row 29" ;
+            ptpge:matchDegree "exact" ;
+            ptpge:sourceElement "Media",
+                "MediaIntent" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ] ;
+    ptpge:status "proposed" ;
+    ptpge:version "2026-06-05" .
 
 <https://ptpge.org/v1/organizations> a skos:Concept ;
     dcterms:created "2026-11-22T20:00:00+00:00"^^xsd:dateTime ;
