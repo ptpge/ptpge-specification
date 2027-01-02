@@ -16534,7 +16534,15 @@
     ptpge:elementType "value" ;
     ptpge:group "completions" ;
     ptpge:level "element" ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "§5.6.25 · p.126",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§5.6.33 · p.132",
+                "§5.6.4 · p.114" ;
+            ptpge:mappingRow "crosswalk row 46" ;
+            ptpge:matchDegree "partial" ;
+            ptpge:sourceElement "Bundling",
+                "Strapping" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "§5.6.25 · p.126",
                 "§5.6.28 · p.128",
                 "§5.6.3 · p.113",
                 "§5.6.39 · p.135",
@@ -16546,14 +16554,6 @@
                 "Palletizing",
                 "Shrinking",
                 "Wrapping" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "§5.6.33 · p.132",
-                "§5.6.4 · p.114" ;
-            ptpge:mappingRow "crosswalk row 46" ;
-            ptpge:matchDegree "partial" ;
-            ptpge:sourceElement "Bundling",
-                "Strapping" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
@@ -19837,7 +19837,14 @@
     ptpge:level "element" ;
     ptpge:pageCountConstraint "even" ;
     ptpge:pageCountRange [ ] ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.7 · p.75",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "Appendix A · Fold catalog" ;
+            ptpge:mappingRow "FoldCatalog" ;
+            ptpge:matchDegree "partial" ;
+            ptpge:sourceElement "FoldCatalog F8-1",
+                "FoldingIntent" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "§4.7 · p.75",
                 "§5.6.15 · p.120",
                 "§6.36 · p.202",
                 "§8.21 · p.349" ;
@@ -19847,13 +19854,6 @@
                 "Folding",
                 "FoldingIntent",
                 "FoldingParams" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "Appendix A · Fold catalog" ;
-            ptpge:mappingRow "FoldCatalog" ;
-            ptpge:matchDegree "partial" ;
-            ptpge:sourceElement "FoldCatalog F8-1",
-                "FoldingIntent" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
@@ -20100,7 +20100,15 @@
     ptpge:elementType "value" ;
     ptpge:group "configurations" ;
     ptpge:level "element" ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.7 · p.75",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
+                "Table 4.28 · p.76–77" ;
+            ptpge:mappingRow "FoldCatalog" ;
+            ptpge:matchDegree "exact" ;
+            ptpge:sourceElement "FoldCatalog F8-4 (Gate fold)",
+                "FoldingIntent" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "§4.7 · p.75",
                 "§5.6.15 · p.120",
                 "§6.36 · p.202",
                 "§8.21 · p.349" ;
@@ -20110,14 +20118,6 @@
                 "Folding",
                 "FoldingIntent",
                 "FoldingParams" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
-                "Table 4.28 · p.76–77" ;
-            ptpge:mappingRow "FoldCatalog" ;
-            ptpge:matchDegree "exact" ;
-            ptpge:sourceElement "FoldCatalog F8-4 (Gate fold)",
-                "FoldingIntent" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
@@ -20258,15 +20258,7 @@
     ptpge:group "configurations" ;
     ptpge:level "element" ;
     ptpge:panelProportions ( "1/4" "1/2" "1/4" ) ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
-                "Table 4.28 · p.76–77" ;
-            ptpge:mappingRow "FoldCatalog" ;
-            ptpge:matchDegree "exact" ;
-            ptpge:sourceElement "FoldCatalog F6-3 (Altar fold)",
-                "FoldingIntent" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "§4.7 · p.75",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.7 · p.75",
                 "§5.6.15 · p.120",
                 "§6.36 · p.202",
                 "§8.21 · p.349" ;
@@ -20276,6 +20268,14 @@
                 "Folding",
                 "FoldingIntent",
                 "FoldingParams" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
+                "Table 4.28 · p.76–77" ;
+            ptpge:mappingRow "FoldCatalog" ;
+            ptpge:matchDegree "exact" ;
+            ptpge:sourceElement "FoldCatalog F6-3 (Altar fold)",
+                "FoldingIntent" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
@@ -20763,15 +20763,7 @@
     ptpge:group "configurations" ;
     ptpge:level "element" ;
     ptpge:panelProportions ( "1/3" "1/3" "1/3" ) ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
-                "Table 4.28 · p.76–77" ;
-            ptpge:mappingRow "FoldCatalog" ;
-            ptpge:matchDegree "exact" ;
-            ptpge:sourceElement "FoldCatalog F6-1 (Zigzag fold)",
-                "FoldingIntent" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "§4.7 · p.75",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.7 · p.75",
                 "§5.6.15 · p.120",
                 "§6.36 · p.202",
                 "§8.21 · p.349" ;
@@ -20781,6 +20773,14 @@
                 "Folding",
                 "FoldingIntent",
                 "FoldingParams" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "Appendix A · Fold catalog",
+                "Table 4.28 · p.76–77" ;
+            ptpge:mappingRow "FoldCatalog" ;
+            ptpge:matchDegree "exact" ;
+            ptpge:sourceElement "FoldCatalog F6-1 (Zigzag fold)",
+                "FoldingIntent" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
@@ -21454,7 +21454,13 @@
     ptpge:group "features" ;
     ptpge:hasProperty [ ] ;
     ptpge:level "element" ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.6 · p.74",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.6 · p.74" ;
+            ptpge:mappingRow "crosswalk row 25" ;
+            ptpge:matchDegree "exact" ;
+            ptpge:sourceElement "EmbossingIntent" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "§4.6 · p.74",
                 "§5.6.12 · p.118",
                 "§6.32 · p.197" ;
             ptpge:mappingRow "crosswalk row 27" ;
@@ -21462,12 +21468,6 @@
             ptpge:sourceElement "Embossing",
                 "EmbossingIntent",
                 "EmbossingParams" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "§4.6 · p.74" ;
-            ptpge:mappingRow "crosswalk row 25" ;
-            ptpge:matchDegree "exact" ;
-            ptpge:sourceElement "EmbossingIntent" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
@@ -28127,18 +28127,18 @@
     ptpge:elementType "value" ;
     ptpge:group "substrates" ;
     ptpge:level "element" ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.11 · p.79",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§6.57 · p.229" ;
+            ptpge:mappingRow "crosswalk row 36" ;
+            ptpge:matchDegree "exact" ;
+            ptpge:sourceElement "Media" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "§4.11 · p.79",
                 "§6.57 · p.229" ;
             ptpge:mappingRow "crosswalk row 29" ;
             ptpge:matchDegree "exact" ;
             ptpge:sourceElement "Media",
                 "MediaIntent" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "§6.57 · p.229" ;
-            ptpge:mappingRow "crosswalk row 36" ;
-            ptpge:matchDegree "exact" ;
-            ptpge:sourceElement "Media" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
@@ -28218,18 +28218,18 @@
     ptpge:elementType "value" ;
     ptpge:group "substrates" ;
     ptpge:level "element" ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.11 · p.79",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§6.57 · p.229" ;
+            ptpge:mappingRow "crosswalk row 36" ;
+            ptpge:matchDegree "exact" ;
+            ptpge:sourceElement "Media" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "§4.11 · p.79",
                 "§6.57 · p.229" ;
             ptpge:mappingRow "crosswalk row 29" ;
             ptpge:matchDegree "exact" ;
             ptpge:sourceElement "Media",
                 "MediaIntent" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "§6.57 · p.229" ;
-            ptpge:mappingRow "crosswalk row 36" ;
-            ptpge:matchDegree "exact" ;
-            ptpge:sourceElement "Media" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
@@ -28295,18 +28295,18 @@
     ptpge:elementType "value" ;
     ptpge:group "substrates" ;
     ptpge:level "element" ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "§6.57 · p.229" ;
-            ptpge:mappingRow "crosswalk row 36" ;
-            ptpge:matchDegree "exact" ;
-            ptpge:sourceElement "Media" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "§4.11 · p.79",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.11 · p.79",
                 "§6.57 · p.229" ;
             ptpge:mappingRow "crosswalk row 29" ;
             ptpge:matchDegree "exact" ;
             ptpge:sourceElement "Media",
                 "MediaIntent" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "§6.57 · p.229" ;
+            ptpge:mappingRow "crosswalk row 36" ;
+            ptpge:matchDegree "exact" ;
+            ptpge:sourceElement "Media" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
@@ -28371,18 +28371,18 @@
     ptpge:elementType "value" ;
     ptpge:group "substrates" ;
     ptpge:level "element" ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.11 · p.79",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§6.57 · p.229" ;
+            ptpge:mappingRow "crosswalk row 36" ;
+            ptpge:matchDegree "exact" ;
+            ptpge:sourceElement "Media" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "§4.11 · p.79",
                 "§6.57 · p.229" ;
             ptpge:mappingRow "crosswalk row 29" ;
             ptpge:matchDegree "exact" ;
             ptpge:sourceElement "Media",
                 "MediaIntent" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "§6.57 · p.229" ;
-            ptpge:mappingRow "crosswalk row 36" ;
-            ptpge:matchDegree "exact" ;
-            ptpge:sourceElement "Media" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
@@ -32700,6 +32700,21 @@
     ptpge:version "2026-12-14" ;
     schema:addressCountry "JP" ;
     schema:url <https://daigendo.co.jp> .
+
+<https://ptpge.org/v1/vendors/em-printing> a ptpge:Vendor ;
+    dcterms:created "2027-01-01T21:53:27+00:00"^^xsd:dateTime ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2027-01-02T10:29:39+00:00"^^xsd:dateTime ;
+    skos:broader <https://ptpge.org/v1/vendors> ;
+    skos:inScheme <https://ptpge.org/v1/scheme> ;
+    skos:prefLabel "EM Printing"@en ;
+    ptpge:claimBasis "document-on-domain" ;
+    ptpge:identityClaimed true ;
+    ptpge:review "approved" ;
+    ptpge:reviewedOn "2027-01-02"^^xsd:date ;
+    ptpge:version "2027-01-01" ;
+    schema:addressCountry "US" ;
+    schema:url <https://emprinting.com> .
 
 <https://ptpge.org/v1/vendors/hampden-press> a ptpge:Vendor ;
     dcterms:created "2026-12-01T16:14:56+00:00"^^xsd:dateTime ;
@@ -49601,13 +49616,13 @@
     ptpge:group "substrates" ;
     ptpge:level "sub-category" ;
     ptpge:semanticSource [ dcterms:bibliographicCitation "§6.57 · p.229" ;
-            ptpge:mappingRow "crosswalk row 32" ;
+            ptpge:mappingRow "crosswalk row 37" ;
             ptpge:matchDegree "partial" ;
             ptpge:sourceElement "Media" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ],
         [ dcterms:bibliographicCitation "§6.57 · p.229" ;
-            ptpge:mappingRow "crosswalk row 37" ;
+            ptpge:mappingRow "crosswalk row 32" ;
             ptpge:matchDegree "partial" ;
             ptpge:sourceElement "Media" ;
             ptpge:sourceStandard "XJDF" ;
@@ -51183,18 +51198,18 @@
         "包括Antalis（欧洲分销商）、Hahnemühle（德国特种纸）、Holmen（北欧出版用纸）、Lessebo（瑞典优质和设计用纸）和Sappi（全球商业用纸）。其他地区供应商按记录时跟踪。"@zh-Hans ;
     ptpge:group "substrates" ;
     ptpge:level "sub-category" ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "§6.57 · p.229" ;
-            ptpge:mappingRow "crosswalk row 30" ;
-            ptpge:matchDegree "concept" ;
-            ptpge:sourceElement "Media" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "§4.11 · p.79",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.11 · p.79",
                 "§6.57 · p.229" ;
             ptpge:mappingRow "crosswalk row 29" ;
             ptpge:matchDegree "exact" ;
             ptpge:sourceElement "Media",
                 "MediaIntent" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "§6.57 · p.229" ;
+            ptpge:mappingRow "crosswalk row 30" ;
+            ptpge:matchDegree "concept" ;
+            ptpge:sourceElement "Media" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
@@ -52572,43 +52587,6 @@
     ptpge:status "proposed" ;
     ptpge:version "2026-09-23" .
 
-<https://ptpge.org/v1/vendors> a skos:Concept ;
-    dcterms:created "2026-10-06T19:16:59+00:00"^^xsd:dateTime ;
-    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-29T18:01:57+00:00"^^xsd:dateTime ;
-    skos:altLabel "Kirjapainot"@fi,
-        "Painopalveluntarjoajat"@fi,
-        "Imprimeries"@fr,
-        "Imprimeurs"@fr,
-        "Prentþjónustuaðilar"@is ;
-    skos:definition "The register of printers and print service providers — each with one permanent PTPGE identity, declared by the vendor itself in a vendor declaration (schema vendor-declaration/1). What a vendor offers and at what price is the vendor's own business and lives in its declaration and its chosen platform, never in the vocabulary."@en,
-        "Painotalojen ja painopalveluntarjoajien rekisteri — kullakin on yksi pysyvä PTPGE-identiteetti, jonka toimittaja itse ilmoittaa toimittajailmoituksessa (skeema vendor-declaration/1). Se, mitä toimittaja tarjoaa ja mihin hintaan, on toimittajan oma asia ja sijaitsee sen ilmoituksessa ja sen valitsemalla alustalla, ei koskaan sanastossa."@fi,
-        "Le registre des imprimeurs et des prestataires de services d'impression — chacun doté d'une identité PTPGE permanente unique, déclarée par le prestataire lui-même dans une déclaration de prestataire (schéma vendor-declaration/1). Ce qu'un prestataire propose et à quel prix relève de sa seule responsabilité et figure dans sa déclaration et sur la plateforme qu'il a choisie, jamais dans le vocabulaire."@fr,
-        "Skrá yfir prentsmiðjur og prentþjónustuaðila — hver með eitt varanlegt PTPGE-auðkenni, sem söluaðilinn lýsir sjálfur yfir í söluaðilayfirlýsingu (skema vendor-declaration/1). Hvað söluaðili býður og á hvaða verði er hans eigið mál og á heima í yfirlýsingu hans og á þeim vettvangi sem hann velur, aldrei í orðaforðanum."@is,
-        "Registeret over trykkerier og trykktjenesteleverandører – hver med én permanent PTPGE-identitet, deklarert av trykkeriet selv i en leverandørdeklarasjon (skjema vendor-declaration/1). Hva et trykkeri tilbyr og til hvilken pris er trykkeriets egen sak og lever i deklarasjonen og plattformen det velger, aldri i vokabularet."@nb ;
-    skos:inScheme <https://ptpge.org/v1/scheme> ;
-    skos:narrower <https://ptpge.org/v1/vendors/bittebesonders>,
-        <https://ptpge.org/v1/vendors/czamara>,
-        <https://ptpge.org/v1/vendors/daigendo>,
-        <https://ptpge.org/v1/vendors/hampden-press>,
-        <https://ptpge.org/v1/vendors/it-grafisk>,
-        <https://ptpge.org/v1/vendors/moderna-printing>,
-        <https://ptpge.org/v1/vendors/trykkverk-norge> ;
-    skos:notation "VEN" ;
-    skos:prefLabel "Trykkerier"@da,
-        "Druckereien"@de,
-        "Vendors"@en,
-        "Painotalot"@fi,
-        "Prestataires d'impression"@fr,
-        "Prentsmiðjur"@is,
-        "Trykkerier"@nb,
-        "Drukkerijen"@nl,
-        "Tryckerier"@sv ;
-    skos:topConceptOf <https://ptpge.org/v1/scheme> ;
-    ptpge:level "top-concept" ;
-    ptpge:status "proposed" ;
-    ptpge:version "2026-10-06" .
-
 <https://ptpge.org/v1/ordering> a skos:Concept ;
     dcterms:created "2026-05-18T12:24:24+00:00"^^xsd:dateTime ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
@@ -53937,18 +53915,18 @@
         "范围从牛皮纸和天然纸（CIE 60–80，暖调）经象牙和灰色（中间）到白色和亮白色（CIE 90+）。选择影响印刷颜色的感知色调和产品的整体视觉特性。"@zh-Hans ;
     ptpge:group "substrates" ;
     ptpge:level "sub-category" ;
-    ptpge:semanticSource [ dcterms:bibliographicCitation "§6.57 · p.229" ;
-            ptpge:mappingRow "crosswalk row 36" ;
-            ptpge:matchDegree "exact" ;
-            ptpge:sourceElement "Media" ;
-            ptpge:sourceStandard "XJDF" ;
-            ptpge:sourceVersion "2.2" ],
-        [ dcterms:bibliographicCitation "§4.11 · p.79",
+    ptpge:semanticSource [ dcterms:bibliographicCitation "§4.11 · p.79",
                 "§6.57 · p.229" ;
             ptpge:mappingRow "crosswalk row 29" ;
             ptpge:matchDegree "exact" ;
             ptpge:sourceElement "Media",
                 "MediaIntent" ;
+            ptpge:sourceStandard "XJDF" ;
+            ptpge:sourceVersion "2.2" ],
+        [ dcterms:bibliographicCitation "§6.57 · p.229" ;
+            ptpge:mappingRow "crosswalk row 36" ;
+            ptpge:matchDegree "exact" ;
+            ptpge:sourceElement "Media" ;
             ptpge:sourceStandard "XJDF" ;
             ptpge:sourceVersion "2.2" ] ;
     ptpge:status "proposed" ;
@@ -54262,6 +54240,44 @@
     ptpge:status "proposed" ;
     ptpge:unit "mm" ;
     ptpge:version "2026-08-22" .
+
+<https://ptpge.org/v1/vendors> a skos:Concept ;
+    dcterms:created "2026-10-06T19:16:59+00:00"^^xsd:dateTime ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2027-01-02T10:34:42+00:00"^^xsd:dateTime ;
+    skos:altLabel "Kirjapainot"@fi,
+        "Painopalveluntarjoajat"@fi,
+        "Imprimeries"@fr,
+        "Imprimeurs"@fr,
+        "Prentþjónustuaðilar"@is ;
+    skos:definition "The register of printers and print service providers — each with one permanent PTPGE identity, declared by the vendor itself in a vendor declaration (schema vendor-declaration/1). What a vendor offers and at what price is the vendor's own business and lives in its declaration and its chosen platform, never in the vocabulary."@en,
+        "Painotalojen ja painopalveluntarjoajien rekisteri — kullakin on yksi pysyvä PTPGE-identiteetti, jonka toimittaja itse ilmoittaa toimittajailmoituksessa (skeema vendor-declaration/1). Se, mitä toimittaja tarjoaa ja mihin hintaan, on toimittajan oma asia ja sijaitsee sen ilmoituksessa ja sen valitsemalla alustalla, ei koskaan sanastossa."@fi,
+        "Le registre des imprimeurs et des prestataires de services d'impression — chacun doté d'une identité PTPGE permanente unique, déclarée par le prestataire lui-même dans une déclaration de prestataire (schéma vendor-declaration/1). Ce qu'un prestataire propose et à quel prix relève de sa seule responsabilité et figure dans sa déclaration et sur la plateforme qu'il a choisie, jamais dans le vocabulaire."@fr,
+        "Skrá yfir prentsmiðjur og prentþjónustuaðila — hver með eitt varanlegt PTPGE-auðkenni, sem söluaðilinn lýsir sjálfur yfir í söluaðilayfirlýsingu (skema vendor-declaration/1). Hvað söluaðili býður og á hvaða verði er hans eigið mál og á heima í yfirlýsingu hans og á þeim vettvangi sem hann velur, aldrei í orðaforðanum."@is,
+        "Registeret over trykkerier og trykktjenesteleverandører – hver med én permanent PTPGE-identitet, deklarert av trykkeriet selv i en leverandørdeklarasjon (skjema vendor-declaration/1). Hva et trykkeri tilbyr og til hvilken pris er trykkeriets egen sak og lever i deklarasjonen og plattformen det velger, aldri i vokabularet."@nb ;
+    skos:inScheme <https://ptpge.org/v1/scheme> ;
+    skos:narrower <https://ptpge.org/v1/vendors/bittebesonders>,
+        <https://ptpge.org/v1/vendors/czamara>,
+        <https://ptpge.org/v1/vendors/daigendo>,
+        <https://ptpge.org/v1/vendors/em-printing>,
+        <https://ptpge.org/v1/vendors/hampden-press>,
+        <https://ptpge.org/v1/vendors/it-grafisk>,
+        <https://ptpge.org/v1/vendors/moderna-printing>,
+        <https://ptpge.org/v1/vendors/trykkverk-norge> ;
+    skos:notation "VEN" ;
+    skos:prefLabel "Trykkerier"@da,
+        "Druckereien"@de,
+        "Vendors"@en,
+        "Painotalot"@fi,
+        "Prestataires d'impression"@fr,
+        "Prentsmiðjur"@is,
+        "Trykkerier"@nb,
+        "Drukkerijen"@nl,
+        "Tryckerier"@sv ;
+    skos:topConceptOf <https://ptpge.org/v1/scheme> ;
+    ptpge:level "top-concept" ;
+    ptpge:status "proposed" ;
+    ptpge:version "2026-10-06" .
 
 <https://ptpge.org/v1/printing/configurations/formats/arch-series> a skos:Concept ;
     dcterms:created "2026-05-18T12:24:03+00:00"^^xsd:dateTime ;

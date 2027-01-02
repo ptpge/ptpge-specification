@@ -18,7 +18,7 @@ Download one release, complete, as a single file. Every data release is tagged w
 has `.2` after the date):
 
 ```
-curl -L https://github.com/ptpge/ptpge-specification/archive/refs/tags/v2026-12-31.zip -o ptpge-v2026-12-31.zip
+curl -L https://github.com/ptpge/ptpge-specification/archive/refs/tags/v2027-01-02.zip -o ptpge-v2027-01-02.zip
 ```
 
 Earlier releases are listed at https://github.com/ptpge/ptpge-specification/tags, each under its own tag.

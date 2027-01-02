@@ -94499,12 +94499,13 @@
       "inScheme": "https://ptpge.org/v1/scheme",
       "topConceptOf": "https://ptpge.org/v1/scheme",
       "created": "2026-10-06T19:16:59Z",
-      "modified": "2026-12-29T18:01:57Z",
+      "modified": "2027-01-02T10:34:42Z",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "narrower": [
         "https://ptpge.org/v1/vendors/bittebesonders",
         "https://ptpge.org/v1/vendors/czamara",
         "https://ptpge.org/v1/vendors/daigendo",
+        "https://ptpge.org/v1/vendors/em-printing",
         "https://ptpge.org/v1/vendors/hampden-press",
         "https://ptpge.org/v1/vendors/it-grafisk",
         "https://ptpge.org/v1/vendors/moderna-printing",
@@ -94618,6 +94619,35 @@
       },
       "created": "2026-12-14T00:04:50Z",
       "modified": "2026-12-14T20:28:31Z",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "@context": "https://ptpge.org/v1/context.jsonld",
+      "id": "https://ptpge.org/v1/vendors/em-printing",
+      "type": "ptpge:Vendor",
+      "version": "2027-01-01",
+      "label": {
+        "en": "EM Printing"
+      },
+      "inScheme": "https://ptpge.org/v1/scheme",
+      "broader": "https://ptpge.org/v1/vendors",
+      "domain": "emprinting.com",
+      "website": "https://emprinting.com",
+      "country": "US",
+      "identityClaimed": true,
+      "claimedOn": "2027-01-01",
+      "claimBasis": "document-on-domain",
+      "review": "approved",
+      "reviewedOn": "2027-01-02",
+      "document": {
+        "url": "https://emprinting.com/.well-known/ptpge/declaration.json",
+        "schema": "vendor-declaration/1",
+        "hosted": false,
+        "validated": "2027-01-01T21:53:26Z",
+        "valid": true
+      },
+      "created": "2027-01-01T21:53:27Z",
+      "modified": "2027-01-02T10:29:39Z",
       "license": "https://creativecommons.org/licenses/by/4.0/"
     },
     {

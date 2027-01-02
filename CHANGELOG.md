@@ -3,6 +3,21 @@
 What changed in each data release, newest first. Mirrors https://ptpge.org/changelog/.
 Data releases are versioned by date; the API contract is `v1`.
 
+## 2027-01-02
+
+### Data: An eighth print shop in the register
+
+The register of print shops has a new entry, `vendors/em-printing` (United States). The claim rests on `document-on-domain`: the shop published its vendor declaration on its own domain and claimed the identity at [ptpge.org/adopt](/adopt/). It was admitted by rule on 1 January and reviewed on 2 January.It is the second print shop in the United States in the register, and the first there whose identity rests on a document on its own domain. Its declaration states sheet-fed offset, digital and letterpress printing at one site, and labels and wide format through partners.No term, template, schema or fingerprint has changed in this release. The strict schema of this release is [1-strict/2027-01-02.schema.json](https://ptpge.org/v1/schemas/product-description/1-strict/2027-01-02.schema.json); it allows what the schema of 2026-12-31 allows.
+
+- `https://ptpge.org/v1/vendors/em-printing`
+
+### Templates: The Calendars example is a wall calendar
+
+The example of the [Calendars](https://ptpge.org/v1/ordering/products/calendars) template was an A3 calendar that stated no binding edge, and it was drawn bound along the left like a booklet. The example is now an A4 calendar on a wire along the top. The template already allowed both; only the example has changed.The example has a new fingerprint, registered as the others are. The fingerprints of the two earlier examples stay in the register: a registration is not taken back.The drawings follow the description. Single leaves held along the top or the bottom (on a wire, a coil or staples) are drawn standing, flat and in 3D. A flat sheet with a stated shape (a circle, a rounded rectangle) is drawn as that shape. On [the product templates page](/templates/) each card shows the example as an object, and the flat drawing is in the template's window.
+
+- `https://ptpge.org/v1/ordering/products/calendars`
+- `https://ptpge.org/templates/`
+
 ## 2026-12-31
 
 ### Data: Calendars takes more choices
